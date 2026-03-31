@@ -1,0 +1,602 @@
+version: "3.1"
+
+nlu:
+- intent: ho_so_ve_pccc_1
+  examples: |
+    - Hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ của cơ sở gồm các tài liệu nào?
+    - Hồ sơ PCCC và CNCH của cơ sở bao gồm những loại tài liệu gì?
+    - Cho hỏi cơ sở cần có những tài liệu nào trong hồ sơ về phòng cháy chữa cháy?
+    - Xin hỏi hồ sơ quản lý PCCC của cơ sở gồm những giấy tờ gì?
+    - Theo quy định, hồ sơ về PCCC và CNCH của cơ sở phải có những tài liệu nào?
+    - Hồ sơ PCCC cơ sở gồm gì?
+    - Vậy ngoài các tài liệu bắt buộc thì hồ sơ PCCC cơ sở còn cần tài liệu nào khác không?
+    - Còn tài liệu nào phải có trong hồ sơ PCCC và CNCH của cơ sở theo luật 2024?
+    - Thế thì hồ sơ phòng cháy chữa cháy cứu nạn cứu hộ của cơ sở cần có đủ những gì?
+    - ho so ve phong chay chua chay cuu nan cuu ho cua co so gom cac tai lieu nao
+    - ho so pccc va cnch cua co so bao gom nhung loai tai lieu gi
+    - tai lieu trong ho so phong chay chua chay cua co so gom nhung gi
+    - co so can co nhung tai lieu nao trong ho so ve pccc va cnch
+    - Luật PCCC và CNCH 2024 quy định hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ của cơ sở gồm những tài liệu nào?
+    - Pháp luật quy định các tài liệu bắt buộc trong hồ sơ PCCC và CNCH của cơ sở là gì?
+    - Tôi không biết hồ sơ PCCC cơ sở cần những tài liệu gì, cho tôi biết với?
+    - Danh mục tài liệu trong hồ sơ PCCC cơ sở?
+    - Hồ sơ về PCCC và CNCH cơ sở gồm những tài liệu nào theo luật hiện hành?
+    - ho so ve pccc cnch cua co so can co nhung tai lieu nao theo quy dinh
+    - Hồ sơ về phòng chái, chữa cháy, cứu nạn, cứu hộ của cơ sở gồm các tài liệu nào?
+    - Theo quy định, hồ sơ PCCC và CNCH của cơ sở bao gồm các giấy tờ, tài liệu nào?
+
+- intent: ho_so_ve_pccc_2
+  examples: |
+    - Người đứng đầu cơ sở lập, quản lý, cập nhật hồ sơ PCCC và CNCH của cơ sở gồm các tài liệu nào?
+    - Người đứng đầu cơ sở phải lập và quản lý những tài liệu nào trong hồ sơ PCCC?
+    - Cho hỏi giám đốc hoặc người đứng đầu cơ sở phải chuẩn bị hồ sơ PCCC gồm những gì?
+    - Xin hỏi người đứng đầu cơ sở có trách nhiệm lập hồ sơ PCCC và CNCH gồm tài liệu nào?
+    - Theo quy định, người đứng đầu cơ sở lập hồ sơ PCCC cần có những tài liệu gì?
+    - Người đứng đầu cơ sở lập hồ sơ PCCC gồm gì?
+    - Vậy người đứng đầu cơ sở có phải cập nhật hồ sơ PCCC định kỳ không?
+    - Còn nếu người đứng đầu cơ sở không cập nhật hồ sơ PCCC thì bị xử lý thế nào?
+    - Thế thì trách nhiệm lập và quản lý hồ sơ PCCC của người đứng đầu cơ sở là gì?
+    - nguoi dung dau co so lap quan ly cap nhat ho so pccc va cnch gom cac tai lieu nao
+    - nguoi dung dau co so phai lap ho so phong chay chua chay gom nhung tai lieu gi
+    - giam doc co so phai chuan bi ho so pccc va cnch gom nhung gi theo quy dinh
+    - trach nhiem lap ho so pccc cua nguoi dung dau co so la gi
+    - Luật PCCC và CNCH 2024 quy định người đứng đầu cơ sở lập, quản lý hồ sơ PCCC gồm những tài liệu nào?
+    - Pháp luật quy định người đứng đầu cơ sở phải lập và cập nhật hồ sơ PCCC gồm tài liệu nào?
+    - Tôi là giám đốc, không biết phải lập hồ sơ PCCC gồm những tài liệu gì?
+    - Hồ sơ PCCC người đứng đầu cơ sở phải lập gồm gì?
+    - Người đứng đầu cơ sở lập hồ sơ PCCC và CNCH gồm những tài liệu nào theo luật hiện hành?
+    - ho so pccc va cnch nguoi dung dau co so phai lap va quan ly gom nhung tai lieu nao
+    - Người đứng đầu cơ sở lập, quản lý, cập nhật hồ sơ PCCC và CNCH của cơ sở gồm những tài liệu gì?
+    - Người đứng đầu cơ sở lập, quản lý, cập nhật hồ sơ về phòng chái, chữa cháy, cứu nạn, cứu hộ gồm gì?
+
+- intent: ho_so_ve_pccc_3
+  examples: |
+    - Cơ quan chuyên môn về xây dựng lập hồ sơ quản lý PCCC và CNCH đối với cơ sở thuộc phạm vi quản lý gồm tài liệu nào?
+    - Cơ quan chuyên môn xây dựng phải lập hồ sơ PCCC cho cơ sở thuộc quyền quản lý gồm những gì?
+    - Cho hỏi cơ quan chuyên môn về xây dựng lập hồ sơ quản lý PCCC gồm các tài liệu nào?
+    - Xin hỏi hồ sơ PCCC mà cơ quan chuyên môn xây dựng lập cho cơ sở thuộc quản lý gồm gì?
+    - Theo quy định, cơ quan chuyên môn về xây dựng lập hồ sơ PCCC cơ sở gồm tài liệu nào?
+    - Cơ quan xây dựng lập hồ sơ PCCC cơ sở gồm gì?
+    - Vậy cơ quan chuyên môn xây dựng có phải cập nhật hồ sơ PCCC định kỳ không?
+    - Còn nếu cơ quan chuyên môn không đủ tài liệu trong hồ sơ PCCC thì bị xử lý thế nào?
+    - Thế thì tài liệu nào bắt buộc trong hồ sơ PCCC mà cơ quan chuyên môn xây dựng phải lập?
+    - co quan chuyen mon ve xay dung lap ho so quan ly pccc cnch doi voi co so thuoc pham vi quan ly gom tai lieu nao
+    - co quan chuyen mon xay dung phai lap ho so pccc cho co so thuoc quan ly gom nhung gi
+    - ho so pccc ma co quan chuyen mon xay dung lap cho co so thuoc quan ly gom gi
+    - tai lieu trong ho so pccc do co quan chuyen mon xay dung lap gom nhung gi
+    - Luật PCCC và CNCH 2024 quy định cơ quan chuyên môn về xây dựng lập hồ sơ PCCC cho cơ sở thuộc quản lý gồm tài liệu nào?
+    - Pháp luật quy định hồ sơ PCCC mà cơ quan chuyên môn xây dựng lập cho cơ sở gồm những gì?
+    - Tôi muốn biết cơ quan chuyên môn xây dựng lập hồ sơ PCCC cơ sở gồm những tài liệu nào?
+    - Hồ sơ PCCC do cơ quan xây dựng lập gồm gì?
+    - Cơ quan chuyên môn về xây dựng lập hồ sơ PCCC cơ sở gồm tài liệu nào theo luật hiện hành?
+    - co quan chuyen mon xay dung lap ho so quan ly pccc co so thuoc pham vi quan ly can nhung tai lieu gi
+    - Cơ quan chuyên môn về xây dựng lập hồ sơ quản lý PCCC đối với cơ sở thuộc phạm vi quản lý gồm tài liệu nào?
+    - Cơ quan chuyên môn về xây dựng lập hồ sơ quản lý PCCC và CNCH của cơ sở thuộc quản lý gồm những gì?
+
+- intent: ho_so_ve_pccc_4
+  examples: |
+    - Cơ quan Công an lập hồ sơ quản lý PCCC và CNCH đối với cơ sở thuộc phạm vi quản lý gồm tài liệu nào?
+    - Cơ quan công an phải lập hồ sơ PCCC cho cơ sở thuộc quyền quản lý gồm những gì?
+    - Cho hỏi công an lập hồ sơ quản lý PCCC gồm các tài liệu nào theo quy định?
+    - Xin hỏi hồ sơ PCCC mà cơ quan công an lập cho cơ sở thuộc phạm vi quản lý gồm gì?
+    - Theo quy định, cơ quan công an lập hồ sơ PCCC và CNCH cho cơ sở gồm tài liệu nào?
+    - Công an lập hồ sơ PCCC cơ sở gồm gì?
+    - Vậy công an có phải cập nhật hồ sơ PCCC cơ sở thuộc quản lý định kỳ không?
+    - Còn nếu cơ quan công an không đầy đủ tài liệu trong hồ sơ PCCC thì xử lý thế nào?
+    - Thế thì hồ sơ PCCC mà cơ quan công an lập và quản lý khác gì so với hồ sơ của cơ sở?
+    - co quan cong an lap ho so quan ly pccc cnch doi voi co so thuoc pham vi quan ly gom tai lieu nao
+    - cong an phai lap ho so pccc cho co so thuoc quan ly gom nhung gi theo quy dinh
+    - ho so pccc ma co quan cong an lap cho co so thuoc quan ly gom gi
+    - tai lieu trong ho so pccc do co quan cong an lap gom nhung gi
+    - Luật PCCC và CNCH 2024 quy định cơ quan công an lập hồ sơ PCCC cho cơ sở thuộc phạm vi quản lý gồm tài liệu nào?
+    - Pháp luật quy định hồ sơ PCCC mà cơ quan công an lập cho cơ sở thuộc quản lý gồm những gì?
+    - Tôi muốn biết cơ quan công an lập hồ sơ PCCC và CNCH cho cơ sở gồm những tài liệu nào?
+    - Hồ sơ PCCC do công an lập gồm gì?
+    - Cơ quan công an lập hồ sơ PCCC cơ sở gồm tài liệu nào theo luật PCCC 2024?
+    - co quan cong an lap ho so quan ly pccc va cnch co so thuoc pham vi quan ly can nhung tai lieu gi
+    - Cơ quan Công an lập hồ sơ quản lý PCCC và CNCH đối với cơ sở thuộc phạm vi quản lý gồm tài liệu nào?
+    - Cơ quan Công an lập hồ sơ quản lý PCCC đối với cơ sở thuộc quản lý gồm những tài liêu nào?
+
+- intent: ho_so_ve_pccc_5
+  examples: |
+    - Ủy ban nhân dân cấp xã lập hồ sơ quản lý PCCC và CNCH đối với cơ sở thuộc phạm vi quản lý gồm tài liệu nào?
+    - UBND cấp xã phải lập hồ sơ PCCC cho cơ sở thuộc quyền quản lý gồm những gì?
+    - Cho hỏi UBND xã lập hồ sơ quản lý PCCC và CNCH gồm các tài liệu nào theo quy định?
+    - Xin hỏi hồ sơ PCCC mà ủy ban nhân dân xã lập cho cơ sở thuộc phạm vi quản lý gồm gì?
+    - Theo quy định, UBND cấp xã lập hồ sơ PCCC cho cơ sở thuộc quản lý gồm tài liệu nào?
+    - UBND xã lập hồ sơ PCCC gồm gì?
+    - Vậy UBND xã có phải cập nhật hồ sơ PCCC của cơ sở thuộc quản lý không?
+    - Còn nếu UBND xã không đủ tài liệu trong hồ sơ PCCC cơ sở thì xử lý thế nào?
+    - Thế thì tài liệu bắt buộc trong hồ sơ PCCC do UBND cấp xã lập là gì?
+    - uy ban nhan dan cap xa lap ho so quan ly pccc cnch doi voi co so thuoc pham vi quan ly gom tai lieu nao
+    - ubnd xa phai lap ho so pccc cho co so thuoc quan ly gom nhung gi theo quy dinh
+    - ho so pccc ma ubnd xa lap cho co so thuoc quan ly gom gi
+    - tai lieu trong ho so pccc do ubnd cap xa lap gom nhung gi
+    - Luật PCCC và CNCH 2024 quy định UBND cấp xã lập hồ sơ PCCC cho cơ sở thuộc phạm vi quản lý gồm tài liệu nào?
+    - Pháp luật quy định hồ sơ PCCC mà UBND cấp xã lập cho cơ sở thuộc quản lý gồm những gì?
+    - Tôi muốn biết UBND xã lập hồ sơ PCCC và CNCH cho cơ sở gồm những tài liệu nào?
+    - Hồ sơ PCCC do UBND xã lập gồm gì?
+    - UBND cấp xã lập hồ sơ PCCC cơ sở gồm tài liệu nào theo luật hiện hành?
+    - ubnd cap xa lap ho so quan ly pccc va cnch co so thuoc pham vi quan ly can nhung tai lieu gi
+    - Ủy ban nhân dân cấp xã lập hồ sơ quản lý PCCC đối với cơ sở thuộc phạm vi quản lý gồm tài liệu nào?
+    - Ủy ban nhân dân cấp xã lập hồ sơ quản lý PCCC đối với cơ sở thuộc quản lý gồm những tài liêu nào?
+
+- intent: ho_so_ve_pccc_6
+  examples: |
+    - Không đủ tài liệu trong hồ sơ về PCCC và CNCH thì bị xử lý như thế nào?
+    - Hồ sơ PCCC thiếu tài liệu thì bị phạt gì?
+    - Cho hỏi cơ sở không đủ tài liệu hồ sơ PCCC thì bị xử phạt ra sao?
+    - Xin hỏi nếu hồ sơ phòng cháy chữa cháy không đầy đủ tài liệu thì hậu quả pháp lý là gì?
+    - Theo quy định, thiếu tài liệu trong hồ sơ PCCC và CNCH thì bị xử phạt thế nào?
+    - Thiếu tài liệu hồ sơ PCCC bị phạt gì?
+    - Vậy sau khi bị phạt vì thiếu tài liệu hồ sơ PCCC thì cơ sở phải làm gì?
+    - Còn nếu thiếu nhiều tài liệu trong hồ sơ PCCC thì mức phạt có cao hơn không?
+    - Thế thì hậu quả khi hồ sơ PCCC cơ sở không đủ tài liệu theo yêu cầu là gì?
+    - khong du tai lieu trong ho so ve pccc va cnch thi bi xu ly nhu the nao
+    - ho so pccc thieu tai lieu thi bi phat gi theo quy dinh
+    - co so khong du tai lieu ho so phong chay chua chay thi bi xu phat ra sao
+    - thieu tai lieu trong ho so pccc va cnch thi hau qua phap ly la gi
+    - Luật PCCC và CNCH 2024 quy định mức xử phạt khi hồ sơ PCCC của cơ sở không đủ tài liệu là bao nhiêu?
+    - Pháp luật quy định xử lý thế nào nếu cơ sở có hồ sơ PCCC thiếu tài liệu theo quy định?
+    - Tôi lo cơ sở mình thiếu tài liệu hồ sơ PCCC, bị xử lý thế nào?
+    - Lỡ hồ sơ PCCC thiếu tài liệu thì bị phạt bao nhiêu?
+    - Không đủ tài liệu hồ sơ PCCC và CNCH thì bị xử lý thế nào theo luật hiện hành?
+    - ho so ve pccc khong du tai lieu thi bi xu phat nhu the nao theo luat pccc 2024
+    - Không đủ tài liệu trong hồ sơ về phòng chái, chữa cháy, cứu nạn, cứu hộ thì bị xử lý thế nào?
+    - Cơ sở không đủ tài liệu trong hồ sơ PCCC và CNCH thì bị xử lý và phạt như thế nào?
+
+- intent: ho_so_ve_pccc_7
+  examples: |
+    - Không lập hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ thì bị xử lý như thế nào?
+    - Cơ sở không lập hồ sơ PCCC thì bị phạt gì?
+    - Cho hỏi nếu không lập hồ sơ PCCC và CNCH thì bị xử phạt ra sao?
+    - Xin hỏi hậu quả pháp lý khi cơ sở không có hồ sơ phòng cháy chữa cháy là gì?
+    - Theo quy định, cơ sở không lập hồ sơ PCCC bị xử phạt thế nào?
+    - Không lập hồ sơ PCCC bị phạt gì?
+    - Vậy sau khi bị phạt vì không lập hồ sơ PCCC thì phải khắc phục thế nào?
+    - Còn nếu cơ sở mới thành lập chưa kịp lập hồ sơ PCCC thì có bị phạt không?
+    - Thế thì mức xử phạt khi không lập hồ sơ PCCC và CNCH là bao nhiêu?
+    - khong lap ho so ve phong chay chua chay cuu nan cuu ho thi bi xu ly nhu the nao
+    - co so khong lap ho so pccc thi bi phat gi theo quy dinh
+    - neu khong lap ho so pccc va cnch thi bi xu phat ra sao
+    - hau qua phap ly khi co so khong co ho so phong chay chua chay la gi
+    - Luật PCCC và CNCH 2024 quy định mức xử phạt khi cơ sở không lập hồ sơ PCCC là bao nhiêu?
+    - Pháp luật quy định xử lý thế nào nếu cơ sở không lập hồ sơ về PCCC và CNCH?
+    - Tôi lo cơ sở không lập hồ sơ PCCC sẽ bị xử lý thế nào, cho biết với?
+    - Lỡ không lập hồ sơ PCCC thì bị phạt bao nhiêu?
+    - Không lập hồ sơ PCCC và CNCH thì bị xử lý thế nào theo luật hiện hành?
+    - co so khong lap ho so pccc va cnch thi bi xu phat nhu the nao theo luat 2024
+    - Không lập hồ sơ về phòng chái, chữa cháy, cứu nạn, cứu hộ thì bị xử lý như thế nào?
+    - Cơ sở không lập hồ sơ về PCCC và CNCH thì bị xử lý và phạt như thế nào?
+
+- intent: ho_so_ve_pccc_8
+  examples: |
+    - Không xuất trình được hồ sơ PCCC khi được kiểm tra thì bị xử lý như thế nào?
+    - Khi bị kiểm tra mà không đưa được hồ sơ PCCC ra thì bị phạt gì?
+    - Cho hỏi cơ sở không xuất trình hồ sơ PCCC khi kiểm tra thì bị xử phạt ra sao?
+    - Xin hỏi hậu quả khi không xuất trình được hồ sơ phòng cháy chữa cháy khi có đoàn kiểm tra là gì?
+    - Theo quy định, không xuất trình hồ sơ PCCC khi kiểm tra bị xử phạt thế nào?
+    - Không xuất trình hồ sơ PCCC khi kiểm tra bị phạt gì?
+    - Vậy sau khi bị phạt vì không xuất trình hồ sơ PCCC thì cần khắc phục thế nào?
+    - Còn nếu hồ sơ PCCC đang cập nhật mà bị kiểm tra thì có bị phạt không?
+    - Thế thì mức xử phạt khi không có hồ sơ PCCC xuất trình cho đoàn kiểm tra là bao nhiêu?
+    - khong xuat trinh duoc ho so pccc khi duoc kiem tra thi bi xu ly nhu the nao
+    - khi bi kiem tra ma khong dua duoc ho so pccc ra thi bi phat gi
+    - co so khong xuat trinh ho so pccc khi kiem tra thi bi xu phat ra sao
+    - hau qua khi khong xuat trinh duoc ho so phong chay chua chay khi co doan kiem tra
+    - Luật PCCC và CNCH 2024 quy định mức xử phạt khi không xuất trình được hồ sơ PCCC khi kiểm tra là bao nhiêu?
+    - Pháp luật quy định xử lý thế nào khi cơ sở không xuất trình được hồ sơ PCCC cho đoàn kiểm tra?
+    - Tôi lo cơ sở không xuất trình được hồ sơ PCCC khi bị kiểm tra, bị xử lý thế nào?
+    - Lỡ không xuất trình được hồ sơ PCCC khi kiểm tra thì bị phạt bao nhiêu?
+    - Không xuất trình được hồ sơ PCCC khi kiểm tra thì bị xử lý thế nào theo luật hiện hành?
+    - khong xuat trinh duoc ho so pccc khi kiem tra thi bi xu phat nhu the nao theo luat 2024
+    - Không xuất trình được hồ sơ PCCC khi kiểm tra thì bị xử lý như thế nào?
+    - Không xuất trình được hồ sơ PCCC và CNCH khi bị kiểm tra thì bị xử lý và phạt thế nào?
+
+- intent: ho_so_ve_pccc_9
+  examples: |
+    - Không xây dựng phương án chữa cháy của cơ sở thì bị xử lý như thế nào?
+    - Cơ sở không có phương án chữa cháy thì bị phạt gì?
+    - Cho hỏi nếu không xây dựng phương án chữa cháy thì bị xử phạt ra sao?
+    - Xin hỏi hậu quả pháp lý khi cơ sở không có phương án chữa cháy là gì?
+    - Theo quy định, không xây dựng phương án chữa cháy cơ sở bị xử phạt thế nào?
+    - Không có phương án chữa cháy bị phạt gì?
+    - Vậy sau khi bị phạt vì không xây dựng phương án chữa cháy thì phải làm gì?
+    - Còn nếu phương án chữa cháy không đầy đủ nội dung thì có bị phạt như không có không?
+    - Thế thì mức xử phạt cụ thể khi cơ sở không có phương án chữa cháy là bao nhiêu?
+    - khong xay dung phuong an chua chay cua co so thi bi xu ly nhu the nao
+    - co so khong co phuong an chua chay thi bi phat gi theo quy dinh
+    - neu khong xay dung phuong an chua chay thi bi xu phat ra sao
+    - hau qua phap ly khi co so khong co phuong an chua chay la gi
+    - Luật PCCC và CNCH 2024 quy định mức xử phạt khi cơ sở không xây dựng phương án chữa cháy là bao nhiêu?
+    - Pháp luật quy định xử lý thế nào nếu cơ sở không xây dựng phương án chữa cháy?
+    - Tôi lo cơ sở không có phương án chữa cháy sẽ bị xử lý thế nào?
+    - Lỡ không xây dựng phương án chữa cháy thì bị phạt bao nhiêu?
+    - Không xây dựng phương án chữa cháy cơ sở thì bị xử lý thế nào theo luật hiện hành?
+    - co so khong co phuong an chua chay thi bi xu phat nhu the nao theo luat 2024
+    - Không xây dựng phương án chữa cháy của cơ sở thì bị xử lý như thế nào?
+    - Cơ sở không xây dựng phương an chữa cháy thì bị xử lý và phạt như thế nào?
+
+- intent: ho_so_ve_pccc_10
+  examples: |
+    - Không phê duyệt phương án chữa cháy hoặc phê duyệt không đúng thẩm quyền thì bị xử lý thế nào?
+    - Phê duyệt phương án chữa cháy không đúng thẩm quyền thì bị phạt gì?
+    - Cho hỏi nếu không phê duyệt phương án chữa cháy đúng thủ tục thì bị xử phạt ra sao?
+    - Xin hỏi hậu quả khi phê duyệt phương án chữa cháy không đúng thẩm quyền là gì?
+    - Theo quy định, không phê duyệt hoặc phê duyệt sai thẩm quyền phương án chữa cháy bị phạt thế nào?
+    - Phê duyệt phương án chữa cháy sai thẩm quyền bị phạt gì?
+    - Vậy ai có thẩm quyền phê duyệt phương án chữa cháy của cơ sở?
+    - Còn nếu không có ai phê duyệt phương án chữa cháy thì xử lý thế nào?
+    - Thế thì mức xử phạt khi phê duyệt phương án chữa cháy không đúng thẩm quyền là bao nhiêu?
+    - khong phe duyet phuong an chua chay hoac phe duyet khong dung tham quyen thi bi xu ly the nao
+    - phe duyet phuong an chua chay khong dung tham quyen thi bi phat gi
+    - neu khong phe duyet phuong an chua chay dung thu tuc thi bi xu phat ra sao
+    - hau qua khi phe duyet phuong an chua chay khong dung tham quyen la gi
+    - Luật PCCC và CNCH 2024 quy định mức xử phạt khi không phê duyệt hoặc phê duyệt sai thẩm quyền phương án chữa cháy là bao nhiêu?
+    - Pháp luật quy định xử lý thế nào khi phương án chữa cháy không được phê duyệt hoặc phê duyệt sai thẩm quyền?
+    - Tôi lo việc phê duyệt phương án chữa cháy không đúng thẩm quyền sẽ bị xử lý thế nào?
+    - Lỡ phê duyệt phương án chữa cháy sai thẩm quyền thì bị phạt bao nhiêu?
+    - Không phê duyệt hoặc phê duyệt sai thẩm quyền phương án chữa cháy bị xử lý thế nào?
+    - khong phe duyet hoac phe duyet sai tham quyen phuong an chua chay thi bi xu phat nhu the nao
+    - Không phê duyệt phương án chữa cháy hoặc phê duyệt không đúng thẩm quyền bị xử lý thế nào?
+    - Không phê duyệt phương án chữa cháy hoặc phê duyệt không đúng thẩm quyền thì bị xử lý thế nào?
+
+- intent: ho_so_ve_pccc_11
+  examples: |
+    - Chế độ, chính sách đối với người được huy động, người tham gia PCCC và CNCH là gì?
+    - Người tham gia chữa cháy và cứu nạn cứu hộ được hưởng chế độ chính sách gì?
+    - Cho hỏi chính sách đãi ngộ đối với người tham gia hoạt động PCCC và CNCH là gì?
+    - Xin hỏi người được huy động tham gia chữa cháy được hưởng quyền lợi gì theo quy định?
+    - Theo pháp luật, chế độ chính sách cho người tham gia PCCC và CNCH được quy định thế nào?
+    - Tham gia chữa cháy được hưởng chính sách gì?
+    - Vậy ngoài các chế độ đã quy định thì người tham gia PCCC còn được hưởng quyền lợi nào không?
+    - Còn người bị thương khi tham gia chữa cháy được hưởng chính sách gì?
+    - Thế thì chế độ bồi thường khi tham gia PCCC và CNCH theo quy định là gì?
+    - che do chinh sach doi voi nguoi duoc huy dong nguoi tham gia pccc va cnch la gi
+    - nguoi tham gia chua chay va cuu nan cuu ho duoc huong che do chinh sach gi
+    - chinh sach dai ngo doi voi nguoi tham gia hoat dong pccc va cnch la gi
+    - nguoi duoc huy dong tham gia chua chay duoc huong quyen loi gi theo quy dinh
+    - Luật PCCC và CNCH 2024 quy định chế độ chính sách đối với người tham gia và được huy động PCCC và CNCH là gì?
+    - Pháp luật quy định quyền lợi và chế độ cho người tham gia hoạt động chữa cháy cứu nạn cứu hộ như thế nào?
+    - Tôi muốn biết người tham gia PCCC và CNCH được hưởng chính sách đãi ngộ gì?
+    - Chính sách người tham gia chữa cháy được hưởng?
+    - Chế độ, chính sách đối với người được huy động tham gia PCCC và CNCH theo luật hiện hành?
+    - che do chinh sach cho nguoi tham gia pccc va cnch duoc quy dinh the nao theo luat 2024
+    - Chế độ, chính sách đối với người được huy động, người tham gia phòng chái, chữa cháy, cứu nạn, cứu hộ là gì?
+    - Người được huy động tham gia PCCC và CNCH được hưởng chế độ, chính sách gì theo quy định?
+
+- intent: ho_so_ve_pccc_12
+  examples: |
+    - Khi xảy ra cháy nổ ai là người có trách nhiệm chỉ huy chữa cháy?
+    - Người chỉ huy chữa cháy khi có hỏa hoạn là ai theo quy định?
+    - Cho hỏi khi cháy xảy ra thì ai có thẩm quyền chỉ huy lực lượng chữa cháy?
+    - Xin hỏi trách nhiệm chỉ huy chữa cháy khi xảy ra hỏa hoạn thuộc về ai?
+    - Theo pháp luật, khi có cháy thì ai là người chỉ huy chữa cháy?
+    - Ai chỉ huy chữa cháy khi có hỏa hoạn?
+    - Vậy khi người chỉ huy chữa cháy vắng mặt thì ai thay thế?
+    - Còn thứ tự ưu tiên chỉ huy chữa cháy khi lực lượng chuyên nghiệp chưa đến là gì?
+    - Thế thì người có thẩm quyền chỉ huy cao nhất khi xảy ra cháy được quy định thế nào?
+    - khi xay ra chay no ai la nguoi co trach nhiem chi huy chua chay
+    - nguoi chi huy chua chay khi co hoa hoan la ai theo quy dinh
+    - khi chay xay ra thi ai co tham quyen chi huy luc luong chua chay
+    - trach nhiem chi huy chua chay khi xay ra hoa hoan thuoc ve ai
+    - Luật PCCC và CNCH 2024 quy định khi xảy ra cháy nổ thì ai là người có trách nhiệm chỉ huy chữa cháy?
+    - Pháp luật quy định trách nhiệm chỉ huy chữa cháy khi xảy ra hỏa hoạn thuộc về ai?
+    - Tôi muốn biết khi cháy nổ xảy ra thì ai chịu trách nhiệm chỉ huy chữa cháy?
+    - Ai chỉ huy khi xảy ra cháy nổ?
+    - Người có trách nhiệm chỉ huy chữa cháy khi xảy ra hỏa hoạn là ai theo luật hiện hành?
+    - khi co chay no thi ai la nguoi co tham quyen chi huy chua chay theo quy dinh
+    - Khi xảy ra cháy nỗ ai là người có trách nhiệm chỉ huy chữa cháy?
+    - Khi xảy ra cháy, nổ thì ai là người có thẩm quyền và trách nhiệm chỉ huy chữa cháy?
+
+- intent: ho_so_ve_pccc_13
+  examples: |
+    - Người chỉ huy chữa cháy có những quyền gì?
+    - Quyền hạn của người chỉ huy chữa cháy được quy định như thế nào?
+    - Cho hỏi người chỉ huy chữa cháy được trao những quyền gì theo pháp luật?
+    - Xin hỏi theo luật PCCC 2024, người chỉ huy chữa cháy có những quyền hạn nào?
+    - Theo quy định, người chỉ huy chữa cháy được phép làm những gì khi xảy ra hỏa hoạn?
+    - Chỉ huy chữa cháy có quyền gì?
+    - Vậy quyền huy động người và phương tiện của chỉ huy chữa cháy có giới hạn không?
+    - Còn người chỉ huy chữa cháy có quyền từ chối lệnh không khi lệnh đó gây nguy hiểm không?
+    - Thế thì các quyền cụ thể của người chỉ huy chữa cháy trong xử lý hỏa hoạn là gì?
+    - nguoi chi huy chua chay co nhung quyen gi theo quy dinh
+    - quyen han cua nguoi chi huy chua chay duoc quy dinh nhu the nao
+    - nguoi chi huy chua chay duoc trao nhung quyen gi theo phap luat
+    - nguoi chi huy chua chay duoc phep lam nhung gi khi xay ra hoa hoan
+    - Luật PCCC và CNCH 2024 quy định người chỉ huy chữa cháy có những quyền hạn nào?
+    - Pháp luật quy định quyền hạn của người chỉ huy chữa cháy gồm những gì?
+    - Tôi muốn biết người chỉ huy chữa cháy được trao những quyền gì khi xảy ra cháy?
+    - Quyền hạn chỉ huy chữa cháy gồm gì?
+    - Người chỉ huy chữa cháy có những quyền gì theo luật PCCC và CNCH 2024?
+    - quyen han cua nguoi chi huy chua chay khi xu ly hoa hoan duoc quy dinh the nao
+    - Người chỉ huy chữa cháy có những quyền gì theo quy định pháp luật hiện hành?
+    - Nguời chỉ huy chữa cháy có những quyền hạn gì khi có hỏa hoạn theo luật PCCC 2024?
+
+- intent: ho_so_ve_pccc_14
+  examples: |
+    - Khắc phục hậu quả vụ cháy gồm những hoạt động nào?
+    - Sau khi xảy ra cháy thì việc khắc phục hậu quả bao gồm những gì?
+    - Cho hỏi các hoạt động trong khắc phục hậu quả vụ cháy theo quy định là gì?
+    - Xin hỏi pháp luật quy định khắc phục hậu quả sau vụ cháy gồm những hoạt động nào?
+    - Theo luật PCCC 2024, khắc phục hậu quả vụ cháy bao gồm những nội dung gì?
+    - Khắc phục hậu quả vụ cháy gồm gì?
+    - Vậy ai chịu trách nhiệm thực hiện các hoạt động khắc phục hậu quả vụ cháy?
+    - Còn hoạt động nào bắt buộc phải thực hiện khi khắc phục hậu quả sau vụ cháy?
+    - Thế thì thời gian phải hoàn thành các hoạt động khắc phục hậu quả vụ cháy là bao lâu?
+    - khac phuc hau qua vu chay gom nhung hoat dong nao theo quy dinh
+    - sau khi xay ra chay thi viec khac phuc hau qua bao gom nhung gi
+    - cac hoat dong trong khac phuc hau qua vu chay theo phap luat la gi
+    - phap luat quy dinh khac phuc hau qua sau vu chay gom nhung hoat dong nao
+    - Luật PCCC và CNCH 2024 quy định khắc phục hậu quả vụ cháy gồm những hoạt động nào?
+    - Pháp luật quy định các hoạt động phải thực hiện khi khắc phục hậu quả sau vụ cháy là gì?
+    - Tôi muốn biết sau vụ cháy thì khắc phục hậu quả phải thực hiện những hoạt động nào?
+    - Khắc phục hậu quả cháy gồm gì?
+    - Các hoạt động trong khắc phục hậu quả vụ cháy theo luật hiện hành gồm những gì?
+    - cac hoat dong bat buoc thuc hien khi khac phuc hau qua vu chay theo luat pccc 2024
+    - Khắc phục hậu quả vụ cháy gồm các hoạt động nào theo quy định pháp luật?
+    - Khắc phục hậu quả vụ cháy gồm các hoat động nào theo luật PCCC và CNCH 2024?
+
+- intent: ho_so_ve_pccc_15
+  examples: |
+    - Nguồn tài chính bảo đảm cho hoạt động PCCC và CNCH bao gồm những nguồn nào?
+    - Hoạt động phòng cháy chữa cháy được đảm bảo tài chính từ những nguồn nào?
+    - Cho hỏi các nguồn tài chính dùng cho hoạt động PCCC và CNCH gồm những gì?
+    - Xin hỏi pháp luật quy định nguồn tài chính cho PCCC và CNCH bao gồm những nguồn nào?
+    - Theo luật PCCC 2024, nguồn tài chính bảo đảm hoạt động PCCC gồm những khoản nào?
+    - Tài chính cho PCCC từ những nguồn nào?
+    - Vậy ngoài ngân sách nhà nước thì PCCC còn được tài trợ từ nguồn nào khác không?
+    - Còn doanh nghiệp có phải đóng góp tài chính cho hoạt động PCCC không?
+    - Thế thì các nguồn tài chính đảm bảo cho hoạt động cứu nạn cứu hộ được quy định thế nào?
+    - nguon tai chinh bao dam cho hoat dong pccc va cnch bao gom nhung nguon nao
+    - hoat dong phong chay chua chay duoc dam bao tai chinh tu nhung nguon nao
+    - cac nguon tai chinh dung cho hoat dong pccc va cnch gom nhung gi
+    - phap luat quy dinh nguon tai chinh cho pccc va cnch bao gom nhung nguon nao
+    - Luật PCCC và CNCH 2024 quy định nguồn tài chính bảo đảm cho hoạt động PCCC và CNCH gồm những nguồn nào?
+    - Pháp luật quy định các nguồn tài chính đảm bảo cho hoạt động phòng cháy chữa cháy là gì?
+    - Tôi muốn biết hoạt động PCCC và CNCH được đảm bảo tài chính từ những nguồn nào?
+    - Nguồn tài chính PCCC gồm những gì?
+    - Các nguồn tài chính bảo đảm cho hoạt động PCCC và CNCH theo luật hiện hành là gì?
+    - cac nguon tai chinh bao dam cho hoat dong pccc va cnch theo luat 2024 gom nhung gi
+    - Nguồn tài chính bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ gồm những nguồn nào?
+    - Nguồn tài chính bảo đảm cho hoạt đông PCCC và CNCH bao gồm những nguồn nào theo pháp luật?
+
+- intent: ho_so_ve_pccc_16
+  examples: |
+    - Nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với cơ sở gồm các nội dung nào?
+    - Nội quy PCCC và CNCH của cơ sở phải có những nội dung gì?
+    - Cho hỏi các nội dung bắt buộc trong nội quy PCCC và CNCH của cơ sở là gì?
+    - Xin hỏi nội quy phòng cháy chữa cháy cứu nạn cứu hộ của cơ sở gồm những điểm nào?
+    - Theo quy định, nội quy PCCC của cơ sở phải bao gồm những nội dung gì?
+    - Nội quy PCCC cơ sở gồm gì?
+    - Vậy nội quy PCCC cơ sở có phải được cập nhật định kỳ không?
+    - Còn nếu nội quy PCCC cơ sở thiếu nội dung bắt buộc thì bị xử lý thế nào?
+    - Thế thì các nội dung cụ thể trong nội quy PCCC và CNCH của cơ sở là gì?
+    - noi quy phong chay chua chay cuu nan cuu ho doi voi co so gom cac noi dung nao
+    - noi quy pccc va cnch cua co so phai co nhung noi dung gi
+    - cac noi dung bat buoc trong noi quy pccc va cnch cua co so la gi
+    - noi quy phong chay chua chay cua co so gom nhung diem nao theo quy dinh
+    - Luật PCCC và CNCH 2024 quy định nội quy PCCC và CNCH của cơ sở phải có những nội dung nào?
+    - Pháp luật quy định các nội dung bắt buộc trong nội quy phòng cháy chữa cháy của cơ sở là gì?
+    - Tôi muốn biết nội quy PCCC và CNCH của cơ sở gồm những nội dung nào?
+    - Nội quy PCCC cơ sở gồm những gì?
+    - Nội dung nội quy PCCC và CNCH của cơ sở theo luật hiện hành gồm những gì?
+    - noi dung bat buoc trong noi quy pccc va cnch cua co so theo luat 2024 la gi
+    - Nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với cơ sở gồm những nội dung nào?
+    - Nội quy PCCC và CNCH của cơ sở phải bao gồm những nội dung gì theo quy định pháp luật?
+
+- intent: ho_so_ve_pccc_17
+  examples: |
+    - Nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với phương tiện giao thông gồm các nội dung nào?
+    - Nội quy PCCC và CNCH trên phương tiện giao thông phải có những nội dung gì?
+    - Cho hỏi các nội dung bắt buộc trong nội quy PCCC đối với phương tiện giao thông là gì?
+    - Xin hỏi nội quy phòng cháy chữa cháy trên phương tiện giao thông gồm những điểm nào?
+    - Theo quy định, nội quy PCCC của phương tiện giao thông phải bao gồm những nội dung gì?
+    - Nội quy PCCC phương tiện giao thông gồm gì?
+    - Vậy nội quy PCCC trên phương tiện giao thông có khác gì so với cơ sở không?
+    - Còn nếu phương tiện giao thông không có nội quy PCCC thì bị xử lý thế nào?
+    - Thế thì các nội dung cụ thể trong nội quy PCCC và CNCH đối với phương tiện giao thông là gì?
+    - noi quy phong chay chua chay cuu nan cuu ho doi voi phuong tien giao thong gom cac noi dung nao
+    - noi quy pccc va cnch tren phuong tien giao thong phai co nhung noi dung gi
+    - cac noi dung bat buoc trong noi quy pccc doi voi phuong tien giao thong la gi
+    - noi quy phong chay chua chay tren phuong tien giao thong gom nhung diem nao
+    - Luật PCCC và CNCH 2024 quy định nội quy PCCC và CNCH đối với phương tiện giao thông phải có những nội dung nào?
+    - Pháp luật quy định các nội dung bắt buộc trong nội quy phòng cháy chữa cháy trên phương tiện giao thông là gì?
+    - Tôi muốn biết nội quy PCCC và CNCH đối với phương tiện giao thông gồm những nội dung nào?
+    - Nội quy PCCC phương tiện giao thông gồm những gì?
+    - Nội dung nội quy PCCC và CNCH đối với phương tiện giao thông theo luật hiện hành là gì?
+    - noi dung bat buoc trong noi quy pccc va cnch doi voi phuong tien giao thong theo luat 2024
+    - Nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với phương tiện giao thông gồm những nội dung nào?
+    - Nội quy PCCC và CNCH đối với phương tiện giao thông phải có những nội dung gì theo quy định?
+
+- intent: ho_so_ve_pccc_18
+  examples: |
+    - Ai ban hành hoặc tham mưu người có thẩm quyền ban hành nội quy PCCC và CNCH?
+    - Người nào có thẩm quyền ban hành nội quy phòng cháy chữa cháy cứu nạn cứu hộ?
+    - Cho hỏi ai là người có trách nhiệm ban hành nội quy PCCC và CNCH theo quy định?
+    - Xin hỏi ai tham mưu ban hành nội quy phòng cháy chữa cháy cho cơ sở?
+    - Theo pháp luật, ai là người ban hành hoặc tham mưu ban hành nội quy PCCC?
+    - Ai ban hành nội quy PCCC?
+    - Vậy người tham mưu ban hành nội quy PCCC có trách nhiệm gì nếu nội quy sai?
+    - Còn ai có quyền sửa đổi nội quy PCCC và CNCH đã được ban hành?
+    - Thế thì thẩm quyền ban hành nội quy PCCC trong cơ sở doanh nghiệp là ai?
+    - ai ban hanh hoac tham muu nguoi co tham quyen ban hanh noi quy pccc va cnch
+    - nguoi nao co tham quyen ban hanh noi quy phong chay chua chay cuu nan cuu ho
+    - ai la nguoi co trach nhiem ban hanh noi quy pccc va cnch theo quy dinh
+    - ai tham muu ban hanh noi quy phong chay chua chay cho co so
+    - Luật PCCC và CNCH 2024 quy định ai là người ban hành hoặc tham mưu ban hành nội quy PCCC và CNCH?
+    - Pháp luật quy định thẩm quyền ban hành nội quy phòng cháy chữa cháy thuộc về ai?
+    - Tôi muốn biết ai có thẩm quyền ban hành nội quy PCCC và CNCH cho cơ sở?
+    - Ai có quyền ban hành nội quy PCCC?
+    - Thẩm quyền ban hành nội quy PCCC và CNCH thuộc về ai theo luật hiện hành?
+    - tham quyen ban hanh noi quy pccc va cnch theo luat 2024 thuoc ve ai
+    - Ai ban hành hoặc tham mưu người có thẩm quyền ban hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ?
+    - Ai ban hành hoặc tham mưu ban hành nội quy PCCC và CNCH theo quy định pháp luật?
+
+- intent: ho_so_ve_pccc_19
+  examples: |
+    - Ai là người xây dựng phương án chữa cháy, cứu nạn, cứu hộ của cơ sở?
+    - Người nào có trách nhiệm xây dựng phương án chữa cháy và CNCH của cơ sở?
+    - Cho hỏi ai là người phải lập phương án chữa cháy cứu nạn cứu hộ cho cơ sở?
+    - Xin hỏi theo quy định ai có trách nhiệm xây dựng phương án PCCC và CNCH?
+    - Theo pháp luật, ai là người xây dựng phương án chữa cháy cứu nạn cứu hộ của cơ sở?
+    - Ai xây dựng phương án chữa cháy cơ sở?
+    - Vậy người xây dựng phương án chữa cháy có cần chuyên môn đặc biệt không?
+    - Còn ai có thẩm quyền phê duyệt phương án chữa cháy sau khi được xây dựng?
+    - Thế thì trách nhiệm xây dựng phương án CNCH cơ sở thuộc về ai?
+    - ai la nguoi xay dung phuong an chua chay cuu nan cuu ho cua co so
+    - nguoi nao co trach nhiem xay dung phuong an chua chay va cnch cua co so
+    - ai la nguoi phai lap phuong an chua chay cuu nan cuu ho cho co so
+    - theo quy dinh ai co trach nhiem xay dung phuong an pccc va cnch cua co so
+    - Luật PCCC và CNCH 2024 quy định ai là người xây dựng phương án chữa cháy, cứu nạn, cứu hộ của cơ sở?
+    - Pháp luật quy định trách nhiệm xây dựng phương án chữa cháy và CNCH của cơ sở thuộc về ai?
+    - Tôi muốn biết ai có trách nhiệm xây dựng phương án chữa cháy cứu nạn cứu hộ cho cơ sở?
+    - Ai lập phương án chữa cháy cơ sở?
+    - Người xây dựng phương án chữa cháy và CNCH của cơ sở là ai theo luật hiện hành?
+    - trach nhiem xay dung phuong an chua chay cnch cua co so thuoc ve ai theo luat 2024
+    - Ai là người xây dựng phương án chữa cháy, cứu nạn, cứu hộ của cơ sở theo quy định?
+    - Ai là người xây dựng phưong án chữa cháy, cứu nạn, cứu hộ của cơ sở theo luật PCCC?
+
+- intent: ho_so_ve_pccc_20
+  examples: |
+    - Phương án chữa cháy và cứu nạn cứu hộ của cơ sở gồm những nội dung nào?
+    - Nội dung của phương án chữa cháy và CNCH cơ sở bao gồm những gì?
+    - Cho hỏi phương án CC và CNCH của cơ sở phải có những nội dung gì theo quy định?
+    - Xin hỏi các nội dung bắt buộc trong phương án chữa cháy cứu nạn cứu hộ của cơ sở là gì?
+    - Theo pháp luật, phương án chữa cháy và CNCH của cơ sở gồm những nội dung nào?
+    - Phương án chữa cháy cơ sở gồm gì?
+    - Vậy phương án chữa cháy và CNCH có phải cập nhật định kỳ không?
+    - Còn nếu phương án chữa cháy thiếu nội dung bắt buộc thì bị xử lý thế nào?
+    - Thế thì các phần bắt buộc trong phương án CC và CNCH của cơ sở là gì?
+    - phuong an chua chay va cuu nan cuu ho cua co so gom nhung noi dung nao
+    - noi dung cua phuong an chua chay va cnch co so bao gom nhung gi
+    - phuong an cc va cnch cua co so phai co nhung noi dung gi theo quy dinh
+    - cac noi dung bat buoc trong phuong an chua chay cuu nan cuu ho cua co so la gi
+    - Luật PCCC và CNCH 2024 quy định phương án chữa cháy và CNCH của cơ sở phải có những nội dung nào?
+    - Pháp luật quy định các nội dung bắt buộc trong phương án chữa cháy cứu nạn cứu hộ của cơ sở là gì?
+    - Tôi muốn biết phương án chữa cháy và CNCH của cơ sở gồm những nội dung nào?
+    - Nội dung phương án chữa cháy cơ sở gồm gì?
+    - Phương án chữa cháy và CNCH của cơ sở gồm những nội dung nào theo luật hiện hành?
+    - cac noi dung trong phuong an chua chay va cnch cua co so theo luat 2024 gom nhung gi
+    - Phương án chữa cháy và cứu nạn cứu hộ của cơ sở gồm những nội dung nào theo quy định?
+    - Phương án chữa cháy và cứu nạn cứu hộ của cơ sở phải bao gồm những nội dung nào theo luật PCCC?
+
+- intent: ho_so_ve_pccc_21
+  examples: |
+    - Hồ sơ PCCC và CNCH cơ sở được lưu trong bao lâu và quy định tại đâu?
+    - Thời hạn lưu hồ sơ PCCC và CNCH của cơ sở là bao lâu?
+    - Cho hỏi hồ sơ phòng cháy chữa cháy cứu nạn cứu hộ cơ sở phải lưu giữ trong bao lâu?
+    - Xin hỏi quy định về thời gian lưu hồ sơ PCCC và CNCH của cơ sở là gì?
+    - Theo pháp luật, hồ sơ PCCC và CNCH cơ sở được lưu giữ tối thiểu bao lâu?
+    - Hồ sơ PCCC cơ sở lưu bao lâu?
+    - Vậy sau khi hết thời hạn lưu hồ sơ PCCC thì có thể tiêu hủy không?
+    - Còn nơi nào quy định thời hạn lưu hồ sơ PCCC của cơ sở?
+    - Thế thì hồ sơ PCCC và CNCH cơ sở phải lưu bao nhiêu năm và được quy định ở văn bản nào?
+    - ho so pccc va cnch co so duoc luu trong bao lau va quy dinh tai dau
+    - thoi han luu ho so pccc va cnch cua co so la bao lau
+    - ho so phong chay chua chay co so phai luu giu trong bao lau theo quy dinh
+    - quy dinh ve thoi gian luu ho so pccc va cnch cua co so la gi
+    - Luật PCCC và CNCH 2024 quy định thời hạn lưu hồ sơ PCCC và CNCH của cơ sở là bao lâu?
+    - Pháp luật quy định hồ sơ phòng cháy chữa cháy cứu nạn cứu hộ cơ sở được lưu giữ bao lâu?
+    - Tôi muốn biết hồ sơ PCCC và CNCH cơ sở phải lưu tối thiểu bao lâu và ở văn bản nào?
+    - Thời hạn lưu hồ sơ PCCC cơ sở?
+    - Hồ sơ PCCC và CNCH cơ sở lưu bao lâu và quy định ở đâu theo luật hiện hành?
+    - ho so pccc cnch co so duoc luu trong bao lau va quy dinh tai van ban nao
+    - Hồ sơ PCCC và CNCH cơ sở được lưu trong bao lâu và quy định tại đâu?
+    - Hồ sơ PCCC và CNCH của cơ sở được lưu bao lâu và quy định tại văn bản nào?
+
+- intent: ho_so_ve_pccc_22
+  examples: |
+    - Phương án CC và CNCH của cơ sở được xây dựng theo mẫu nào và quy định tại đâu?
+    - Mẫu phương án chữa cháy và CNCH của cơ sở được quy định ở đâu?
+    - Cho hỏi phương án CC và CNCH của cơ sở phải lập theo mẫu nào theo quy định?
+    - Xin hỏi mẫu phương án chữa cháy cứu nạn cứu hộ cơ sở được ban hành kèm văn bản nào?
+    - Theo pháp luật, phương án CC và CNCH của cơ sở xây dựng theo mẫu nào?
+    - Mẫu phương án chữa cháy cơ sở ở đâu?
+    - Vậy mẫu phương án CC và CNCH có được cập nhật mới không và tìm ở đâu?
+    - Còn nếu không dùng đúng mẫu phương án chữa cháy thì có bị phạt không?
+    - Thế thì phương án CC và CNCH cơ sở lập theo mẫu nào và được quy định ở văn bản nào?
+    - phuong an cc va cnch cua co so duoc xay dung theo mau nao va quy dinh tai dau
+    - mau phuong an chua chay va cnch cua co so duoc quy dinh o dau
+    - phuong an cc va cnch co so phai lap theo mau nao theo quy dinh
+    - mau phuong an chua chay cuu nan cuu ho co so duoc ban hanh kem van ban nao
+    - Luật PCCC và CNCH 2024 quy định mẫu phương án chữa cháy và CNCH của cơ sở tại đâu?
+    - Pháp luật quy định phương án CC và CNCH của cơ sở được lập theo mẫu nào?
+    - Tôi muốn biết mẫu phương án chữa cháy và CNCH cơ sở được quy định ở văn bản nào?
+    - Mẫu phương án CC CNCH cơ sở?
+    - Phương án CC và CNCH cơ sở xây dựng theo mẫu nào và quy định tại đâu theo luật hiện hành?
+    - mau phuong an cc va cnch co so duoc quy dinh tai van ban nao theo luat 2024
+    - Phương án CC và CNCH của cơ sở được xây dựng theo mẫu nào và quy định tại đâu?
+    - Phương án CC và CNCH của cơ sở được xây dựng theo mẫu nào và quy định tại văn bản nào?
+
+- intent: ho_so_ve_pccc_23
+  examples: |
+    - Báo cáo kết quả thực hiện công tác PCCC và CNCH của cơ sở được thực hiện theo mẫu nào?
+    - Mẫu báo cáo kết quả công tác PCCC và CNCH của cơ sở được quy định ở đâu?
+    - Cho hỏi báo cáo kết quả thực hiện PCCC cứu nạn cứu hộ cơ sở dùng mẫu nào?
+    - Xin hỏi mẫu báo cáo kết quả công tác phòng cháy chữa cháy của cơ sở được ban hành kèm văn bản nào?
+    - Theo quy định, báo cáo kết quả PCCC và CNCH của cơ sở lập theo mẫu nào?
+    - Mẫu báo cáo PCCC cơ sở là mẫu nào?
+    - Vậy báo cáo kết quả PCCC cơ sở phải nộp cho ai và theo mẫu nào?
+    - Còn nếu không dùng đúng mẫu báo cáo kết quả PCCC thì bị xử lý thế nào?
+    - Thế thì mẫu báo cáo kết quả thực hiện PCCC và CNCH cơ sở được quy định tại đâu?
+    - bao cao ket qua thuc hien cong tac pccc va cnch cua co so duoc thuc hien theo mau nao
+    - mau bao cao ket qua cong tac pccc va cnch cua co so duoc quy dinh o dau
+    - bao cao ket qua thuc hien pccc cuu nan cuu ho co so dung mau nao
+    - mau bao cao ket qua cong tac phong chay chua chay co so duoc ban hanh kem van ban nao
+    - Luật PCCC và CNCH 2024 quy định mẫu báo cáo kết quả thực hiện công tác PCCC của cơ sở tại đâu?
+    - Pháp luật quy định báo cáo kết quả công tác PCCC và CNCH của cơ sở lập theo mẫu nào?
+    - Tôi muốn biết mẫu báo cáo kết quả thực hiện PCCC và CNCH cơ sở được quy định ở đâu?
+    - Mẫu báo cáo kết quả PCCC cơ sở?
+    - Mẫu báo cáo kết quả thực hiện PCCC và CNCH cơ sở theo luật hiện hành là mẫu nào?
+    - mau bao cao ket qua thuc hien pccc va cnch co so duoc quy dinh tai van ban nao
+    - Báo cáo kết quả thực hiện công tác PCCC và CNCH của cơ sở được thực hiện theo mẫu nào?
+    - Báo cáo kết quả thực hiện công tác PCCC và CNCH của cơ sở được lập theo mẫu nào theo quy định?
+
+- intent: ho_so_ve_pccc_24
+  examples: |
+    - Biên bản tự kiểm tra về phòng cháy, chữa cháy của cơ sở được thực hiện theo mẫu nào?
+    - Mẫu biên bản tự kiểm tra PCCC của cơ sở được quy định ở đâu?
+    - Cho hỏi biên bản tự kiểm tra phòng cháy chữa cháy cơ sở phải lập theo mẫu nào?
+    - Xin hỏi mẫu biên bản tự kiểm tra PCCC cơ sở được ban hành kèm văn bản nào?
+    - Theo quy định, biên bản tự kiểm tra phòng cháy chữa cháy cơ sở lập theo mẫu nào?
+    - Mẫu biên bản tự kiểm tra PCCC?
+    - Vậy biên bản tự kiểm tra PCCC cơ sở phải lưu bao lâu và theo mẫu nào?
+    - Còn nếu không dùng đúng mẫu biên bản tự kiểm tra PCCC thì bị xử lý thế nào?
+    - Thế thì mẫu biên bản tự kiểm tra phòng cháy chữa cháy cơ sở được quy định tại văn bản nào?
+    - bien ban tu kiem tra ve phong chay chua chay cua co so duoc thuc hien theo mau nao
+    - mau bien ban tu kiem tra pccc cua co so duoc quy dinh o dau
+    - bien ban tu kiem tra phong chay chua chay co so phai lap theo mau nao
+    - mau bien ban tu kiem tra pccc co so duoc ban hanh kem van ban nao
+    - Luật PCCC và CNCH 2024 quy định mẫu biên bản tự kiểm tra phòng cháy chữa cháy của cơ sở tại đâu?
+    - Pháp luật quy định biên bản tự kiểm tra PCCC của cơ sở lập theo mẫu nào?
+    - Tôi muốn biết mẫu biên bản tự kiểm tra phòng cháy chữa cháy của cơ sở được quy định ở đâu?
+    - Mẫu biên bản tự kiểm tra PCCC cơ sở?
+    - Biên bản tự kiểm tra PCCC cơ sở theo mẫu nào và quy định tại đâu theo luật hiện hành?
+    - mau bien ban tu kiem tra phong chay chua chay co so duoc quy dinh tai van ban nao
+    - Biên bản tự kiểm tra về phòng cháy, chữa cháy của cơ sở được thực hiện theo mẫu nào?
+    - Biên bản tự kiểm tra về PCCC của cơ sở được lập theo mẫu nào theo quy định pháp luật?
+
+- intent: ho_so_ve_pccc_25
+  examples: |
+    - Phiếu thông tin của cơ sở được thực hiện theo mẫu nào?
+    - Mẫu phiếu thông tin cơ sở trong hồ sơ PCCC được quy định ở đâu?
+    - Cho hỏi phiếu thông tin cơ sở phục vụ PCCC phải lập theo mẫu nào?
+    - Xin hỏi mẫu phiếu thông tin cơ sở trong hồ sơ PCCC được ban hành kèm văn bản nào?
+    - Theo quy định, phiếu thông tin cơ sở trong hồ sơ PCCC lập theo mẫu nào?
+    - Mẫu phiếu thông tin cơ sở PCCC?
+    - Vậy phiếu thông tin cơ sở trong hồ sơ PCCC phải cập nhật khi nào?
+    - Còn nếu không dùng đúng mẫu phiếu thông tin cơ sở thì bị xử lý thế nào?
+    - Thế thì mẫu phiếu thông tin cơ sở dùng trong hồ sơ PCCC được quy định tại văn bản nào?
+    - phieu thong tin cua co so duoc thuc hien theo mau nao
+    - mau phieu thong tin co so trong ho so pccc duoc quy dinh o dau
+    - phieu thong tin co so phuc vu pccc phai lap theo mau nao theo quy dinh
+    - mau phieu thong tin co so trong ho so pccc duoc ban hanh kem van ban nao
+    - Luật PCCC và CNCH 2024 quy định mẫu phiếu thông tin cơ sở trong hồ sơ PCCC tại đâu?
+    - Pháp luật quy định phiếu thông tin cơ sở trong hồ sơ PCCC lập theo mẫu nào?
+    - Tôi muốn biết mẫu phiếu thông tin cơ sở dùng trong hồ sơ PCCC được quy định ở đâu?
+    - Mẫu phiếu thông tin cơ sở?
+    - Phiếu thông tin cơ sở trong hồ sơ PCCC theo mẫu nào và quy định ở đâu?
+    - mau phieu thong tin co so trong ho so pccc duoc quy dinh tai van ban nao theo luat 2024
+    - Phiếu thông tin của cơ sở được thực hiện theo mẫu nào theo quy định pháp luật PCCC?
+    - Phiếu thông tin của cơ sở dùng trong hồ sơ PCCC được lập theo mẫu nào và quy định tại đâu?

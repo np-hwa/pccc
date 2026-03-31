@@ -1,0 +1,1755 @@
+version: "3.1"
+
+nlu:
+- intent: tuan_1_doi_19_1
+  examples: |
+    - Ai phải bảo vệ hiện trường vụ cháy?
+    - Trách nhiệm bảo vệ hiện trường cháy thuộc về ai?
+    - Những lực lượng nào bảo vệ hiện trường cháy?
+    - Ai chịu trách nhiệm giữ nguyên hiện trường sau cháy?
+    - Cơ quan nào bảo vệ hiện trường vụ cháy?
+    - Lực lượng nào giữ hiện trường cháy?
+    - Ai có nghĩa vụ bảo vệ hiện trường sau khi cháy?
+    - Trách nhiệm giữ hiện trường thuộc về ai?
+    - Sau cháy ai phải bảo vệ hiện trường?
+    - Ai quản lý hiện trường vụ cháy?
+    - ai bao ve hien truong chay
+    - trach nhiem hien truong chay
+    - luc luong giu hien truong
+    - ai giu hien truong sau chay
+    - bao ve hien truong la ai
+    - bảo vệ hiện trường cháy?
+    - ai giữ hiện trường
+    - hiện trường cháy ai quản lý
+    - trách nhiệm hiện trường thuộc ai
+
+- intent: tuan_1_doi_19_2
+  examples: |
+    - Khi nào được phép thay đổi hiện trường vụ cháy?
+    - Có được tự ý thay đổi hiện trường cháy không?
+    - Điều kiện để thay đổi hiện trường vụ cháy là gì?
+    - Khi nào được phép di chuyển hiện trường cháy?
+    - Ai cho phép thay đổi hiện trường cháy?
+    - Quy định thay đổi hiện trường cháy ra sao?
+    - Trường hợp nào được thay đổi hiện trường?
+    - Có được dọn dẹp hiện trường ngay không?
+    - Khi nào được phép xử lý hiện trường sau cháy?
+    - Thay đổi hiện trường cần điều kiện gì?
+    - khi nao thay doi hien truong chay
+    - co duoc sua hien truong chay khong
+    - dieu kien thay doi hien truong
+    - ai cho phep thay doi hien truong
+    - quy dinh hien truong chay
+    - thay đổi hiện trường khi nào
+    - hiện trường có được sửa
+    - dọn hiện trường cháy
+    - xử lý hiện trường cháy
+
+- intent: tuan_1_doi_19_3
+  examples: |
+    - Mục đích bảo vệ hiện trường vụ cháy là gì?
+    - Vì sao phải giữ nguyên hiện trường cháy?
+    - Ý nghĩa của việc bảo vệ hiện trường cháy?
+    - Bảo vệ hiện trường để làm gì?
+    - Tại sao không được thay đổi hiện trường cháy?
+    - Giữ hiện trường cháy nhằm mục đích gì?
+    - Lý do bảo vệ hiện trường sau cháy?
+    - Vai trò của việc bảo vệ hiện trường cháy?
+    - Bảo vệ hiện trường phục vụ việc gì?
+    - Hiện trường cháy cần giữ để làm gì?
+    - muc dich bao ve hien truong chay
+    - vi sao giu hien truong
+    - y nghia hien truong chay
+    - bao ve hien truong de lam gi
+    - tai sao khong duoc thay doi
+    - mục đích hiện trường cháy
+    - vì sao giữ hiện trường
+    - hiện trường để làm gì
+    - ý nghĩa hiện trường cháy
+
+- intent: tuan_1_doi_19_4
+  examples: |
+    - Ai quyết định khám nghiệm hiện trường cháy?
+    - Cơ quan nào có quyền khám nghiệm hiện trường?
+    - Ai cho phép khám nghiệm hiện trường vụ cháy?
+    - Quyền quyết định khám nghiệm thuộc về ai?
+    - Lực lượng nào quyết định khám nghiệm hiện trường?
+    - Ai chỉ đạo khám nghiệm hiện trường cháy?
+    - Khám nghiệm hiện trường do ai quyết định?
+    - Ai có thẩm quyền khám nghiệm cháy?
+    - Quy định về người quyết định khám nghiệm?
+    - Ai chịu trách nhiệm khám nghiệm hiện trường?
+    - ai quyet dinh kham nghiem hien truong
+    - co quan nao kham nghiem chay
+    - ai cho phep kham nghiem
+    - tham quyen kham nghiem
+    - luc luong kham nghiem
+    - ai khám nghiệm hiện trường
+    - thẩm quyền khám nghiệm
+    - khám nghiệm do ai
+    - ai chịu trách nhiệm khám nghiệm
+
+- intent: tuan_1_doi_19_5
+  examples: |
+    - UBND cấp xã có trách nhiệm gì với hiện trường cháy?
+    - UBND xã làm gì để bảo vệ hiện trường?
+    - Trách nhiệm UBND xã sau vụ cháy là gì?
+    - UBND xã có phải giữ hiện trường không?
+    - Vai trò UBND xã trong bảo vệ hiện trường cháy?
+    - UBND xã phối hợp bảo vệ hiện trường ra sao?
+    - Nhiệm vụ UBND xã với hiện trường cháy?
+    - UBND xã có trách nhiệm gì sau cháy?
+    - UBND xã tham gia bảo vệ hiện trường thế nào?
+    - Quy định UBND xã về hiện trường cháy?
+    - ubnd xa bao ve hien truong chay
+    - trach nhiem ubnd xa hien truong
+    - ubnd xa lam gi sau chay
+    - vai tro ubnd xa hien truong
+    - ubnd xa giu hien truong
+    - ubnd xã hiện trường cháy
+    - trách nhiệm ubnd xã sau cháy
+    - ubnd xã phối hợp
+    - ubnd xã làm gì hiện trường
+
+- intent: tuan_1_doi_19_6
+  examples: |
+    - Khám nghiệm hiện trường cháy phải thực hiện như thế nào?
+    - Quy trình khám nghiệm hiện trường vụ cháy ra sao?
+    - Việc khám nghiệm hiện trường được tiến hành thế nào?
+    - Khám nghiệm hiện trường cần tuân thủ gì?
+    - Cách tiến hành khám nghiệm hiện trường cháy?
+    - Quy định khám nghiệm hiện trường?
+    - Khám nghiệm hiện trường gồm những bước gì?
+    - Thực hiện khám nghiệm hiện trường ra sao?
+    - Trình tự khám nghiệm hiện trường cháy?
+    - Yêu cầu khi khám nghiệm hiện trường?
+    - quy trinh kham nghiem hien truong chay
+    - cach kham nghiem hien truong
+    - trinh tu kham nghiem
+    - yeu cau kham nghiem
+    - lam the nao kham nghiem
+    - khám nghiệm hiện trường thế nào
+    - quy trình hiện trường cháy
+    - khám nghiệm ra sao
+    - trình tự hiện trường
+
+- intent: tuan_1_doi_19_7
+  examples: |
+    - Ai thống kê thiệt hại sau vụ cháy?
+    - Ai đánh giá thiệt hại người và tài sản sau cháy?
+    - Cơ quan nào chịu trách nhiệm thống kê thiệt hại?
+    - Sau cháy ai tổng hợp thiệt hại?
+    - Ai chịu trách nhiệm báo cáo thiệt hại cháy?
+    - Lực lượng nào đánh giá thiệt hại cháy?
+    - Ai ghi nhận thiệt hại sau cháy?
+    - Thống kê thiệt hại do ai thực hiện?
+    - Ai tổ chức đánh giá thiệt hại?
+    - Cơ quan nào tổng hợp thiệt hại sau cháy?
+    - ai thong ke thiet hai chay
+    - danh gia thiet hai sau chay
+    - co quan bao cao chay
+    - ai tong hop thiet hai
+    - luc luong danh gia chay
+    - ai thống kê cháy
+    - thiệt hại cháy ai làm
+    - báo cáo thiệt hại
+    - ai chịu trách nhiệm thiệt hại
+
+- intent: tuan_1_doi_19_8
+  examples: |
+    - Có được tự ý vào hiện trường cháy không?
+    - Hành vi xâm nhập hiện trường cháy có bị cấm không?
+    - Quy định về vào hiện trường cháy là gì?
+    - Người dân có được vào hiện trường cháy không?
+    - Tự ý vào hiện trường có vi phạm không?
+    - Có bị xử phạt khi vào hiện trường trái phép không?
+    - Ai được phép vào hiện trường cháy?
+    - Quy định cấm vào hiện trường cháy?
+    - Hành vi bị cấm tại hiện trường cháy?
+    - Xâm nhập hiện trường có bị cấm không?
+    - co duoc vao hien truong chay khong
+    - cam vao hien truong chay
+    - tu y vao hien truong
+    - vi pham hien truong chay
+    - ai duoc vao hien truong
+    - vào hiện trường có bị cấm
+    - hiện trường cháy cấm gì
+    - vi phạm hiện trường
+    - ai được vào hiện trường
+
+- intent: tuan_1_doi_19_9
+  examples: |
+    - Chủ cơ sở có quyền gì sau khi cháy?
+    - Chủ cơ sở phải làm gì sau khi dập tắt cháy?
+    - Nghĩa vụ của chủ cơ sở sau cháy là gì?
+    - Sau cháy chủ cơ sở có trách nhiệm gì?
+    - Chủ cơ sở được làm gì sau cháy?
+    - Quyền và nghĩa vụ chủ cơ sở sau cháy?
+    - Chủ cơ sở xử lý gì sau cháy?
+    - Chủ cơ sở có trách nhiệm phối hợp gì?
+    - Sau cháy chủ cơ sở phải báo cáo không?
+    - Vai trò chủ cơ sở sau cháy?
+    - chu co so sau chay lam gi
+    - quyen chu co so sau chay
+    - nghia vu chu co so
+    - chu co so bao cao chay
+    - trach nhiem chu co so
+    - chủ cơ sở sau cháy
+    - nghĩa vụ sau cháy
+    - quyền sau cháy
+    - chủ cơ sở phải làm gì
+
+- intent: tuan_1_doi_19_10
+  examples: |
+    - Cảnh sát PCCC làm gì sau khi chữa cháy xong?
+    - Nhiệm vụ lực lượng PCCC sau khi dập tắt cháy?
+    - Sau chữa cháy lực lượng PCCC làm gì?
+    - Vai trò PCCC sau khi kết thúc chữa cháy?
+    - Cảnh sát PCCC có nhiệm vụ gì tiếp theo?
+    - Sau cháy lực lượng CNCH làm gì?
+    - Lực lượng PCCC xử lý gì sau cháy?
+    - Sau khi chữa cháy xong cần làm gì?
+    - Công việc của PCCC sau cháy là gì?
+    - Trách nhiệm PCCC sau khi kết thúc chữa cháy?
+    - pccc sau khi chua chay lam gi
+    - canh sat pccc sau chay
+    - nhiem vu sau chay
+    - luc luong cnch sau chay
+    - pccc xu ly sau chay
+    - pccc sau cháy
+    - nhiệm vụ sau chữa cháy
+    - cảnh sát pccc làm gì
+    - sau cháy làm gì
+- intent: tuan_1_doi_19_11
+  examples: |
+    - Khắc phục hậu quả vụ cháy gồm những gì?
+    - Nội dung công tác khắc phục hậu quả cháy là gì?
+    - Sau cháy cần làm những công việc gì?
+    - Các bước khắc phục hậu quả sau cháy?
+    - Công tác xử lý sau cháy gồm gì?
+    - Khắc phục hậu quả cháy bao gồm nội dung nào?
+    - Sau cháy cần thực hiện những gì?
+    - Nội dung chính khắc phục hậu quả cháy?
+    - Hoạt động sau cháy gồm những gì?
+    - Các nội dung xử lý sau cháy là gì?
+    - khac phuc hau qua chay gom gi
+    - noi dung sau chay
+    - xu ly hau qua chay
+    - sau chay lam gi
+    - cong tac hau qua chay
+    - hậu quả cháy gồm gì
+    - xử lý sau cháy
+    - công việc sau cháy
+    - khắc phục cháy
+
+- intent: tuan_1_doi_19_12
+  examples: |
+    - Ai tổ chức cứu chữa người bị nạn trong vụ cháy?
+    - Trách nhiệm cứu người bị nạn thuộc về ai?
+    - Lực lượng nào cứu chữa nạn nhân cháy?
+    - Ai chịu trách nhiệm cứu nạn trong vụ cháy?
+    - Cơ quan nào tổ chức cứu chữa người bị nạn?
+    - Khi có cháy ai cứu người bị nạn?
+    - Trách nhiệm CNCH trong vụ cháy thuộc về ai?
+    - Ai phụ trách cứu người bị thương trong cháy?
+    - Ai tổ chức cấp cứu nạn nhân cháy?
+    - Lực lượng nào đảm nhiệm cứu người?
+    - ai cuu nguoi bi nan chay
+    - trach nhiem cuu nan
+    - luc luong cnch
+    - ai cuu nguoi chay
+    - co quan cuu nguoi
+    - cứu nạn cháy ai làm
+    - ai cứu người cháy
+    - cnch thuộc ai
+    - ai chịu trách nhiệm cứu người
+
+- intent: tuan_1_doi_19_13
+  examples: |
+    - Ai thăm hỏi và hỗ trợ nạn nhân cháy?
+    - Cơ quan nào hỗ trợ gia đình nạn nhân cháy?
+    - Trách nhiệm hỗ trợ người bị thiệt hại do cháy?
+    - Ai chăm lo cho gia đình người bị nạn cháy?
+    - Tổ chức nào hỗ trợ sau cháy?
+    - Ai có trách nhiệm hỗ trợ thiệt hại cháy?
+    - Cơ quan nào thăm hỏi nạn nhân cháy?
+    - Sau cháy ai hỗ trợ người dân?
+    - Ai lo hỗ trợ người bị cháy?
+    - Trách nhiệm hỗ trợ sau cháy thuộc về ai?
+    - ai ho tro nan nhan chay
+    - tham hoi nan nhan chay
+    - co quan ho tro chay
+    - trach nhiem ho tro
+    - ai cham lo sau chay
+    - hỗ trợ sau cháy ai
+    - ai giúp nạn nhân
+    - trách nhiệm hỗ trợ cháy
+    - ai lo hỗ trợ
+
+- intent: tuan_1_doi_19_14
+  examples: |
+    - Ai dọn dẹp hiện trường sau cháy?
+    - Ai xử lý môi trường sau vụ cháy?
+    - Trách nhiệm vệ sinh sau cháy thuộc về ai?
+    - Cơ quan nào xử lý môi trường sau cháy?
+    - Sau cháy ai dọn dẹp vệ sinh?
+    - Ai đảm nhiệm xử lý môi trường cháy?
+    - Lực lượng nào làm sạch hiện trường cháy?
+    - Ai chịu trách nhiệm vệ sinh sau cháy?
+    - Sau cháy ai xử lý ô nhiễm?
+    - Công tác vệ sinh sau cháy do ai làm?
+    - ai don dep sau chay
+    - xu ly moi truong chay
+    - ve sinh sau chay
+    - ai lam sach hien truong
+    - co quan xu ly moi truong
+    - dọn dẹp sau cháy ai
+    - môi trường cháy ai xử lý
+    - vệ sinh cháy
+    - ai chịu trách nhiệm dọn
+
+- intent: tuan_1_doi_19_15
+  examples: |
+    - Sau cháy khôi phục sản xuất thế nào?
+    - Quy định khôi phục hoạt động sau cháy?
+    - Làm sao để phục hồi kinh doanh sau cháy?
+    - Khôi phục sinh hoạt sau cháy ra sao?
+    - Sau cháy hoạt động trở lại thế nào?
+    - Quy trình phục hồi sau cháy?
+    - Ai hỗ trợ khôi phục sản xuất sau cháy?
+    - Điều kiện khôi phục sau cháy là gì?
+    - Sau cháy khi nào hoạt động lại?
+    - Khôi phục sau cháy cần làm gì?
+    - khoi phuc sau chay the nao
+    - phuc hoi kinh doanh chay
+    - sau chay hoat dong lai
+    - dieu kien khoi phuc
+    - quy dinh sau chay
+    - phục hồi sau cháy
+    - hoạt động lại sau cháy
+    - kinh doanh sau cháy
+    - sinh hoạt sau cháy
+
+- intent: tuan_1_doi_19_16
+  examples: |
+    - Kinh phí khắc phục hậu quả cháy từ đâu?
+    - Nguồn tiền hỗ trợ sau cháy là gì?
+    - Ai cấp kinh phí khắc phục cháy?
+    - Kinh phí CNCH lấy từ đâu?
+    - Nguồn ngân sách hỗ trợ cháy?
+    - Tiền hỗ trợ sau cháy từ đâu?
+    - Ai chi trả khắc phục hậu quả cháy?
+    - Kinh phí xử lý hậu quả cháy?
+    - Nguồn tài chính cho khắc phục cháy?
+    - Sau cháy lấy tiền từ đâu để khắc phục?
+    - kinh phi sau chay tu dau
+    - nguon tien ho tro chay
+    - ai cap kinh phi chay
+    - tai chinh pccc chay
+    - chi phi sau chay
+    - kinh phí cháy từ đâu
+    - tiền hỗ trợ cháy
+    - ngân sách cháy
+    - ai chi trả cháy
+
+- intent: tuan_1_doi_19_17
+  examples: |
+    - Khi nào vụ cháy xử lý theo thủ tục hành chính?
+    - Điều kiện xác minh cháy theo hành chính?
+    - Khi nào không xử lý hình sự vụ cháy?
+    - Vụ cháy giải quyết hành chính khi nào?
+    - Khi nào áp dụng thủ tục hành chính cho cháy?
+    - Phân loại xử lý vụ cháy như thế nào?
+    - Khi nào chuyển sang xử lý hành chính?
+    - Điều kiện giải quyết cháy hành chính?
+    - Trường hợp xử lý hành chính vụ cháy?
+    - Khi nào không điều tra hình sự cháy?
+    - khi nao xu ly hanh chinh chay
+    - dieu kien xu ly chay
+    - khong xu ly hinh su chay
+    - chay giai quyet hanh chinh
+    - phan loai vu chay
+    - xử lý hành chính cháy
+    - điều kiện hành chính cháy
+    - khi nào hành chính
+    - vụ cháy hành chính
+
+- intent: tuan_1_doi_19_18
+  examples: |
+    - Ai phân công xác minh vụ cháy?
+    - Thẩm quyền phân công xử lý vụ cháy thuộc ai?
+    - Ai quyết định giao cán bộ xác minh cháy?
+    - Cơ quan nào phân công giải quyết cháy?
+    - Ai có quyền phân công điều tra hành chính cháy?
+    - Thẩm quyền phân công vụ cháy?
+    - Ai giao nhiệm vụ xác minh cháy?
+    - Người nào quyết định xử lý cháy?
+    - Ai chịu trách nhiệm phân công cán bộ?
+    - Quy định phân công xử lý cháy?
+    - ai phan cong xac minh chay
+    - tham quyen xu ly chay
+    - ai giao can bo chay
+    - co quan phan cong chay
+    - quy dinh phan cong
+    - ai phân công cháy
+    - thẩm quyền cháy
+    - phân công xử lý
+    - ai giao nhiệm vụ cháy
+
+- intent: tuan_1_doi_19_19
+  examples: |
+    - Cán bộ PCCC cần điều kiện gì để xác minh cháy?
+    - Yêu cầu với cán bộ xác minh vụ cháy là gì?
+    - Điều kiện cán bộ CNCH xử lý hành chính cháy?
+    - Tiêu chuẩn cán bộ xác minh cháy?
+    - Cán bộ được phân công cần đáp ứng gì?
+    - Yêu cầu nghiệp vụ khi xác minh cháy?
+    - Điều kiện làm nhiệm vụ xác minh cháy?
+    - Cán bộ PCCC phải có gì để xử lý cháy?
+    - Quy định về cán bộ xác minh cháy?
+    - Năng lực cán bộ xử lý cháy cần gì?
+    - can bo pccc dieu kien gi
+    - tieu chuan xac minh chay
+    - yeu cau can bo chay
+    - nang luc can bo pccc
+    - dieu kien xu ly chay
+    - cán bộ xác minh cháy
+    - tiêu chuẩn pccc
+    - yêu cầu xử lý cháy
+    - cán bộ cần gì
+
+- intent: tuan_1_doi_19_20
+  examples: |
+    - Khi nào chuyển vụ cháy sang cơ quan điều tra?
+    - Điều kiện chuyển hồ sơ cháy sang điều tra?
+    - Khi nào xử lý hình sự vụ cháy?
+    - Vụ cháy chuyển sang CSĐT khi nào?
+    - Trường hợp nào phải điều tra hình sự cháy?
+    - Khi nào không xử lý hành chính mà chuyển điều tra?
+    - Dấu hiệu nào chuyển vụ cháy sang điều tra?
+    - Khi nào lập hồ sơ điều tra vụ cháy?
+    - Điều kiện chuyển sang cơ quan điều tra?
+    - Quy định chuyển vụ cháy sang điều tra?
+    - khi nao chuyen vu chay dieu tra
+    - dieu kien dieu tra chay
+    - xu ly hinh su chay
+    - chuyen sang csdt chay
+    - dau hieu dieu tra chay
+    - chuyển điều tra cháy
+    - khi nào điều tra
+    - hồ sơ cháy điều tra
+    - vụ cháy hình sự
+- intent: tuan_1_doi_19_21
+  examples: |
+    - Trong bao lâu phải chuyển vụ cháy sang cơ quan Quân đội?
+    - Thời hạn chuyển hồ sơ cháy có dấu hiệu tội phạm sang Quân đội?
+    - Bao lâu Công an phải chuyển vụ cháy cho Quân đội?
+    - Thời gian xử lý chuyển vụ cháy có dấu hiệu tội phạm?
+    - Khi phát hiện dấu hiệu tội phạm thuộc Quân đội thì chuyển trong bao lâu?
+    - Quy định thời hạn chuyển vụ cháy sang cơ quan điều tra Quân đội?
+    - Bao nhiêu ngày phải chuyển hồ sơ cháy?
+    - Thời hạn chuyển giao vụ cháy là bao lâu?
+    - Khi nào phải chuyển ngay vụ cháy cho Quân đội?
+    - Quy định thời gian chuyển vụ cháy có dấu hiệu tội phạm?
+    - thoi han chuyen vu chay quan doi
+    - bao lau chuyen ho so chay
+    - cong an chuyen chay quan doi
+    - thoi gian xu ly chay
+    - quy dinh chuyen ho so chay
+    - thời hạn chuyển cháy
+    - bao lâu chuyển hồ sơ
+    - chuyển cháy quân đội
+    - thời gian chuyển vụ cháy
+
+- intent: tuan_1_doi_19_22
+  examples: |
+    - Ai chủ trì xác minh cháy rừng có dấu hiệu tội phạm?
+    - Cơ quan nào xử lý cháy rừng có dấu hiệu tội phạm?
+    - Ai chịu trách nhiệm chính vụ cháy rừng?
+    - Lực lượng nào điều tra cháy rừng có dấu hiệu tội phạm?
+    - Ai đứng ra giải quyết cháy rừng nghi có tội phạm?
+    - Thẩm quyền xử lý cháy rừng thuộc về ai?
+    - Ai chủ trì điều tra cháy rừng?
+    - Cơ quan nào xác minh cháy rừng?
+    - Ai phụ trách vụ cháy rừng có dấu hiệu vi phạm?
+    - Quy định chủ trì xử lý cháy rừng?
+    - ai chu tri chay rung
+    - co quan dieu tra chay rung
+    - luc luong xu ly chay rung
+    - tham quyen chay rung
+    - ai xu ly chay rung
+    - cháy rừng ai xử lý
+    - ai điều tra cháy rừng
+    - cơ quan cháy rừng
+    - chủ trì cháy rừng
+
+- intent: tuan_1_doi_19_23
+  examples: |
+    - Sau khi nhận tin báo cháy phải báo cho ai?
+    - Phòng PCCC thông báo cho những cơ quan nào?
+    - Nhận tin cháy cần thông báo cho ai?
+    - PCCC báo tin cháy cho ai?
+    - Sau khi có cháy phải liên hệ những ai?
+    - Cơ quan nào được thông báo khi có cháy?
+    - Trách nhiệm thông báo cháy thuộc về ai?
+    - Khi có cháy cần báo cho đơn vị nào?
+    - Phòng PCCC phải thông tin cho ai?
+    - Danh sách cơ quan nhận thông báo cháy?
+    - sau khi nhan tin chay bao ai
+    - pccc thong bao cho ai
+    - bao chay cho co quan nao
+    - lien he khi co chay
+    - thong tin chay cho ai
+    - báo cháy cho ai
+    - thông báo cháy
+    - pccc báo ai
+    - cơ quan nhận tin cháy
+
+- intent: tuan_1_doi_19_24
+  examples: |
+    - Đơn vị nào ghi nhận hiện trường vụ cháy?
+    - Ai chụp ảnh hiện trường cháy?
+    - Cơ quan nào thu thập dấu vết tại hiện trường?
+    - Ai chủ trì ghi nhận hiện trường cháy?
+    - Lực lượng nào thực hiện công tác hiện trường?
+    - Ai chịu trách nhiệm thu thập chứng cứ cháy?
+    - Đơn vị nào làm việc tại hiện trường cháy?
+    - Ai xử lý kỹ thuật hiện trường cháy?
+    - Cơ quan nào ghi nhận dấu vết cháy?
+    - Ai thực hiện chụp ảnh hiện trường?
+    - don vi ghi nhan hien truong chay
+    - ai chup anh hien truong
+    - thu thap dau vet chay
+    - luc luong hien truong
+    - co quan xu ly hien truong
+    - ai ghi nhận hiện trường
+    - chụp ảnh cháy
+    - dấu vết hiện trường
+    - đơn vị hiện trường cháy
+
+- intent: tuan_1_doi_19_25
+  examples: |
+    - Xác định thiệt hại về người gồm những gì?
+    - Nội dung đánh giá thiệt hại người trong cháy?
+    - Thiệt hại về người được xác định ra sao?
+    - Bao gồm những yếu tố nào khi xác định thiệt hại người?
+    - Cách xác định thương vong trong cháy?
+    - Nội dung thống kê thiệt hại người?
+    - Đánh giá số người chết, bị thương như thế nào?
+    - Thiệt hại nhân mạng gồm gì?
+    - Xác định thương tích trong cháy ra sao?
+    - Nội dung xác định người bị nạn?
+    - thiet hai ve nguoi gom gi
+    - danh gia nguoi bi nan
+    - thuong vong chay
+    - so nguoi chet bi thuong
+    - xac dinh nguoi chay
+    - thiệt hại người
+    - thương vong cháy
+    - người bị nạn
+    - đánh giá nhân mạng
+
+- intent: tuan_1_doi_19_26
+  examples: |
+    - Ai tham gia xác định thiệt hại cháy?
+    - Những lực lượng nào đánh giá thiệt hại?
+    - Ai cùng tham gia xác định thiệt hại người và tài sản?
+    - Thành phần tham gia đánh giá thiệt hại cháy?
+    - Cơ quan nào phối hợp xác định thiệt hại?
+    - Ai chịu trách nhiệm xác định thiệt hại?
+    - Những ai tham gia thống kê thiệt hại?
+    - Lực lượng nào đánh giá hậu quả cháy?
+    - Ai phối hợp xác định thiệt hại cháy?
+    - Thành phần tham gia xác minh thiệt hại?
+    - ai tham gia xac dinh thiet hai
+    - luc luong danh gia chay
+    - thanh phan tham gia chay
+    - co quan xac dinh thiet hai
+    - ai thong ke chay
+    - ai đánh giá cháy
+    - thành phần thiệt hại
+    - phối hợp cháy
+    - ai tham gia thiệt hại
+
+- intent: tuan_1_doi_19_27
+  examples: |
+    - Xác định thiệt hại phải lập văn bản gì?
+    - Biên bản xác định thiệt hại cháy là gì?
+    - Hồ sơ xác định thiệt hại gồm văn bản nào?
+    - Sau khi xác định thiệt hại cần lập gì?
+    - Tài liệu ghi nhận thiệt hại cháy là gì?
+    - Văn bản xác nhận thiệt hại cháy?
+    - Lập biên bản thiệt hại ra sao?
+    - Hồ sơ thiệt hại gồm gì?
+    - Xác định thiệt hại có cần biên bản không?
+    - Ghi nhận thiệt hại bằng văn bản nào?
+    - van ban xac dinh thiet hai
+    - bien ban thiet hai chay
+    - ho so thiet hai
+    - lap gi sau chay
+    - tai lieu thiet hai
+    - biên bản cháy
+    - hồ sơ cháy
+    - văn bản thiệt hại
+    - ghi nhận thiệt hại
+
+- intent: tuan_1_doi_19_28
+  examples: |
+    - Căn cứ nào để phân loại xử lý vụ cháy?
+    - Dựa vào đâu để xử lý hành chính hay hình sự?
+    - Tiêu chí xác định thủ tục xử lý cháy?
+    - Căn cứ phân loại vụ cháy?
+    - Khi nào xử lý hành chính hay hình sự?
+    - Dựa vào yếu tố nào để quyết định xử lý cháy?
+    - Căn cứ chọn cơ quan xử lý vụ cháy?
+    - Phân loại vụ cháy dựa vào đâu?
+    - Xác định thẩm quyền xử lý cháy thế nào?
+    - Điều kiện xác định thủ tục xử lý?
+    - can cu xu ly chay
+    - phan loai vu chay
+    - hanh chinh hay hinh su
+    - tieu chi xu ly chay
+    - tham quyen xu ly
+    - căn cứ xử lý cháy
+    - phân loại cháy
+    - hành chính hay hình sự
+    - tiêu chí xử lý
+
+- intent: tuan_1_doi_19_29
+  examples: |
+    - Hồ sơ vụ cháy chuyển cho ai?
+    - Sau khi xác định sơ bộ chuyển hồ sơ đi đâu?
+    - Cơ quan nào nhận hồ sơ vụ cháy?
+    - Hồ sơ cháy được chuyển cho đơn vị nào?
+    - Sau xác minh hồ sơ gửi ai?
+    - Đơn vị tiếp nhận hồ sơ cháy là ai?
+    - Hồ sơ cháy chuyển giao cho cơ quan nào?
+    - Sau khi xử lý ban đầu chuyển hồ sơ đi đâu?
+    - Ai nhận hồ sơ vụ cháy tiếp theo?
+    - Quy trình chuyển hồ sơ cháy?
+    - ho so chay chuyen cho ai
+    - gui ho so chay
+    - don vi nhan ho so
+    - chuyen giao ho so chay
+    - tiep nhan ho so chay
+    - hồ sơ cháy gửi ai
+    - chuyển hồ sơ cháy
+    - cơ quan nhận cháy
+    - ai nhận hồ sơ
+
+- intent: tuan_1_doi_19_30
+  examples: |
+    - Chuyển giao hồ sơ cháy thực hiện thế nào?
+    - Quy trình bàn giao hồ sơ vụ cháy ra sao?
+    - Thủ tục chuyển và nhận hồ sơ cháy?
+    - Việc tiếp nhận hồ sơ cháy thực hiện như thế nào?
+    - Cách bàn giao hồ sơ vụ cháy?
+    - Quy định chuyển giao hồ sơ cháy?
+    - Hồ sơ cháy bàn giao ra sao?
+    - Thủ tục nhận hồ sơ cháy?
+    - Quy trình tiếp nhận hồ sơ cháy?
+    - Chuyển giao hồ sơ cần làm gì?
+    - chuyen giao ho so chay the nao
+    - quy trinh ban giao ho so
+    - thu tuc nhan ho so chay
+    - tiep nhan ho so chay
+    - cach chuyen ho so chay
+    - bàn giao hồ sơ cháy
+    - nhận hồ sơ cháy
+    - quy trình hồ sơ cháy
+    - chuyển hồ sơ thế nào
+- intent: tuan_1_doi_19_31
+  examples: |
+    - Thời hạn xác minh vụ cháy theo thủ tục hành chính là bao lâu?
+    - Bao lâu phải giải quyết vụ cháy theo thủ tục hành chính?
+    - Thời gian xử lý vụ cháy hành chính là bao nhiêu ngày?
+    - Quy định thời hạn xác minh cháy hành chính?
+    - Bao nhiêu ngày để xác minh vụ cháy?
+    - Thời hạn giải quyết vụ cháy là bao lâu?
+    - Xử lý hành chính vụ cháy trong bao lâu?
+    - Quy định thời gian xác minh cháy?
+    - Bao lâu hoàn thành xác minh cháy?
+    - Thời gian xử lý cháy theo hành chính?
+    - thoi han xac minh chay
+    - bao lau xu ly chay
+    - thoi gian chay hanh chinh
+    - quy dinh thoi han chay
+    - xu ly chay bao lau
+    - thời hạn xác minh cháy
+    - bao lâu xử lý cháy
+    - thời gian cháy hành chính
+    - quy định thời hạn cháy
+
+- intent: tuan_1_doi_19_32
+  examples: |
+    - Vụ cháy phức tạp được kéo dài xác minh tối đa bao lâu?
+    - Thời hạn xác minh cháy có thể kéo dài bao nhiêu ngày?
+    - Khi có tình tiết phức tạp thì xử lý cháy trong bao lâu?
+    - Thời gian gia hạn xác minh vụ cháy là bao lâu?
+    - Vụ cháy phức tạp có được kéo dài không?
+    - Thời hạn tối đa xác minh cháy là bao nhiêu?
+    - Khi cần kéo dài thì tối đa bao lâu?
+    - Quy định gia hạn xác minh cháy?
+    - Bao lâu là tối đa khi vụ cháy phức tạp?
+    - Thời gian xử lý cháy kéo dài?
+    - chay phuc tap bao lau
+    - gia han xac minh chay
+    - thoi han toi da chay
+    - keo dai xu ly chay
+    - quy dinh gia han chay
+    - cháy phức tạp bao lâu
+    - gia hạn xác minh cháy
+    - thời hạn tối đa cháy
+    - kéo dài xử lý cháy
+
+- intent: tuan_1_doi_19_33
+  examples: |
+    - Nếu chưa có kết quả giám định thì xử lý thời hạn xác minh thế nào?
+    - Vụ cháy cần giám định tài sản thì thời hạn ra sao?
+    - Khi chờ định giá tài sản thì có gia hạn không?
+    - Chưa có kết quả giám định thì có tiếp tục xác minh không?
+    - Xử lý thời hạn khi chưa có kết quả giám định?
+    - Thời gian chờ giám định có tính vào thời hạn không?
+    - Khi cần định giá tài sản thì xử lý thế nào?
+    - Thời hạn xác minh khi có giám định tài sản?
+    - Nếu chờ kết quả giám định thì sao?
+    - Quy định thời hạn khi chưa có kết quả giám định?
+    - chua co ket qua giam dinh thi sao
+    - cho giam dinh chay
+    - dinh gia tai san chay
+    - thoi han khi giam dinh
+    - xu ly chay giam dinh
+    - chưa có giám định thì sao
+    - chờ giám định cháy
+    - định giá tài sản cháy
+    - thời hạn giám định
+
+- intent: tuan_1_doi_19_34
+  examples: |
+    - Bao lâu phải ký quyết định phân công xác minh cháy?
+    - Thời hạn duyệt quyết định phân công là bao lâu?
+    - Khi nào phải ký quyết định xác minh vụ cháy?
+    - Thời gian ký quyết định phân công xử lý cháy?
+    - Bao lâu người có thẩm quyền phải ký quyết định?
+    - Thời hạn ban hành quyết định phân công?
+    - Khi nhận tin cháy bao lâu phải ra quyết định?
+    - Thời gian phê duyệt phân công xác minh?
+    - Quy định thời hạn ký quyết định cháy?
+    - Bao lâu phải ra quyết định xác minh cháy?
+    - bao lau ky quyet dinh chay
+    - thoi han phan cong chay
+    - quyet dinh xac minh chay
+    - phe duyet chay bao lau
+    - thoi gian ky chay
+    - ký quyết định cháy
+    - phân công cháy
+    - phê duyệt cháy
+    - thời hạn quyết định
+
+- intent: tuan_1_doi_19_35
+  examples: |
+    - Ai chủ trì khám nghiệm hiện trường vụ cháy?
+    - Người nào đứng đầu khám nghiệm hiện trường cháy?
+    - Cơ quan nào chủ trì khám nghiệm cháy?
+    - Ai chịu trách nhiệm chính khám nghiệm hiện trường?
+    - Lực lượng nào chủ trì khám nghiệm cháy?
+    - Ai điều hành việc khám nghiệm hiện trường?
+    - Đơn vị nào phụ trách khám nghiệm cháy?
+    - Chủ trì khám nghiệm hiện trường là ai?
+    - Ai tổ chức khám nghiệm hiện trường cháy?
+    - Quy định chủ trì khám nghiệm cháy?
+    - ai chu tri kham nghiem chay
+    - luc luong kham nghiem chay
+    - co quan kham nghiem hien truong
+    - ai dieu hanh chay
+    - don vi kham nghiem
+    - ai khám nghiệm cháy
+    - chủ trì hiện trường cháy
+    - lực lượng khám nghiệm
+    - ai phụ trách cháy
+
+- intent: tuan_1_doi_19_36
+  examples: |
+    - Trước khi khám nghiệm hiện trường phải làm gì?
+    - Điều tra viên cần chuẩn bị gì trước khi khám nghiệm?
+    - Các bước trước khi khám nghiệm hiện trường cháy?
+    - Trước khi tiến hành khám nghiệm cần làm gì?
+    - Điều tra viên phải thực hiện gì trước khi khám nghiệm?
+    - Chuẩn bị khám nghiệm hiện trường gồm gì?
+    - Quy trình trước khi khám nghiệm cháy?
+    - Những việc cần làm trước khi khám nghiệm?
+    - Trước khi khám nghiệm phải báo ai?
+    - Công tác chuẩn bị khám nghiệm hiện trường?
+    - truoc khi kham nghiem lam gi
+    - chuan bi kham nghiem
+    - dieu tra vien truoc chay
+    - buoc truoc kham nghiem
+    - quy trinh truoc chay
+    - chuẩn bị khám nghiệm
+    - trước khi khám nghiệm
+    - điều tra viên làm gì
+    - quy trình trước cháy
+
+- intent: tuan_1_doi_19_37
+  examples: |
+    - Việc chụp ảnh hiện trường cháy thực hiện thế nào?
+    - Quy định chụp ảnh hiện trường ra sao?
+    - Chụp ảnh hiện trường cần tuân thủ gì?
+    - Cách chụp ảnh hiện trường vụ cháy?
+    - Ảnh hiện trường cháy phải chụp như thế nào?
+    - Quy trình chụp ảnh hiện trường?
+    - Khi khám nghiệm có cần chụp ảnh không?
+    - Ảnh hiện trường cần những gì?
+    - Chụp ảnh hiện trường có quy định gì?
+    - Nội dung chụp ảnh hiện trường cháy?
+    - chup anh hien truong chay
+    - quy dinh chup anh chay
+    - cach chup anh hien truong
+    - anh hien truong chay
+    - chup anh quy trinh
+    - chụp ảnh cháy
+    - ảnh hiện trường
+    - quy định chụp ảnh
+    - chụp ảnh thế nào
+
+- intent: tuan_1_doi_19_38
+  examples: |
+    - Đóng gói, niêm phong mẫu vật cháy phải làm sao?
+    - Quy định niêm phong vật chứng cháy?
+    - Thu lượm dấu vết cần đóng gói thế nào?
+    - Mẫu vật hiện trường phải niêm phong ra sao?
+    - Cách bảo quản mẫu vật cháy?
+    - Quy trình niêm phong vật chứng cháy?
+    - Khi thu mẫu vật cần làm gì?
+    - Đóng gói vật chứng cháy theo quy định nào?
+    - Niêm phong dấu vết cháy như thế nào?
+    - Bảo quản mẫu vật hiện trường ra sao?
+    - niem phong vat chung chay
+    - dong goi mau vat chay
+    - bao quan dau vet
+    - quy trinh niem phong
+    - thu mau vat chay
+    - niêm phong cháy
+    - đóng gói mẫu vật
+    - bảo quản dấu vết
+    - vật chứng cháy
+
+- intent: tuan_1_doi_19_39
+  examples: |
+    - Biên bản khám nghiệm hiện trường gồm những gì?
+    - Nội dung biên bản khám nghiệm cháy?
+    - Biên bản hiện trường cần thông tin gì?
+    - Ghi gì trong biên bản khám nghiệm cháy?
+    - Thành phần nội dung biên bản hiện trường?
+    - Biên bản khám nghiệm phải có gì?
+    - Thông tin cần có trong biên bản cháy?
+    - Nội dung chính của biên bản hiện trường?
+    - Biên bản khám nghiệm gồm các mục nào?
+    - Quy định nội dung biên bản cháy?
+    - bien ban kham nghiem chay
+    - noi dung bien ban hien truong
+    - ghi gi trong bien ban
+    - thong tin bien ban chay
+    - thanh phan bien ban
+    - biên bản cháy
+    - nội dung hiện trường
+    - ghi biên bản
+    - thông tin biên bản
+
+- intent: tuan_1_doi_19_40
+  examples: |
+    - Sau khám nghiệm ai báo cáo kết quả?
+    - Ai chịu trách nhiệm báo cáo sau khám nghiệm cháy?
+    - Người nào báo cáo kết quả khám nghiệm?
+    - Sau khi khám nghiệm phải báo cho ai?
+    - Trách nhiệm báo cáo kết quả cháy thuộc về ai?
+    - Ai lập báo cáo sau khám nghiệm hiện trường?
+    - Kết thúc khám nghiệm ai báo cáo?
+    - Ai gửi báo cáo kết quả cháy?
+    - Quy định báo cáo sau khám nghiệm?
+    - Sau khi khám nghiệm hiện trường phải làm gì?
+    - ai bao cao ket qua chay
+    - bao cao sau kham nghiem
+    - nguoi bao cao chay
+    - lap bao cao hien truong
+    - gui bao cao chay
+    - báo cáo cháy
+    - ai báo cáo
+    - kết quả khám nghiệm
+    - báo cáo hiện trường
+- intent: tuan_1_doi_19_41
+  examples: |
+    - Trong quá trình xác minh cần thu thập tài liệu PCCC gì?
+    - Cần lấy những hồ sơ nào về quản lý PCCC?
+    - Tài liệu phục vụ xác minh cháy gồm những gì?
+    - Hồ sơ quản lý nhà nước về PCCC cần thu thập gì?
+    - Khi xác minh cháy cần thu thập giấy tờ nào?
+    - Những loại tài liệu PCCC cần có khi xác minh?
+    - Nội dung tài liệu phục vụ điều tra cháy?
+    - Cần thu thập hồ sơ gì liên quan PCCC?
+    - Tài liệu quản lý PCCC gồm những gì?
+    - Thu thập chứng cứ PCCC gồm gì?
+    - tai lieu pccc can thu thap
+    - ho so quan ly pccc
+    - giay to xac minh chay
+    - thu thap chung cu pccc
+    - noi dung tai lieu chay
+    - tài liệu PCCC
+    - hồ sơ PCCC
+    - giấy tờ cháy
+    - chứng cứ PCCC
+
+- intent: tuan_1_doi_19_42
+  examples: |
+    - Lấy lời khai đại diện cơ sở cháy cần hỏi gì?
+    - Nội dung hỏi người đại diện cơ sở bị cháy?
+    - Khi lấy lời khai cơ sở cháy cần tập trung gì?
+    - Những vấn đề cần hỏi đại diện cơ sở cháy?
+    - Nội dung làm việc với chủ cơ sở cháy?
+    - Khi lấy lời khai cần hỏi những gì?
+    - Câu hỏi dành cho đại diện cơ sở cháy?
+    - Nội dung chính khi lấy lời khai cơ sở?
+    - Điều tra cơ sở cháy cần hỏi gì?
+    - Nội dung lấy lời khai cơ sở cháy?
+    - lay loi khai co so chay
+    - hoi gi khi chay co so
+    - noi dung hoi chay
+    - cau hoi co so chay
+    - dieu tra co so chay
+    - lời khai cơ sở
+    - hỏi gì cơ sở cháy
+    - nội dung hỏi cháy
+    - đại diện cơ sở cháy
+
+- intent: tuan_1_doi_19_43
+  examples: |
+    - Lấy lời khai người dưới 18 tuổi cần lưu ý gì?
+    - Khi hỏi người chưa đủ 18 tuổi cần chú ý gì?
+    - Quy định lấy lời khai người chưa thành niên?
+    - Lưu ý khi làm việc với người dưới 18 tuổi?
+    - Hỏi người làm chứng dưới 18 tuổi thế nào?
+    - Khi lấy lời khai trẻ vị thành niên cần gì?
+    - Nguyên tắc làm việc với người chưa đủ 18 tuổi?
+    - Lưu ý pháp lý khi hỏi người dưới 18 tuổi?
+    - Điều cần chú ý khi hỏi trẻ em?
+    - Cách lấy lời khai người chưa thành niên?
+    - lay loi khai duoi 18 tuoi
+    - nguoi chua thanh nien khai
+    - hoi tre em chay
+    - quy dinh tre vi thanh nien
+    - luu y duoi 18 tuoi
+    - dưới 18 tuổi khai
+    - trẻ em lời khai
+    - lưu ý trẻ em
+    - hỏi người nhỏ tuổi
+
+- intent: tuan_1_doi_19_44
+  examples: |
+    - Lấy lời khai người nước ngoài phải làm sao?
+    - Khi hỏi người câm, điếc cần làm gì?
+    - Quy định lấy lời khai người đặc biệt?
+    - Người nước ngoài khai cần phiên dịch không?
+    - Hỏi người khiếm thính thế nào?
+    - Lấy lời khai người không nói được ra sao?
+    - Trường hợp đặc biệt lấy lời khai thế nào?
+    - Quy trình hỏi người nước ngoài?
+    - Lấy lời khai người khuyết tật cần gì?
+    - Khi hỏi người câm điếc cần ai hỗ trợ?
+    - loi khai nguoi nuoc ngoai
+    - hoi nguoi cam diec
+    - phien dich loi khai
+    - nguoi dac biet khai
+    - quy trinh hoi nguoi nuoc ngoai
+    - người nước ngoài khai
+    - người câm điếc
+    - phiên dịch lời khai
+    - hỏi người đặc biệt
+
+- intent: tuan_1_doi_19_45
+  examples: |
+    - Khi nào phải báo cáo kết thúc xác minh vụ cháy?
+    - Thời điểm báo cáo kết thúc xác minh là khi nào?
+    - Bao giờ điều tra viên phải báo cáo xong?
+    - Thời hạn báo cáo kết thúc xác minh?
+    - Khi kết thúc xác minh cần báo cáo lúc nào?
+    - Quy định thời điểm báo cáo xác minh cháy?
+    - Khi nào nộp báo cáo kết thúc xác minh?
+    - Mốc thời gian báo cáo xác minh?
+    - Bao lâu phải báo cáo kết thúc?
+    - Thời điểm hoàn thành báo cáo cháy?
+    - bao gio bao cao xac minh
+    - thoi diem ket thuc xac minh
+    - nop bao cao chay
+    - thoi han bao cao chay
+    - moc thoi gian bao cao
+    - báo cáo xác minh
+    - kết thúc xác minh
+    - thời điểm báo cáo
+    - báo cáo cháy
+
+- intent: tuan_1_doi_19_46
+  examples: |
+    - Khi cháy có dấu hiệu tội phạm thì ra quyết định gì?
+    - Cấp trưởng PCCC có quyền ra quyết định gì khi có dấu hiệu tội phạm?
+    - Khi phát hiện tội phạm trong vụ cháy thì xử lý sao?
+    - Quyết định nào được ban hành khi cháy có dấu hiệu tội phạm?
+    - Khi cháy có dấu hiệu hình sự thì làm gì?
+    - Cấp trưởng ra quyết định gì trong trường hợp này?
+    - Khi xác định có tội phạm thì xử lý thế nào?
+    - Quy định xử lý cháy có dấu hiệu tội phạm?
+    - Thẩm quyền ra quyết định khi cháy có tội phạm?
+    - Khi phát hiện vi phạm hình sự thì làm gì?
+    - chay co dau hieu toi pham
+    - quyet dinh khoi to chay
+    - xu ly hinh su chay
+    - cap truong ra quyet dinh
+    - tham quyen xu ly chay
+    - cháy tội phạm
+    - khởi tố cháy
+    - xử lý hình sự
+    - quyết định cháy
+
+- intent: tuan_1_doi_19_47
+  examples: |
+    - Bao lâu phải gửi quyết định khởi tố đến Viện kiểm sát?
+    - Thời hạn gửi quyết định khởi tố là bao lâu?
+    - Khi khởi tố vụ cháy thì gửi VKS trong bao lâu?
+    - Quy định thời gian gửi quyết định khởi tố?
+    - Bao nhiêu ngày phải gửi quyết định khởi tố?
+    - Thời hạn chuyển quyết định khởi tố?
+    - Khi ra quyết định khởi tố phải gửi trong bao lâu?
+    - Quy định gửi quyết định khởi tố hình sự?
+    - Bao lâu gửi VKS sau khởi tố?
+    - Thời gian gửi quyết định khởi tố cháy?
+    - bao lau gui quyet dinh khoi to
+    - thoi han gui vks
+    - quy dinh gui khoi to
+    - chuyen quyet dinh khoi to
+    - gui khoi to bao lau
+    - gửi khởi tố bao lâu
+    - thời hạn VKS
+    - quyết định khởi tố
+    - gửi VKS
+
+- intent: tuan_1_doi_19_48
+  examples: |
+    - Cháy không có dấu hiệu tội phạm thì ra văn bản gì?
+    - Khi cháy không phải hình sự thì xử lý thế nào?
+    - Văn bản ban hành khi không có tội phạm?
+    - Nếu không có dấu hiệu tội phạm thì làm gì?
+    - Quy định xử lý cháy không có tội phạm?
+    - Khi cháy chỉ là hành chính thì ra gì?
+    - Không có dấu hiệu hình sự thì xử lý sao?
+    - Văn bản kết luận không có tội phạm là gì?
+    - Khi xác định không có tội phạm thì ra quyết định gì?
+    - Trường hợp cháy không có tội phạm xử lý thế nào?
+    - chay khong co toi pham
+    - van ban ket luan chay
+    - xu ly hanh chinh chay
+    - khong khoi to chay
+    - quy dinh chay hanh chinh
+    - cháy không tội phạm
+    - văn bản cháy
+    - không khởi tố
+    - xử lý hành chính
+
+- intent: tuan_1_doi_19_49
+  examples: |
+    - Cháy có vi phạm hành chính thì xử lý sao?
+    - Khi cháy không hình sự nhưng có vi phạm thì làm gì?
+    - Xử phạt hành chính vụ cháy thế nào?
+    - Khi có vi phạm hành chính trong cháy thì xử lý ra sao?
+    - Quy định xử lý vi phạm hành chính cháy?
+    - Trường hợp cháy vi phạm hành chính xử lý thế nào?
+    - Không hình sự nhưng có lỗi thì xử lý sao?
+    - Xử phạt vi phạm cháy ra sao?
+    - Khi cháy có vi phạm hành chính cần làm gì?
+    - Quy trình xử lý vi phạm hành chính cháy?
+    - chay vi pham hanh chinh
+    - xu phat chay
+    - xu ly vi pham chay
+    - quy dinh xu phat chay
+    - hanh chinh chay
+    - xử phạt cháy
+    - vi phạm cháy
+    - hành chính cháy
+    - xử lý cháy
+
+- intent: tuan_1_doi_19_50
+  examples: |
+    - Sau khi giải quyết cháy phải thông báo cho cơ quan điều tra trong bao lâu?
+    - Thời hạn thông báo kết quả cháy cho cơ quan điều tra?
+    - Bao lâu phải gửi thông báo sau khi xử lý cháy?
+    - Quy định thời gian thông báo kết quả cháy?
+    - Sau khi có kết quả phải báo cơ quan điều tra khi nào?
+    - Thời hạn thông báo kết quả giải quyết cháy?
+    - Bao nhiêu ngày phải thông báo kết quả cháy?
+    - Khi kết thúc xử lý cháy phải thông báo trong bao lâu?
+    - Thời gian gửi thông báo kết quả cháy?
+    - Quy định gửi thông báo sau cháy?
+    - bao lau thong bao ket qua chay
+    - thoi han thong bao chay
+    - gui ket qua chay
+    - thong bao co quan dieu tra
+    - quy dinh thong bao chay
+    - thông báo cháy
+    - kết quả cháy
+    - thời hạn thông báo
+    - gửi kết quả cháy
+- intent: tuan_1_doi_19_51
+  examples: |
+    - Vụ cháy cấp I phân loại theo tiêu chí nào?
+    - Tiêu chí xác định cháy cấp 1 là gì?
+    - Khi nào được coi là cháy cấp I?
+    - Phân loại cháy cấp I dựa vào đâu?
+    - Điều kiện để xác định cháy cấp 1?
+    - Cháy cấp I được đánh giá theo tiêu chí gì?
+    - Quy định phân loại cháy cấp 1?
+    - Các yếu tố xác định cháy cấp I?
+    - Cháy cấp I gồm những tiêu chí nào?
+    - Tiêu chuẩn xác định cháy cấp I?
+    - chay cap 1 tieu chi
+    - phan loai chay cap 1
+    - tieu chuan chay cap 1
+    - dieu kien chay cap 1
+    - xac dinh chay cap 1
+    - cháy cấp 1
+    - tiêu chí cháy
+    - phân loại cháy
+    - cháy cấp I
+
+- intent: tuan_1_doi_19_52
+  examples: |
+    - Cháy cấp II là gì?
+    - Thế nào là vụ cháy cấp 2?
+    - Khi nào xác định cháy cấp II?
+    - Định nghĩa cháy cấp 2?
+    - Tiêu chí cháy cấp II là gì?
+    - Phân loại cháy cấp II ra sao?
+    - Cháy cấp II có đặc điểm gì?
+    - Điều kiện để là cháy cấp II?
+    - Cháy cấp II được hiểu thế nào?
+    - Quy định về cháy cấp II?
+    - chay cap 2 la gi
+    - dinh nghia chay cap 2
+    - tieu chi chay cap 2
+    - phan loai chay cap 2
+    - dieu kien chay cap 2
+    - cháy cấp 2
+    - định nghĩa cháy
+    - cấp II cháy
+    - cháy cấp II
+
+- intent: tuan_1_doi_19_53
+  examples: |
+    - Khi nào là cháy cấp III?
+    - Tiêu chí xác định cháy cấp 3?
+    - Cháy cấp III được xác định ra sao?
+    - Điều kiện cháy cấp III là gì?
+    - Phân loại cháy cấp III như thế nào?
+    - Đặc điểm cháy cấp III?
+    - Khi nào xếp cháy cấp III?
+    - Quy định cháy cấp III?
+    - Cháy cấp III gồm những trường hợp nào?
+    - Xác định cháy cấp 3 dựa vào đâu?
+    - chay cap 3 khi nao
+    - tieu chi chay cap 3
+    - phan loai chay cap 3
+    - dieu kien chay cap 3
+    - xac dinh chay cap 3
+    - cháy cấp 3
+    - tiêu chí cấp 3
+    - phân loại cấp 3
+    - cháy cấp III
+
+- intent: tuan_1_doi_19_54
+  examples: |
+    - Hồ sơ xác minh cháy gồm những gì?
+    - Tài liệu trong hồ sơ giải quyết cháy là gì?
+    - Hồ sơ hành chính vụ cháy cần gì?
+    - Thành phần hồ sơ xác minh cháy?
+    - Cần chuẩn bị hồ sơ gì khi xử lý cháy?
+    - Hồ sơ vụ cháy gồm các tài liệu nào?
+    - Nội dung hồ sơ giải quyết cháy?
+    - Giấy tờ trong hồ sơ cháy?
+    - Hồ sơ hành chính cháy gồm gì?
+    - Danh mục hồ sơ xác minh cháy?
+    - ho so xac minh chay
+    - tai lieu ho so chay
+    - giay to chay
+    - thanh phan ho so chay
+    - noi dung ho so chay
+    - hồ sơ cháy
+    - tài liệu cháy
+    - giấy tờ cháy
+    - hồ sơ hành chính cháy
+
+- intent: tuan_1_doi_19_55
+  examples: |
+    - Cung cấp hồ sơ cho bảo hiểm theo mẫu nào?
+    - Mẫu cấp hồ sơ cho doanh nghiệp bảo hiểm là gì?
+    - Quy định mẫu cung cấp tài liệu bảo hiểm?
+    - Hồ sơ gửi bảo hiểm theo mẫu nào?
+    - Mẫu văn bản cung cấp hồ sơ cháy cho bảo hiểm?
+    - Khi cung cấp hồ sơ cho bảo hiểm dùng mẫu gì?
+    - Biểu mẫu cung cấp tài liệu bảo hiểm?
+    - Quy định mẫu hồ sơ bảo hiểm cháy?
+    - Hồ sơ cháy gửi bảo hiểm theo mẫu nào?
+    - Mẫu biểu cung cấp hồ sơ bảo hiểm?
+    - mau ho so bao hiem chay
+    - cung cap tai lieu bao hiem
+    - bieu mau bao hiem chay
+    - van ban gui bao hiem
+    - quy dinh mau bao hiem
+    - mẫu bảo hiểm cháy
+    - hồ sơ bảo hiểm
+    - biểu mẫu cháy
+    - cung cấp bảo hiểm
+
+- intent: tuan_1_doi_19_56
+  examples: |
+    - Hồ sơ PCCC của cơ sở gồm những gì?
+    - Thành phần hồ sơ PCCC bắt buộc là gì?
+    - Hồ sơ phòng cháy chữa cháy cần có gì?
+    - Tài liệu bắt buộc trong hồ sơ PCCC?
+    - Cơ sở phải lưu hồ sơ PCCC nào?
+    - Nội dung hồ sơ PCCC của cơ sở?
+    - Danh mục hồ sơ PCCC cơ sở?
+    - Hồ sơ PCCC cần những tài liệu nào?
+    - Quy định hồ sơ PCCC cơ sở?
+    - Các giấy tờ PCCC bắt buộc?
+    - ho so pccc co so
+    - tai lieu pccc bat buoc
+    - danh muc pccc
+    - giay to pccc
+    - noi dung ho so pccc
+    - hồ sơ PCCC
+    - tài liệu PCCC
+    - giấy tờ PCCC
+    - cơ sở PCCC
+
+- intent: tuan_1_doi_19_57
+  examples: |
+    - Tài liệu PCCC nào phải lưu 5 năm?
+    - Hồ sơ nào cần lưu trữ tối thiểu 5 năm?
+    - Quy định lưu trữ hồ sơ PCCC 5 năm?
+    - Tài liệu nào phải giữ lâu dài trong PCCC?
+    - Những giấy tờ nào phải lưu 5 năm?
+    - Lưu trữ hồ sơ PCCC bao lâu?
+    - Tài liệu PCCC cần lưu tối thiểu bao lâu?
+    - Hồ sơ nào lưu lâu nhất trong PCCC?
+    - Quy định thời gian lưu hồ sơ PCCC?
+    - Các tài liệu phải lưu trữ dài hạn?
+    - tai lieu pccc luu 5 nam
+    - luu tru ho so pccc
+    - thoi gian luu pccc
+    - giay to luu lau
+    - ho so pccc bao lau
+    - lưu 5 năm
+    - hồ sơ lưu trữ
+    - tài liệu lưu
+    - PCCC lưu trữ
+
+- intent: tuan_1_doi_19_58
+  examples: |
+    - Cháy thiệt hại 15 tỷ là cấp mấy?
+    - Tài sản 15 tỷ thì xếp cháy loại nào?
+    - Cháy gây thiệt hại 15 tỷ thuộc cấp nào?
+    - Phân loại cháy 15 tỷ đồng là gì?
+    - 15 tỷ đồng thiệt hại là cấp mấy?
+    - Cháy lớn 15 tỷ là cấp nào?
+    - Quy định phân loại cháy theo 15 tỷ?
+    - Thiệt hại 15 tỷ xếp loại cháy gì?
+    - Cháy tài sản 15 tỷ thuộc cấp nào?
+    - Xác định cấp cháy với 15 tỷ thiệt hại?
+    - chay 15 ty cap may
+    - thiet hai 15 ty chay
+    - phan loai chay 15 ty
+    - chay lon cap nao
+    - xac dinh cap chay 15 ty
+    - cháy 15 tỷ
+    - thiệt hại 15 tỷ
+    - cấp cháy
+    - phân loại 15 tỷ
+
+- intent: tuan_1_doi_19_59
+  examples: |
+    - Thông tư 109/2025 có hiệu lực khi nào?
+    - Khi nào Thông tư 109/2025 bắt đầu áp dụng?
+    - Thông tư 109/2025 thay thế thông tư nào?
+    - Hiệu lực thi hành của Thông tư 109/2025?
+    - Thời điểm áp dụng Thông tư 109/2025?
+    - Thông tư 109 thay thế văn bản nào?
+    - Khi nào áp dụng quy định mới PCCC?
+    - Hiệu lực Thông tư 109 là ngày nào?
+    - Thông tư 109/2025 có hiệu lực từ bao giờ?
+    - Văn bản nào bị thay thế bởi TT109?
+    - thong tu 109 hieu luc
+    - tt109 ap dung khi nao
+    - thay the thong tu nao
+    - hieu luc tt109
+    - ngay ap dung tt109
+    - thông tư 109
+    - hiệu lực 109
+    - thay thế thông tư
+    - áp dụng 109
+
+- intent: tuan_1_doi_19_60
+  examples: |
+    - Vụ cháy đang xử lý theo TT88 trước 15/01/2026 thì sao?
+    - Quy định chuyển tiếp TT88 sang TT109 thế nào?
+    - Cháy đang giải quyết theo TT88 xử lý ra sao?
+    - Trường hợp chuyển tiếp quy định PCCC?
+    - Vụ cháy trước 15/01/2026 áp dụng gì?
+    - Đang xử lý theo TT88 thì có đổi không?
+    - Quy định chuyển tiếp giữa 2 thông tư?
+    - Cháy đang xác minh trước 2026 xử lý thế nào?
+    - Áp dụng văn bản nào cho vụ cháy đang xử lý?
+    - Quy định xử lý chuyển tiếp PCCC?
+    - chuyen tiep tt88 tt109
+    - chay truoc 2026 xu ly sao
+    - ap dung thong tu nao
+    - quy dinh chuyen tiep
+    - dang xu ly chay
+    - chuyển tiếp PCCC
+    - áp dụng thông tư
+    - xử lý chuyển tiếp
+    - TT88 TT109
+- intent: tuan_1_doi_19_61
+  examples: |
+    - Cán bộ PCCC phải đủ điều kiện trình độ vào thời điểm nào?
+    - Khi nào cán bộ phải đáp ứng đủ yêu cầu xác minh cháy?
+    - Thời điểm đáp ứng điều kiện của cán bộ xác minh cháy?
+    - Cán bộ được phân công cần đủ tiêu chuẩn khi nào?
+    - Khi nào phải đủ điều kiện làm nhiệm vụ xác minh cháy?
+    - Quy định thời điểm đáp ứng yêu cầu cán bộ PCCC?
+    - Điều kiện cán bộ xác minh cháy cần đủ lúc nào?
+    - Thời điểm đảm bảo tiêu chuẩn cán bộ điều tra cháy?
+    - Khi nào cán bộ phải đủ trình độ theo quy định?
+    - Mốc thời gian đáp ứng yêu cầu cán bộ PCCC?
+    - can bo pccc du dieu kien khi nao
+    - thoi diem dap ung tieu chuan
+    - yeu cau can bo chay
+    - dieu kien xac minh chay
+    - can bo du trinh do luc nao
+    - cán bộ PCCC
+    - điều kiện cán bộ
+    - thời điểm đủ điều kiện
+    - tiêu chuẩn cán bộ
+
+- intent: tuan_1_doi_19_62
+  examples: |
+    - Ai hướng dẫn thực hiện Thông tư 109?
+    - Cơ quan nào theo dõi, kiểm tra Thông tư 109?
+    - Ai chịu trách nhiệm hướng dẫn Thông tư 109/2025?
+    - Đơn vị nào kiểm tra việc thực hiện Thông tư 109?
+    - Ai giám sát việc thực hiện Thông tư 109?
+    - Cơ quan nào hướng dẫn và kiểm tra Thông tư?
+    - Ai chịu trách nhiệm chính triển khai Thông tư 109?
+    - Lực lượng nào theo dõi thực hiện Thông tư?
+    - Ai kiểm tra việc áp dụng Thông tư 109?
+    - Quy định cơ quan hướng dẫn Thông tư 109?
+    - ai huong dan thong tu 109
+    - co quan kiem tra thong tu
+    - theo doi thong tu 109
+    - giam sat thong tu 109
+    - trien khai thong tu 109
+    - hướng dẫn TT109
+    - kiểm tra TT109
+    - theo dõi thông tư
+    - cơ quan TT109
+
+- intent: tuan_1_doi_19_63
+  examples: |
+    - Giám đốc Công an tỉnh có trách nhiệm gì với Thông tư 109?
+    - Nhiệm vụ của Giám đốc Công an tỉnh trong TT109?
+    - Giám đốc CA tỉnh phải làm gì khi thực hiện Thông tư 109?
+    - Trách nhiệm của CA tỉnh trong triển khai Thông tư 109?
+    - Giám đốc CA tỉnh chịu trách nhiệm gì?
+    - Vai trò của Công an tỉnh với Thông tư 109?
+    - CA tỉnh phải triển khai Thông tư 109 thế nào?
+    - Trách nhiệm thực hiện TT109 của địa phương?
+    - Giám đốc CA tỉnh phải chỉ đạo gì?
+    - Quy định trách nhiệm CA tỉnh trong TT109?
+    - giam doc ca tinh thong tu 109
+    - trach nhiem ca tinh
+    - nhiem vu ca tinh tt109
+    - trien khai thong tu 109
+    - ca tinh lam gi
+    - công an tỉnh
+    - giám đốc CA
+    - trách nhiệm TT109
+    - triển khai TT109
+
+- intent: tuan_1_doi_19_64
+  examples: |
+    - Mức phạt tối đa PCCC là bao nhiêu?
+    - Phạt tiền cao nhất trong PCCC là bao nhiêu?
+    - Mức phạt tối đa cá nhân, tổ chức trong PCCC?
+    - Quy định mức phạt tiền PCCC?
+    - Phạt cao nhất lĩnh vực PCCC là bao nhiêu?
+    - Mức xử phạt tối đa cháy nổ?
+    - Tiền phạt tối đa vi phạm PCCC?
+    - Quy định mức phạt hành chính PCCC?
+    - Phạt tối đa cho tổ chức PCCC?
+    - Phạt tối đa cá nhân PCCC?
+    - muc phat toi da pccc
+    - phat tien chay no
+    - xu phat pccc bao nhieu
+    - muc phat cao nhat
+    - phat hanh chinh pccc
+    - mức phạt PCCC
+    - phạt cháy nổ
+    - xử phạt PCCC
+    - tiền phạt PCCC
+
+- intent: tuan_1_doi_19_65
+  examples: |
+    - Hộ gia đình vi phạm PCCC bị phạt thế nào?
+    - Hộ kinh doanh vi phạm PCCC xử phạt ra sao?
+    - Mức phạt hộ gia đình PCCC?
+    - Quy định xử phạt hộ kinh doanh cháy nổ?
+    - Hộ gia đình bị phạt bao nhiêu khi vi phạm?
+    - Xử lý vi phạm PCCC hộ gia đình thế nào?
+    - Mức xử phạt hộ kinh doanh PCCC?
+    - Quy định phạt hộ gia đình cháy nổ?
+    - Hộ kinh doanh bị phạt PCCC ra sao?
+    - Vi phạm PCCC hộ gia đình xử lý thế nào?
+    - ho gia dinh vi pham pccc
+    - ho kinh doanh chay no
+    - muc phat ho gia dinh
+    - xu phat ho kinh doanh
+    - quy dinh phat ho
+    - hộ gia đình PCCC
+    - hộ kinh doanh PCCC
+    - xử phạt hộ
+    - vi phạm hộ gia đình
+
+- intent: tuan_1_doi_19_66
+  examples: |
+    - Quyết định phân công xác minh cháy theo mẫu nào?
+    - Mẫu quyết định phân công vụ cháy là gì?
+    - Văn bản phân công xác minh cháy theo mẫu nào?
+    - Quy định mẫu quyết định xác minh cháy?
+    - Biểu mẫu phân công xử lý cháy?
+    - Quyết định phân công dùng mẫu gì?
+    - Mẫu văn bản phân công PCCC?
+    - Hồ sơ phân công xác minh theo mẫu nào?
+    - Quy định biểu mẫu xác minh cháy?
+    - Mẫu quyết định PCCC?
+    - mau quyet dinh phan cong chay
+    - bieu mau xac minh chay
+    - van ban phan cong pccc
+    - quy dinh mau chay
+    - mau quyet dinh pccc
+    - mẫu quyết định cháy
+    - biểu mẫu cháy
+    - phân công cháy
+    - mẫu PCCC
+
+- intent: tuan_1_doi_19_67
+  examples: |
+    - Ai có quyền đề nghị giám định vụ cháy?
+    - Thẩm quyền đề nghị định giá tài sản cháy?
+    - Ai được quyền yêu cầu giám định cháy?
+    - Khi cần giám định thì ai đề nghị?
+    - Quyền đề nghị định giá tài sản thuộc về ai?
+    - Ai có thẩm quyền trưng cầu giám định?
+    - Cán bộ nào được đề nghị giám định?
+    - Thẩm quyền yêu cầu giám định cháy?
+    - Ai quyết định đề nghị giám định?
+    - Quy định về quyền đề nghị giám định?
+    - ai de nghi giam dinh chay
+    - tham quyen dinh gia tai san
+    - trung cau giam dinh
+    - quyen de nghi chay
+    - can bo de nghi giam dinh
+    - giám định cháy
+    - định giá tài sản
+    - thẩm quyền giám định
+    - đề nghị giám định
+
+- intent: tuan_1_doi_19_68
+  examples: |
+    - Trình tự đề nghị trưng cầu giám định cháy thế nào?
+    - Thủ tục yêu cầu cơ quan điều tra giám định?
+    - Quy trình đề nghị giám định vụ cháy?
+    - Các bước đề nghị trưng cầu giám định?
+    - Làm thế nào để yêu cầu giám định cháy?
+    - Thủ tục gửi yêu cầu giám định?
+    - Quy định quy trình trưng cầu giám định?
+    - Trình tự làm việc với cơ quan điều tra giám định?
+    - Các bước thực hiện giám định cháy?
+    - Quy trình đề nghị cơ quan điều tra?
+    - trinh tu trung cau giam dinh
+    - thu tuc giam dinh chay
+    - quy trinh de nghi giam dinh
+    - cac buoc giam dinh
+    - gui yeu cau giam dinh
+    - trình tự giám định
+    - thủ tục giám định
+    - quy trình giám định
+    - đề nghị giám định
+
+- intent: tuan_1_doi_19_69
+  examples: |
+    - Bao lâu phải gửi đề nghị giám định cho VKS?
+    - Thời hạn gửi văn bản trưng cầu giám định?
+    - Khi đề nghị giám định phải gửi VKS trong bao lâu?
+    - Quy định thời gian gửi đề nghị giám định?
+    - Bao nhiêu ngày phải gửi yêu cầu giám định?
+    - Thời hạn chuyển văn bản giám định?
+    - Khi trưng cầu giám định gửi trong bao lâu?
+    - Quy định gửi đề nghị giám định cho VKS?
+    - Bao lâu phải gửi văn bản giám định?
+    - Thời gian gửi đề nghị giám định cháy?
+    - bao lau gui de nghi giam dinh
+    - thoi han gui vks giam dinh
+    - trung cau giam dinh bao lau
+    - gui van ban giam dinh
+    - quy dinh gui giam dinh
+    - gửi giám định bao lâu
+    - thời hạn VKS giám định
+    - đề nghị giám định
+    - gửi VKS
+
+- intent: tuan_1_doi_19_70
+  examples: |
+    - Sau khi có kết luận giám định phải thông báo trong bao lâu?
+    - Thời hạn thông báo kết quả giám định?
+    - Bao lâu cơ quan điều tra phải thông báo PCCC?
+    - Khi có kết luận giám định thì gửi trong bao lâu?
+    - Quy định thời gian thông báo kết luận giám định?
+    - Bao nhiêu ngày phải thông báo kết quả giám định?
+    - Thời hạn gửi kết luận giám định?
+    - Sau khi nhận kết luận giám định thì làm gì?
+    - Thời gian thông báo kết quả giám định cháy?
+    - Quy định gửi kết luận giám định cho PCCC?
+    - bao lau thong bao ket qua giam dinh
+    - thoi han thong bao giam dinh
+    - gui ket luan giam dinh
+    - thong bao pccc giam dinh
+    - quy dinh ket luan giam dinh
+    - thông báo giám định
+    - kết luận giám định
+    - gửi kết quả giám định
+    - thời hạn giám định
+- intent: tuan_1_doi_19_71
+  examples: |
+    - Đối tượng nào phải lập kế hoạch kiểm tra xác minh vụ cháy?
+    - Ai có trách nhiệm xây dựng kế hoạch kiểm tra vụ cháy?
+    - Cơ quan nào phải lập kế hoạch xác minh cháy?
+    - Quy định đối tượng lập kế hoạch kiểm tra cháy?
+    - Ai phải xây dựng kế hoạch kiểm tra cháy?
+    - Đơn vị nào lập kế hoạch xác minh vụ cháy?
+    - Chủ thể lập kế hoạch kiểm tra cháy là ai?
+    - Ai chịu trách nhiệm lập kế hoạch xác minh?
+    - Quy định về lập kế hoạch kiểm tra cháy?
+    - Ai phải chuẩn bị kế hoạch xác minh vụ cháy?
+    - ai lap ke hoach kiem tra chay
+    - doi tuong lap ke hoach chay
+    - ke hoach xac minh chay
+    - co quan lap ke hoach chay
+    - ai chiu trach nhiem lap ke hoach
+    - kế hoạch kiểm tra cháy
+    - xác minh vụ cháy
+    - lập kế hoạch PCCC
+    - đối tượng kế hoạch
+
+- intent: tuan_1_doi_19_72
+  examples: |
+    - Khi nào điều tra viên được xử phạt hành chính?
+    - Điều tra viên xử phạt hành chính trong trường hợp nào?
+    - Cán bộ điều tra khi nào được xử phạt vi phạm hành chính?
+    - Điều kiện để điều tra viên xử phạt hành chính?
+    - Khi nào cơ quan điều tra được xử phạt hành chính?
+    - Quy định thời điểm xử phạt hành chính của điều tra viên?
+    - Điều tra viên có quyền xử phạt khi nào?
+    - Trường hợp nào được xử phạt hành chính?
+    - Khi nào được áp dụng xử phạt hành chính?
+    - Điều tra viên xử phạt hành chính ra sao?
+    - khi nao xu phat hanh chinh
+    - dieu tra vien xu phat
+    - can bo dieu tra hanh chinh
+    - dieu kien xu phat hanh chinh
+    - truong hop xu phat
+    - xử phạt hành chính
+    - điều tra viên phạt
+    - vi phạm hành chính
+    - quyền xử phạt
+
+- intent: tuan_1_doi_19_73
+  examples: |
+    - Nếu không thống nhất dấu hiệu tội phạm thì xử lý thế nào?
+    - Tranh chấp giữa cơ quan chuyển và nhận hồ sơ giải quyết ra sao?
+    - Khi có mâu thuẫn về dấu hiệu vi phạm thì làm gì?
+    - Không thống nhất tội phạm hay hành chính thì xử lý sao?
+    - Quy định giải quyết khi có bất đồng giữa hai cơ quan?
+    - Khi hai cơ quan không đồng ý về hồ sơ thì làm gì?
+    - Xử lý bất đồng về dấu hiệu tội phạm thế nào?
+    - Trường hợp không thống nhất hồ sơ cháy xử lý ra sao?
+    - Quy trình giải quyết mâu thuẫn hồ sơ cháy?
+    - Cách xử lý khi không thống nhất dấu hiệu vi phạm?
+    - khong thong nhat dau hieu toi pham
+    - tranh chap ho so chay
+    - mau thuan co quan chay
+    - giai quyet bat dong ho so
+    - xu ly khong thong nhat
+    - không thống nhất hồ sơ
+    - dấu hiệu tội phạm
+    - tranh chấp hồ sơ
+    - giải quyết bất đồng
+
+- intent: tuan_1_doi_19_74
+  examples: |
+    - Công an tỉnh báo cáo xác minh cháy theo định kỳ nào?
+    - Chế độ báo cáo công tác xác minh cháy là gì?
+    - Bao lâu phải báo cáo công tác xác minh cháy?
+    - Định kỳ thống kê báo cáo vụ cháy ra sao?
+    - Công an địa phương báo cáo cháy theo chu kỳ nào?
+    - Quy định báo cáo xác minh cháy định kỳ?
+    - Khi nào phải báo cáo thống kê cháy?
+    - Chu kỳ báo cáo công tác cháy nổ?
+    - Công an tỉnh phải báo cáo khi nào?
+    - Tần suất báo cáo công tác PCCC?
+    - bao cao xac minh chay dinh ky
+    - thong ke chay bao lau
+    - cong an tinh bao cao chay
+    - dinh ky bao cao chay
+    - che do bao cao pccc
+    - báo cáo cháy
+    - thống kê PCCC
+    - định kỳ báo cáo
+    - công an báo cáo
+
+- intent: tuan_1_doi_19_75
+  examples: |
+    - Hồ sơ giải quyết tố giác cháy gồm những gì?
+    - Hồ sơ tin báo tội phạm về cháy gồm tài liệu gì?
+    - Thành phần hồ sơ giải quyết cháy theo tố giác?
+    - Hồ sơ xác minh cháy theo thủ tục tố giác gồm gì?
+    - Các tài liệu trong hồ sơ giải quyết cháy?
+    - Hồ sơ xử lý tin báo cháy cần gì?
+    - Nội dung hồ sơ tố giác cháy?
+    - Thành phần hồ sơ vụ cháy theo tố tụng?
+    - Hồ sơ xác minh cháy theo quy định gồm gì?
+    - Các giấy tờ trong hồ sơ cháy?
+    - ho so to giac chay
+    - tai lieu ho so chay
+    - thanh phan ho so chay
+    - xu ly tin bao chay
+    - ho so xac minh chay
+    - hồ sơ cháy
+    - tố giác cháy
+    - tài liệu cháy
+    - hồ sơ PCCC
+
+- intent: tuan_1_doi_19_76
+  examples: |
+    - Tài liệu nào thể hiện thỏa thuận bồi thường cháy?
+    - Giấy tờ nào chứng minh bồi thường thiệt hại cháy?
+    - Hồ sơ nào ghi nhận thỏa thuận bồi thường?
+    - Văn bản thể hiện bồi thường thiệt hại là gì?
+    - Tài liệu nào ghi nhận bồi thường cháy?
+    - Giấy tờ thỏa thuận bồi thường trong hồ sơ cháy?
+    - Hồ sơ bồi thường thiệt hại cháy gồm gì?
+    - Văn bản bồi thường thiệt hại cháy?
+    - Tài liệu chứng minh bồi thường cháy?
+    - Nội dung bồi thường thể hiện ở đâu?
+    - tai lieu boi thuong chay
+    - giay to boi thuong thiet hai
+    - thoa thuan boi thuong
+    - van ban boi thuong chay
+    - chung minh boi thuong
+    - bồi thường cháy
+    - thiệt hại cháy
+    - thỏa thuận bồi thường
+    - hồ sơ bồi thường
+
+- intent: tuan_1_doi_19_77
+  examples: |
+    - Quản lý hồ sơ cháy theo quy định nào?
+    - Sử dụng hồ sơ xác minh cháy theo quy định gì?
+    - Hồ sơ cháy được quản lý theo văn bản nào?
+    - Quy định quản lý hồ sơ PCCC?
+    - Việc sử dụng hồ sơ cháy theo quy định nào?
+    - Hồ sơ xác minh cháy tuân theo quy định gì?
+    - Căn cứ pháp lý quản lý hồ sơ cháy?
+    - Quy định lưu trữ hồ sơ cháy?
+    - Hồ sơ cháy quản lý theo luật nào?
+    - Sử dụng hồ sơ cháy theo quy định nào?
+    - quan ly ho so chay
+    - su dung ho so pccc
+    - quy dinh ho so chay
+    - luu tru ho so chay
+    - can cu phap ly ho so
+    - quản lý hồ sơ
+    - hồ sơ PCCC
+    - lưu trữ hồ sơ
+    - quy định hồ sơ
+
+- intent: tuan_1_doi_19_78
+  examples: |
+    - Cục PCCC có trách nhiệm gì trong xác minh cháy?
+    - Vai trò của Cục Cảnh sát PCCC trong giải quyết cháy?
+    - Cục PCCC làm gì khi xảy ra cháy?
+    - Trách nhiệm Cục PCCC và CNCH?
+    - Nhiệm vụ của Cục PCCC trong xác minh cháy?
+    - Cục PCCC chịu trách nhiệm gì?
+    - Vai trò của Cục PCCC?
+    - Cục PCCC tham gia xử lý cháy thế nào?
+    - Trách nhiệm cơ quan trung ương PCCC?
+    - Cục PCCC làm gì trong vụ cháy?
+    - cuc pccc trach nhiem gi
+    - vai tro cuc pccc
+    - nhiem vu cuc pccc
+    - cuc pccc xu ly chay
+    - trach nhiem pccc trung uong
+    - cục PCCC
+    - trách nhiệm PCCC
+    - vai trò PCCC
+    - xử lý cháy
+
+- intent: tuan_1_doi_19_79
+  examples: |
+    - Công an cấp tỉnh điều tra vụ cháy nào?
+    - Khi nào CA tỉnh chịu trách nhiệm xác minh cháy?
+    - Vụ cháy nào do CA tỉnh điều tra?
+    - Thẩm quyền CA tỉnh trong xác minh cháy?
+    - Công an tỉnh xử lý loại cháy nào?
+    - CA tỉnh chịu trách nhiệm vụ cháy nào?
+    - Quy định phân công CA tỉnh điều tra cháy?
+    - Vụ cháy thuộc thẩm quyền CA tỉnh?
+    - CA tỉnh xác minh cháy trong trường hợp nào?
+    - Trách nhiệm CA tỉnh trong vụ cháy?
+    - ca tinh dieu tra chay nao
+    - tham quyen ca tinh chay
+    - vu chay ca tinh xu ly
+    - phan cong ca tinh chay
+    - ca tinh xac minh chay
+    - công an tỉnh
+    - thẩm quyền cháy
+    - điều tra cháy
+    - xác minh cháy
+
+- intent: tuan_1_doi_19_80
+  examples: |
+    - Kỹ thuật hình sự có trách nhiệm gì trong vụ cháy?
+    - Vai trò của lực lượng kỹ thuật hình sự khi cháy?
+    - Kỹ thuật hình sự làm gì khi điều tra cháy?
+    - Trách nhiệm kỹ thuật hình sự trong PCCC?
+    - Nhiệm vụ của lực lượng KTHS trong cháy?
+    - KTHS tham gia xác minh cháy thế nào?
+    - Lực lượng kỹ thuật hình sự xử lý cháy ra sao?
+    - Vai trò KTHS trong điều tra cháy?
+    - Kỹ thuật hình sự hỗ trợ gì khi cháy?
+    - Trách nhiệm KTHS trong vụ cháy?
+    - ky thuat hinh su chay
+    - vai tro kth s chay
+    - nhiem vu kth s pccc
+    - kth s dieu tra chay
+    - luc luong kth s chay
+    - kỹ thuật hình sự
+    - KTHS cháy
+    - điều tra cháy
+    - hỗ trợ cháy

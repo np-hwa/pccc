@@ -1,0 +1,644 @@
+version: '3.1'
+
+intents:
+- trach_nhiem_pccc_bo_ubnd_1
+- trach_nhiem_pccc_bo_ubnd_2
+- trach_nhiem_pccc_bo_ubnd_3
+- trach_nhiem_pccc_bo_ubnd_4
+- trach_nhiem_pccc_bo_ubnd_5
+- trach_nhiem_pccc_bo_ubnd_6
+- trach_nhiem_pccc_bo_ubnd_7
+- trach_nhiem_pccc_bo_ubnd_8
+- trach_nhiem_pccc_bo_ubnd_9
+- trach_nhiem_pccc_bo_ubnd_10
+- trach_nhiem_pccc_bo_ubnd_11
+- trach_nhiem_pccc_bo_ubnd_12
+- trach_nhiem_pccc_bo_ubnd_13
+- trach_nhiem_pccc_bo_ubnd_14
+- trach_nhiem_pccc_bo_ubnd_15
+- trach_nhiem_pccc_bo_ubnd_16
+- trach_nhiem_pccc_bo_ubnd_17
+- trach_nhiem_pccc_bo_ubnd_18
+- trach_nhiem_pccc_bo_ubnd_19
+- trach_nhiem_pccc_bo_ubnd_20
+- trach_nhiem_pccc_bo_ubnd_21
+- trach_nhiem_pccc_bo_ubnd_22
+- trach_nhiem_pccc_bo_ubnd_23
+- trach_nhiem_pccc_bo_ubnd_24
+- trach_nhiem_pccc_bo_ubnd_25
+- trach_nhiem_pccc_bo_ubnd_26
+- trach_nhiem_pccc_bo_ubnd_27
+- trach_nhiem_pccc_bo_ubnd_28
+- trach_nhiem_pccc_bo_ubnd_29
+- trach_nhiem_pccc_bo_ubnd_30
+- trach_nhiem_pccc_bo_ubnd_31
+- trach_nhiem_pccc_bo_ubnd_32
+- trach_nhiem_pccc_bo_ubnd_33
+- trach_nhiem_pccc_bo_ubnd_34
+- trach_nhiem_pccc_bo_ubnd_35
+- trach_nhiem_pccc_bo_ubnd_36
+- trach_nhiem_pccc_bo_ubnd_37
+- trach_nhiem_pccc_bo_ubnd_38
+- trach_nhiem_pccc_bo_ubnd_39
+- trach_nhiem_pccc_bo_ubnd_40
+- trach_nhiem_pccc_bo_ubnd_41
+- trach_nhiem_pccc_bo_ubnd_42
+- trach_nhiem_pccc_bo_ubnd_43
+- trach_nhiem_pccc_bo_ubnd_44
+- trach_nhiem_pccc_bo_ubnd_45
+- trach_nhiem_pccc_bo_ubnd_46
+- trach_nhiem_pccc_bo_ubnd_47
+- trach_nhiem_pccc_bo_ubnd_48
+- trach_nhiem_pccc_bo_ubnd_49
+- trach_nhiem_pccc_bo_ubnd_50
+- trach_nhiem_pccc_bo_ubnd_51
+- trach_nhiem_pccc_bo_ubnd_52
+- trach_nhiem_pccc_bo_ubnd_53
+- trach_nhiem_pccc_bo_ubnd_54
+- trach_nhiem_pccc_bo_ubnd_55
+- trach_nhiem_pccc_bo_ubnd_56
+- trach_nhiem_pccc_bo_ubnd_57
+- trach_nhiem_pccc_bo_ubnd_58
+- trach_nhiem_pccc_bo_ubnd_59
+- trach_nhiem_pccc_bo_ubnd_60
+- trach_nhiem_pccc_bo_ubnd_61
+- trach_nhiem_pccc_bo_ubnd_62
+- trach_nhiem_pccc_bo_ubnd_63
+- trach_nhiem_pccc_bo_ubnd_64
+- trach_nhiem_pccc_bo_ubnd_65
+- trach_nhiem_pccc_bo_ubnd_66
+- trach_nhiem_pccc_bo_ubnd_67
+- trach_nhiem_pccc_bo_ubnd_68
+- trach_nhiem_pccc_bo_ubnd_69
+- trach_nhiem_pccc_bo_ubnd_70
+- trach_nhiem_pccc_bo_ubnd_71
+- trach_nhiem_pccc_bo_ubnd_72
+- trach_nhiem_pccc_bo_ubnd_73
+- trach_nhiem_pccc_bo_ubnd_74
+- trach_nhiem_pccc_bo_ubnd_75
+- trach_nhiem_pccc_bo_ubnd_76
+- trach_nhiem_pccc_bo_ubnd_77
+- trach_nhiem_pccc_bo_ubnd_78
+- trach_nhiem_pccc_bo_ubnd_79
+- trach_nhiem_pccc_bo_ubnd_80
+- trach_nhiem_pccc_bo_ubnd_81
+- trach_nhiem_pccc_bo_ubnd_82
+- trach_nhiem_pccc_bo_ubnd_83
+- trach_nhiem_pccc_bo_ubnd_84
+- trach_nhiem_pccc_bo_ubnd_85
+- trach_nhiem_pccc_bo_ubnd_86
+- trach_nhiem_pccc_bo_ubnd_87
+- trach_nhiem_pccc_bo_ubnd_88
+- trach_nhiem_pccc_bo_ubnd_89
+- trach_nhiem_pccc_bo_ubnd_90
+- trach_nhiem_pccc_bo_ubnd_91
+- trach_nhiem_pccc_bo_ubnd_92
+- trach_nhiem_pccc_bo_ubnd_93
+- trach_nhiem_pccc_bo_ubnd_94
+- trach_nhiem_pccc_bo_ubnd_95
+- trach_nhiem_pccc_bo_ubnd_96
+- trach_nhiem_pccc_bo_ubnd_97
+- trach_nhiem_pccc_bo_ubnd_98
+- trach_nhiem_pccc_bo_ubnd_99
+- trach_nhiem_pccc_bo_ubnd_100
+
+responses:
+  utter_trach_nhiem_pccc_bo_ubnd_1:
+  - text: |
+      Khoản 2, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Công an là cơ quan đầu mối giúp Chính phủ thống nhất thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_2:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_3:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_4:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_5:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_6:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_7:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_8:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_9:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_10:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_11:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_12:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_13:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_14:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_15:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_16:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_17:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_18:
+  - text: |
+      Khoản 4, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Ủy ban nhân dân các cấp thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ tại địa phương. Tại huyện nơi không tổ chức đơn vị hành chính cấp xã thì Ủy ban nhân dân cấp huyện thực hiện các nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp xã quy định tại Luật này.
+  utter_trach_nhiem_pccc_bo_ubnd_19:
+  - text: |
+      Khoản 3, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Giao thông vận tải chủ trì, phối hợp với Bộ Công an tích hợp, lồng ghép kiến thức, pháp luật và kỹ năng phòng cháy, chữa cháy, cứu nạn, cứu hộ vào nội dung đào tạo lái xe.
+  utter_trach_nhiem_pccc_bo_ubnd_20:
+  - text: |
+      Khoản 4, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Giáo dục và Đào tạo trong phạm vi nhiệm vụ, quyền hạn của mình, chủ trì, phối hợp với Bộ Công an và Bộ, cơ quan ngang Bộ có liên quan xây dựng, tích hợp, lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy và bảo đảm điều kiện thực hiện trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học phù hợp với từng cấp học, ngành học.
+  utter_trach_nhiem_pccc_bo_ubnd_21:
+  - text: |
+      :Bộ Công an (Theo Khoản 2, Điều 7, Luật 55/2024/QH15, ngày 29/11/2024)
+  utter_trach_nhiem_pccc_bo_ubnd_22:
+  - text: |
+      Sai (Theo Khoản 5, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý")
+  utter_trach_nhiem_pccc_bo_ubnd_23:
+  - text: |
+      Sai (Theo Khoản 5, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý")
+  utter_trach_nhiem_pccc_bo_ubnd_24:
+  - text: |
+      Có (Theo Khoản 5, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý")
+  utter_trach_nhiem_pccc_bo_ubnd_25:
+  - text: |
+      Không (Theo Khoản 5, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý")
+  utter_trach_nhiem_pccc_bo_ubnd_26:
+  - text: |
+      Có (Theo Khoản 3, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ Giao thông vận tải chủ trì, phối hợp với Bộ Công an tích hợp, lồng ghép kiến thức, pháp luật và kỹ năng phòng cháy, chữa cháy, cứu nạn, cứu hộ vào nội dung đào tạo lái xe")
+  utter_trach_nhiem_pccc_bo_ubnd_27:
+  - text: |
+      Sai (Theo Khoản 5, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý")
+  utter_trach_nhiem_pccc_bo_ubnd_28:
+  - text: |
+      Sai (Theo Khoản 5, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý")
+  utter_trach_nhiem_pccc_bo_ubnd_29:
+  - text: |
+      Đúng (Theo Khoản 4, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội, trong
+      phạm vi nhiệm vụ, quyền hạn của mình, chủ trì, phối hợp với Bộ Công an và Bộ, cơ quan ngang Bộ có liên quan xây dựng, tích hợp, lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy và bảo đảm điều kiện thực hiện trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học phù hợp với từng cấp học, ngành học")
+  utter_trach_nhiem_pccc_bo_ubnd_30:
+  - text: |
+      đúng (Theo Khoản 4, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội, trong
+      phạm vi nhiệm vụ, quyền hạn của mình, chủ trì, phối hợp với Bộ Công an và Bộ, cơ quan ngang Bộ có liên quan xây dựng, tích hợp, lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy và bảo đảm điều kiện thực hiện trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học phù hợp với từng cấp học, ngành học")
+  utter_trach_nhiem_pccc_bo_ubnd_31:
+  - text: |
+      Theo Khoản 5, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024
+  utter_trach_nhiem_pccc_bo_ubnd_32:
+  - text: |
+      Sai (Theo Khoản 3, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ Giao thông vận tải chủ trì, phối hợp với Bộ Công an tích hợp, lồng ghép kiến thức, pháp luật và kỹ năng phòng cháy, chữa cháy, cứu nạn, cứu hộ vào nội dung đào tạo lái xe")
+  utter_trach_nhiem_pccc_bo_ubnd_33:
+  - text: |
+      Đơn vị lực lượng vũ trang nhân dân, cơ quan, tổ chức, cơ sở giáo dục
+  utter_trach_nhiem_pccc_bo_ubnd_34:
+  - text: |
+      Sai (Theo Khoản 6, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Đơn vị lực lượng vũ trang nhân dân, cơ quan, tổ chức, cơ sở giáo dục có trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật, hướng dẫn kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng thuộc phạm vi quản lý")
+  utter_trach_nhiem_pccc_bo_ubnd_35:
+  - text: |
+      Sai (Theo Khoản 6, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Đơn vị lực lượng vũ trang nhân dân, cơ quan, tổ chức, cơ sở giáo dục có trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật, hướng dẫn kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng thuộc phạm vi quản lý")
+  utter_trach_nhiem_pccc_bo_ubnd_36:
+  - text: |
+      Có (Theo Khoản 3, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ Giao thông vận tải chủ trì, phối hợp với Bộ Công an tích hợp, lồng ghép kiến thức, pháp luật và kỹ năng phòng cháy, chữa cháy, cứu nạn, cứu hộ vào nội dung đào tạo lái xe")
+  utter_trach_nhiem_pccc_bo_ubnd_37:
+  - text: |
+      Sai (Theo Khoản 4, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội, trong phạm vi nhiệm vụ, quyền hạn của mình, chủ trì, phối hợp với Bộ Công an và Bộ, cơ quan ngang Bộ có liên quan xây dựng, tích hợp, lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy và bảo đảm điều kiện thực hiện trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học phù hợp với từng cấp học, ngành học")
+  utter_trach_nhiem_pccc_bo_ubnd_38:
+  - text: |
+      Sai (Theo Khoản 4, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội, trong phạm vi nhiệm vụ, quyền hạn của mình, chủ trì, phối hợp với Bộ Công an và Bộ, cơ quan ngang Bộ có liên quan xây dựng, tích hợp, lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy và bảo đảm điều kiện thực hiện trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học phù hợp với từng cấp học, ngành học")
+  utter_trach_nhiem_pccc_bo_ubnd_39:
+  - text: |
+      Sai (Theo Khoản 5, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý")
+  utter_trach_nhiem_pccc_bo_ubnd_40:
+  - text: |
+      Sai (Theo Khoản 5, Điều 9, Luật 55/2024/QH15, ngày 29/11/2024, "Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý")
+  utter_trach_nhiem_pccc_bo_ubnd_41:
+  - text: |
+      Theo Khoản 2 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy định: Chủ tịch UBND cấp xã có trách nhiệm tổ chức chữa cháy thuộc phạm vi quản lý; huy động lực lượng, người, phương tiện, tài sản theo thẩm quyền tham gia chữa cháy theo đề nghị của người chỉ huy chữa cháy.
+  utter_trach_nhiem_pccc_bo_ubnd_42:
+  - text: |
+      Theo Khoản 6 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy địnhUBND địa phương giáp ranh có trách nhiệm huy động lực lượng, người, phương tiện, tài sản thuộc phạm vi quản lý tham gia chữa cháy khi người chỉ huy chữa cháy đề nghị.
+  utter_trach_nhiem_pccc_bo_ubnd_43:
+  - text: |
+      Theo Khoản 5 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy địnhLực lượng Công an nhân dân có trách nhiệm tổ chức bảo đảm an ninh, trật tự, bảo vệ khu vực chữa cháy; tham gia chữa cháy; bảo đảm trật tự, an toàn giao thông cho lực lượng, phương tiện đi chữa cháy được lưu thông nhanh nhất.
+  utter_trach_nhiem_pccc_bo_ubnd_44:
+  - text: |
+      Theo Khoản 7 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy địnhBộ trưởng Bộ Công an quy định về công tác trực sẵn sàng chữa cháy, tổ chức chữa cháy của lực lượng Cảnh sát PCCC & CNCH và các lực lượng khác trong Công an nhân dân.
+  utter_trach_nhiem_pccc_bo_ubnd_45:
+  - text: |
+      Theo Khoản 8 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024, Bộ trưởng Bộ Quốc phòng quy định về trách nhiệm chữa cháy đối với công trình, cơ sở, phương tiện giao thông thuộc phạm vi quản lý của Bộ Quốc phòng phục vụ mục đích quân sự, quốc phòng.
+  utter_trach_nhiem_pccc_bo_ubnd_46:
+  - text: |
+      Theo Khoản 8 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024, Bộ Quốc phòng phối hợp với Bộ Công an tổ chức chữa cháy đối với công trình lưỡng dụng theo quy định của Chính phủ.
+  utter_trach_nhiem_pccc_bo_ubnd_47:
+  - text: |
+      Theo Khoản 3 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy định Phải phối hợp tham gia chữa cháy ngay khi có yêu cầu của lực lượng Cảnh sát PCCC & CNCH có thẩm quyền hoặc người chỉ huy chữa cháy.
+  utter_trach_nhiem_pccc_bo_ubnd_48:
+  - text: |
+      Theo Khoản 3 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy định Điều động người và phương tiện thuộc phạm vi quản lý đến nơi xảy ra cháy để tham gia, hỗ trợ chữa cháy khi được huy động.
+  utter_trach_nhiem_pccc_bo_ubnd_49:
+  - text: |
+      Theo Khoản 4 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy định Lực lượng PCCC & CNCH khi nhận được tin báo cháy thuộc phạm vi quản lý hoặc nhận được mệnh lệnh, quyết định huy động phải kịp thời đến chữa cháy.
+  utter_trach_nhiem_pccc_bo_ubnd_50:
+  - text: |
+      Theo Khoản 2 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy địnhTrưởng thôn, Tổ trưởng tổ dân phố có trách nhiệm tổ chức chữa cháy thuộc phạm vi quản lý.
+  utter_trach_nhiem_pccc_bo_ubnd_51:
+  - text: |
+      Theo Khoản 2 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy định Có trách nhiệm tổ chức chữa cháy thuộc phạm vi quản lý; huy động lực lượng, người, phương tiện, tài sản theo thẩm quyền tham gia chữa cháy.
+  utter_trach_nhiem_pccc_bo_ubnd_52:
+  - text: |
+      Theo Khoản 5 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy định Lực lượng Công an nhân dân có trách nhiệm tổ chức bảo đảm an ninh, trật tự, bảo vệ khu vực chữa cháy.
+  utter_trach_nhiem_pccc_bo_ubnd_53:
+  - text: |
+      Theo Khoản 3 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy định Phối hợp tham gia chữa cháy ngay khi có yêu cầu và điều động người, phương tiện thuộc phạm vi quản lý đến nơi xảy ra cháy để hỗ trợ.
+  utter_trach_nhiem_pccc_bo_ubnd_54:
+  - text: |
+      Theo Khoản 2 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy định Do người đứng đầu cơ quan, tổ chức hoặc Chủ tịch UBND cấp xã trở lên thực hiện theo thẩm quyền để tham gia chữa cháy.
+  utter_trach_nhiem_pccc_bo_ubnd_55:
+  - text: |
+      Theo Khoản 5 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy định Lực lượng Công an nhân dân có trách nhiệm bảo đảm trật tự, an toàn giao thông cho lực lượng, phương tiện đi chữa cháy được lưu thông nhanh nhất.
+  utter_trach_nhiem_pccc_bo_ubnd_56:
+  - text: |
+      Theo Khoản 6 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy định Người chỉ huy chữa cháy có thẩm quyền đề nghị UBND địa phương giáp ranh huy động lực lượng, phương tiện hỗ trợ.
+  utter_trach_nhiem_pccc_bo_ubnd_57:
+  - text: |
+      Theo Khoản 8 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy địnhBộ Quốc phòng và Bộ Công an chịu trách nhiệm phối hợp tổ chức chữa cháy đối với công trình lưỡng dụng.
+  utter_trach_nhiem_pccc_bo_ubnd_58:
+  - text: |
+      Được quy định tại Khoản 2 Điều 25 Luật PCCC & CNCH 2024 (Chủ tịch UBND cấp xã trở lên).
+  utter_trach_nhiem_pccc_bo_ubnd_59:
+  - text: |
+      Theo Khoản 4 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy địnhPhải kịp thời đến chữa cháy khi nhận được mệnh lệnh hoặc quyết định huy động.
+  utter_trach_nhiem_pccc_bo_ubnd_60:
+  - text: |
+      Theo Khoản 3 Điều 25, Luật 55/2024/QH15, ngày 29/11/2024 quy địnhĐược thực hiện ngay khi có yêu cầu của lực lượng Cảnh sát PCCC & CNCH hoặc người chỉ huy chữa cháy.
+  utter_trach_nhiem_pccc_bo_ubnd_61:
+  - text: |
+      Khoản 2, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Công an là cơ quan đầu mối giúp Chính phủ thống nhất thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_62:
+  - text: |
+      Khoản 4, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Ủy ban nhân dân các cấp thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ tại địa phương. Tại huyện nơi không tổ chức đơn vị hành chính cấp xã thì Ủy ban nhân dân cấp huyện thực hiện các nhiệm vụ, quyền hạn của Ủy ban nhân dân cấp xã quy định tại Luật này.
+  utter_trach_nhiem_pccc_bo_ubnd_63:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_64:
+  - text: |
+      Khoản 3, Điều 6 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ, cơ quan Công an hoặc Ủy ban nhân dân cấp xã nhận được tin báo phải thông tin ngay cho lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ có thẩm quyền để giải quyết.
+  utter_trach_nhiem_pccc_bo_ubnd_65:
+  - text: |
+      Khoản 4, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+       Bộ Lao động - Thương binh và Xã hội, trong phạm vi nhiệm vụ, quyền hạn của mình phối hợp với Bộ Công an trong Công tác PCCC & CNCH.
+  utter_trach_nhiem_pccc_bo_ubnd_66:
+  - text: |
+      Khoản 3, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Giao thông vận tải chủ trì, phối hợp với Bộ Công an tích hợp, lồng ghép kiến thức, pháp luật và kỹ năng phòng cháy, chữa cháy, cứu nạn, cứu hộ vào nội dung đào tạo lái xe.
+  utter_trach_nhiem_pccc_bo_ubnd_67:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_68:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_69:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_70:
+  - text: |
+      Khoản 5, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý.
+  utter_trach_nhiem_pccc_bo_ubnd_71:
+  - text: |
+      Khoản 5, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý.
+  utter_trach_nhiem_pccc_bo_ubnd_72:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_73:
+  - text: |
+      Khoản 5, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý.
+  utter_trach_nhiem_pccc_bo_ubnd_74:
+  - text: |
+      Khoản 3, Điều 7 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Quốc phòng, các Bộ, cơ quan ngang Bộ, trong phạm vi nhiệm vụ, quyền hạn của mình, phối hợp với Bộ Công an thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_75:
+  - text: |
+      Khoản 5, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý.
+  utter_trach_nhiem_pccc_bo_ubnd_76:
+  - text: |
+      Khoản 5, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý.
+  utter_trach_nhiem_pccc_bo_ubnd_77:
+  - text: |
+      Khoản 5, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý.
+  utter_trach_nhiem_pccc_bo_ubnd_78:
+  - text: |
+      Khoản 4, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội, trong phạm vi nhiệm vụ, quyền hạn của mình, chủ trì, phối hợp với Bộ Công an và Bộ, cơ quan ngang Bộ có liên quan xây dựng, tích hợp, lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy và bảo đảm điều kiện thực hiện trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học phù hợp với từng cấp học, ngành học.
+  utter_trach_nhiem_pccc_bo_ubnd_79:
+  - text: |
+      Khoản 2, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Cơ quan thông tin, truyền thông có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ trên các phương tiện thông tin đại chúng.
+  utter_trach_nhiem_pccc_bo_ubnd_80:
+  - text: |
+      Khoản 3, Điều 9 Luật PCCC và CNCH số 55/2024/QH15 ngày 29/11/2024 của Quốc hội quy định: 
+      Bộ Giao thông vận tải chủ trì, phối hợp với Bộ Công an tích hợp, lồng ghép kiến thức, pháp luật và kỹ năng phòng cháy, chữa cháy, cứu nạn, cứu hộ vào nội dung đào tạo lái xe.
+  utter_trach_nhiem_pccc_bo_ubnd_81:
+  - text: |
+      Căn cứ điểm c, khoản 2 thẩm quyền kiểm tra điều 13 Nghị định 105/2025/NĐ-CP quy định 
+      Kiểm tra định kỳ 03 năm một lần đối với cơ sở thuộc Phụ lục I, trừ cơ sở có nguy hiểm về cháy, nổ quy định tại Phụ lục II kèm theo Nghị định này.
+      Kiểm tra đột xuất khi có dấu hiệu vi phạm pháp luật, có đơn khiếu nại, tố cáo về vi phạm pháp luật liên quan đến phòng cháy, chữa cháy và cứu nạn, cứu hộ theo quy định hoặc theo yêu cầu phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền đối với: nhà ở, nhà ở kết hợp sản xuất, kinh doanh; cơ sở thuộc Phụ lục I, trừ cơ sở có nguy hiểm về cháy, nổ quy định tại Phụ lục II kèm theo Nghị định này.
+      Nội dung kiểm tra định kỳ, đột xuất theo quy định tại các điểm a, c, d, đ, g, h và điểm n khoản 1 Điều này; cụ thể:
+      1. Nội dung kiểm tra về phòng cháy, chữa cháy theo quy định tại khoản 2 Điều 11 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ trong việc:
+      a) Thực hiện trách nhiệm phòng cháy, chữa cháy, cứu nạn, cứu hộ của người đứng đầu cơ sở bao gồm: trách nhiệm trong việc thực hiện quy định tại các điểm a, b, c, đ, e, g và điểm h khoản 3 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ; tổ chức thực hiện, kiểm tra, đôn đốc, giám sát cơ quan, tổ chức, cá nhân thuộc phạm vi quản lý về việc thực hiện quy định, nội quy, biện pháp, yêu cầu về phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      c) Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định;
+      d) Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy;
+      đ) Lắp đặt, duy trì hoạt động của thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy; khai báo, cập nhật dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định;
+      g) Duy trì khoảng cách phòng cháy, chữa cháy, đường, bãi đỗ, khoảng trống phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      h) Duy trì giải pháp thoát nạn, ngăn cháy, chống cháy lan, chống khói;
+      n) Thực hiện trách nhiệm phòng cháy, chữa cháy, cứu nạn, cứu hộ của chủ hộ gia đình trực tiếp sử dụng nhà ở, người thuê, mượn, ở nhờ nhà ở theo quy định tại khoản 6 và khoản 8 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+  utter_trach_nhiem_pccc_bo_ubnd_82:
+  - text: |
+      Căn cứ Căn cứ điểm b, khoản 2 thẩm quyền kiểm tra điều 13 Nghị định 105/2025/NĐ-CP quy định 
+      
+      Ủy ban nhân dân cấp tỉnh phân công cơ quan chuyên môn về xây dựng tổ chức kiểm tra:
+      Kiểm tra định kỳ 01 năm một lần đối với cơ sở thuộc nhóm 1 quy định tại Phụ lục II kèm theo Nghị định này, 02 năm một lần đối với cơ sở thuộc nhóm 2 quy định tại Phụ lục II kèm theo Nghị định này.
+      Kiểm tra đột xuất khi có dấu hiệu vi phạm pháp luật, có đơn khiếu nại, tố cáo về vi phạm pháp luật liên quan đến phòng cháy, chữa cháy và cứu nạn, cứu hộ theo quy định hoặc khi có yêu cầu phối hợp để phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này.
+      Nội dung kiểm tra định kỳ, đột xuất theo quy định tại điểm g và điểm h khoản 1 Điều này; cụ thể
+      g) Duy trì khoảng cách phòng cháy, chữa cháy, đường, bãi đỗ, khoảng trống phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      h) Duy trì giải pháp thoát nạn, ngăn cháy, chống cháy lan, chống khói;
+  utter_trach_nhiem_pccc_bo_ubnd_83:
+  - text: |
+      Căn cứ Điều 38 Nghị định 105/2025/NĐ-CP 
+      1. Dự phòng ngân sách nhà nước theo quy định của pháp luật về ngân sách nhà nước được sử dụng để chi cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trong các trường hợp cấp bách sau đây:
+      a) Khi xảy ra thảm họa theo quy định của pháp luật về phòng thủ dân sự dẫn đến cháy, nổ;
+      b) Hỗ trợ, khắc phục hậu quả cháy, nổ quy định tại điểm a khoản này.
+      2. Nội dung chi cho hoạt động của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ bao gồm:
+      a) Đảm bảo chế độ, chính sách cho lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ theo quy định của pháp luật;
+      b) Hoạt động nghiệp vụ về phòng cháy, chữa cháy, cứu nạn, cứu hộ; diễn tập, thực tập phòng cháy, chữa cháy, cứu nạn, cứu hộ theo kế hoạch hàng năm được Bộ trưởng Bộ Công an phê duyệt;
+      c) Đào tạo, huấn luyện, tổ chức và tham gia hội thi nghiệp vụ chữa cháy và cứu nạn, cứu hộ cho lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+      d) Mua sắm, trang bị thiết bị, phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ và các tài sản khác phục vụ hoạt động của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+      đ) Xây dựng, nâng cấp, cải tạo, sửa chữa (trừ các công trình được đầu tư bằng nguồn vốn đầu tư phát triển) công trình chuyên dụng, doanh trại, trụ sở làm việc của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ; sửa chữa, bảo trì, bảo dưỡng thiết bị, phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ đã được trang bị;
+      e) Hoạt động nghiên cứu khoa học và công nghệ; đối ngoại và hợp tác quốc tế; huy động tiềm lực khoa học và công nghệ về phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của pháp luật;
+      g) Các nhiệm vụ chi khác cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ quy định tại Nghị định số 165/2016/NĐ-CP ngày 24 tháng 12 năm 2016 quy định về quản lý, sử dụng ngân sách nhà nước đối với một số hoạt động thuộc lĩnh vực quốc phòng, an ninh.
+      Trường hợp nội dung chi cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trùng với nội dung chi quy định tại Nghị định số 165/2016/NĐ-CP thì thực hiện theo quy định tại Nghị định này.
+  utter_trach_nhiem_pccc_bo_ubnd_84:
+  - text: |
+      a) Đầu tư, trang bị, sửa chữa, bảo trì, bảo dưỡng hệ thống, phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      b) Hoạt động của Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở, Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành thuộc cơ quan, tổ chức thụ hưởng ngân sách nhà nước;
+      c) Đào tạo, huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của pháp luật;
+      d) Xây dựng, quản lý, khai thác, vận hành hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy theo quy định tại khoản 4 Điều 52 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+      đ) Các hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ khác theo quy định của pháp luật.
+  utter_trach_nhiem_pccc_bo_ubnd_85:
+  - text: |
+      a) Hoạt động thường xuyên của lực lượng dân phòng; hỗ trợ thường xuyên cho Đội trưởng, Đội phó đội dân phòng;
+      b) Mua sắm phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ cho lực lượng dân phòng;
+      c) Tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ; huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của pháp luật; xây dựng phong trào toàn dân tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ; tổ chức hoạt động của trung tâm giáo dục cộng đồng về phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      d) Trang bị thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy đối với nhà ở tại thành phố trực thuộc trung ương thuộc khu vực không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      đ) Chế độ, chính sách đối với người được huy động, người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của pháp luật;
+      e) Chi trả bồi thường đối với trường hợp phương tiện, tài sản của cơ quan, tổ chức, cá nhân bị mất, hư hỏng, bị thiệt hại khi tham gia chữa cháy, cứu nạn, cứu hộ theo quyết định huy động của Chủ tịch Ủy ban nhân dân các cấp;
+      g) Đầu tư xây dựng, lắp đặt, quản lý, bảo trì, bảo dưỡng trụ nước chữa cháy trên hệ thống cấp nước tập trung, điểm, bến để xe chữa cháy, máy bơm chữa cháy lấy nước phục vụ chữa cháy tại các bể, ao, hồ, sông, suối, kênh;
+      h) Chi cho hoạt động cải tạo, chỉnh trang đối với các khu vực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy;
+      i) Thực hiện các nhiệm vụ theo quy hoạch hạ tầng phòng cháy và chữa cháy do Ủy ban nhân dân cấp tỉnh phê duyệt;
+      k) Diễn tập, thực tập phòng cháy, chữa cháy, cứu nạn, cứu hộ theo kế hoạch của địa phương;
+      l) Thực hiện chính sách khuyến khích cá nhân tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ tình nguyện;
+      m) Căn cứ khả năng cân đối của ngân sách địa phương, Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp quyết định chi hỗ trợ một số hoạt động của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ quy định tại khoản 2 Điều này;
+      n) Các hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ khác theo quy định của pháp lua) Hoạt động thường xuyên của lực lượng dân phòng; hỗ trợ thường xuyên cho Đội trưởng, Đội phó đội dân phòng;
+      b) Mua sắm phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ cho lực lượng dân phòng;
+      c) Tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ; huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của pháp luật; xây dựng phong trào toàn dân tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ; tổ chức hoạt động của trung tâm giáo dục cộng đồng về phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      d) Trang bị thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy đối với nhà ở tại thành phố trực thuộc trung ương thuộc khu vực không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      đ) Chế độ, chính sách đối với người được huy động, người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của pháp luật;
+      e) Chi trả bồi thường đối với trường hợp phương tiện, tài sản của cơ quan, tổ chức, cá nhân bị mất, hư hỏng, bị thiệt hại khi tham gia chữa cháy, cứu nạn, cứu hộ theo quyết định huy động của Chủ tịch Ủy ban nhân dân các cấp;
+      g) Đầu tư xây dựng, lắp đặt, quản lý, bảo trì, bảo dưỡng trụ nước chữa cháy trên hệ thống cấp nước tập trung, điểm, bến để xe chữa cháy, máy bơm chữa cháy lấy nước phục vụ chữa cháy tại các bể, ao, hồ, sông, suối, kênh;
+      h) Chi cho hoạt động cải tạo, chỉnh trang đối với các khu vực đô thị không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy;
+      i) Thực hiện các nhiệm vụ theo quy hoạch hạ tầng phòng cháy và chữa cháy do Ủy ban nhân dân cấp tỉnh phê duyệt;
+      k) Diễn tập, thực tập phòng cháy, chữa cháy, cứu nạn, cứu hộ theo kế hoạch của địa phương;
+      l) Thực hiện chính sách khuyến khích cá nhân tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ tình nguyện;
+      m) Căn cứ khả năng cân đối của ngân sách địa phương, Ủy ban nhân dân cấp tỉnh trình Hội đồng nhân dân cùng cấp quyết định chi hỗ trợ một số hoạt động của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ quy định tại khoản 2 Điều này;
+      n) Các hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ khác theo quy định của pháp luật.
+  utter_trach_nhiem_pccc_bo_ubnd_86:
+  - text: |
+      Căn cứ Điều 39 Nghị định 105/2025/NĐ-CP quy định
+      1. Xây dựng và tổ chức thực hiện chiến lược, chính sách, đề án, dự án, quy hoạch, kế hoạch về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      2. Ban hành và tổ chức thực hiện các văn bản quy phạm pháp luật về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      3. Tuyên truyền, phổ biến pháp luật, hướng dẫn xây dựng phong trào toàn dân tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ; huấn luyện, bồi dưỡng nghiệp vụ, kiến thức về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      4. Đào tạo, xây dựng lực lượng, trang bị, quản lý phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      5. Bảo đảm điều kiện cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      6. Thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy; thực hiện bảo hiểm cháy, nổ bắt buộc gắn với hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      7. Nghiên cứu, ứng dụng khoa học và công nghệ trong phòng cháy, chữa cháy, cứu nạn, cứu hộ; thống kê, tổng hợp, xây dựng hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy.
+      8. Kiểm tra, thanh tra, xử lý vi phạm, giải quyết khiếu nại, tố cáo về phòng cháy, chữa cháy, cứu nạn, cứu hộ, bảo hiểm cháy, nổ bắt buộc; điều tra giải quyết vụ cháy.
+      9. Cấp phép trước khi lưu thông trên thị trường đối với phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      10. Hợp tác quốc tế về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_87:
+  - text: |
+      Căn cứ Điều 40 Nghị định 105/2025/NĐ-CP quy định
+      1. Đề xuất cấp có thẩm quyền ban hành và tổ chức thực hiện chiến lược, chính sách, đề án, dự án, quy hoạch, kế hoạch về phòng cháy, chữa cháy, cứu nạn, cứu hộ trên phạm vi toàn quốc.
+      2. Đề xuất cấp có thẩm quyền ban hành hoặc ban hành theo thẩm quyền văn bản quy phạm pháp luật, tiêu chuẩn, quy chuẩn kỹ thuật về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      3. Hướng dẫn thực hiện nhiệm vụ công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ của lực lượng Công an nhân dân.
+      4. Hướng dẫn, chỉ đạo tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy, cứu nạn, cứu hộ, xây dựng phong trào toàn dân tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      5. Tổ chức xây dựng chương trình, tài liệu về huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ; phân cấp, chỉ đạo, hướng dẫn việc huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      6. Thực hiện công tác quản lý về phòng cháy, chữa cháy đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này; phân cấp cơ quan, đơn vị Công an có thẩm quyền thực hiện quản lý, kiểm tra, thanh tra về phòng cháy, chữa cháy; giải quyết khiếu nại, tố cáo liên quan đến lĩnh vực phòng cháy, chữa cháy, cứu nạn, cứu hộ trong phạm vi thẩm quyền.
+      7. Phân cấp cơ quan, đơn vị Công an thực hiện thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy; tổ chức kiểm tra việc thực hiện quy định về thẩm định thiết kế, nghiệm thu về phòng cháy và chữa cháy và quy định việc thực hiện các nội dung này trong lực lượng Công an nhân dân.
+      8. Thực hiện chỉ định và quản lý hoạt động của tổ chức đánh giá sự phù hợp theo quy định của pháp luật về chất lượng sản phẩm, hàng hóa, pháp luật về tiêu chuẩn, quy chuẩn kỹ thuật; phân cấp cơ quan, đơn vị Công an có thẩm quyền cấp giấy phép lưu thông đối với phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      9. Thực hiện công tác điều tra, xử lý vụ cháy và xử lý vi phạm quy định của pháp luật về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      10. Quy định việc tiếp nhận, xử lý thông tin báo cháy, báo tình huống cứu nạn, cứu hộ, chỉ huy chữa cháy, cứu nạn, cứu hộ, tổ chức trực sẵn sàng chữa cháy, cứu nạn, cứu hộ và triển khai hoạt động chữa cháy, cứu nạn, cứu hộ; phân cấp cơ quan, đơn vị Công an xây dựng, phê duyệt, thực tập phương án chữa cháy, cứu nạn, cứu hộ, phương án cứu nạn, cứu hộ.
+      11. Xây dựng và tổ chức thực hiện dự án đầu tư cơ sở hạ tầng, doanh trại, trụ sở làm việc, trang bị phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ cho lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ; ban hành và tổ chức thực hiện các quy định về định mức, tiêu chuẩn trang bị, quản lý, bảo quản, bảo dưỡng và sử dụng phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      12. Xây dựng lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ; tổ chức đào tạo cán bộ chuyên môn về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      13. Tổ chức việc nghiên cứu, phổ biến và ứng dụng khoa học và công nghệ hiện đại trong lĩnh vực phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      14. Thực hiện thống kê nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ; tổ chức sơ kết, tổng kết công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      15. Tổ chức hệ thống thông tin quản lý, chỉ huy điều hành hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ; xây dựng, quản lý, khai thác, vận hành hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy.
+      16. Trình Chính phủ về việc tham gia các tổ chức quốc tế, ký kết hoặc tham gia các điều ước quốc tế về hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ; thực hiện các hoạt động quốc tế liên quan đến hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ theo thẩm quyền.
+      17. Thực hiện các nhiệm vụ khác theo quy định của pháp luật.
+  utter_trach_nhiem_pccc_bo_ubnd_88:
+  - text: |
+      Căn cứ Điều 41 Nghị định 105/2025/NĐ-CP quy định
+      
+      1. Các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ trong phạm vi nhiệm vụ, quyền hạn, lĩnh vực quản lý của mình có trách nhiệm:
+      a) Ban hành, trình cấp có thẩm quyền ban hành và tổ chức thực hiện văn bản quy phạm pháp luật, tiêu chuẩn, quy chuẩn kỹ thuật về phòng cháy, chữa cháy và cứu nạn, cứu hộ theo thẩm quyền;
+      b) Chỉ đạo tổ chức quản lý, hướng dẫn về công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      c) Bố trí kinh phí cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ, trang bị phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      d) Thực hiện các nhiệm vụ khác theo quy định của pháp luật.
+      2. Bộ Quốc phòng:
+      a) Thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với cơ sở, công trình, khu quân sự, phương tiện giao thông thuộc phạm vi quản lý của Bộ Quốc phòng phục vụ mục đích quân sự, quốc phòng và công trình quốc phòng sử dụng lưỡng dụng theo quy định của pháp luật về quản lý, bảo vệ công trình quốc phòng và khu quân sự; trường hợp xét thấy cần thiết, Bộ Quốc phòng đề nghị Bộ Công an hướng dẫn áp dụng các quy định trong nước hoặc quốc tế về bảo đảm an toàn phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với dự án, công trình quân sự, quốc phòng;
+      b) Chỉ đạo các cơ quan, đơn vị chức năng thuộc phạm vi quản lý chủ trì, phối hợp với cơ quan Công an và cơ quan có liên quan xây dựng, thực tập phương án chữa cháy, cứu nạn, cứu hộ và tổ chức chữa cháy, cứu nạn, cứu hộ đối với công trình quốc phòng sử dụng lưỡng dụng.
+      3. Bộ Xây dựng:
+      a) Chủ trì, phối hợp với Bộ Công an quy định về giải pháp kỹ thuật nâng cao an toàn phòng cháy, chữa cháy cho các cơ sở, công trình không bảo đảm yêu cầu về phòng cháy và chữa cháy và không có khả năng khắc phục theo các tiêu chuẩn, quy chuẩn kỹ thuật tại thời điểm đưa vào hoạt động đến trước ngày Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ có hiệu lực thi hành thuộc thẩm quyền quản lý;
+      b) Hướng dẫn, chỉ đạo, tổ chức thực hiện thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy thuộc lĩnh vực quản lý quy định tại Điều 17 và Điều 18 của Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+      c) Rà soát, điều chỉnh quy hoạch đô thị và nông thôn, các quy hoạch thuộc phạm vi quản lý gắn với quy hoạch hạ tầng về phòng cháy và chữa cháy bảo đảm phù hợp với tình hình thực tiễn;
+      d) Phân cấp cơ quan, đơn vị có thẩm quyền cấp giấy phép lưu thông đối với vật liệu, cấu kiện ngăn cháy, chống cháy;
+      đ) Kiểm tra cơ quan chuyên môn về xây dựng trong việc tổ chức thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy cùng với kiểm tra việc tổ chức thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng, thiết kế xây dựng triển khai sau thiết kế cơ sở, kiểm tra công tác nghiệm thu dự án, công trình xây dựng theo quy định của pháp luật về xây dựng;
+      e) Quy định việc phân cấp quản lý, kiểm tra về phòng cháy, chữa cháy đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này, phương tiện giao thông do cơ quan chuyên môn trực thuộc thực hiện.
+      4. Bộ Giáo dục và Đào tạo:
+      a) Phối hợp với Bộ Công an xây dựng nội dung kiến thức, kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho học sinh, sinh viên trong các cơ sở giáo dục, giáo dục nghề nghiệp;
+      b) Hướng dẫn, chỉ đạo các cơ sở giáo dục tổ chức thực hiện việc tích hợp, lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy. Chủ trì ban hành văn bản quy định các điều kiện bảo đảm việc giảng dạy, trang bị kiến thức, thực hành các kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ trong cơ sở giáo dục mầm non, giáo dục phổ thông, giáo dục đại học, giáo dục nghề nghiệp phù hợp với từng cấp học, ngành học.
+      5. Bộ Tài chính:
+      a) Chủ trì, phối hợp với các bộ, ngành trung ương, cơ quan ngang bộ trình cấp có thẩm quyền bố trí dự toán chi hằng năm để thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của pháp luật về ngân sách nhà nước; tổng hợp việc phân bổ nguồn lực trong kế hoạch đầu tư phát triển 5 năm, kế hoạch tài chính - ngân sách nhà nước 3 năm, dự toán ngân sách nhà nước hằng năm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ của các bộ, ngành, địa phương;
+      b) Thẩm định nguồn vốn và khả năng cân đối vốn các chương trình, dự án thuộc chương trình mục tiêu quốc gia, dự án quan trọng quốc gia, chương trình đầu tư công do Chính phủ quyết định chủ trương đầu tư, chương trình, dự án đầu tư công do Thủ tướng Chính phủ quyết định chủ trương đầu tư để đầu tư xây dựng cơ sở, sản xuất, mua sắm trang thiết bị phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của Luật Đầu tư công; tổng hợp trình cấp có thẩm quyền phê duyệt thực hiện.
+      6. Bộ Ngoại giao:
+      a) Chủ trì, phối hợp với Bộ Công an trong công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ trụ sở cơ quan đại diện ngoại giao, cơ quan lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này; đăng tải thông tin về những tổ chức quốc tế, tổ chức, cá nhân nước ngoài tại Việt Nam được hưởng quyền ưu đãi, miễn trừ huy động để tham gia chữa cháy, cứu nạn, cứu hộ;
+      b) Thông báo cho Bộ Công an về trụ sở của cơ quan lãnh sự của những nước ký kết với Việt Nam hiệp định lãnh sự, trụ sở cơ quan đại diện của tổ chức quốc tế thuộc hệ thống Liên hợp quốc, trụ sở cơ quan đại diện của tổ chức quốc tế liên Chính phủ ngoài hệ thống Liên hợp quốc, các đoàn thể của tổ chức quốc tế mà lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam chỉ được phép vào để chữa cháy khi có yêu cầu hoặc có sự đồng ý của người đứng đầu hoặc người được ủy quyền của các cơ quan đó; thông báo cho Bộ Công an về nhà ở của viên chức lãnh sự không phải là công dân Việt Nam hoặc không phải là người thường trú tại Việt Nam mà trong hiệp định lãnh sự giữa Việt Nam và nước cử lãnh sự có quy định lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam chỉ được phép vào để chữa cháy khi có yêu cầu hoặc có sự đồng ý của những người đó.
+      7. Bộ Công Thương:
+      a) Chủ trì, phối hợp với Bộ Công an quy định về giải pháp kỹ thuật nâng cao an toàn phòng cháy, chữa cháy cho các cơ sở, công trình không bảo đảm yêu cầu về phòng cháy và chữa cháy và không có khả năng khắc phục theo các tiêu chuẩn, quy chuẩn kỹ thuật tại thời điểm đưa vào hoạt động đến trước ngày Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ có hiệu lực thi hành thuộc thẩm quyền quản lý;
+      b) Hướng dẫn, chỉ đạo, tổ chức thực hiện thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy thuộc lĩnh vực quản lý quy định tại Điều 17 và Điều 18 của Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+      c) Chỉ đạo, hướng dẫn các đơn vị bán lẻ điện tư vấn việc lắp đặt, sử dụng đối với hệ thống, thiết bị điện để bảo đảm an toàn về phòng cháy khi đấu nối điện sinh hoạt;
+      d) Chỉ đạo thực hiện tuyên truyền, hướng dẫn, kiểm tra về bảo đảm an toàn sử dụng điện trong sinh hoạt, sản xuất và thực hiện các nhiệm vụ khác về an toàn sử dụng điện theo quy định của pháp luật về điện lực;
+      đ) Kiểm tra cơ quan chuyên môn trực thuộc trong việc tổ chức thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy cùng với kiểm tra việc tổ chức thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng, thiết kế xây dựng triển khai sau thiết kế cơ sở, kiểm tra công tác nghiệm thu dự án, công trình xây dựng theo quy định của pháp luật về xây dựng; quy định việc phân cấp quản lý, kiểm tra về phòng cháy, chữa cháy đối với cơ sở do cơ quan chuyên môn trực thuộc thực hiện.
+      8. Bộ Nông nghiệp và Môi trường:
+      a) Chủ trì, phối hợp với Bộ Công an quy định về giải pháp kỹ thuật nâng cao an toàn phòng cháy, chữa cháy cho các cơ sở, công trình không bảo đảm yêu cầu về phòng cháy và chữa cháy và không có khả năng khắc phục theo các tiêu chuẩn, quy chuẩn kỹ thuật tại thời điểm đưa vào hoạt động đến trước ngày Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ có hiệu lực thi hành thuộc thẩm quyền quản lý sau khi thống nhất với Bộ Xây dựng;
+      b) Hướng dẫn, chỉ đạo, tổ chức thực hiện thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy thuộc lĩnh vực quản lý quy định tại Điều 17 và Điều 18 của Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+      c) Kiểm tra cơ quan chuyên môn trực thuộc trong việc tổ chức thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy cùng với kiểm tra việc tổ chức thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng, thiết kế xây dựng triển khai sau thiết kế cơ sở, kiểm tra công tác nghiệm thu dự án, công trình xây dựng theo quy định của pháp luật về xây dựng; quy định việc phân cấp quản lý, kiểm tra về phòng cháy, chữa cháy đối với cơ sở do cơ quan chuyên môn trực thuộc thực hiện.
+      9. Bộ Văn hóa, Thể thao và Du lịch chủ trì, phối hợp với Bộ Công an và các cơ quan liên quan hướng dẫn, chỉ đạo cơ quan thông tin, truyền thông tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật, kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ trên các phương tiện thông tin đại chúng.
+      10. Bộ Khoa học và Công nghệ thực hiện giao nhiệm vụ hoặc đặt hàng cho các nhà mạng viễn thông định kỳ tổ chức gửi tin nhắn cho các thuê bao di động để khuyến cáo, cảnh báo và hướng dẫn các kỹ năng phòng ngừa, xử lý các tình huống cháy, nổ, tai nạn, sự cố theo quy định của pháp luật về đấu thầu, ngân sách nhà nước; chủ trì, phối hợp với Bộ Công an và các cơ quan liên quan thực hiện nhiệm vụ khoa học và công nghệ cấp quốc gia về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      11. Đài Truyền hình Việt Nam, Đài Tiếng nói Việt Nam, Thông tấn xã Việt Nam:
+      a) Tăng cường thời lượng, ưu tiên bố trí khung giờ tuyên truyền, phổ biến kiến thức, kỹ năng phòng cháy, chữa cháy, thoát hiểm, thoát nạn, cảnh báo nguy cơ cháy;
+      b) Mở chuyên mục tuyên truyền thường xuyên về phòng cháy, chữa cháy, cứu nạn, cứu hộ vào các khung giờ khán giả dễ theo dõi.
+  utter_trach_nhiem_pccc_bo_ubnd_89:
+  - text: |
+      Căn cứ Điều 42 Nghị định 105/2025/NĐ-CP quy định
+      1. Ủy ban nhân dân cấp tỉnh trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thực hiện chức năng quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ ở địa phương và có nhiệm vụ cụ thể sau đây:
+      a) Ban hành các quy định về phòng cháy, chữa cháy, cứu nạn, cứu hộ tại địa phương theo thẩm quyền quy định của pháp luật;
+      b) Chỉ đạo, kiểm tra và tổ chức việc thực hiện các quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ tại địa phương; xử lý vi phạm quy định về phòng cháy, chữa cháy, cứu nạn, cứu hộ theo thẩm quyền;
+      c) Hướng dẫn, chỉ đạo tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ; xây dựng phong trào toàn dân tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ; chỉ đạo thành lập và duy trì điều kiện hoạt động của các trung tâm học tập cộng đồng về phòng cháy, chữa cháy, cứu nạn, cứu hộ lồng ghép với các trung tâm học tập cộng đồng; chỉ đạo việc tổ chức thực hiện quy định tại khoản 1 Điều 27 Nghị định này;
+      d) Đầu tư ngân sách cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ; trang bị phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của pháp luật;
+      đ) Bảo đảm điều kiện về thông tin báo cháy, báo tình huống cứu nạn, cứu hộ, đường giao thông, nguồn nước phục vụ chữa cháy;
+      e) Bảo đảm kinh phí trang bị thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy đối với nhà ở tại thành phố trực thuộc trung ương thuộc khu vực không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy, chữa cháy;
+      g) Quy hoạch địa điểm, đề xuất cấp đất và xây dựng doanh trại cho lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+      h) Chỉ đạo việc xây dựng và thực tập phương án chữa cháy, cứu nạn, cứu hộ, phương án cứu nạn, cứu hộ cần huy động nhiều lực lượng, phương tiện tham gia;
+      i) Chỉ đạo tổ chức chữa cháy, cứu nạn, cứu hộ và khắc phục hậu quả vụ cháy;
+      k) Kiểm tra cơ quan chuyên môn trực thuộc trong việc tổ chức thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy cùng với kiểm tra việc tổ chức thẩm định Báo cáo nghiên cứu khả thi đầu tư xây dựng, Báo cáo kinh tế - kỹ thuật đầu tư xây dựng, thiết kế xây dựng triển khai sau thiết kế cơ sở, kiểm tra công tác nghiệm thu dự án, công trình xây dựng theo quy định của pháp luật về xây dựng.
+      2. Ủy ban nhân dân cấp xã trong phạm vi nhiệm vụ, quyền hạn của mình có trách nhiệm thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ ở địa phương và có nhiệm vụ cụ thể sau đây:
+      a) Chỉ đạo, kiểm tra và tổ chức thực hiện các quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ; quản lý, kiểm tra về phòng cháy, chữa cháy đối với nhà ở, nhà ở kết hợp sản xuất, kinh doanh, cơ sở thuộc Phụ lục I, trừ cơ sở có nguy hiểm về cháy, nổ quy định tại Phụ lục II kèm theo Nghị định này; xử lý vi phạm quy định về phòng cháy, chữa cháy, cứu nạn, cứu hộ theo thẩm quyền;
+      b) Tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ; xây dựng phong trào toàn dân tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      c) Tổ chức quản lý Đội dân phòng;
+      d) Đầu tư kinh phí cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ; trang bị phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ cho lực lượng dân phòng theo quy định của pháp luật;
+      đ) Tổ chức chữa cháy, cứu nạn, cứu hộ và khắc phục hậu quả vụ cháy.
+  utter_trach_nhiem_pccc_bo_ubnd_90:
+  - text: |
+      Theo điều 9, luật số 55/2024/QH15 ngày 29/11/2024
+      1. Cơ quan quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ chủ trì, phối hợp với các cơ quan, tổ chức, cá nhân có liên quan thực hiện tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+      2. Cơ quan thông tin, truyền thông có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ trên các phương tiện thông tin đại chúng.
+      3. Bộ Giao thông vận tải chủ trì, phối hợp với Bộ Công an tích hợp, lồng ghép kiến thức, pháp luật và kỹ năng phòng cháy, chữa cháy, cứu nạn, cứu hộ vào nội dung đào tạo lái xe.
+      4. Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội, trong phạm vi nhiệm vụ, quyền hạn của mình, chủ trì, phối hợp với Bộ Công an và Bộ, cơ quan ngang Bộ có liên quan xây dựng, tích hợp, lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy và bảo đảm điều kiện thực hiện trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học phù hợp với từng cấp học, ngành học.
+      5. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý.
+      6. Đơn vị lực lượng vũ trang nhân dân, cơ quan, tổ chức, cơ sở giáo dục có trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật, hướng dẫn kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng thuộc phạm vi quản lý.
+  utter_trach_nhiem_pccc_bo_ubnd_91:
+  - text: |
+      Chính sách địa phương bảo đảm.
+      Điều 34 nghị định 105 quy định về  Chế độ, chính sách đối với người được huy động, người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ chưa tham gia bảo hiểm xã hội bị chết và trình tự, hồ sơ, cụ thể
+      1. Người chưa tham gia bảo hiểm xã hội hoặc người đã hưởng bảo hiểm xã hội một lần bị chết do tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ hoặc bị chết trong thời gian điều trị lần đầu do tai nạn khi tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ thì thân nhân tổ chức mai táng được hỗ trợ chi trả chi phí khám bệnh, chữa bệnh, chi trả tiền tuất, tiền mai táng phí như sau:
+      a) Thân nhân được trợ cấp tiền tuất một lần bằng mức trợ cấp một lần khi chết do tai nạn lao động theo quy định của pháp luật về an toàn, vệ sinh lao động hoặc trợ cấp tiền tuất hằng tháng bằng mức trợ cấp tiền tuất hằng tháng đối với người đang tham gia bảo hiểm xã hội theo quy định của pháp luật về bảo hiểm xã hội. Điều kiện hưởng trợ cấp tiền tuất một lần hoặc trợ cấp tiền tuất hằng tháng phải đảm bảo điều kiện về thân nhân như quy định của pháp luật về bảo hiểm xã hội đối với người đang tham gia bảo hiểm xã hội;
+      b) Thân nhân tổ chức mai táng được chi trả tiền mai táng phí. Mức tiền chi trả bằng mức trợ cấp mai táng đối với người đang tham gia bảo hiểm xã hội theo quy định của pháp luật về bảo hiểm xã hội;
+      c) Trường hợp bị chết trong thời gian điều trị lần đầu do tai nạn khi tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ, thân nhân được hỗ trợ chi trả chi phí khám bệnh, chữa bệnh theo quy định tại khoản 1 và khoản 3 Điều 33 Nghị định này.
+      2. Hồ sơ giải quyết chế độ trợ cấp tiền tuất, tiền mai táng phí: đơn đề nghị trợ cấp tiền tuất, tiền mai táng phí theo Mẫu số PC22 kèm theo Nghị định này; giấy chứng tử hoặc trích lục khai tử.
+      Thông tin về thành phần hồ sơ quy định tại điểm này khi đã được kết nối, chia sẻ, cập nhật trên cơ sở dữ liệu quốc gia hoặc cơ sở dữ liệu chuyên ngành thì cơ quan có thẩm quyền giải quyết phải khai thác trực tuyến để giải quyết mà không được yêu cầu người đề nghị cung cấp hồ sơ giấy.
+      3. Trình tự giải quyết:
+      a) Thân nhân người đã chết đề nghị được hưởng chế độ hoặc người đại diện hợp pháp chuẩn bị 01 bộ hồ sơ theo quy định tại khoản 2 Điều này và nộp Ủy ban nhân dân cấp xã theo một trong các hình thức sau: trực tiếp; thông qua dịch vụ bưu chính; trực tuyến qua cổng dịch vụ công.
+      Ủy ban nhân dân cấp xã có trách nhiệm tiếp nhận, kiểm tra hồ sơ; trường hợp hồ sơ chưa hợp lệ có trách nhiệm hướng dẫn ngay để hoàn thiện;
+      b) Trong thời hạn 05 ngày làm việc, kể từ ngày nhận đủ hồ sơ hợp lệ, Ủy ban nhân dân cấp xã có trách nhiệm chỉ đạo tổ chức thẩm định và ra quyết định chi trả chế độ, chính sách.
+      Trường hợp hồ sơ không đủ điều kiện giải quyết, Ủy ban nhân dân cấp xã phải có văn bản trả lời, nêu rõ lý do.
+      4. Kinh phí để thực hiện chi trả chế độ, chính sách quy định tại Điều này do ngân sách địa phương bảo đảm.
+  utter_trach_nhiem_pccc_bo_ubnd_92:
+  - text: |
+      Căn cứ Khoản 2, Điều 3 Số: 36/2025/TT-BCA ngày 15/5/2025 của Bộ Công an quy định Ủy ban nhân dân cấp xã có trách nhiệm trang bị phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ cho lực lượng dân phòng theo quy định Căn cứ yêu cầu bảo đảm an toàn phòng cháy, chữa cháy, cứu nạn, cứu hộ và khả năng bảo đảm ngân sách của địa phương, Ủy ban nhân dân cấp xã có thể trang bị thêm số lượng, thêm loại phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ, phương tiện, thiết bị cần thiết khác cho lực lượng dân phòng để thực hiện nhiệm vụ.
+  utter_trach_nhiem_pccc_bo_ubnd_93:
+  - text: |
+      Căn cứ Điều 40 Luật số: 55/2024/QH15
+      1. Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ thuộc Công an nhân dân được tổ chức, bố trí và quản lý thống nhất từ trung ương đến địa phương theo quy định của Bộ trưởng Bộ Công an.
+      2. Nhà nước xây dựng lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ chính quy, tinh nhuệ, hiện đại; ưu tiên nguồn lực phát triển lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ; đào tạo, bồi dưỡng lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ tinh thông về pháp luật, nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ, đáp ứng yêu cầu phát triển kinh tế - xã hội của đất nước.
+      3. Cơ quan, tổ chức và công dân Việt Nam có trách nhiệm tham gia xây dựng lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_94:
+  - text: |
+      Căn cứ Điều 13 Luật số: 55/2024/QH15 quy định
+      1. Cục Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ chủ trì, phối hợp với trường Đại học Phòng cháy chữa cháy và đơn vị liên quan xây dựng khung chương trình, biên soạn tài liệu huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ và phát hành đến Công an các đơn vị, địa phương.
+      2. Thẩm quyền huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ:
+      a) Cơ sở đào tạo về phòng cháy, chữa cháy, cứu nạn, cứu hộ: huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại các cơ sở thuộc nhóm 1 Phụ lục II kèm theo Nghị định số 105/2025/NĐ-CP; huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Chủ tịch, Phó Chủ tịch Ủy ban nhân dân cấp xã và cho đối tượng quy định tại điểm b khoản này khi có đề nghị; bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại các cơ sở thuộc nhóm 1 Phụ lục II kèm theo Nghị định số 105/2025/NĐ-CP khi có đề nghị;
+      b) Cục Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng quy định tại các điểm c, d, đ, e, g và điểm i khoản 1 Điều 45 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ thuộc cơ quan Đảng, nhà nước ở trung ương, tập đoàn kinh tế, tổng công ty khi có đề nghị, trừ người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở thuộc nhóm 1 Phụ lục II kèm theo Nghị định số 105/2025/NĐ-CP do cơ sở đào tạo về phòng cháy, chữa cháy, cứu nạn, cứu hộ huấn luyện và thành viên Đội dân phòng;
+      c) Phòng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ Công an cấp tỉnh: huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng quy định tại khoản 1 Điều 45 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ khi có đề nghị, trừ người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở thuộc nhóm 1 Phụ lục II kèm theo Nghị định số 105/2025/NĐ-CP do cơ sở đào tạo về phòng cháy, chữa cháy, cứu nạn, cứu hộ huấn luyện; bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng quy định tại khoản 1 Điều 45 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ khi có đề nghị.
+      Trường hợp khi có đề nghị tổ chức huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho cá nhân là đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ thuộc cơ sở do Ủy ban nhân dân cấp xã quản lý, Trưởng thôn, Tổ trưởng tổ dân phố, thành viên Đội dân phòng thuộc phạm vi quản lý của Ủy ban nhân dân cấp xã thì Phòng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ Công an cấp tỉnh chủ trì, phối hợp với Công an cấp xã để tổ chức thực hiện.
+      3. Tổ chức huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ:
+      a) Ủy ban nhân dân cấp xã, cơ sở thuộc nhóm 1 Phụ lục II kèm theo Nghị định số 105/2025/NĐ-CP đăng ký với cơ quan, đơn vị có thẩm quyền quy định tại điểm a hoặc điểm c khoản 2 Điều này để tổ chức huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Chủ tịch, Phó Chủ tịch Ủy ban nhân dân cấp xã, người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở;
+      b) Cơ quan, tổ chức, cá nhân đăng ký với cơ quan, đơn vị có thẩm quyền quy định tại điểm b hoặc điểm c khoản 2 Điều này để tổ chức huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng thuộc phạm vi quản lý;
+      c) Cơ quan, đơn vị có thẩm quyền quy định tại khoản 2 Điều này có trách nhiệm: bố trí địa điểm, nơi tổ chức huấn luyện, bồi dưỡng để thuận tiện về thời gian, đi lại cho đối tượng được huấn luyện, bồi dưỡng; thực hiện huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ, kiểm tra và có văn bản thông báo kết quả huấn luyện, bồi dưỡng cho cơ quan, tổ chức, cá nhân đã đăng ký, có tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng
+  utter_trach_nhiem_pccc_bo_ubnd_95:
+  - text: |
+      Căn cứ khoản 2, điều 25 nghị định 105 quy định
+      - Hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy do lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ quản lý, khai thác, vận hành thống nhất từ trung ương đến địa phương. Bộ Công an quyết định việc phân cấp, phân quyền quản lý, khai thác, vận hành hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy;
+      -  Đơn vị cung cấp dịch vụ truyền tin báo cháy có trách nhiệm: duy trì, nâng cấp giải pháp công nghệ, vận hành, kết nối truyền tin báo cháy hoạt động liên tục, thông suốt; có trung tâm hỗ trợ kỹ thuật trực tuyến hoạt động thường xuyên, liên tục; phân loại tin báo cháy, tin báo sự cố kịp thời, chính xác; hỗ trợ quản lý, khai báo, cập nhật Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_trach_nhiem_pccc_bo_ubnd_96:
+  - text: |
+      Căn cứ Điều 27 nghị định 105
+      - Ủy ban nhân dân thành phố trực thuộc trung ương có trách nhiệm bảo đảm kinh phí trang bị thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy đối với nhà ở tại thành phố trực thuộc trung ương thuộc khu vực không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy, chữa cháy quy định tại khoản 5 Điều 20 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ theo lộ trình sau:
+      - Chậm nhất đến ngày 01 tháng 01 năm 2026, Ủy ban nhân dân thành phố trực thuộc trung ương phải hoàn thành việc phân loại, lập và công bố danh sách khu vực, nhà ở thuộc khu vực không bảo đảm hạ tầng giao thông hoặc nguồn nước phục vụ chữa cháy theo quy định của pháp luật, quy chuẩn kỹ thuật trong hoạt động phòng cháy, chữa cháy trên địa bàn quản lý;
+      - Chậm nhất đến ngày 01 tháng 7 năm 2027, Ủy ban nhân dân thành phố trực thuộc trung ương phải hoàn thành việc trang bị và kết nối thiết bị truyền tin báo cháy với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy đối với nhà ở tại thành phố trực thuộc trung ương quy định tại khoản 5 Điều 20 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+      - Chậm nhất đến ngày 01 tháng 7 năm 2027, người đứng đầu cơ sở thuộc diện quản lý về phòng cháy, chữa cháy thuộc danh mục quy định tại Phụ lục I kèm theo Nghị định này phải hoàn thành việc trang bị và kết nối thiết bị truyền tin báo cháy với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy.
+  utter_trach_nhiem_pccc_bo_ubnd_97:
+  - text: |
+      Căn cứ Điều 6 Nghị định 105 quy định
+      - Khoảng cách phòng cháy, chữa cháy giữa các công trình, hạng mục công trình trong cùng lô đất; khoảng cách phòng cháy, chữa cháy từ công trình, hạng mục công trình đến công trình tiếp giáp hoặc ranh giới khu đất; khoảng cách phòng cháy, chữa cháy từ công trình, hạng mục công trình đến các đối tượng tiếp giáp theo quy định của pháp luật chuyên ngành;-  Đường, bãi đỗ, vị trí, lối vào để tiếp cận và tổ chức các hoạt động chữa cháy, cứu nạn, cứu hộ;
+      - Lối thoát nạn, đường thoát nạn, thang bộ thoát nạn, thang máy chữa cháy, lối ra khẩn cấp, lối ra mái, gian lánh nạn;
+      - Bậc chịu lửa phù hợp với quy mô, công năng của công trình; giải pháp phân chia khoang cháy; bố trí mặt bằng, công năng, hạng nguy hiểm cháy và cháy nổ, các bộ phận, cấu kiện, hệ thống kỹ thuật trong công trình để hạn chế, ngăn chặn sự hình thành, phát triển và lan truyền của đám cháy;
+      -  Giải pháp chống khói gồm: phương án thoát khói cho nhà, gian phòng; hệ thống cung cấp không khí bảo vệ chống khói cho giếng thang máy, buồng thang bộ, khoang đệm;
+      - Trường hợp thẩm định thiết kế điều chỉnh hoặc cải tạo thì nội dung xem xét, đánh giá chỉ trong phạm vi điều chỉnh, cải tạo.
+  utter_trach_nhiem_pccc_bo_ubnd_98:
+  - text: |
+      Căn cứ khoản 2 điều 9, nghị định 105/2025/NĐ-CP quy định Nội dung thẩm định thiết kế về phòng cháy và chữa cháy của cơ quan Công an gồm:
+       Hệ thống báo cháy; thiết bị báo cháy độc lập;
+      Hệ thống chữa cháy; bình chữa cháy; phương tiện chữa cháy cơ giới;
+       Phương tiện chiếu sáng sự cố và chỉ dẫn thoát nạn; hệ thống loa thông báo và hướng dẫn thoát nạn;
+      Phương tiện, dụng cụ phá dỡ thô sơ; mặt nạ lọc độc và mặt nạ phòng độc cách ly;
+      Hệ thống điện phục vụ phòng cháy và chữa cháy bao gồm: thiết bị bảo vệ và nguồn điện cấp cho hệ thống phòng cháy và chữa cháy, hệ thống hút khói, hệ thống cung cấp không khí bảo vệ chống khói, thang máy chữa cháy, màn ngăn cháy, rèm ngăn cháy, cửa ngăn cháy;
+      Trường hợp thẩm định thiết kế điều chỉnh hoặc cải tạo thì nội dung xem xét, đánh giá chỉ trong phạm vi điều chỉnh, cải tạo.
+  utter_trach_nhiem_pccc_bo_ubnd_99:
+  - text: |
+      Căn cứ điều 11 nghị định 105/2025/NĐ-CP quy định
+      Cơ quan quản lý chuyên ngành trong công tác thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy có trách nhiệm phối hợp thực hiện các nội dung sau:
+      1. Tham gia ý kiến đối với các nội dung thuộc phạm vi trách nhiệm khi có yêu cầu để phục vụ công tác thẩm định thiết kế về phòng cháy và chữa cháy.
+      2. Cơ quan chuyên môn về xây dựng, cơ quan đăng kiểm chủ trì, phối hợp với cơ quan Công an kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy đối với công trình, phương tiện giao thông trong quá trình kiểm tra công tác nghiệm thu công trình xây dựng, kiểm tra và cấp giấy chứng nhận an toàn kỹ thuật và bảo vệ môi trường khi chủ đầu tư, chủ sở hữu công trình, chủ phương tiện giao thông đề nghị cơ quan quản lý chuyên ngành đồng thời kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy theo trình tự sau:
+      a) Cơ quan chủ trì thành lập đoàn kiểm tra, thông báo cho chủ đầu tư, chủ sở hữu công trình, chủ phương tiện giao thông và cơ quan, đơn vị có liên quan về thời gian, nội dung, thành phần đoàn kiểm tra;
+      b) Cơ quan Công an cử cán bộ phối hợp tham gia đoàn kiểm tra và lập biên bản theo Mẫu số PC16 kèm theo Nghị định này;
+      c) Cơ quan chuyên môn về xây dựng, cơ quan đăng kiểm thông báo kết quả kiểm tra cho chủ đầu tư, chủ sở hữu công trình, chủ phương tiện giao thông theo quy định của pháp luật về xây dựng, pháp luật về đăng kiểm; cơ quan Công an thông báo kết quả kiểm tra theo quy định tại điểm b khoản 3 Điều 10 Nghị định này.
+  utter_trach_nhiem_pccc_bo_ubnd_100:
+  - text: |
+      căn cứ điều 13, điều 14 Nghị định 105/2025/NĐ-CP

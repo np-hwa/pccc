@@ -1,0 +1,403 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời Thẩm quyền kiểm tra của cơ quan công an đối với công trình xây dựng trong quá trình thi công thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế về phòng cháy và chữa cháy được quy định như thế nào
+  steps:
+  - intent: tuan_2_doi_8_1
+  - action: utter_tuan_2_doi_8_1
+
+- rule: Trả lời Thẩm quyền kiểm tra của cơ quan công an đối với phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch quy định tại điểm a tiểu mục 16.1 thuộc mục 16 Phụ lục III Nghị định 105/2025/NĐ-CP được quy định như thế nào
+  steps:
+  - intent: tuan_2_doi_8_2
+  - action: utter_tuan_2_doi_8_2
+
+- rule: Trả lời Đối với cơ sở thuộc nhóm 1 quy định tại Phụ lục II Nghị định 105/2025/NĐ-CP cơ quan chuyên môn về xây dựng kiểm tra định kỳ bao nhiêu lần
+  steps:
+  - intent: tuan_2_doi_8_3
+  - action: utter_tuan_2_doi_8_3
+
+- rule: Trả lời Đối với cơ sở thuộc nhóm 2 quy định tại Phụ lục II Nghị định 105/2025/NĐ-CP này cơ quan chuyên môn về xây dựng kiểm tra định kỳ bao nhiêu lần
+  steps:
+  - intent: tuan_2_doi_8_4
+  - action: utter_tuan_2_doi_8_4
+
+- rule: Trả lời Khi cơ sở thuộc Phụ lục II Nghị định 105/2025/NĐ-CPcó dấu hiệu vi phạm pháp luật về PCCC cơ quan chuyên môn về xây dựng sẽ kiểm tra theo chế độ nào, quy định tại đâu
+  steps:
+  - intent: tuan_2_doi_8_5
+  - action: utter_tuan_2_doi_8_5
+
+- rule: Trả lời Khi cơ sở thuộc Phụ lục II Nghị định 105/2025/NĐ-CP có đơn khiếu nại, tố cáo về vi phạm pháp luật liên quan đến phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ quan chuyên môn về xây dựng sẽ kiểm tra theo chế độ nào, quy định tại đâu
+  steps:
+  - intent: tuan_2_doi_8_6
+  - action: utter_tuan_2_doi_8_6
+
+- rule: Trả lời Khi có yêu cầu phối hợp để phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền đối với cơ sở thuộc Phụ lục II Nghị định 105/2025/NĐ-CP cơ quan chuyên môn về xây dựng sẽ kiểm tra theo chế độ nào, quy định tại đâu
+  steps:
+  - intent: tuan_2_doi_8_7
+  - action: utter_tuan_2_doi_8_7
+
+- rule: Trả lời về Nội dung kiểm tra định kỳ của cơ quan chuyên môn về xây dựng được quy định như thế nào
+  steps:
+  - intent: tuan_2_doi_8_8
+  - action: utter_tuan_2_doi_8_8
+
+- rule: Trả lời về Nội dung kiểm tra đột xuất của cơ quan chuyên môn về xây dựng được quy định như thế nào
+  steps:
+  - intent: tuan_2_doi_8_9
+  - action: utter_tuan_2_doi_8_9
+
+- rule: Trả lời về Thẩm quyền kiểm tra của Ủy ban nhân dân cấp xã được quy định tại đâu
+  steps:
+  - intent: tuan_2_doi_8_10
+  - action: utter_tuan_2_doi_8_10
+
+- rule: Trả lời về Đối với cơ sở thuộc Phụ lục I Nghị định 105/2025/NĐ-CP UBND cấp xã tổ chức kiểm tra định kỳ bao nhiêu lần
+  steps:
+  - intent: tuan_2_doi_8_11
+  - action: utter_tuan_2_doi_8_11
+
+- rule: Trả lời về Các cơ sở có nguy hiểm về cháy, nổ quy định tại Phụ lục II Nghị định 105/2025/NĐ-CP UBND có thẩm quyền kiểm tra không
+  steps:
+  - intent: tuan_2_doi_8_12
+  - action: utter_tuan_2_doi_8_12
+
+- rule: Trả lời về Đối với cơ sở thuộc diện quản lí có dấu hiệu vi phạm pháp luật UBND cấp xã kiểm tra theo chế độ nào
+  steps:
+  - intent: tuan_2_doi_8_13
+  - action: utter_tuan_2_doi_8_13
+
+- rule: Trả lời về Đối với cơ sở thuộc diện quản lí có đơn khiếu nại, tố cáo về vi phạm pháp luật liên quan PCCC UBND cấp xã kiểm tra theo chế độ nào
+  steps:
+  - intent: tuan_2_doi_8_14
+  - action: utter_tuan_2_doi_8_14
+
+- rule: Trả lời Theo yêu cầu phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền UBND cấp xã kiểm tra theo chế độ nào đối với - nhà ở, nhà ở kết hợp sản xuất, kinh doanh và các cơ sở thuộc diện quản lí
+  steps:
+  - intent: tuan_2_doi_8_15
+  - action: utter_tuan_2_doi_8_15
+
+- rule: Trả lời về Đối với cơ sở thuộc Phụ lục II Nghị định 105/2025/NĐ-CP UBND cấp xã có thẩm quyền kiểm tra đột xuất khi có dấu hiệu vi phạm pháp luật về PCCC không
+  steps:
+  - intent: tuan_2_doi_8_16
+  - action: utter_tuan_2_doi_8_16
+
+- rule: Trả lời về Nội dung kiểm tra định kỳ của UBND cấp xã được quy định như thế nào
+  steps:
+  - intent: tuan_2_doi_8_17
+  - action: utter_tuan_2_doi_8_17
+
+- rule: Trả lời về Nội dung kiểm tra đột xuất của UBND cấp xã được quy định như thế nào
+  steps:
+  - intent: tuan_2_doi_8_18
+  - action: utter_tuan_2_doi_8_18
+
+- rule: Trả lời Thẩm quyền kiểm tra của cơ quan đăng kiểm được quy định tại đâu
+  steps:
+  - intent: tuan_2_doi_8_19
+  - action: utter_tuan_2_doi_8_19
+
+- rule: Trả lời về Phương tiện giao thông đường sắt thuộc thẩm quyền kiểm tra của cơ quan nào
+  steps:
+  - intent: tuan_2_doi_8_20
+  - action: utter_tuan_2_doi_8_20
+
+- rule: Trả lời Nội dung Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định thuộc thẩm quyền kiểm tra của cơ quan nào
+  steps:
+  - intent: tuan_2_doi_8_21
+  - action: utter_tuan_2_doi_8_21
+
+- rule: Trả lời Nội dung kiểm tra đối với cơ sở - Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy theo quy định thuộc thẩm quyền kiểm tra của cơ quan nào
+  steps:
+  - intent: tuan_2_doi_8_22
+  - action: utter_tuan_2_doi_8_22
+
+- rule: Trả lời Nội dung kiểm tra đối với cơ sở Lắp đặt, duy trì hoạt động của thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy; khai báo, cập nhật dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định theo quy định thuộc thẩm quyền kiểm tra của cơ quan nào
+  steps:
+  - intent: tuan_2_doi_8_23
+  - action: utter_tuan_2_doi_8_23
+
+- rule: Trả lời Nội dung kiểm tra đối với đối với công trình xây dựng trong quá trình thi công thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế về phòng cháy và chữa cháy - Duy trì các biển cấm, biển báo, biển chỉ dẫn theo quy định có thuộc thẩm quyền kiểm tra của cơ quan công an không
+  steps:
+  - intent: tuan_2_doi_8_24
+  - action: utter_tuan_2_doi_8_24
+
+- rule: Trả lời Nội dung kiểm tra đối với đối với công trình xây dựng trong quá trình thi công thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế về phòng cháy và chữa cháy - Chấp hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định có thuộc thẩm quyền kiểm tra của cơ quan công an không
+  steps:
+  - intent: tuan_2_doi_8_25
+  - action: utter_tuan_2_doi_8_25
+
+- rule: Trả lời Nội dung kiểm tra đối với đối với công trình xây dựng trong quá trình thi công thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế về phòng cháy và chữa cháy - Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy theo quy định có thuộc thẩm quyền kiểm tra của cơ quan công an không
+  steps:
+  - intent: tuan_2_doi_8_26
+  - action: utter_tuan_2_doi_8_26
+
+- rule: Trả lời Nội dung kiểm tra đối với đối với công trình xây dựng trong quá trình thi công thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế về phòng cháy và chữa cháy -Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định có thuộc thẩm quyền kiểm tra của cơ quan công an không
+  steps:
+  - intent: tuan_2_doi_8_27
+  - action: utter_tuan_2_doi_8_27
+
+- rule: Trả lời Nội dung kiểm tra đối với phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch có sức chở từ 50 người trở lên quy định tại mục 16 Phụ lục III - Duy trì các biển cấm, biển báo, biển chỉ dẫn có thuộc thẩm quyền kiểm tra của cơ quan công an không
+  steps:
+  - intent: tuan_2_doi_8_28
+  - action: utter_tuan_2_doi_8_28
+
+- rule: Trả lời Nội dung kiểm tra đối với phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch có sức chở từ 50 người trở lên quy định tại mục 16 Phụ lục III - Chấp hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ có thuộc thẩm quyền kiểm tra của cơ quan công an không
+  steps:
+  - intent: tuan_2_doi_8_29
+  - action: utter_tuan_2_doi_8_29
+
+- rule: Trả lời Nội dung kiểm tra đối với phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch có sức chở từ 50 người trở lên quy định tại mục 16 Phụ lục III - Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy có thuộc thẩm quyền kiểm tra của cơ quan công an không
+  steps:
+  - intent: tuan_2_doi_8_30
+  - action: utter_tuan_2_doi_8_30
+
+- rule: Trả lời Nội dung kiểm tra đối với phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch có sức chở từ 50 người trở lên quy định tại mục 16 Phụ lục III - Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định có thuộc thẩm quyền kiểm tra của cơ quan công an không
+  steps:
+  - intent: tuan_2_doi_8_31
+  - action: utter_tuan_2_doi_8_31
+
+- rule: Trả lời Nội dung đối với cở sở - Duy trì khoảng cách phòng cháy, chữa cháy, đường, bãi đỗ, khoảng trống phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định có thuộc thẩm quyền kiểm tra của cán bộ chuyên môn về xây dựng thuộc UBND cấp tỉnh không
+  steps:
+  - intent: tuan_2_doi_8_32
+  - action: utter_tuan_2_doi_8_32
+
+- rule: Trả lời Nội dung đối với cở sở - Duy trì giải pháp thoát nạn, ngăn cháy, chống cháy lan, chống khói theo quy định có thuộc thẩm quyền kiểm tra của cán bộ chuyên môn về xây dựng thuộc UBND cấp tỉnh không
+  steps:
+  - intent: tuan_2_doi_8_33
+  - action: utter_tuan_2_doi_8_33
+
+- rule: Trả lời Nội dung đối với cở sở thuộc thẩm quyền quản lý -Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định có thuộc thẩm quyền kiểm tra của UBND cấp xã không
+  steps:
+  - intent: tuan_2_doi_8_34
+  - action: utter_tuan_2_doi_8_34
+
+- rule: Trả lời Nội dung đối với cở sở thuộc thẩm quyền quản lý - Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy có thuộc thẩm quyền kiểm tra của UBND cấp xã không
+  steps:
+  - intent: tuan_2_doi_8_35
+  - action: utter_tuan_2_doi_8_35
+
+- rule: Trả lời Nội dung đối với cở sở thuộc thẩm quyền quản lý - Lắp đặt, duy trì hoạt động của thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy; khai báo, cập nhật dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định có thuộc thẩm quyền kiểm tra của UBND cấp xã không
+  steps:
+  - intent: tuan_2_doi_8_36
+  - action: utter_tuan_2_doi_8_36
+
+- rule: Trả lời Nội dung đối với cở sở thuộc thẩm quyền quản lý - Duy trì khoảng cách phòng cháy, chữa cháy, đường, bãi đỗ, khoảng trống phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ có thuộc thẩm quyền kiểm tra của UBND cấp xã không
+  steps:
+  - intent: tuan_2_doi_8_37
+  - action: utter_tuan_2_doi_8_37
+
+- rule: Trả lời Nội dung đối với cở sở thuộc thẩm quyền quản lý - Duy trì giải pháp thoát nạn, ngăn cháy, chống cháy lan, chống khói có thuộc thẩm quyền kiểm tra của UBND cấp xã không
+  steps:
+  - intent: tuan_2_doi_8_38
+  - action: utter_tuan_2_doi_8_38
+
+- rule: Trả lời Nội dung đối với cở sở thuộc thẩm quyền quản lý - Thực hiện trách nhiệm phòng cháy, chữa cháy, cứu nạn, cứu hộ của chủ hộ gia đình trực tiếp sử dụng nhà ở, người thuê, mượn, ở nhờ nhà ở theo quy định tại khoản 6 và khoản 8 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ có thuộc thẩm quyền kiểm tra của UBND cấp xã không
+  steps:
+  - intent: tuan_2_doi_8_39
+  - action: utter_tuan_2_doi_8_39
+
+- rule: Trả lời Chủ phương tiện giao thông có trách nhiệm tự kiểm tra về việc - Duy trì các biển cấm, biển báo, biển chỉ dẫn đối với phương tiện giao thông thuộc phạm vi quản lý không
+  steps:
+  - intent: tuan_2_doi_8_40
+  - action: utter_tuan_2_doi_8_40
+
+- rule: Trả lời về Thẩm quyền kiểm tra của Ủy ban nhân dân cấp tỉnh
+  steps:
+  - intent: tuan_2_doi_8_41
+  - action: utter_tuan_2_doi_8_41
+
+- rule: Trả lời về Thẩm quyền kiểm tra của Ủy ban nhân dân cấp xã
+  steps:
+  - intent: tuan_2_doi_8_42
+  - action: utter_tuan_2_doi_8_42
+
+- rule: Trả lời về Đối với cơ sở thuộc nhóm 1 quy định tại Phụ lục II Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ số lần kiểm tra định kỳ trên năm của cơ quan Công an được quy định như thế nào
+  steps:
+  - intent: tuan_2_doi_8_43
+  - action: utter_tuan_2_doi_8_43
+
+- rule: Trả lời về Đối với cơ sở thuộc nhóm 2 quy định tại Phụ lục II Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ số lần kiểm tra định kỳ trên năm của cơ quan Công an được quy định như thế nào
+  steps:
+  - intent: tuan_2_doi_8_44
+  - action: utter_tuan_2_doi_8_44
+
+- rule: Trả lời về Thẩm quyền kiểm tra của cơ quan chuyên môn về xây dựng được quy định như thế nào
+  steps:
+  - intent: tuan_2_doi_8_45
+  - action: utter_tuan_2_doi_8_45
+
+- rule: Trả lời về Thẩm quyền kiểm tra của người đứng đầu cơ sở
+  steps:
+  - intent: tuan_2_doi_8_46
+  - action: utter_tuan_2_doi_8_46
+
+- rule: Trả lời về Thẩm quyền kiểm tra của chủ phương tiện giao thông
+  steps:
+  - intent: tuan_2_doi_8_47
+  - action: utter_tuan_2_doi_8_47
+
+- rule: Trả lời Đối với cơ sở quy định tại Phụ lục II Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ thì Người đứng đầu cơ sở hoặc người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở kiểm tra định kỳ quy định như thế nào
+  steps:
+  - intent: tuan_2_doi_8_48
+  - action: utter_tuan_2_doi_8_48
+
+- rule: Trả lời Đối với cơ sở quy định tại Phụ lục I Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ thì Người đứng đầu cơ sở hoặc người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở kiểm tra định kỳ quy định như thế nào
+  steps:
+  - intent: tuan_2_doi_8_49
+  - action: utter_tuan_2_doi_8_49
+
+- rule: Trả lời về Cơ quan chuyên môn về xây dựng thuộc UBND cấo tỉnh tổ chức kiểm tra đột xuất trong các trường hợp nào
+  steps:
+  - intent: tuan_2_doi_8_50
+  - action: utter_tuan_2_doi_8_50
+
+- rule: Trả lời Cơ quan công an được quyền kiểm tra đột xuất khi nào
+  steps:
+  - intent: tuan_2_doi_8_51
+  - action: utter_tuan_2_doi_8_51
+
+- rule: Trả lời Kiểm tra định kỳ, đột xuất của cơ quan Công an đối với các cơ sở gồm những nội dung nào
+  steps:
+  - intent: tuan_2_doi_8_52
+  - action: utter_tuan_2_doi_8_52
+
+- rule: Trả lời Nội dung kiểm tra định kỳ, đột xuất của UBND cấp xã
+  steps:
+  - intent: tuan_2_doi_8_53
+  - action: utter_tuan_2_doi_8_53
+
+- rule: Trả lời về Nội dung, thẩm quyền kiểm tra về phòng cháy, chữa cháy được quy dịnh tại đâu -
+  steps:
+  - intent: tuan_2_doi_8_54
+  - action: utter_tuan_2_doi_8_54
+
+- rule: Trả lời về Trình tự, thủ tục kiểm tra về phòng cháy, chữa cháy được quy dịnh tại đâu -
+  steps:
+  - intent: tuan_2_doi_8_55
+  - action: utter_tuan_2_doi_8_55
+
+- rule: Trả lời Đối với cơ sở thuộc diện quản lý của UBND xã, số lần kiểm tra định kỳ trên năm  quy định như thế nào
+  steps:
+  - intent: tuan_2_doi_8_56
+  - action: utter_tuan_2_doi_8_56
+
+- rule: Trả lời Cơ quan chuyên môn về xây dựng thuộc UBND cấp xã tổ chức kiểm tra đột xuất đối với cơ sở quản lý trong những trường hợp nào
+  steps:
+  - intent: tuan_2_doi_8_57
+  - action: utter_tuan_2_doi_8_57
+
+- rule: Trả lời Ủy ban nhân dân cấp tỉnh phân công cơ quan chuyên môn về xây dựng tổ chức kiểm tra định kỳ như nào
+  steps:
+  - intent: tuan_2_doi_8_58
+  - action: utter_tuan_2_doi_8_58
+
+- rule: Trả lời UBND cấp xã được quyền kiểm tra đột xuất khi nào
+  steps:
+  - intent: tuan_2_doi_8_59
+  - action: utter_tuan_2_doi_8_59
+
+- rule: Trả lời Nội dung kiểm tra định kỳ, đột xuất được quy định tại văn bản nào
+  steps:
+  - intent: tuan_2_doi_8_60
+  - action: utter_tuan_2_doi_8_60
+
+- rule: Trả lời về Người đứng đầu cơ sở, chủ phương tiện giao thông, chủ đầu tư, chủ sở hữu công trình, chủ hộ gia đình, người thuê, mượn, ở nhờ nhà ở quyết định thời gian, phạm vi và hình thức ghi nhận kết quả tự kiểm tra thường xuyên đối với cơ sở, phương tiện giao thông, công trình xây dựng trong quá trình thi công, nhà ở, nhà ở kết hợp sản xuất, kinh doanh thuộc phạm vi quản lý không
+  steps:
+  - intent: tuan_2_doi_8_61
+  - action: utter_tuan_2_doi_8_61
+
+- rule: Trả lời về Số lần tối thiểu người đứng đầu cơ sở, chủ phương tiện giao thông, chủ đầu tư, chủ sở hữu công trình, chủ hộ gia đình, người thuê, mượn, ở nhờ nhà ở quyết định thời gian, phạm vi và hình thức ghi nhận kết quả tự kiểm tra thường xuyên đối với cơ sở, phương tiện giao thông, công trình xây dựng trong quá trình thi công, nhà ở, nhà ở kết hợp sản xuất, kinh doanh thuộc phạm vi quản lý
+  steps:
+  - intent: tuan_2_doi_8_62
+  - action: utter_tuan_2_doi_8_62
+
+- rule: Trả lời Người đứng đầu cơ sở hoặc người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở kiểm tra định kỳ - 06 tháng một lần đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này, 01 năm một lần đối với các cơ sở còn lại thuộc Phụ lục I kèm theo Nghị định này, kết thúc kiểm tra có phải  lập biên bản theo Mẫu số PC02 kèm theo Nghị định này hay không
+  steps:
+  - intent: tuan_2_doi_8_63
+  - action: utter_tuan_2_doi_8_63
+
+- rule: Trả lời Người đứng đầu cơ sở hoặc người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở kiểm tra định kỳ - 06 tháng một lần đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này, 01 năm một lần đối với các cơ sở còn lại thuộc Phụ lục I kèm theo Nghị định này có đúng không
+  steps:
+  - intent: tuan_2_doi_8_64
+  - action: utter_tuan_2_doi_8_64
+
+- rule: Trả lời về Nội dung kiểm tra về việc  lắp đặt, duy trì hoạt động của thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy theo được quy định tại đâu"
+  steps:
+  - intent: tuan_2_doi_8_65
+  - action: utter_tuan_2_doi_8_65
+
+- rule: Trả lời Nội dung kiểm tra đối với cơ sở thuộc Phụ lục II Nghị định 105/2025/NĐ-CP được quy định tại đâu
+  steps:
+  - intent: tuan_2_doi_8_66
+  - action: utter_tuan_2_doi_8_66
+
+- rule: Trả lời Nội dung kiểm tra đối với công trình trong quá trình thi công thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế về PCCC được quy định tại đâu
+  steps:
+  - intent: tuan_2_doi_8_67
+  - action: utter_tuan_2_doi_8_67
+
+- rule: Trả lời Nội dung kiểm tra đối với phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch có sức chở người từ 50 người đổ lên được quy định tại đâu
+  steps:
+  - intent: tuan_2_doi_8_68
+  - action: utter_tuan_2_doi_8_68
+
+- rule: Trả lời Cơ quan chuyên môn về xây dựng có những hình thức tổ chức kiểm tra nào
+  steps:
+  - intent: tuan_2_doi_8_69
+  - action: utter_tuan_2_doi_8_69
+
+- rule: Trả lời Cơ quan chuyên môn về xây dựng tổ chức kiểm tra đối với đối tượng cơ sở nào
+  steps:
+  - intent: tuan_2_doi_8_70
+  - action: utter_tuan_2_doi_8_70
+
+- rule: Trả lời Cơ quan chuyên môn về xây dựng tổ chức kiểm tra định kỳ đối với đối tượng cơ sở nào 01 năm một lần
+  steps:
+  - intent: tuan_2_doi_8_71
+  - action: utter_tuan_2_doi_8_71
+
+- rule: Trả lời Cơ quan chuyên môn về xây dựng tổ chức kiểm tra định kỳ đối với đối tượng cơ sở nào 02 năm một lần
+  steps:
+  - intent: tuan_2_doi_8_72
+  - action: utter_tuan_2_doi_8_72
+
+- rule: Trả lời Quy trình kiểm tra định kỳ đối với cơ sở có nguy hiểm cháy, nổ
+  steps:
+  - intent: tuan_2_doi_8_73
+  - action: utter_tuan_2_doi_8_73
+
+- rule: Trả lời Quy trình kiểm tra định kỳ đối với phương tiện thủy nội địa vận tải hành khách,tàu thủy lưu trú du lịch có sức chở người từ 50 người trở lên
+  steps:
+  - intent: tuan_2_doi_8_74
+  - action: utter_tuan_2_doi_8_74
+
+- rule: Trả lời Quy trình kiểm tra định kỳ đối với công trình xây dựng trong quá trình thi công thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế về PCCC
+  steps:
+  - intent: tuan_2_doi_8_75
+  - action: utter_tuan_2_doi_8_75
+
+- rule: Trả lời Nhiệm vụ sau khi kết thúc kiểm tra định kỳ, đột xuất
+  steps:
+  - intent: tuan_2_doi_8_76
+  - action: utter_tuan_2_doi_8_76
+
+- rule: Trả lời Nội dung kiểm tra định kỳ, đột xuất của cơ quan chuyên môn về xây dựng
+  steps:
+  - intent: tuan_2_doi_8_77
+  - action: utter_tuan_2_doi_8_77
+
+- rule: Trả lời Ủy ban nhân dân cấp xã thực hiện kiểm tra định kỳ về phòng cháy, chữa cháy đối với cơ sở trong phạm vi quản lý theo trình tự, thủ tục
+  steps:
+  - intent: tuan_2_doi_8_78
+  - action: utter_tuan_2_doi_8_78
+
+- rule: Trả lời Người đứng đầu cơ sở, chủ hộ gia đình, chủ phương tiện giao thông, chủ đầu tư, chủ sở hữu công trình  có trách nhiệm gì khi nhận được thông báo kiểm tra
+  steps:
+  - intent: tuan_2_doi_8_79
+  - action: utter_tuan_2_doi_8_79
+
+- rule: Trả lời Trình tự, thủ tục kiểm tra về phòng cháy, chữa cháy được quy định ở đâu
+  steps:
+  - intent: tuan_2_doi_8_80
+  - action: utter_tuan_2_doi_8_80
+

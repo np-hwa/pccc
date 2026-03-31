@@ -1,0 +1,333 @@
+version: '3.1'
+
+intents:
+- tuyen_truyen_boi_duong_pccc_1
+- tuyen_truyen_boi_duong_pccc_2
+- tuyen_truyen_boi_duong_pccc_3
+- tuyen_truyen_boi_duong_pccc_4
+- tuyen_truyen_boi_duong_pccc_5
+- tuyen_truyen_boi_duong_pccc_6
+- tuyen_truyen_boi_duong_pccc_7
+- tuyen_truyen_boi_duong_pccc_8
+- tuyen_truyen_boi_duong_pccc_9
+- tuyen_truyen_boi_duong_pccc_10
+- tuyen_truyen_boi_duong_pccc_11
+- tuyen_truyen_boi_duong_pccc_12
+- tuyen_truyen_boi_duong_pccc_13
+- tuyen_truyen_boi_duong_pccc_14
+- tuyen_truyen_boi_duong_pccc_15
+- tuyen_truyen_boi_duong_pccc_16
+- tuyen_truyen_boi_duong_pccc_17
+- tuyen_truyen_boi_duong_pccc_18
+- tuyen_truyen_boi_duong_pccc_19
+- tuyen_truyen_boi_duong_pccc_20
+- tuyen_truyen_boi_duong_pccc_21
+- tuyen_truyen_boi_duong_pccc_22
+- tuyen_truyen_boi_duong_pccc_23
+- tuyen_truyen_boi_duong_pccc_24
+- tuyen_truyen_boi_duong_pccc_25
+- tuyen_truyen_boi_duong_pccc_26
+- tuyen_truyen_boi_duong_pccc_27
+- tuyen_truyen_boi_duong_pccc_28
+- tuyen_truyen_boi_duong_pccc_29
+- tuyen_truyen_boi_duong_pccc_30
+- tuyen_truyen_boi_duong_pccc_31
+- tuyen_truyen_boi_duong_pccc_32
+- tuyen_truyen_boi_duong_pccc_33
+- tuyen_truyen_boi_duong_pccc_34
+- tuyen_truyen_boi_duong_pccc_35
+- tuyen_truyen_boi_duong_pccc_36
+- tuyen_truyen_boi_duong_pccc_37
+- tuyen_truyen_boi_duong_pccc_38
+- tuyen_truyen_boi_duong_pccc_39
+- tuyen_truyen_boi_duong_pccc_40
+- tuyen_truyen_boi_duong_pccc_41
+- tuyen_truyen_boi_duong_pccc_42
+- tuyen_truyen_boi_duong_pccc_43
+- tuyen_truyen_boi_duong_pccc_44
+- tuyen_truyen_boi_duong_pccc_45
+- tuyen_truyen_boi_duong_pccc_46
+- tuyen_truyen_boi_duong_pccc_47
+- tuyen_truyen_boi_duong_pccc_48
+- tuyen_truyen_boi_duong_pccc_49
+- tuyen_truyen_boi_duong_pccc_50
+- tuyen_truyen_boi_duong_pccc_51
+- tuyen_truyen_boi_duong_pccc_52
+- tuyen_truyen_boi_duong_pccc_53
+- tuyen_truyen_boi_duong_pccc_54
+- tuyen_truyen_boi_duong_pccc_55
+- tuyen_truyen_boi_duong_pccc_56
+- tuyen_truyen_boi_duong_pccc_57
+- tuyen_truyen_boi_duong_pccc_58
+- tuyen_truyen_boi_duong_pccc_59
+- tuyen_truyen_boi_duong_pccc_60
+
+responses:
+  utter_tuyen_truyen_boi_duong_pccc_1:
+  - text: |
+      Theo điểm a, khoản 3 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Người đứng đầu cơ sở có trách nhiệm: Tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ; tổ chức huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho các đối tượng thuộc phạm vi quản lý.
+  utter_tuyen_truyen_boi_duong_pccc_2:
+  - text: |
+      Theo điểm a, khoản 4 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Chủ phương tiện giao thông có trách nhiệm: Tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ; tổ chức huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho các đối tượng thuộc phạm vi quản lý.
+  utter_tuyen_truyen_boi_duong_pccc_3:
+  - text: |
+      Theo điểm b, khoản 6 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Chủ hộ gia đình trực tiếp sử dụng nhà ở mà không phải là người đứng đầu cơ sở có trách nhiệm: Tuyên truyền, đôn đốc, nhắc nhở thành viên khác trong gia đình thực hiện pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+  utter_tuyen_truyen_boi_duong_pccc_4:
+  - text: |
+      Theo điểm a, khoản 8 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Trách nhiệm về tuyên truyền đối với trường hợp thuê, mượn, ở nhờ nhà: Người cho thuê, cho mượn, cho ở nhờ nhà ở có trách nhiệm tuyên truyền, đôn đốc, nhắc nhở người thuê, mượn, ở nhờ thực hiện quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+  utter_tuyen_truyen_boi_duong_pccc_5:
+  - text: |
+      Theo Điều 9 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      1. Cơ quan quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ chủ trì, phối hợp với các cơ quan, tổ chức, cá nhân có liên quan thực hiện tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+      2. Cơ quan thông tin, truyền thông có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ trên các phương tiện thông tin đại chúng.
+      3. Bộ Giao thông vận tải chủ trì, phối hợp với Bộ Công an tích hợp, lồng ghép kiến thức, pháp luật và kỹ năng phòng cháy, chữa cháy, cứu nạn, cứu hộ vào nội dung đào tạo lái xe.
+      4. Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội, trong phạm vi nhiệm vụ, quyền hạn của mình, chủ trì, phối hợp với Bộ Công an và Bộ, cơ quan ngang Bộ có liên quan xây dựng, tích hợp, lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy và bảo đảm điều kiện thực hiện trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học phù hợp với từng cấp học, ngành học.
+      5. Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý.
+      6. Đơn vị lực lượng vũ trang nhân dân, cơ quan, tổ chức, cơ sở giáo dục có trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật, hướng dẫn kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng thuộc phạm vi quản lý.
+  utter_tuyen_truyen_boi_duong_pccc_6:
+  - text: |
+      Theo khoản 1 Điều 9 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Cơ quan quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ chủ trì, phối hợp với các cơ quan, tổ chức, cá nhân có liên quan thực hiện tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+  utter_tuyen_truyen_boi_duong_pccc_7:
+  - text: |
+      Theo khoản 2 Điều 9 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Cơ quan thông tin, truyền thông có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ trên các phương tiện thông tin đại chúng.
+  utter_tuyen_truyen_boi_duong_pccc_8:
+  - text: |
+      Theo khoản 3 Điều 9 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Bộ Giao thông vận tải chủ trì, phối hợp với Bộ Công an tích hợp, lồng ghép kiến thức, pháp luật và kỹ năng phòng cháy, chữa cháy, cứu nạn, cứu hộ vào nội dung đào tạo lái xe.
+  utter_tuyen_truyen_boi_duong_pccc_9:
+  - text: |
+      Theo khoản 4 Điều 9 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội, trong phạm vi nhiệm vụ, quyền hạn của mình, chủ trì, phối hợp với Bộ Công an và Bộ, cơ quan ngang Bộ có liên quan xây dựng, tích hợp, lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy và bảo đảm điều kiện thực hiện trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học phù hợp với từng cấp học, ngành học.
+  utter_tuyen_truyen_boi_duong_pccc_10:
+  - text: |
+      Theo khoản 5 Điều 9 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý.
+  utter_tuyen_truyen_boi_duong_pccc_11:
+  - text: |
+      Theo khoản 5 Điều 9 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý.
+  utter_tuyen_truyen_boi_duong_pccc_12:
+  - text: |
+      Theo khoản 6 Điều 9 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Đơn vị lực lượng vũ trang nhân dân, cơ quan, tổ chức, cơ sở giáo dục có trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật, hướng dẫn kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng thuộc phạm vi quản lý.
+  utter_tuyen_truyen_boi_duong_pccc_13:
+  - text: |
+      Theo khoản 6 Điều 9 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Đơn vị lực lượng vũ trang nhân dân, cơ quan, tổ chức, cơ sở giáo dục có trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật, hướng dẫn kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng thuộc phạm vi quản lý.
+  utter_tuyen_truyen_boi_duong_pccc_14:
+  - text: |
+      Theo khoản 4 Điều 24 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Đơn vị bán lẻ điện có trách nhiệm tuyên truyền, hướng dẫn về bảo đảm an toàn sử dụng điện trong sinh hoạt, sản xuất và thực hiện các nhiệm vụ khác về an toàn sử dụng điện theo quy định của pháp luật về điện lực.
+  utter_tuyen_truyen_boi_duong_pccc_15:
+  - text: |
+      Theo điểm a, khoản 2 Điều 38 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Trách nhiệm tuyên truyền của lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở: Tuyên truyền, phổ biến kiến thức, pháp luật, kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho các đối tượng thuộc phạm vi quản lý; xây dựng phong trào quần chúng tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_tuyen_truyen_boi_duong_pccc_16:
+  - text: |
+      Theo điểm a, khoản 2 Điều 38 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Trách nhiệm tuyên truyền của lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành: Tuyên truyền, phổ biến kiến thức, pháp luật, kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho các đối tượng thuộc phạm vi quản lý; xây dựng phong trào quần chúng tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_tuyen_truyen_boi_duong_pccc_17:
+  - text: |
+      Theo điểm a, khoản 2 Điều 38 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Trách nhiệm tuyên truyền của lực lượng dân phòng: Tuyên truyền, phổ biến kiến thức, pháp luật, kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho các đối tượng thuộc phạm vi quản lý; xây dựng phong trào quần chúng tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_tuyen_truyen_boi_duong_pccc_18:
+  - text: |
+      Theo khoản 2 Điều 41 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Trách nhiệm tuyên truyền của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ: Tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ; hướng dẫn xây dựng phong trào toàn dân tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ; huấn luyện, bồi dưỡng nghiệp vụ, kiến thức, kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_tuyen_truyen_boi_duong_pccc_19:
+  - text: |
+      Theo khoản 1 Điều 45 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ bao gồm:
+      a) Chủ tịch, Phó Chủ tịch Ủy ban nhân dân cấp xã;
+      b) Trưởng thôn, Tổ trưởng tổ dân phố;
+      c) Người đứng đầu cơ sở;
+      d) Thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở; thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành; thành viên Đội dân phòng;
+      đ) Người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở; người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở;
+      e) Người làm việc trong môi trường nguy hiểm cháy, nổ hoặc thường xuyên tiếp xúc với chất, hàng hóa nguy hiểm về cháy, nổ;
+      g) Người điều khiển phương tiện, người làm việc trên phương tiện giao thông quy định tại khoản 10 Điều 2 của Luật này;
+      h) Người đã đăng ký tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ tình nguyện;
+      i) Đối tượng khác có nhu cầu.
+  utter_tuyen_truyen_boi_duong_pccc_20:
+  - text: |
+      Theo khoản 1 Điều 45 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 quy định: 
+      Nội dung huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ bao gồm:
+      a) Quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+      b) Kiến thức, kỹ năng về phòng cháy;
+      c) Kiến thức, kỹ năng về chữa cháy;
+      d) Kiến thức, kỹ năng thoát nạn, cứu nạn;
+      đ) Các nội dung khác phù hợp với từng đối tượng quy định tại khoản 1 Điều này.
+  utter_tuyen_truyen_boi_duong_pccc_21:
+  - text: |
+      Theo điểm a,c khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+       Đối với thành viên Đội dân phòng mỗi ngày được bồi dưỡng một khoản tiền bằng 0,6 ngày lương tối thiểu vùng;
+      Trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được nghỉ làm việc, hưởng nguyên lương và các chế độ khác đang được đơn vị quản lý trực tiếp chi trả; được bố trí nơi ăn, nơi nghỉ, thanh toán tiền tàu, xe đi, về;
+  utter_tuyen_truyen_boi_duong_pccc_22:
+  - text: |
+      Theo điểm a,c khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+       Đối với thành viên Đội dân phòng mỗi ngày được bồi dưỡng một khoản tiền bằng 0,6 ngày lương tối thiểu vùng;
+      Trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được nghỉ làm việc, hưởng nguyên lương và các chế độ khác đang được đơn vị quản lý trực tiếp chi trả; được bố trí nơi ăn, nơi nghỉ, thanh toán tiền tàu, xe đi, về;
+  utter_tuyen_truyen_boi_duong_pccc_23:
+  - text: |
+      Theo điểm b,c khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+       Đối với thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở mỗi ngày được bồi dưỡng một khoản tiền bằng 0,3 ngày lương tối thiểu vùng;
+      Trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được nghỉ làm việc, hưởng nguyên lương và các chế độ khác đang được đơn vị quản lý trực tiếp chi trả; được bố trí nơi ăn, nơi nghỉ, thanh toán tiền tàu, xe đi, về;
+  utter_tuyen_truyen_boi_duong_pccc_24:
+  - text: |
+      Theo điểm b,c khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+       Đối với thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở mỗi ngày được bồi dưỡng một khoản tiền bằng 0,3 ngày lương tối thiểu vùng;
+      Trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được nghỉ làm việc, hưởng nguyên lương và các chế độ khác đang được đơn vị quản lý trực tiếp chi trả; được bố trí nơi ăn, nơi nghỉ, thanh toán tiền tàu, xe đi, về;
+  utter_tuyen_truyen_boi_duong_pccc_25:
+  - text: |
+      Theo điểm b,c khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+       Đối với thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành mỗi ngày được bồi dưỡng một khoản tiền bằng 0,3 ngày lương tối thiểu vùng;
+      Trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được nghỉ làm việc, hưởng nguyên lương và các chế độ khác đang được đơn vị quản lý trực tiếp chi trả; được bố trí nơi ăn, nơi nghỉ, thanh toán tiền tàu, xe đi, về;
+  utter_tuyen_truyen_boi_duong_pccc_26:
+  - text: |
+      Theo điểm b,c khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+       Đối với thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành mỗi ngày được bồi dưỡng một khoản tiền bằng 0,3 ngày lương tối thiểu vùng;
+      Trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được nghỉ làm việc, hưởng nguyên lương và các chế độ khác đang được đơn vị quản lý trực tiếp chi trả; được bố trí nơi ăn, nơi nghỉ, thanh toán tiền tàu, xe đi, về;
+  utter_tuyen_truyen_boi_duong_pccc_27:
+  - text: |
+      Theo điểm b,c khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+       Đối với người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở mỗi ngày được bồi dưỡng một khoản tiền bằng 0,3 ngày lương tối thiểu vùng;
+      Trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được nghỉ làm việc, hưởng nguyên lương và các chế độ khác đang được đơn vị quản lý trực tiếp chi trả; được bố trí nơi ăn, nơi nghỉ, thanh toán tiền tàu, xe đi, về;
+  utter_tuyen_truyen_boi_duong_pccc_28:
+  - text: |
+      Theo điểm b,c khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+       Đối với người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở mỗi ngày được bồi dưỡng một khoản tiền bằng 0,3 ngày lương tối thiểu vùng;
+      Trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được nghỉ làm việc, hưởng nguyên lương và các chế độ khác đang được đơn vị quản lý trực tiếp chi trả; được bố trí nơi ăn, nơi nghỉ, thanh toán tiền tàu, xe đi, về;
+  utter_tuyen_truyen_boi_duong_pccc_29:
+  - text: |
+      Theo điểm b,c khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+       Đối với người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở mỗi ngày được bồi dưỡng một khoản tiền bằng 0,3 ngày lương tối thiểu vùng;
+      Trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được nghỉ làm việc, hưởng nguyên lương và các chế độ khác đang được đơn vị quản lý trực tiếp chi trả; được bố trí nơi ăn, nơi nghỉ, thanh toán tiền tàu, xe đi, về;
+  utter_tuyen_truyen_boi_duong_pccc_30:
+  - text: |
+      Theo điểm b,c khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+       Đối với người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở mỗi ngày được bồi dưỡng một khoản tiền bằng 0,3 ngày lương tối thiểu vùng;
+      Trong thời gian tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được nghỉ làm việc, hưởng nguyên lương và các chế độ khác đang được đơn vị quản lý trực tiếp chi trả; được bố trí nơi ăn, nơi nghỉ, thanh toán tiền tàu, xe đi, về;
+  utter_tuyen_truyen_boi_duong_pccc_31:
+  - text: |
+      Theo điểm d khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+      Cơ quan, tổ chức trực tiếp quản lý thành viên đội dân phòng có trách nhiệm chi trả tiền bồi dưỡng.
+  utter_tuyen_truyen_boi_duong_pccc_32:
+  - text: |
+      Theo điểm d khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+      Cơ quan, tổ chức trực tiếp quản lý thành viên đội PCCC và CNCH cơ sở có trách nhiệm chi trả tiền bồi dưỡng.
+  utter_tuyen_truyen_boi_duong_pccc_33:
+  - text: |
+      Theo điểm d khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+      Cơ quan, tổ chức trực tiếp quản lý thành viên đội PCCC và CNCH chuyên ngành có trách nhiệm chi trả tiền bồi dưỡng.
+  utter_tuyen_truyen_boi_duong_pccc_34:
+  - text: |
+      Theo điểm d khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+      Cơ quan, tổ chức trực tiếp quản lý người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở có trách nhiệm chi trả tiền bồi dưỡng.
+  utter_tuyen_truyen_boi_duong_pccc_35:
+  - text: |
+      Theo điểm d khoản 1 Điều 31 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+      Cơ quan, tổ chức trực tiếp quản lý người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở có trách nhiệm chi trả tiền bồi dưỡng.
+  utter_tuyen_truyen_boi_duong_pccc_36:
+  - text: |
+      Theo khoản 4 Điều 29 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+      Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được thực hiện định kỳ 05 năm một lần
+  utter_tuyen_truyen_boi_duong_pccc_37:
+  - text: |
+      Theo khoản 4 Điều 29 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: 
+      Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được thực hiện định kỳ hằng năm
+  utter_tuyen_truyen_boi_duong_pccc_38:
+  - text: |
+      Không
+      Theo điểm a, khoản 2 Điều 29 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Chủ tịch Ủy ban nhân dân cấp xã tối thiểu 16 giờ và không quá 24 giờ
+  utter_tuyen_truyen_boi_duong_pccc_39:
+  - text: |
+      Không
+      Theo điểm a, khoản 2 Điều 29 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Phó Chủ tịch Ủy ban nhân dân cấp xã tối thiểu 16 giờ và không quá 24 giờ
+  utter_tuyen_truyen_boi_duong_pccc_40:
+  - text: |
+      Theo điểm a, khoản 2 Điều 29 Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 quy định: Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Chủ tịch Ủy ban nhân dân cấp xã tối thiểu 16 giờ.
+  utter_tuyen_truyen_boi_duong_pccc_41:
+  - text: |
+      Điểm a, Khoản 1, Điều 29, Nghị định số 105/2025
+      Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 08 giờ và không quá 12 giờ
+  utter_tuyen_truyen_boi_duong_pccc_42:
+  - text: |
+      Điểm a, Khoản 1, Điều 29, Nghị định số 105/2025
+      Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 08 giờ và không quá 12 giờ
+  utter_tuyen_truyen_boi_duong_pccc_43:
+  - text: |
+      Điểm a, Khoản 1, Điều 29, Nghị định số 105/2025
+      Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 08 giờ và không quá 12 giờ
+  utter_tuyen_truyen_boi_duong_pccc_44:
+  - text: |
+      Điểm a, Khoản 1, Điều 29, Nghị định số 105/2025
+      Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 08 giờ và không quá 12 giờ
+  utter_tuyen_truyen_boi_duong_pccc_45:
+  - text: |
+      Điểm a, Khoản 1, Điều 29, Nghị định số 105/2025
+      Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 08 giờ và không quá 12 giờ
+  utter_tuyen_truyen_boi_duong_pccc_46:
+  - text: |
+      Điểm b, Khoản 1, Điều 29, Nghị định số 105/2025
+      Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 04 giờ và không quá 08 giờ
+  utter_tuyen_truyen_boi_duong_pccc_47:
+  - text: |
+      Điểm b, Khoản 1, Điều 29, Nghị định số 105/2025
+      Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 04 giờ và không quá 08 giờ
+  utter_tuyen_truyen_boi_duong_pccc_48:
+  - text: |
+      Điểm b, Khoản 1, Điều 29, Nghị định số 105/2025
+      Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 04 giờ và không quá 08 giờ
+  utter_tuyen_truyen_boi_duong_pccc_49:
+  - text: |
+      Điểm b, Khoản 1, Điều 29, Nghị định số 105/2025
+      Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 04 giờ và không quá 08 giờ
+  utter_tuyen_truyen_boi_duong_pccc_50:
+  - text: |
+      Điểm b, Khoản 1, Điều 29, Nghị định số 105/2025
+      Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 04 giờ và không quá 08 giờ
+  utter_tuyen_truyen_boi_duong_pccc_51:
+  - text: |
+      Điểm a, Khoản 2, Điều 29, Nghị định số 105/2025
+      Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 16 giờ và không quá 24 giờ
+  utter_tuyen_truyen_boi_duong_pccc_52:
+  - text: |
+      Điểm b, Khoản 2, Điều 29, Nghị định số 105/2025
+      Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 04 giờ và không quá 08 giờ
+  utter_tuyen_truyen_boi_duong_pccc_53:
+  - text: |
+      Điểm a, Khoản 2, Điều 29, Nghị định số 105/2025
+      Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 16 giờ và không quá 24 giờ
+  utter_tuyen_truyen_boi_duong_pccc_54:
+  - text: |
+      Điểm b, Khoản 2, Điều 29, Nghị định số 105/2025
+      Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 04 giờ và không quá 08 giờ
+  utter_tuyen_truyen_boi_duong_pccc_55:
+  - text: |
+      Điểm a, Khoản 3, Điều 29, Nghị định số 105/2025
+      Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 24 giờ và không quá 32 giờ
+  utter_tuyen_truyen_boi_duong_pccc_56:
+  - text: |
+      Điểm b, Khoản 3, Điều 29, Nghị định số 105/2025
+      Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 08 giờ và không quá 12 giờ
+  utter_tuyen_truyen_boi_duong_pccc_57:
+  - text: |
+      Điểm a, Khoản 3, Điều 29, Nghị định số 105/2025
+      Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 24 giờ và không quá 32 giờ
+  utter_tuyen_truyen_boi_duong_pccc_58:
+  - text: |
+      Điểm b, Khoản 3, Điều 29, Nghị định số 105/2025
+      Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 08 giờ và không quá 12 giờ
+  utter_tuyen_truyen_boi_duong_pccc_59:
+  - text: |
+      Điểm a, Khoản 3, Điều 29, Nghị định số 105/2025
+      Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 24 giờ và không quá 32 giờ
+  utter_tuyen_truyen_boi_duong_pccc_60:
+  - text: |
+      Điểm b, Khoản 3, Điều 29, Nghị định số 105/2025
+      Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tối thiểu 08 giờ và không quá 12 giờ

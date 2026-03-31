@@ -1,0 +1,332 @@
+version: '3.1'
+
+intents:
+- chua_chay_va_cuu_nan_cuu_ho_1
+- chua_chay_va_cuu_nan_cuu_ho_2
+- chua_chay_va_cuu_nan_cuu_ho_3
+- chua_chay_va_cuu_nan_cuu_ho_4
+- chua_chay_va_cuu_nan_cuu_ho_5
+- chua_chay_va_cuu_nan_cuu_ho_6
+- chua_chay_va_cuu_nan_cuu_ho_7
+- chua_chay_va_cuu_nan_cuu_ho_8
+- chua_chay_va_cuu_nan_cuu_ho_9
+- chua_chay_va_cuu_nan_cuu_ho_10
+- chua_chay_va_cuu_nan_cuu_ho_11
+- chua_chay_va_cuu_nan_cuu_ho_12
+- chua_chay_va_cuu_nan_cuu_ho_13
+- chua_chay_va_cuu_nan_cuu_ho_14
+- chua_chay_va_cuu_nan_cuu_ho_15
+- chua_chay_va_cuu_nan_cuu_ho_16
+- chua_chay_va_cuu_nan_cuu_ho_17
+- chua_chay_va_cuu_nan_cuu_ho_18
+- chua_chay_va_cuu_nan_cuu_ho_19
+- chua_chay_va_cuu_nan_cuu_ho_20
+- chua_chay_va_cuu_nan_cuu_ho_21
+- chua_chay_va_cuu_nan_cuu_ho_22
+- chua_chay_va_cuu_nan_cuu_ho_23
+- chua_chay_va_cuu_nan_cuu_ho_24
+- chua_chay_va_cuu_nan_cuu_ho_25
+- chua_chay_va_cuu_nan_cuu_ho_26
+- chua_chay_va_cuu_nan_cuu_ho_27
+- chua_chay_va_cuu_nan_cuu_ho_28
+- chua_chay_va_cuu_nan_cuu_ho_29
+- chua_chay_va_cuu_nan_cuu_ho_30
+- chua_chay_va_cuu_nan_cuu_ho_31
+- chua_chay_va_cuu_nan_cuu_ho_32
+- chua_chay_va_cuu_nan_cuu_ho_33
+
+responses:
+  utter_chua_chay_va_cuu_nan_cuu_ho_1:
+  - text: |
+      Huy động lực lượng, người, phương tiện, tài sản chữa cháy được quy định tại Điều 26,  Luật PCCC và CNCH số 55/2024/QH16, như sau:
+      1. Khi có cháy thì lực lượng, người, phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân đều có thể được huy động để tham gia chữa cháy; trường hợp cần thiết, người chỉ huy chữa cháy đề nghị cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế tại Việt Nam bố trí lực lượng, người, phương tiện để hỗ trợ, giúp đỡ chữa cháy.
+      2. Cơ quan, tổ chức, hộ gia đình, cá nhân khi được huy động tham gia chữa cháy có trách nhiệm bố trí ngay lực lượng, người, phương tiện, tài sản để tham gia chữa cháy.
+      3. Phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân được huy động tham gia chữa cháy phải được hoàn trả ngay sau khi kết thúc chữa cháy; trường hợp bị mất, hư hỏng, bị thiệt hại do việc huy động trực tiếp gây ra thì được bồi thường. 
+      Người có thẩm quyền quyết định huy động có trách nhiệm thực hiện việc bồi thường. Mức bồi thường và việc chi trả bồi thường được thực hiện như đối với người có tài sản trưng dụng theo quy định của pháp luật về trưng mua, trưng dụng tài sản. 
+      4. Lực lượng, người được huy động làm nhiệm vụ chữa cháy được ưu tiên khi đi trên các phương tiện giao thông công cộng.
+      5. Thẩm quyền huy động lực lượng, người, phương tiện, tài sản tham gia chữa cháy được quy định như sau:
+      a) Chủ tịch Ủy ban nhân dân các cấp và người đứng đầu cơ quan, tổ chức được quyền huy động lực lượng, người, phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân thuộc phạm vi quản lý của mình; 
+      b) Trưởng phòng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ Công an cấp tỉnh được quyền huy động lực lượng, người, phương tiện, tài sản của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ thuộc phạm vi quản lý của mình; Cục trưởng Cục Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ được quyền huy động lực lượng, người, phương tiện, tài sản của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ trong phạm vi cả nước;
+      c) Giám đốc Công an cấp tỉnh và Trưởng Công an cấp huyện được quyền huy động lực lượng, người, phương tiện, tài sản của lực lượng Công an nhân dân thuộc phạm vi quản lý của mình; Bộ trưởng Bộ Công an được quyền huy động lực lượng, người, phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân trong phạm vi cả nước.
+      6. Chính phủ quy định thủ tục huy động lực lượng, người, phương tiện, tài sản để chữa cháy; việc huy động lực lượng, người, phương tiện, tài sản của Quân đội để tham gia chữa cháy.
+  utter_chua_chay_va_cuu_nan_cuu_ho_2:
+  - text: |
+      Thủ tục huy động lực lượng, người, phương tiện, tài sản để tham gia chữa cháy được quy định tại Điều 17 Nghị định số 105/2025/NĐ-CP, như sau:
+      1. Chủ tịch Ủy ban nhân dân các cấp, người đứng đầu cơ quan, tổ chức huy động lực lượng, người, phương tiện, tài sản thuộc phạm vi quản lý để tham gia chữa cháy, cứu nạn, cứu hộ bằng văn bản hoặc lời nói; trường hợp huy động bằng lời nói thì sau 05 ngày phải thể hiện bằng văn bản theo Mẫu số PC10 kèm theo Nghị định này và gửi cho đơn vị, cá nhân được huy động.
+      Khi huy động bằng lời nói, người có thẩm quyền huy động phải xưng rõ họ tên, chức vụ, đơn vị công tác, địa chỉ, số điện thoại liên lạc, nêu rõ căn cứ huy động và yêu cầu về người, phương tiện, tài sản cần huy động, thời gian, địa điểm tập kết và nhiệm vụ phải tham gia chữa cháy, cứu nạn, cứu hộ.
+      2. Người có thẩm quyền quy định tại điểm b và điểm c khoản 5 Điều 26 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ thực hiện việc huy động lực lượng, người, phương tiện, tài sản thuộc phạm vi quản lý để tham gia chữa cháy, cứu nạn, cứu hộ bằng văn bản hoặc mệnh lệnh; trường hợp huy động bằng mệnh lệnh thì ngay sau khi kết thúc nhiệm vụ chữa cháy, cứu nạn, cứu hộ phải thể hiện bằng văn bản theo Mẫu số PC10 kèm theo Nghị định này và gửi cho đơn vị, cá nhân được huy động.
+  utter_chua_chay_va_cuu_nan_cuu_ho_3:
+  - text: |
+      Huy động lực lượng, người, phương tiện, tài sản của quân đội tham gia chữa cháy; tổ chức chữa cháy tại công trình lưỡng dụng thuộc phạm vi quản lý của Bộ Quốc phòng được quy định tại Điều 18 Nghị định số 105/2025/NĐ-CP, như sau:
+      1. Lực lượng, người, phương tiện, tài sản của quân đội khi không phục vụ nhiệm vụ khẩn cấp đều có thể được huy động để tham gia chữa cháy.
+      2. Thẩm quyền, thủ tục huy động:
+      a) Khi cần huy động lực lượng, người, phương tiện, tài sản của quân đội để tham gia chữa cháy, người có thẩm quyền huy động quy định tại khoản 5 Điều 26 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ đề nghị người đứng đầu cơ quan, đơn vị quân đội trực tiếp quản lý người, phương tiện, tài sản phối hợp tham gia chữa cháy;
+      b) Việc huy động được thực hiện bằng văn bản hoặc lời nói; trường hợp huy động bằng lời nói thì sau 05 ngày phải thể hiện bằng văn bản theo Mẫu số PC10 kèm theo Nghị định này và gửi cho đơn vị, cá nhân được huy động.
+      3. Người chỉ huy đơn vị quân đội khi được huy động tham gia chữa cháy của người có thẩm quyền phải chấp hành hoặc báo cáo ngay lên cấp có thẩm quyền để tổ chức thực hiện.
+      4. Lực lượng, người, phương tiện, tài sản của quân đội được huy động để tham gia chữa cháy mà bị mất, hư hỏng, thiệt hại do việc huy động trực tiếp gây ra thì được bồi thường theo quy định tại khoản 3 Điều 26 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+      5. Khi xảy ra cháy tại công trình, cơ sở quốc phòng sử dụng lưỡng dụng cho mục đích dân sự, sử dụng lưỡng dụng đồng thời cho cả mục đích quân sự, quốc phòng và mục đích dân sự: 
+      a) Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ có quyền vào công trình, cơ sở bị cháy để chữa cháy, cứu nạn, cứu hộ theo phương án chữa cháy, cứu nạn, cứu hộ đã phê duyệt mà không cần có yêu cầu hoặc sự đồng ý của người đứng đầu cơ quan, đơn vị hoặc người được ủy quyền thay mặt người đứng đầu đơn vị quản lý công trình, cơ sở;
+      b) Người đứng đầu cơ sở bị cháy có trách nhiệm tổ chức, phối hợp với lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ để chữa cháy, cứu nạn, cứu hộ và thực hiện nhiệm vụ theo phân công của người chỉ huy chữa cháy thuộc lực lượng Công an nhân dân có mặt tại nơi xảy ra cháy;
+      c) Đơn vị quản lý cơ sở bị cháy phải cung cấp đầy đủ thông tin, số liệu, tình hình về vụ cháy và những vấn đề khác có liên quan đến công tác chữa cháy, cứu nạn, cứu hộ cho người chỉ huy chữa cháy; đồng thời, cử người thông thạo địa hình, nắm vững đặc điểm của cơ sở xảy ra cháy để phối hợp, hướng dẫn các biện pháp đảm bảo an toàn cho lực lượng, phương tiện tham gia chữa cháy, cứu nạn, cứu hộ; 
+      d) Việc chỉ huy chữa cháy thực hiện theo quy định tại khoản 1 và điểm a khoản 2 Điều 28 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+  utter_chua_chay_va_cuu_nan_cuu_ho_4:
+  - text: |
+      Nội dung về nguồn nước chữa cháy được quy định tại Điều 27,  Luật PCCC và CNCH số 55/2024/QH17, như sau:
+      1. Nguồn nước chữa cháy lấy từ trụ nước chữa cháy thuộc hệ thống cấp nước tập trung, hệ thống cấp nước chữa cháy, bồn, bể, ao, hồ, sông, suối, kênh hoặc nguồn nước sẵn có khác.
+      2. Trên hệ thống cấp nước tập trung bố trí các trụ nước chữa cháy theo tiêu chuẩn, quy chuẩn kỹ thuật bảo đảm yêu cầu cấp nước phục vụ chữa cháy. Chi phí sử dụng nước từ hệ thống cấp nước tập trung do cơ quan Công an sử dụng để chữa cháy và thực tập phương án chữa cháy, cứu nạn, cứu hộ được chi trả từ ngân sách nhà nước.
+      3. Tại khu vực bồn, bể, ao, hồ, sông, suối, kênh trong đô thị, khu dân cư tập trung bố trí các điểm, bến để xe chữa cháy, máy bơm chữa cháy lấy nước phục vụ chữa cháy. 
+      4. Chính phủ quy định trách nhiệm đầu tư, quản lý, bảo trì, bảo dưỡng trụ nước chữa cháy; đầu tư, quản lý các điểm, bến để xe chữa cháy, máy bơm chữa cháy lấy nước phục vụ chữa cháy.
+  utter_chua_chay_va_cuu_nan_cuu_ho_5:
+  - text: |
+      Người chỉ huy chữa cháy được quy định tại Điều 28,  Luật PCCC và CNCH số 55/2024/QH18 như sau:
+      1. Người có chức vụ cao nhất của lực lượng Công an nhân dân được phân công chỉ huy chữa cháy có mặt tại nơi xảy ra cháy là người chỉ huy chữa cháy.
+      2. Trường hợp tại nơi xảy ra cháy, lực lượng Công an nhân dân chưa đến thì người chỉ huy chữa cháy được quy định như sau: 
+      a) Cháy tại cơ sở thì người đứng đầu cơ sở là người chỉ huy chữa cháy; trường hợp người đứng đầu cơ sở vắng mặt thì Đội trưởng Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở hoặc Đội trưởng Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành hoặc người được ủy quyền là người chỉ huy chữa cháy;
+      b) Cháy phương tiện giao thông đang lưu thông thì người chỉ huy phương tiện, chủ phương tiện là người chỉ huy chữa cháy; trường hợp người chỉ huy phương tiện, chủ phương tiện vắng mặt thì người điều khiển phương tiện là người chỉ huy chữa cháy;
+      c) Cháy tại thôn, tổ dân phố không thuộc các trường hợp quy định tại điểm a và điểm b khoản này thì Trưởng thôn, Tổ trưởng tổ dân phố là người chỉ huy chữa cháy; trường hợp Trưởng thôn, Tổ trưởng tổ dân phố vắng mặt thì Đội trưởng Đội dân phòng hoặc người được ủy quyền là người chỉ huy chữa cháy.
+  utter_chua_chay_va_cuu_nan_cuu_ho_6:
+  - text: |
+      Nội dung quy định về quyền của người chỉ huy chữa cháy được quy định tại Khoản 3,4 Điều 28, Luật PCCC và CNCH số 55/2024/QH18 như sau:
+      1. Người chỉ huy chữa cháy thuộc lực lượng Công an nhân dân thực hiện quyền chỉ huy bằng mệnh lệnh, chịu trách nhiệm về quyết định của mình và có các quyền sau đây:
+      a) Sử dụng lực lượng, phương tiện của cơ quan Công an thuộc phạm vi quản lý tham gia chữa cháy; 
+      b) Huy động theo thẩm quyền hoặc đề nghị người có thẩm quyền huy động lực lượng, người, phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân tham gia chữa cháy theo quy định của pháp luật;
+      c) Xác định, quyết định khu vực chữa cháy, các biện pháp chữa cháy, việc sử dụng địa hình, địa vật lân cận để chữa cháy; 
+      d) Cấm người và phương tiện không có nhiệm vụ vào khu vực chữa cháy; 
+      đ) Quyết định việc di chuyển, phá dỡ chướng ngại vật, tài sản để cứu nạn, cứu hộ, ngăn chặn nguy cơ cháy lan theo quy định của pháp luật.
+      2. Người chỉ huy chữa cháy quy định tại khoản 2 Điều này chịu trách nhiệm về quyết định của mình và có các quyền sau đây:
+      a) Sử dụng lực lượng, phương tiện thuộc phạm vi quản lý tham gia chữa cháy;
+      b) Đề nghị người có thẩm quyền huy động lực lượng, người, phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân tham gia chữa cháy theo quy định của pháp luật;
+      c) Quyết định việc di chuyển, phá dỡ chướng ngại vật, tài sản để cứu nạn, cứu hộ, ngăn chặn nguy cơ cháy lan theo quy định của pháp luật.
+  utter_chua_chay_va_cuu_nan_cuu_ho_7:
+  - text: |
+      Nội dung khắc phục hậu quả vụ cháy quy định tại Điều 29,  Luật PCCC và CNCH số 55/2024/QH19 như sau:
+      1. Khắc phục hậu quả vụ cháy bao gồm các hoạt động sau đây:
+      a) Tổ chức cấp cứu ngay người bị nạn; cứu trợ, giúp đỡ người bị thiệt hại ổn định đời sống;
+      b) Thực hiện các biện pháp bảo đảm vệ sinh môi trường, trật tự, an toàn xã hội;
+      c) Phục hồi kịp thời hoạt động sản xuất, kinh doanh, dịch vụ và các hoạt động khác.
+      2. Người đứng đầu cơ sở, người đứng đầu cơ quan, tổ chức có cơ sở bị cháy, Chủ tịch Ủy ban nhân dân, chủ phương tiện giao thông có phương tiện bị cháy, chủ hộ gia đình có nhà bị cháy có trách nhiệm tổ chức thực hiện quy định tại khoản 1 Điều này trong điều kiện, khả năng cho phép.
+  utter_chua_chay_va_cuu_nan_cuu_ho_8:
+  - text: |
+      Nội dung Công tác Bảo vệ hiện trường, điều tra vụ cháy được quy định tại Điều 30,  Luật PCCC và CNCH số 55/2024/QH20, như sau:
+      1. Cơ quan Công an có trách nhiệm tổ chức bảo vệ hiện trường vụ cháy, khám nghiệm hiện trường vụ cháy, điều tra vụ cháy theo quy định của pháp luật.
+      2. Cơ quan, tổ chức, hộ gia đình, cá nhân nơi xảy ra cháy có trách nhiệm tham gia bảo vệ hiện trường vụ cháy, cung cấp thông tin xác thực về vụ cháy cho cơ quan Công an.
+  utter_chua_chay_va_cuu_nan_cuu_ho_9:
+  - text: |
+      Công tác Chữa cháy trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này được quy định tại Điều 31,  Luật PCCC và CNCH số 55/2024/QH21, như sau:
+      1. Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam khi được phép vào trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này để chữa cháy thì phải tuân theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và quy định của pháp luật Việt Nam.
+      2. Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có trách nhiệm chống cháy lan bên ngoài trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này.
+  utter_chua_chay_va_cuu_nan_cuu_ho_10:
+  - text: |
+      Tình huống cứu nạn, cứu hộ được quy định tại Điều 32,  Luật PCCC và CNCH số 55/2024/QH22, như sau: 
+      1. Tình huống cứu nạn, cứu hộ bao gồm: 
+      a) Cứu nạn, cứu hộ trong đám cháy;
+      b) Cứu nạn, cứu hộ trong tình huống tai nạn, sự cố bao gồm: có người đuối nước; sập, đổ nhà, công trình, cây cối; tai nạn, sự cố do phương tiện, thiết bị gây ra; sạt lở đất, đá; tai nạn giao thông đường bộ, đường sắt, đường thủy nội địa; các tai nạn, sự cố khác khi có yêu cầu;
+      c) Tìm kiếm nạn nhân.
+      2. Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chủ trì thực hiện hoạt động cứu nạn, cứu hộ trong các tình huống quy định tại khoản 1 Điều này; phối hợp thực hiện hoạt động cứu nạn, cứu hộ, phòng, chống, khắc phục hậu quả sự cố khác, thảm họa, thiên tai, dịch bệnh theo quy định của pháp luật.
+  utter_chua_chay_va_cuu_nan_cuu_ho_11:
+  - text: |
+      Nội dung cứu nạn, cứu hộ được quy định tại Điều 33,  Luật PCCC và CNCH số 55/2024/QH23, như sau:
+      1. Người phát hiện tình huống cứu nạn, cứu hộ, cơ quan, tổ chức, hộ gia đình, cá nhân gần nơi xảy ra cháy, tai nạn, sự cố tham gia cứu nạn, cứu hộ trong điều kiện, khả năng cho phép.
+      2. Cơ quan y tế, điện lực, cấp nước, môi trường đô thị, giao thông và cơ quan, tổ chức, đoàn thể khác có liên quan có trách nhiệm phối hợp tham gia cứu nạn, cứu hộ ngay khi có yêu cầu của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ có thẩm quyền hoặc người chỉ huy cứu nạn, cứu hộ; điều động người và phương tiện thuộc phạm vi quản lý đến nơi xảy ra cháy, tai nạn, sự cố để tham gia, hỗ trợ cứu nạn, cứu hộ khi được huy động.
+      3. Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ khi nhận được tin báo tai nạn, sự cố cần phải cứu nạn, cứu hộ thuộc phạm vi quản lý hoặc nhận được mệnh lệnh, quyết định huy động phải kịp thời đến cứu nạn, cứu hộ. 
+      4. Lực lượng Công an nhân dân có trách nhiệm tổ chức bảo đảm an ninh, trật tự, bảo vệ khu vực cứu nạn, cứu hộ; tham gia cứu nạn, cứu hộ; bảo đảm trật tự, an toàn giao thông cho lực lượng, phương tiện đi cứu nạn, cứu hộ được lưu thông nhanh nhất.
+      5. Người đứng đầu cơ quan, tổ chức, Chủ tịch Ủy ban nhân dân các cấp có trách nhiệm tham gia cứu nạn, cứu hộ thuộc phạm vi quản lý.
+      6. Bộ trưởng Bộ Công an quy định về công tác trực sẵn sàng cứu nạn, cứu hộ, tổ chức cứu nạn, cứu hộ của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ và các lực lượng khác trong Công an nhân dân.
+  utter_chua_chay_va_cuu_nan_cuu_ho_12:
+  - text: |
+      Người chỉ huy cứu hộ được quy định tại Điều 34,  Luật PCCC và CNCH số 55/2024/QH24, như sau:
+      1. Khi xảy ra cháy cần phải cứu nạn, cứu hộ, người chỉ huy chữa cháy thuộc lực lượng Công an nhân dân là người chỉ huy cứu nạn, cứu hộ.
+      2. Khi xảy ra tai nạn, sự cố cần phải cứu nạn, cứu hộ, người có chức vụ cao nhất của lực lượng Công an nhân dân được phân công chỉ huy cứu nạn, cứu hộ có mặt tại nơi xảy ra tai nạn, sự cố là người chỉ huy cứu nạn, cứu hộ đối với các tai nạn, sự cố quy định tại điểm b khoản 1 Điều 32 của Luật này.
+  utter_chua_chay_va_cuu_nan_cuu_ho_13:
+  - text: |
+      Các quyền của người chỉ huy cứu hộ, cứu nạn được quy định tại Khoản 3,4 Điều 34, Luật PCCC, như sau:
+      1. Người chỉ huy cứu nạn, cứu hộ quy định tại khoản 1 và khoản 2 Điều này thực hiện quyền chỉ huy bằng mệnh lệnh, phải chịu trách nhiệm trước pháp luật về quyết định của mình và có các quyền sau đây:
+      a) Sử dụng lực lượng, phương tiện của cơ quan Công an thuộc phạm vi quản lý tham gia cứu nạn, cứu hộ; 
+      b) Huy động theo thẩm quyền hoặc đề nghị người có thẩm quyền huy động lực lượng, người, phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân tham gia cứu nạn, cứu hộ theo quy định của pháp luật;
+      c) Xác định, quyết định khu vực cứu nạn, cứu hộ, các biện pháp cứu nạn, cứu hộ, việc sử dụng địa hình, địa vật lân cận để cứu nạn, cứu hộ;
+      d) Cấm người và phương tiện không có nhiệm vụ vào khu vực cứu nạn, cứu hộ; 
+      đ) Quyết định việc di chuyển, phá dỡ chướng ngại vật, tài sản trong phạm vi cứu nạn, cứu hộ để cứu người, cứu tài sản theo quy định của pháp luật.
+      2. Khi người chỉ huy cứu nạn, cứu hộ thuộc lực lượng Công an nhân dân chưa có mặt tại nơi xảy ra tai nạn, sự cố thì người đứng đầu cơ sở, Trưởng thôn, Tổ trưởng tổ dân phố nơi xảy ra tai nạn, sự cố sử dụng lực lượng, người, phương tiện thuộc phạm vi quản lý thực hiện cứu nạn, cứu hộ và tham gia hỗ trợ, khắc phục tai nạn, sự cố.
+  utter_chua_chay_va_cuu_nan_cuu_ho_14:
+  - text: |
+      Huy động lực lượng, người, phương tiện, tài sản tham gia CNCH được quy định tại Điều 35,  Luật PCCC và CNCH số 55/2024/QH25, như sau:
+      1. Khi có tình huống cứu nạn, cứu hộ thì lực lượng, người, phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân đều có thể được huy động để tham gia cứu nạn, cứu hộ; trường hợp cần thiết, người chỉ huy cứu nạn, cứu hộ đề nghị cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế tại Việt Nam bố trí lực lượng, người, phương tiện để hỗ trợ, giúp đỡ cứu nạn, cứu hộ. 
+      2. Cơ quan, tổ chức, hộ gia đình, cá nhân khi được huy động tham gia cứu nạn, cứu hộ có trách nhiệm bố trí ngay lực lượng, người, phương tiện, tài sản để tham gia cứu nạn, cứu hộ. 
+      3. Phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân được huy động tham gia cứu nạn, cứu hộ phải được hoàn trả ngay sau khi kết thúc cứu nạn, cứu hộ; trường hợp bị mất, hư hỏng, bị thiệt hại do việc huy động trực tiếp gây ra thì được bồi thường.
+      Người có thẩm quyền quyết định huy động có trách nhiệm thực hiện việc bồi thường. Mức bồi thường và việc chi trả bồi thường được thực hiện như đối với người có tài sản trưng dụng theo quy định của pháp luật về trưng mua, trưng dụng tài sản. 
+      4. Lực lượng, người được huy động làm nhiệm vụ cứu nạn, cứu hộ được ưu tiên khi đi trên các phương tiện giao thông công cộng.
+  utter_chua_chay_va_cuu_nan_cuu_ho_15:
+  - text: |
+      Thẩm quyền huy động lực lượng, người, phương tiện, tài sản tham gia cứu nạn, cứu hộ được quy định tại Khoản 5, Điều 35, Luật PCCC và CNCH số 55/2024/QH25, như sau:
+      a) Người đứng đầu cơ quan, tổ chức được quyền huy động lực lượng, người, phương tiện, tài sản thuộc phạm vi quản lý của mình; 
+      b) Cục trưởng Cục Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ, Trưởng phòng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ Công an cấp tỉnh được quyền huy động lực lượng, phương tiện của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ thuộc phạm vi quản lý của mình; 
+      c) Bộ trưởng Bộ Công an, Giám đốc Công an cấp tỉnh và Trưởng Công an cấp huyện được quyền huy động lực lượng, người, phương tiện, tài sản của lực lượng Công an nhân dân thuộc phạm vi quản lý của mình. 
+      d) Chính phủ quy định chi tiết thủ tục huy động lực lượng, người, phương tiện, tài sản tham gia cứu nạn, cứu hộ.
+  utter_chua_chay_va_cuu_nan_cuu_ho_16:
+  - text: |
+      Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ được quy định tại Điều 36, Luật PCCC và CNCH số 55/2024/QH26, như sau:
+      1. Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+      2. Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở.
+      3. Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành.
+      4. Lực lượng dân phòng.
+  utter_chua_chay_va_cuu_nan_cuu_ho_17:
+  - text: |
+      Thành lập, quản lý lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở, lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành và lực lượng dân phòng được quy định tại Điều 37, Luật PCCC và CNCH số 55/2024/QH27, như sau:
+      1. Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở được thành lập, quản lý và bố trí thành Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở; lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành được thành lập, quản lý và bố trí thành Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành.
+      2. Cơ sở đã thành lập Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành thì không phải thành lập Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở.
+      3. Lực lượng dân phòng được thành lập ở một hoặc một số thôn, tổ dân phố thuộc đơn vị hành chính cấp xã hoặc tại huyện nơi không tổ chức đơn vị hành chính cấp xã theo quy định sau đây: 
+      a) Được bố trí thành Đội dân phòng;
+      b) Căn cứ tình hình, yêu cầu bảo đảm an toàn phòng cháy, chữa cháy, cứu nạn, cứu hộ, điều kiện kinh tế - xã hội, quy mô dân số, diện tích tự nhiên của địa phương, Hội đồng nhân dân cấp tỉnh quy định tiêu chí thành lập Đội dân phòng và tiêu chí về số lượng thành viên Đội dân phòng trên địa bàn quản lý;
+      c) Ủy ban nhân dân cấp tỉnh quyết định số lượng Đội dân phòng cần thành lập, số lượng thành viên Đội dân phòng tại thôn, tổ dân phố thuộc phạm vi quản lý đến từng đơn vị hành chính cấp xã;
+      d) Căn cứ quyết định của Ủy ban nhân dân cấp tỉnh quy định tại điểm c khoản này, Chủ tịch Ủy ban nhân dân cấp xã quyết định thành lập Đội dân phòng và từng thành viên Đội dân phòng;
+      đ) Ưu tiên thành viên Tổ bảo vệ an ninh, trật tự theo quy định của Luật Lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở tham gia Đội dân phòng;
+      e) Tại thôn, tổ dân phố đã công nhận Tổ trưởng, Tổ phó Tổ bảo vệ an ninh, trật tự theo quy định của pháp luật về lực lượng tham gia bảo vệ an ninh, trật tự ở cơ sở, Chủ tịch Ủy ban nhân dân cấp xã bổ nhiệm Tổ trưởng, Tổ phó Tổ bảo vệ an ninh, trật tự là Đội trưởng, Đội phó Đội dân phòng.
+      4. Chính phủ quy định cơ sở phải thành lập Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở, cơ sở phải thành lập Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành; tổ chức, hoạt động và chế độ bảo đảm điều kiện hoạt động đối với lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở, lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành, lực lượng dân phòng.
+  utter_chua_chay_va_cuu_nan_cuu_ho_18:
+  - text: |
+      Nhiệm vụ của lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở, lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành và lực lượng dân phòng được quy định tại Điều 38, Luật PCCC và CNCH số 55/2024/QH28, như sau:
+      1. Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở, lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành và lực lượng dân phòng thực hiện các nhiệm vụ sau đây:
+      a) Đề xuất người có thẩm quyền ban hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ, xây dựng, thực tập phương án chữa cháy, cứu nạn, cứu hộ thuộc phạm vi quản lý;
+      b) Thực hiện phòng cháy, chữa cháy, cứu nạn, cứu hộ trong phạm vi, nhiệm vụ được phân công và tham gia chữa cháy, cứu nạn, cứu hộ khi được huy động.
+      2. Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở, lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành và lực lượng dân phòng tham gia thực hiện các nhiệm vụ sau đây:
+      a) Tuyên truyền, phổ biến kiến thức, pháp luật, kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho các đối tượng thuộc phạm vi quản lý; xây dựng phong trào quần chúng tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      b) Xây dựng phương án chữa cháy, cứu nạn, cứu hộ và phương án cứu nạn, cứu hộ của cơ quan Công an, chuẩn bị lực lượng, người, phương tiện tham gia thực tập phương án;
+      c) Thực hiện các nhiệm vụ khác theo quy định của pháp luật.
+  utter_chua_chay_va_cuu_nan_cuu_ho_19:
+  - text: |
+      Nội dung về phòng cháy, chữa cháy, cứa nạn cứu hộ tình nguyện được quy định tại Điều 39, Luật PCCC và CNCH số 55/2024/QH29, như sau:
+      1. Phòng cháy, chữa cháy, cứu nạn, cứu hộ tình nguyện là việc cá nhân tự nguyện đăng ký với Công an cấp xã nơi cư trú để thường xuyên tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      2. Cá nhân tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ tình nguyện được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      3. Trong trường hợp cần thiết, lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ đề nghị Công an cấp xã huy động cá nhân đã tình nguyện đăng ký để tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      4. Nhà nước có chính sách khuyến khích người dân đăng ký tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ tình nguyện.
+      5. Chính phủ quy định chi tiết Điều này.
+  utter_chua_chay_va_cuu_nan_cuu_ho_20:
+  - text: |
+      Nội dung về xây dựng, bố trí lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ được quy định tại Điều 40, Luật PCCC và CNCH số 55/2024/QH30, như sau:
+      1. Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ thuộc Công an nhân dân được tổ chức, bố trí và quản lý thống nhất từ trung ương đến địa phương theo quy định của Bộ trưởng Bộ Công an.
+      2. Nhà nước xây dựng lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ chính quy, tinh nhuệ, hiện đại; ưu tiên nguồn lực phát triển lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ; đào tạo, bồi dưỡng lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ tinh thông về pháp luật, nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ, đáp ứng yêu cầu phát triển kinh tế - xã hội của đất nước. 
+      3. Cơ quan, tổ chức và công dân Việt Nam có trách nhiệm tham gia xây dựng lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+  utter_chua_chay_va_cuu_nan_cuu_ho_21:
+  - text: |
+      Nhiệm vụ của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ được quy định tại Điều 41, Luật PCCC và CNCH số 55/2024/QH31, như sau:
+      1. Tham mưu, đề xuất với Bộ trưởng Bộ Công an ban hành, đề xuất cấp có thẩm quyền ban hành và tổ chức thực hiện chiến lược, chính sách, đề án, dự án, quy hoạch, kế hoạch, quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+      2. Tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ; hướng dẫn xây dựng phong trào toàn dân tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ; huấn luyện, bồi dưỡng nghiệp vụ, kiến thức, kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      3. Xây dựng, thực tập phương án chữa cháy, cứu nạn, cứu hộ và phương án cứu nạn, cứu hộ.
+      4. Thực hiện chữa cháy, cứu nạn, cứu hộ.
+      5. Thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy theo thẩm quyền.
+      6. Hướng dẫn xây dựng lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ; hướng dẫn thực hiện công tác phòng cháy, chữa cháy và cứu nạn, cứu hộ; hướng dẫn trang bị, quản lý, sử dụng phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      7. Tổ chức nghiên cứu, ứng dụng khoa học và công nghệ trong lĩnh vực phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      8. Thống kê, tổng hợp dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ; xây dựng, quản lý, khai thác, vận hành hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy.
+      9. Kiểm tra, thanh tra, xử lý vi phạm pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ theo quy định của pháp luật.
+      10. Thực hiện quản lý hoạt động chứng nhận hợp chuẩn, hợp quy phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của pháp luật về chất lượng sản phẩm, hàng hóa và pháp luật về tiêu chuẩn, quy chuẩn kỹ thuật.
+      11. Thực hiện một số hoạt động điều tra theo quy định của pháp luật về tố tụng hình sự và pháp luật về tổ chức điều tra hình sự.
+      12. Thực hiện hợp tác quốc tế về phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      13. Thực hiện nhiệm vụ khác theo quy định của pháp luật về Công an nhân dân và quy định khác của pháp luật có liên quan.
+      14. Bộ trưởng Bộ Công an quy định chi tiết Điều này.
+  utter_chua_chay_va_cuu_nan_cuu_ho_22:
+  - text: |
+      Trang bị phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ cho lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ được quy định tại Điều 42, Luật PCCC và CNCH số 55/2024/QH32, như sau:
+      1. Nhà nước trang bị cho lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ, các lực lượng khác trong Công an nhân dân phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ và các phương tiện, thiết bị cần thiết khác bảo đảm đồng bộ, hiện đại, đáp ứng yêu cầu chữa cháy, cứu nạn, cứu hộ trong mọi tình huống.
+      2. Người đứng đầu cơ sở quyết định hoặc đề xuất người có thẩm quyền quyết định trang bị phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ cho lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở, lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành thuộc phạm vi quản lý.
+      3. Ủy ban nhân dân cấp xã trang bị phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ cho lực lượng dân phòng.
+      4. Bộ trưởng Bộ Công an quy định việc trang bị phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ quy định tại khoản 2 và khoản 3 Điều này.
+  utter_chua_chay_va_cuu_nan_cuu_ho_23:
+  - text: |
+      Quản lý, sử dụng, bảo quản, bảo dưỡng phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định tại Điều 43, Luật PCCC và CNCH số 55/2024/QH33, như sau:
+      1. Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ có trách nhiệm quản lý, sử dụng, bảo quản, bảo dưỡng phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ được trang bị.
+      2. Cơ quan, tổ chức, hộ gia đình, cá nhân có trách nhiệm quản lý, sử dụng, bảo quản, bảo dưỡng đối với phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ đã trang bị để sẵn sàng báo cháy, chữa cháy, cứu nạn, cứu hộ.
+      3. Bộ trưởng Bộ Công an quy định việc quản lý, bảo quản, bảo dưỡng phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_chua_chay_va_cuu_nan_cuu_ho_24:
+  - text: |
+      Sản xuất, lắp ráp, nhập khẩu, lưu thông phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ và vật liệu, cấu kiện ngăn cháy, chống cháy được quy định tại Điều 44, Luật PCCC và CNCH số 55/2024/QH34, như sau:
+      1. Phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ và vật liệu, cấu kiện ngăn cháy, chống cháy sản xuất, lắp ráp trong nước trước khi lưu thông trên thị trường phải bảo đảm về chất lượng, đúng với tiêu chuẩn công bố áp dụng, quy chuẩn kỹ thuật tương ứng theo quy định của pháp luật về chất lượng sản phẩm, hàng hóa và pháp luật về tiêu chuẩn, quy chuẩn kỹ thuật.
+      2. Phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ và vật liệu, cấu kiện ngăn cháy, chống cháy nhập khẩu phải đúng với tiêu chuẩn quốc tế, tiêu chuẩn khu vực, tiêu chuẩn nước ngoài hoặc tiêu chuẩn, quy chuẩn kỹ thuật của Việt Nam. Trường hợp giữa Việt Nam và các quốc gia, vùng lãnh thổ thừa nhận kết quả đánh giá sự phù hợp của nhau được thực hiện theo điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+      3. Chính phủ quy định việc cấp phép trước khi lưu thông trên thị trường đối với phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ và vật liệu, cấu kiện ngăn cháy, chống cháy; danh mục phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ, vật liệu, cấu kiện ngăn cháy, chống cháy.
+  utter_chua_chay_va_cuu_nan_cuu_ho_25:
+  - text: |
+      Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định tại Điều 45, Luật PCCC và CNCH số 55/2024/QH35, như sau:
+      a) Chủ tịch, Phó Chủ tịch Ủy ban nhân dân cấp xã;
+      b) Trưởng thôn, Tổ trưởng tổ dân phố;
+      c) Người đứng đầu cơ sở;
+      d) Thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở; thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành; thành viên Đội dân phòng;
+      đ) Người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở; người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở;
+      e) Người làm việc trong môi trường nguy hiểm cháy, nổ hoặc thường xuyên tiếp xúc với chất, hàng hóa nguy hiểm về cháy, nổ;
+      g) Người điều khiển phương tiện, người làm việc trên phương tiện giao thông quy định tại khoản 10 Điều 2 của Luật này;
+      h) Người đã đăng ký tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ tình nguyện;
+      i) Đối tượng khác có nhu cầu.
+  utter_chua_chay_va_cuu_nan_cuu_ho_26:
+  - text: |
+      Nội dung huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định tại Điều 45, Luật PCCC và CNCH số 55/2024/QH35, như sau:
+      a) Quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+      b) Kiến thức, kỹ năng về phòng cháy;
+      c) Kiến thức, kỹ năng về chữa cháy;
+      d) Kiến thức, kỹ năng thoát nạn, cứu nạn;
+      đ) Các nội dung khác phù hợp với từng đối tượng quy định tại khoản 1 Điều này. 
+      - Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ và cơ sở đào tạo về phòng cháy, chữa cháy, cứu nạn, cứu hộ thực hiện việc huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      - Bộ trưởng Bộ Công an quy định về huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ và các lực lượng khác trong Công an nhân dân.
+      - Chính phủ quy định chi tiết khoản 2 và khoản 3 Điều này; quy định thời gian huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ; quy định chế độ, chính sách cho người tham gia huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_chua_chay_va_cuu_nan_cuu_ho_27:
+  - text: |
+      Chế độ, chính sách đối với người được huy động, người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định tại Điều 46, Luật PCCC và CNCH số 55/2024/QH36, như sau:
+      1. Người được huy động, người tham gia chữa cháy, cứu nạn, cứu hộ không thuộc lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ được hưởng chế độ bồi dưỡng, hỗ trợ khi tham gia chữa cháy, cứu nạn, cứu hộ.
+      2. Cơ quan, tổ chức, cá nhân tham gia, phối hợp, cộng tác, hỗ trợ, giúp đỡ cơ quan nhà nước thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ có thành tích thì được khen thưởng, bị thiệt hại về tài sản thì được đền bù theo quy định của pháp luật.
+      3. Người được huy động, người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ bị tai nạn, bị thương, chết thì được hưởng chế độ theo quy định sau đây:
+      a) Người đã tham gia bảo hiểm xã hội, bảo hiểm y tế và đủ điều kiện hưởng bảo hiểm thì được chi trả chế độ từ quỹ bảo hiểm theo quy định của pháp luật;
+      b) Người chưa tham gia bảo hiểm y tế mà bị tai nạn, bị thương thì được hỗ trợ thanh toán chi phí khám bệnh, chữa bệnh; trường hợp chưa tham gia bảo hiểm xã hội nếu bị tai nạn làm suy giảm khả năng lao động theo kết luận của Hội đồng giám định y khoa thì được xét trợ cấp tùy theo mức độ suy giảm khả năng lao động; nếu chết thì thân nhân được hưởng chế độ tiền tuất, tiền mai táng phí;
+      c) Người bị thương, chết khi thực hiện nhiệm vụ thì được xem xét hưởng chế độ, chính sách như thương binh hoặc được xem xét để công nhận là liệt sĩ và hưởng các quyền theo quy định của pháp luật về ưu đãi người có công với cách mạng.
+      4. Chính phủ quy định chi tiết khoản 1 và khoản 3 Điều này.
+  utter_chua_chay_va_cuu_nan_cuu_ho_28:
+  - text: |
+      Trang phục, phù hiệu, cấp hiệu và chế độ, chính sách đối với lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ được quy định tại Điều 47, Luật PCCC và CNCH số 55/2024/QH37, như sau:
+      1. Sĩ quan, hạ sĩ quan, chiến sĩ thuộc lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ được trang bị trang phục, phù hiệu, cấp hiệu theo quy định của pháp luật về Công an nhân dân và được trang bị trang phục chuyên dùng để thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      2. Sĩ quan, hạ sĩ quan, chiến sĩ thuộc lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ được hưởng chế độ, chính sách sau đây:
+      a) Chế độ, chính sách theo quy định của pháp luật về Công an nhân dân;
+      b) Chế độ bồi dưỡng khi thực hiện huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ; thực tập phương án chữa cháy, cứu nạn, cứu hộ và phương án cứu nạn, cứu hộ; khi chữa cháy, cứu nạn, cứu hộ; 
+      c) Chế độ dinh dưỡng đặc thù khi huấn luyện, thực tập phương án chữa cháy, cứu nạn, cứu hộ, phương án cứu nạn, cứu hộ và trực tiếp chữa cháy, cứu nạn, cứu hộ; 
+      d) Chế độ theo danh mục nghề, công việc đặc biệt nặng nhọc, độc hại, nguy hiểm theo quy định của pháp luật;
+      đ) Sĩ quan, hạ sĩ quan điều khiển, vận hành phương tiện chữa cháy, cứu nạn, cứu hộ được hưởng chế độ, chính sách như sĩ quan, hạ sĩ quan nghiệp vụ theo pháp luật về Công an nhân dân.
+      3. Bộ trưởng Bộ Công an quy định chi tiết điểm b và điểm c khoản 2 Điều này.
+  utter_chua_chay_va_cuu_nan_cuu_ho_29:
+  - text: |
+      Quy định về bảo hiểm cháy, nổ bắt buộc được quy định tại Điều 48,  Luật PCCC và CNCH số 55/2024/QH38, như sau:
+      1. Cơ quan, tổ chức, cá nhân phải tham gia bảo hiểm cháy, nổ bắt buộc đối với tài sản của cơ sở thuộc danh mục cơ sở phải mua bảo hiểm cháy, nổ bắt buộc và thực hiện theo quy định của pháp luật về bảo hiểm.
+      2. Khuyến khích cơ quan, tổ chức, cá nhân tham gia bảo hiểm cháy, nổ bắt buộc đối với tài sản của cơ sở không thuộc danh mục cơ sở phải mua bảo hiểm cháy, nổ bắt buộc.
+      3. Chính phủ quy định danh mục cơ sở phải mua bảo hiểm cháy, nổ bắt buộc; mức trích nộp, chế độ quản lý, sử dụng nguồn thu từ bảo hiểm cháy, nổ bắt buộc cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_chua_chay_va_cuu_nan_cuu_ho_30:
+  - text: |
+      Nguồn tài chính bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định tại Điều 49,  Luật PCCC và CNCH số 55/2024/QH39, như sau:
+      1. Nguồn tài chính bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ bao gồm:
+      a) Ngân sách nhà nước;
+      b) Nguồn thu từ bảo hiểm cháy, nổ bắt buộc trích lại cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      c) Đóng góp tự nguyện, tài trợ bằng tiền, hiện vật của cơ quan, tổ chức, cá nhân trong nước, tổ chức, cá nhân nước ngoài;
+      d) Hỗ trợ từ Quỹ phòng, chống thiên tai theo quy định của pháp luật về phòng, chống thiên tai và các quỹ hợp pháp khác;
+      đ) Nguồn tài chính huy động hợp pháp khác theo quy định của pháp luật.
+      2. Việc quản lý, sử dụng nguồn tài chính bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ quy định tại khoản 1 Điều này được thực hiện theo quy định của pháp luật về ngân sách nhà nước, pháp luật về quản lý, sử dụng tài sản công và quy định khác của pháp luật có liên quan.
+      3. Chính phủ quy định chi tiết điểm c và điểm d khoản 1 Điều này.
+  utter_chua_chay_va_cuu_nan_cuu_ho_31:
+  - text: |
+      Ngân sách nhà nước bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định tại Điều 50,  Luật PCCC và CNCH số 55/2024/QH40,  như sau:
+      1. Nhà nước bảo đảm ngân sách để đầu tư cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ; ưu tiên phân bổ nguồn lực trong kế hoạch tài chính 5 năm, kế hoạch tài chính - ngân sách nhà nước 3 năm, dự toán ngân sách nhà nước hằng năm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ; trong nhiệm vụ chi ngân sách quốc phòng và an ninh hằng năm của Ủy ban nhân dân các cấp phải có nội dung bảo đảm cho công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      2. Trong trường hợp cấp bách được sử dụng dự phòng ngân sách nhà nước theo quy định của pháp luật về ngân sách nhà nước để phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      3. Nhà nước cấp ngân sách cho lực lượng Công an nhân dân, các cơ quan nhà nước, đơn vị sự nghiệp, lực lượng vũ trang và các đơn vị khác thụ hưởng ngân sách nhà nước để phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của pháp luật về ngân sách nhà nước. 
+      4. Ngân sách nhà nước bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ được sử dụng cho các nhiệm vụ sau đây:
+      a) Đầu tư, trang bị, xây dựng, sửa chữa, bảo trì, bảo dưỡng hệ thống, phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ; 
+      b) Hoạt động của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ và lực lượng dân phòng;
+      c) Đào tạo, huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của pháp luật;
+      d) Các hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ khác theo quy định của pháp luật.
+      5. Việc lập dự toán, phân bổ, quản lý và sử dụng ngân sách nhà nước chi cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ được thực hiện theo quy định của pháp luật về ngân sách nhà nước.
+      6. Ủy ban nhân dân cấp tỉnh xây dựng, trình Hội đồng nhân dân cùng cấp ban hành chính sách ưu tiên đầu tư và huy động các nguồn lực để đầu tư, xây dựng hệ thống hạ tầng kỹ thuật đối với các khu dân cư thuộc phạm vi quản lý chưa bảo đảm điều kiện về hạ tầng giao thông, nguồn nước phục vụ chữa cháy; đầu tư, trang bị, sửa chữa, bảo trì, bảo dưỡng hệ thống, phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      7. Chính phủ quy định chi tiết Điều này.
+  utter_chua_chay_va_cuu_nan_cuu_ho_32:
+  - text: |
+      Khuyến khích đầu tư cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định tại Điều 51,  Luật PCCC và CNCH số 55/2024/QH41, như sau:
+      1. Nhà nước khuyến khích cơ quan, tổ chức, cá nhân trong nước, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài và tổ chức quốc tế đầu tư, đóng góp, tài trợ cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      2. Tổ chức, cá nhân sản xuất, lắp ráp phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ trong nước được hưởng các ưu đãi về tín dụng, đất đai, khoa học và công nghệ, nguồn nhân lực theo quy định của pháp luật.
+  utter_chua_chay_va_cuu_nan_cuu_ho_33:
+  - text: |
+      Hoạt động khoa học và công nghệ, hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy được quy định tại Điều 52,  Luật PCCC và CNCH số 55/2024/QH42, như sau:
+      1. Hoạt động khoa học và công nghệ trong phòng cháy, chữa cháy, cứu nạn, cứu hộ bao gồm nghiên cứu cơ bản, nghiên cứu ứng dụng, phát triển công nghệ, ứng dụng công nghệ số, triển khai thực nghiệm, sản xuất thử nghiệm, chuyển giao công nghệ và các hoạt động dịch vụ khoa học và công nghệ nhằm nâng cao chất lượng công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của pháp luật. 
+      2. Nhà nước khuyến khích cơ quan, tổ chức, cá nhân trong nước, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài và tổ chức quốc tế đầu tư, tài trợ, tham gia hoạt động khoa học và công nghệ trong công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ. 
+      3. Ưu tiên kết hợp, ứng dụng kết quả đề tài, nhiệm vụ nghiên cứu trong nước thuộc lĩnh vực phòng cháy, chữa cháy, cứu nạn, cứu hộ vào đầu tư sản xuất, phát triển công nghệ, phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+      4. Hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy do lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ quản lý, khai thác, vận hành theo quy định của pháp luật.
+      5. Chính phủ quy định chi tiết khoản 4 Điều này; quy định việc cập nhật, khai báo dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ.

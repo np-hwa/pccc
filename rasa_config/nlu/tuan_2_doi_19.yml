@@ -1,0 +1,1903 @@
+version: "3.1"
+
+nlu:
+- intent: tuan_2_doi_19_1
+  examples: |
+    - Khi cháy ở khu đông dân cư thì bảo vệ hiện trường cần chú ý gì?
+    - Xin hỏi khu vực đông người xảy ra cháy thì giữ hiện trường ra sao?
+    - Theo quy định, cháy tại khu dân cư đông đúc cần lưu ý gì khi bảo vệ hiện trường?
+    - Cho tôi hỏi khi cháy ở nơi đông dân thì phải giữ hiện trường như thế nào?
+    - Trường hợp cháy tại khu dân cư đông, việc bảo vệ hiện trường cần làm gì?
+    - Khi xảy ra cháy ở khu phố đông người thì cần chú ý gì trong bảo vệ hiện trường?
+    - Tôi không rõ cháy khu đông dân thì giữ hiện trường có yêu cầu gì đặc biệt?
+    - Cơ sở tôi ở khu đông dân, nếu cháy thì bảo vệ hiện trường cần lưu ý gì?
+    - Doanh nghiệp trong khu dân cư đông, khi cháy thì giữ hiện trường thế nào?
+    - Quy định PCCC về bảo vệ hiện trường tại khu đông dân cư là gì?
+    - Vậy khi khu đông dân có cháy thì cần kiểm soát hiện trường thế nào?
+    - Còn trường hợp đông người tụ tập thì bảo vệ hiện trường ra sao?
+    - Thế thì khu đông dân cháy có cần hạn chế người vào hiện trường không?
+    - bảo vệ hiện trường khu đông dân cư cần gì
+    - cháy khu đông dân xử lý hiện trường sao
+    - khi chay o khu dong dan thi bao ve hien truong can lam gi
+    - giu hien truong chay tai khu dong dan nhu the nao
+    - quy dinh bao ve hien truong khu dan cu dong duc la gi
+    - Cháy khu đông dân cần lưu ý gì khi bảo vệ hiên trường?
+    - Bao ve hien truong phong chái o khu dong dan can gi
+
+- intent: tuan_2_doi_19_2
+  examples: |
+    - Khi bảo vệ hiện trường mà phát hiện người còn sống thì xử lý thế nào?
+    - Trong lúc giữ hiện trường cháy, thấy người sống thì phải làm gì?
+    - Xin hỏi nếu đang bảo vệ hiện trường mà có người cần cứu thì xử lý ra sao?
+    - Theo luật, phát hiện nạn nhân còn sống trong hiện trường cháy thì làm gì trước?
+    - Cho tôi hỏi có ưu tiên cứu người khi đang bảo vệ hiện trường không?
+    - Khi phát hiện người sống trong đám cháy thì có được phá hiện trường để cứu không?
+    - Tôi lo không biết đang giữ hiện trường mà có người sống thì xử lý thế nào?
+    - Lực lượng PCCC khi thấy người sống trong hiện trường thì làm gì?
+    - Cơ sở tôi nếu xảy ra tình huống này thì phải xử lý ra sao?
+    - Quy định PCCC về việc cứu người khi đang bảo vệ hiện trường là gì?
+    - Vậy nếu phát hiện người sống thì có dừng bảo vệ hiện trường không?
+    - Còn nếu có nhiều nạn nhân thì xử lý ưu tiên thế nào?
+    - Thế thì cứu người trước hay giữ hiện trường trước?
+    - thay nguoi con song trong hien truong chay lam gi
+    - dang bao ve hien truong gap nguoi can cuu thi sao
+    - neu phat hien nguoi song trong dam chay xu ly sao
+    - bao ve hien truong ma co nguoi song thi lam gi truoc
+    - quy dinh cuu nan khi dang giu hien truong chay
+    - Phát hiện người còn sống khi bảo vệ hiên trường thì làm gì?
+    - Khi bao ve hien truong ma thay nguoi con song thi xu ly the nao
+
+- intent: tuan_2_doi_19_3
+  examples: |
+    - Bảo vệ hiện trường cháy tại di tích lịch sử văn hóa có gì đặc biệt?
+    - Xin hỏi cháy ở di tích thì việc giữ hiện trường có yêu cầu gì riêng?
+    - Theo quy định, hiện trường cháy tại di tích cần chú ý điểm gì?
+    - Cho tôi hỏi bảo vệ hiện trường tại di tích văn hóa khác gì bình thường?
+    - Cháy ở công trình di tích thì giữ hiện trường như thế nào?
+    - Có quy định riêng cho bảo vệ hiện trường cháy tại di tích không?
+    - Tôi không rõ cháy tại di tích thì cần lưu ý gì khi bảo vệ hiện trường?
+    - Khi cháy ở khu di sản thì việc giữ hiện trường có gì khác biệt?
+    - Cơ sở di tích nếu cháy thì bảo vệ hiện trường ra sao?
+    - Quy định pháp luật về bảo vệ hiện trường tại di tích là gì?
+    - Vậy với di tích lịch sử thì có hạn chế tác động hiện trường không?
+    - Còn trường hợp hiện vật quý thì xử lý hiện trường ra sao?
+    - Thế thì có cần phối hợp cơ quan văn hóa khi giữ hiện trường không?
+    - hien truong chay tai di tich can chu y gi
+    - bao ve hien truong o khu di san nhu the nao
+    - chay tai di tich lich su thi giu hien truong ra sao
+    - quy dinh bao ve hien truong di tich van hoa
+    - giu hien truong chay tai di san co gi dac biet
+    - Bảo vệ hiên trường cháy tại di tích có gì đặc biệt?
+    - phong chái o di tich thi bao ve hien truong nhu the nao
+
+- intent: tuan_2_doi_19_4
+  examples: |
+    - Trách nhiệm quân đội trong bảo vệ hiện trường cháy là gì?
+    - Xin hỏi khu vực quân đội quản lý thì ai giữ hiện trường cháy?
+    - Theo quy định, quân đội có trách nhiệm gì khi cháy xảy ra?
+    - Cho tôi hỏi khi cháy trong khu quân sự thì ai bảo vệ hiện trường?
+    - Lực lượng quân đội phải làm gì với hiện trường vụ cháy?
+    - Cháy tại khu quân sự thì việc giữ hiện trường do ai đảm nhiệm?
+    - Tôi không biết quân đội có tham gia bảo vệ hiện trường không?
+    - Khu vực quân đội quản lý xảy ra cháy thì xử lý hiện trường ra sao?
+    - Trách nhiệm của đơn vị quân đội khi có cháy là gì?
+    - Quy định PCCC về quân đội trong bảo vệ hiện trường là gì?
+    - Vậy quân đội có phối hợp công an giữ hiện trường không?
+    - Còn nếu khu quân sự rộng thì phân công thế nào?
+    - Thế thì quân đội chịu trách nhiệm chính hay phối hợp?
+    - quan doi bao ve hien truong chay nhu the nao
+    - khu vuc quan su chay thi ai giu hien truong
+    - trach nhiem quan doi khi co chay la gi
+    - hien truong chay o khu quan doi xu ly sao
+    - quy dinh pccc doi voi quan doi giu hien truong
+    - Quân đội bảo vệ hiên trường cháy ra sao?
+    - khu quan doi phong chái thi giu hien truong nhu the nao
+
+- intent: tuan_2_doi_19_5
+  examples: |
+    - Việc dùng chó nghiệp vụ khám nghiệm hiện trường cháy quy định thế nào?
+    - Xin hỏi có được sử dụng chó nghiệp vụ trong điều tra cháy không?
+    - Theo luật, chó nghiệp vụ được dùng ra sao tại hiện trường cháy?
+    - Cho tôi hỏi khi nào được dùng chó nghiệp vụ trong khám nghiệm cháy?
+    - Chó nghiệp vụ có vai trò gì trong hiện trường vụ cháy?
+    - Quy định PCCC về sử dụng chó nghiệp vụ là gì?
+    - Tôi không rõ chó nghiệp vụ có được dùng trong vụ cháy không?
+    - Lực lượng nào được phép sử dụng chó nghiệp vụ tại hiện trường?
+    - Cơ sở tôi có được đề nghị dùng chó nghiệp vụ không?
+    - Việc sử dụng chó nghiệp vụ trong PCCC được quy định ra sao?
+    - Vậy chó nghiệp vụ có giúp tìm nguyên nhân cháy không?
+    - Còn nếu hiện trường phức tạp thì dùng chó thế nào?
+    - Thế thì ai quản lý chó nghiệp vụ trong PCCC?
+    - cho nghiep vu dung trong hien truong chay sao
+    - su dung cho nghiep vu trong pccc nhu the nao
+    - co duoc dung cho nghiep vu khi chay khong
+    - quy dinh ve cho nghiep vu trong hien truong chay
+    - luc luong nao dung cho nghiep vu trong pccc
+    - Sử dụng chó nghiêp vụ trong hiện trường cháy ra sao?
+    - dung cho nghiep vu phong chái no nhu the nao
+
+- intent: tuan_2_doi_19_6
+  examples: |
+    - Cháy tại cơ sở nguy hiểm nổ thì bảo vệ hiện trường cần gì đặc biệt?
+    - Xin hỏi nơi có nguy cơ cháy nổ cao thì giữ hiện trường ra sao?
+    - Theo quy định, cơ sở nguy hiểm cháy nổ cần lưu ý gì khi bảo vệ hiện trường?
+    - Cho tôi hỏi khi cháy tại kho hóa chất thì bảo vệ hiện trường thế nào?
+    - Trường hợp cháy nơi nguy hiểm thì giữ hiện trường có gì khác?
+    - Cơ sở có nguy cơ nổ cao thì bảo vệ hiện trường cần chú ý gì?
+    - Tôi không biết cháy tại nơi nguy hiểm thì giữ hiện trường ra sao?
+    - Doanh nghiệp hóa chất khi cháy thì xử lý hiện trường thế nào?
+    - Quy định PCCC về bảo vệ hiện trường tại nơi nguy hiểm là gì?
+    - Cháy tại kho xăng dầu thì giữ hiện trường cần lưu ý gì?
+    - Vậy nơi nguy hiểm có cần cách ly rộng hiện trường không?
+    - Còn nếu có nguy cơ nổ tiếp thì xử lý ra sao?
+    - Thế thì có cần lực lượng chuyên trách không?
+    - chay o noi nguy hiem thi giu hien truong sao
+    - bao ve hien truong tai co so de chay no can gi
+    - quy dinh hien truong o noi nguy hiem chay no
+    - kho hoa chat chay thi xu ly hien truong sao
+    - giu hien truong o noi de no can lam gi
+    - Cháy ở nơi nguy hiem cần lưu ý gì khi bảo vệ hiện trường?
+    - phong chái no tai co so nguy hiem thi giu hien truong the nao
+
+- intent: tuan_2_doi_19_7
+  examples: |
+    - Cháy làm hư hỏng công trình bên cạnh thì ai giữ hiện trường?
+    - Xin hỏi khi cháy lan sang nhà bên thì ai chịu trách nhiệm hiện trường?
+    - Theo quy định, công trình lân cận bị ảnh hưởng thì ai bảo vệ hiện trường?
+    - Cho tôi hỏi khi cháy gây hư hại xung quanh thì xử lý hiện trường thế nào?
+    - Trách nhiệm bảo vệ hiện trường khi cháy lan là của ai?
+    - Cháy ảnh hưởng nhà kế bên thì ai giữ hiện trường khu vực đó?
+    - Tôi không rõ công trình lân cận bị cháy lan thì ai quản lý hiện trường?
+    - Doanh nghiệp tôi bị cháy lan sang thì hiện trường do ai giữ?
+    - Quy định PCCC về hiện trường cháy lan là gì?
+    - Trường hợp cháy gây hư hỏng xung quanh thì xử lý ra sao?
+    - Vậy nếu nhiều công trình bị ảnh hưởng thì phân công thế nào?
+    - Còn nếu tranh chấp thì ai quyết định hiện trường?
+    - Thế thì công an hay chủ cơ sở giữ hiện trường?
+    - chay lan sang cong trinh ben canh thi ai giu hien truong
+    - cong trinh lan can bi anh huong thi xu ly sao
+    - hien truong chay lan duoc quan ly nhu the nao
+    - quy dinh ve hien truong khi chay lan
+    - ai giu hien truong khi chay lan sang nha ben
+    - Cháy lan sang nhà khác thì ai giữ hiên trường?
+    - phong chái lan sang cong trinh khac thi ai giu hien truong
+
+- intent: tuan_2_doi_19_8
+  examples: |
+    - Ai có quyền phong tỏa hiện trường vụ cháy?
+    - Xin hỏi thẩm quyền quyết định phong tỏa hiện trường là của ai?
+    - Theo luật, ai được phép ra lệnh phong tỏa hiện trường cháy?
+    - Cho tôi hỏi cơ quan nào quyết định phong tỏa hiện trường?
+    - Thẩm quyền phong tỏa khu vực cháy thuộc về lực lượng nào?
+    - Khi cháy xảy ra thì ai có quyền hạn phong tỏa hiện trường?
+    - Tôi không biết ai có quyền ra lệnh phong tỏa hiện trường cháy?
+    - Lực lượng PCCC có được quyền phong tỏa hiện trường không?
+    - Quy định pháp luật về thẩm quyền phong tỏa hiện trường là gì?
+    - Trường hợp khẩn cấp thì ai quyết định phong tỏa?
+    - Vậy công an hay chính quyền quyết định phong tỏa?
+    - Còn nếu nhiều lực lượng tham gia thì ai quyết định cuối?
+    - Thế thì có cần văn bản hay chỉ đạo miệng?
+    - ai phong toa hien truong chay
+    - tham quyen phong toa hien truong la ai
+    - ai duoc phep ra lenh phong toa hien truong
+    - hien truong chay ai co quyen phong toa
+    - quy dinh phong toa hien truong chay
+    - Ai có quyền phong tỏa hiên trường vụ cháy?
+    - tham quyen phong toa hien truong phong chái no la ai
+
+- intent: tuan_2_doi_19_9
+  examples: |
+    - Cháy rừng thì bảo vệ hiện trường có gì khác?
+    - Xin hỏi hiện trường cháy rừng cần lưu ý gì đặc biệt?
+    - Theo quy định, bảo vệ hiện trường cháy rừng khác gì bình thường?
+    - Cho tôi hỏi khi cháy rừng thì giữ hiện trường ra sao?
+    - Cháy rừng có quy định riêng về bảo vệ hiện trường không?
+    - Hiện trường cháy rừng cần xử lý khác gì khu dân cư?
+    - Tôi không rõ cháy rừng thì giữ hiện trường thế nào?
+    - Lực lượng nào chịu trách nhiệm hiện trường cháy rừng?
+    - Quy định PCCC về cháy rừng và hiện trường là gì?
+    - Trường hợp cháy rừng diện rộng thì xử lý hiện trường ra sao?
+    - Vậy cháy rừng có cần khoanh vùng lớn không?
+    - Còn nếu cháy lan nhanh thì giữ hiện trường thế nào?
+    - Thế thì có cần phối hợp kiểm lâm không?
+    - chay rung thi giu hien truong sao
+    - hien truong chay rung co gi khac
+    - quy dinh bao ve hien truong chay rung
+    - giu hien truong o rung khi co chay nhu the nao
+    - xu ly hien truong chay rung ra sao
+    - Cháy rừng cần lưu ý gì khi bảo vệ hiên trường?
+    - phong chái rung thi giu hien truong nhu the nao
+
+- intent: tuan_2_doi_19_10
+  examples: |
+    - Sau cháy thì hỗ trợ tạm cư cho người dân thực hiện thế nào?
+    - Xin hỏi người dân mất nhà do cháy thì được bố trí tạm cư ra sao?
+    - Theo quy định, hỗ trợ tạm cư sau cháy được thực hiện như thế nào?
+    - Cho tôi hỏi ai chịu trách nhiệm hỗ trợ chỗ ở tạm thời sau cháy?
+    - Khi cháy gây thiệt hại nhà ở thì người dân được hỗ trợ gì?
+    - Chính quyền có bố trí nơi ở tạm cho người bị cháy không?
+    - Tôi lo không biết sau cháy thì người dân ở đâu tạm thời?
+    - Hỗ trợ tạm cư cho người bị cháy được quy định ra sao?
+    - Quy định PCCC về hỗ trợ người dân sau cháy là gì?
+    - Trường hợp nhiều hộ bị cháy thì bố trí tạm cư thế nào?
+    - Vậy người dân có phải tự lo chỗ ở không?
+    - Còn nếu thiệt hại nặng thì hỗ trợ ra sao?
+    - Thế thì UBND có trách nhiệm gì trong việc này?
+    - ho tro tam cu sau chay nhu the nao
+    - nguoi dan bi chay nha thi o dau tam thoi
+    - quy dinh ve tam cu sau chay
+    - bo tri cho o tam cho nguoi bi chay
+    - sau chay nguoi dan duoc ho tro gi
+    - Hỗ trợ tạm cư sau cháy thực hiên thế nào?
+    - sau phong chái thi nguoi dan duoc bo tri tam cu ra sao
+- intent: tuan_2_doi_19_11
+  examples: |
+    - Vụ cháy gây ô nhiễm môi trường nghiêm trọng thì cơ quan nào xử lý?
+    - Xin hỏi khi cháy gây ô nhiễm nặng thì đơn vị nào chịu trách nhiệm giải quyết?
+    - Theo quy định, cháy gây ô nhiễm môi trường thì cơ quan nào vào cuộc?
+    - Cho tôi hỏi trường hợp cháy làm ô nhiễm nghiêm trọng thì ai xử lý?
+    - Khi cháy gây ảnh hưởng môi trường lớn thì cơ quan nào phụ trách?
+    - Vụ cháy làm ô nhiễm môi trường thì xử lý thuộc cơ quan nào?
+    - Tôi không rõ cháy gây ô nhiễm nặng thì ai chịu trách nhiệm xử lý?
+    - Trường hợp cháy gây ô nhiễm thì cơ quan môi trường hay công an xử lý?
+    - Quy định về xử lý cháy gây ô nhiễm môi trường là gì?
+    - Doanh nghiệp tôi nếu cháy gây ô nhiễm thì cơ quan nào xử lý?
+    - Vậy nếu ô nhiễm lan rộng thì có thêm cơ quan nào tham gia không?
+    - Còn trường hợp cháy nhỏ nhưng vẫn ô nhiễm thì xử lý sao?
+    - Thế thì có phối hợp nhiều cơ quan không?
+    - chay gay o nhiem moi truong thi ai xu ly
+    - vu chay o nhiem nghiem trong co quan nao phu trach
+    - quy dinh xu ly chay gay o nhiem moi truong
+    - ai xu ly vu chay gay o nhiem nang
+    - chay lam o nhiem thi co quan nao giai quyet
+    - Cháy gây ô nhiem môi trường thì ai xử lý?
+    - phong chái gay o nhiem moi truong nghiem trong thi co quan nao xu ly
+
+- intent: tuan_2_doi_19_12
+  examples: |
+    - Sau khi khám nghiệm hiện trường thì báo cáo kết quả cho ai?
+    - Xin hỏi người chủ trì khám nghiệm phải báo cáo cho cơ quan nào?
+    - Theo quy định, kết thúc khám nghiệm hiện trường thì báo cáo cho ai?
+    - Cho tôi hỏi sau khi khám nghiệm xong thì gửi kết quả cho ai?
+    - Người chủ trì khám nghiệm phải báo cáo kết quả cho ai?
+    - Sau khi hoàn tất khám nghiệm thì phải báo cáo lên cấp nào?
+    - Tôi không rõ kết thúc khám nghiệm thì báo cáo cho ai?
+    - Quy định về báo cáo sau khám nghiệm hiện trường là gì?
+    - Cơ quan chủ trì khám nghiệm phải báo cáo kết quả cho ai?
+    - Sau khi khám nghiệm xong thì có phải báo cáo ngay không?
+    - Vậy báo cáo gửi cho cấp trên hay cơ quan liên quan?
+    - Còn trường hợp đặc biệt thì báo cáo thế nào?
+    - Thế thì có cần lập văn bản báo cáo không?
+    - sau khi kham nghiem hien truong thi bao cao cho ai
+    - ket thuc kham nghiem thi gui ket qua cho don vi nao
+    - quy dinh bao cao sau kham nghiem hien truong
+    - ai nhan bao cao sau khi kham nghiem chay
+    - bao cao ket qua kham nghiem hien truong cho ai
+    - Báo cáo sau khi khám nghiêm hiện trường gửi ai?
+    - sau khi kham nghiem phong chái thi bao cao ket qua cho ai
+
+- intent: tuan_2_doi_19_13
+  examples: |
+    - Hồ sơ ban đầu sau xác định sơ bộ được chuyển trong bao lâu?
+    - Xin hỏi tài liệu ban đầu phải chuyển giao trong thời gian nào?
+    - Theo quy định, hồ sơ ban đầu sau cháy phải chuyển trong bao lâu?
+    - Cho tôi hỏi thời hạn chuyển hồ sơ ban đầu là bao nhiêu?
+    - Sau khi xác định sơ bộ thì chuyển hồ sơ trong thời gian nào?
+    - Hồ sơ ban đầu phải chuyển cho đơn vị thụ lý khi nào?
+    - Tôi không rõ thời gian chuyển giao hồ sơ ban đầu là bao lâu?
+    - Quy định về thời hạn chuyển hồ sơ vụ cháy là gì?
+    - Tài liệu ban đầu phải bàn giao trong bao lâu?
+    - Sau khi xác định sơ bộ thì có cần chuyển ngay hồ sơ không?
+    - Vậy nếu chậm chuyển hồ sơ thì xử lý thế nào?
+    - Còn trường hợp hồ sơ chưa đủ thì sao?
+    - Thế thì thời hạn tối đa là bao nhiêu ngày?
+    - ho so ban dau chuyen giao trong bao lau
+    - thoi gian ban giao ho so vu chay la bao nhieu
+    - quy dinh chuyen ho so sau xac dinh so bo
+    - tai lieu ban dau phai chuyen trong thoi gian nao
+    - chuyen ho so vu chay trong bao lau
+    - Hồ sơ ban đầu chuyển trong bao lâu vậy?
+    - ho so ban dau sau phong chái chuyen trong bao lau
+
+- intent: tuan_2_doi_19_14
+  examples: |
+    - Xác định vật chuẩn trong khám nghiệm hiện trường để làm gì?
+    - Xin hỏi mục đích của việc chọn điểm mốc trong hiện trường là gì?
+    - Theo quy định, vật chuẩn dùng để làm gì khi khám nghiệm?
+    - Cho tôi hỏi tại sao phải xác định điểm mốc trong hiện trường?
+    - Trong khám nghiệm, việc chọn vật chuẩn có ý nghĩa gì?
+    - Điểm làm mốc trong hiện trường nhằm mục đích gì?
+    - Tôi không rõ việc xác định vật chuẩn để làm gì?
+    - Quy định về vật chuẩn trong khám nghiệm hiện trường là gì?
+    - Xác định điểm mốc giúp ích gì cho việc khám nghiệm?
+    - Khi khám nghiệm có bắt buộc xác định vật chuẩn không?
+    - Vậy nếu không có vật chuẩn thì sao?
+    - Còn trường hợp hiện trường phức tạp thì chọn mốc thế nào?
+    - Thế thì vật chuẩn có cần cố định không?
+    - vat chuan trong hien truong dung de lam gi
+    - xac dinh diem moc trong kham nghiem de lam gi
+    - muc dich cua viec chon diem moc hien truong
+    - quy dinh ve vat chuan trong hien truong chay
+    - tai sao phai chon diem moc trong hien truong
+    - Xác định vật chuan trong hiện trường để làm gì?
+    - diem moc hien truong phong chái dung de lam gi
+
+- intent: tuan_2_doi_19_15
+  examples: |
+    - Khi thu thập mẫu vật thì cần lấy thêm gì ngoài dấu vết?
+    - Xin hỏi ngoài dấu vết thì cần thu thập gì để giám định?
+    - Theo quy định, thu mẫu hiện trường cần bổ sung gì ngoài dấu vết?
+    - Cho tôi hỏi khi lấy mẫu vật cần thu thêm gì để phục vụ giám định?
+    - Ngoài dấu vết thì cần thu thập thêm những gì?
+    - Việc thu thập mẫu vật cần thêm gì ngoài dấu vết?
+    - Tôi không rõ ngoài dấu vết thì còn cần thu gì nữa?
+    - Quy định về thu thập mẫu vật hiện trường là gì?
+    - Khi giám định thì ngoài dấu vết cần thêm dữ liệu gì?
+    - Thu thập mẫu vật có cần kèm tài liệu gì không?
+    - Vậy nếu thiếu mẫu thì có ảnh hưởng giám định không?
+    - Còn trường hợp mẫu bị hỏng thì xử lý sao?
+    - Thế thì có cần niêm phong mẫu không?
+    - thu thap mau vat can them gi ngoai dau vet
+    - lay mau hien truong can thu them gi
+    - quy dinh thu thap mau vat phuc vu giam dinh
+    - ngoai dau vet can lay gi de giam dinh
+    - thu mau vat hien truong chay can gi
+    - Thu thập mẫu vât ngoài dấu vết cần thêm gì?
+    - lay mau vat phong chái ngoai dau vet can gi
+
+- intent: tuan_2_doi_19_16
+  examples: |
+    - Sau khám nghiệm thì ai quyết định kết thúc bảo vệ hiện trường?
+    - Xin hỏi ai có quyền cho dừng bảo vệ hiện trường sau khám nghiệm?
+    - Theo quy định, ai quyết định tiếp tục hay kết thúc bảo vệ hiện trường?
+    - Cho tôi hỏi sau khám nghiệm xong thì ai ra quyết định?
+    - Quyền quyết định dừng bảo vệ hiện trường thuộc về ai?
+    - Sau khi khám nghiệm thì ai quyết định giữ hay bỏ hiện trường?
+    - Tôi không rõ ai có quyền kết thúc bảo vệ hiện trường?
+    - Quy định về thẩm quyền quyết định hiện trường là gì?
+    - Người nào quyết định tiếp tục bảo vệ hiện trường?
+    - Sau khám nghiệm có phải xin ý kiến để kết thúc không?
+    - Vậy nếu chưa xong thì ai quyết định kéo dài?
+    - Còn trường hợp khẩn cấp thì xử lý thế nào?
+    - Thế thì người chủ trì có quyền không?
+    - ai quyet dinh ket thuc bao ve hien truong
+    - sau kham nghiem thi ai cho dung hien truong
+    - tham quyen quyet dinh hien truong la ai
+    - ai co quyen tiep tuc bao ve hien truong
+    - quy dinh ve ket thuc hien truong chay
+    - Ai quyết định kết thúc bảo vệ hiên trường?
+    - sau khi kham nghiem phong chái thi ai quyet dinh dung hien truong
+
+- intent: tuan_2_doi_19_17
+  examples: |
+    - Lấy lời khai người làm chứng nhằm mục đích gì?
+    - Xin hỏi việc lấy lời khai nhân chứng để làm gì?
+    - Theo quy định, mục đích hỏi nhân chứng là gì?
+    - Cho tôi hỏi tại sao cần lấy lời khai người chứng kiến?
+    - Việc lấy lời khai phục vụ điều tra nhằm mục đích gì?
+    - Lấy lời khai người làm chứng giúp gì cho vụ cháy?
+    - Tôi không rõ tại sao phải lấy lời khai nhân chứng?
+    - Quy định về lấy lời khai trong vụ cháy là gì?
+    - Nhân chứng cung cấp thông tin để làm gì?
+    - Lấy lời khai có bắt buộc không?
+    - Vậy nếu nhân chứng không hợp tác thì sao?
+    - Còn trường hợp nhiều nhân chứng thì xử lý thế nào?
+    - Thế thì lời khai có giá trị ra sao?
+    - lay loi khai nhan chung de lam gi
+    - muc dich lay loi khai nguoi lam chung la gi
+    - tai sao can hoi nhan chung trong vu chay
+    - quy dinh lay loi khai trong pccc
+    - nhan chung giup gi trong dieu tra chay
+    - Lấy lời khai người làm chưng để làm gì?
+    - lay loi khai nguoi lam chung phong chái de lam gi
+
+- intent: tuan_2_doi_19_18
+  examples: |
+    - Khi nào CS PCCC ra quyết định tạm đình chỉ vụ cháy?
+    - Xin hỏi điều kiện để tạm đình chỉ giải quyết vụ cháy là gì?
+    - Theo quy định, khi nào ra quyết định tạm đình chỉ?
+    - Cho tôi hỏi trường hợp nào tạm đình chỉ xử lý vụ cháy?
+    - Cơ quan PCCC ra quyết định tạm đình chỉ khi nào?
+    - Khi nào vụ cháy bị tạm dừng giải quyết?
+    - Tôi không rõ điều kiện tạm đình chỉ vụ cháy là gì?
+    - Quy định về tạm đình chỉ trong PCCC là gì?
+    - Khi nào cơ quan điều tra dừng xử lý vụ cháy?
+    - Có phải mọi vụ cháy đều có thể tạm đình chỉ không?
+    - Vậy nếu có dấu hiệu mới thì xử lý lại không?
+    - Còn trường hợp thiếu chứng cứ thì sao?
+    - Thế thì ai ra quyết định tạm đình chỉ?
+    - khi nao tam dinh chi vu chay
+    - dieu kien tam dinh chi giai quyet chay la gi
+    - quy dinh tam dinh chi trong pccc
+    - truong hop nao tam dung vu chay
+    - ai ra quyet dinh tam dinh chi vu chay
+    - Khi nào tạm đình chỉ vụ chay?
+    - phong chái thi khi nao bi tam dinh chi giai quyet
+
+- intent: tuan_2_doi_19_19
+  examples: |
+    - Chuyển hồ sơ vụ cháy cho điều tra thì cần thủ tục gì?
+    - Xin hỏi khi bàn giao hồ sơ thì phải làm thủ tục nào?
+    - Theo quy định, chuyển hồ sơ vụ án cần những bước gì?
+    - Cho tôi hỏi thủ tục bắt buộc khi giao hồ sơ là gì?
+    - Khi chuyển hồ sơ cho cơ quan điều tra thì cần làm gì?
+    - Bàn giao hồ sơ vụ cháy có yêu cầu gì bắt buộc?
+    - Tôi không rõ thủ tục chuyển hồ sơ là gì?
+    - Quy định về chuyển giao hồ sơ vụ cháy là gì?
+    - Khi giao hồ sơ thì có cần lập biên bản không?
+    - Thủ tục chuyển hồ sơ có cần chữ ký các bên không?
+    - Vậy nếu thiếu hồ sơ thì có chuyển được không?
+    - Còn trường hợp khẩn cấp thì xử lý sao?
+    - Thế thì có cần niêm phong hồ sơ không?
+    - chuyen ho so vu chay can thu tuc gi
+    - ban giao ho so cho co quan dieu tra can gi
+    - quy dinh chuyen ho so vu an pccc
+    - thu tuc bat buoc khi giao ho so la gi
+    - giao ho so vu chay can lam gi
+    - Chuyển hồ sơ vụ chay cần thủ tuc gì?
+    - ban giao ho so phong chái can thu tuc nao
+
+- intent: tuan_2_doi_19_20
+  examples: |
+    - Vụ cháy có dấu hiệu tội phạm phức tạp thì xử lý thế nào?
+    - Xin hỏi cháy có dấu hiệu tội phạm thì xử lý ra sao?
+    - Theo quy định, vụ cháy phức tạp có dấu hiệu tội phạm xử lý thế nào?
+    - Cho tôi hỏi khi vụ cháy có yếu tố hình sự thì làm gì?
+    - Trường hợp cháy có nhiều tình tiết phức tạp thì xử lý ra sao?
+    - Khi phát hiện dấu hiệu tội phạm trong vụ cháy thì xử lý thế nào?
+    - Tôi không rõ cháy có dấu hiệu tội phạm thì chuyển cơ quan nào?
+    - Quy định về xử lý vụ cháy có dấu hiệu tội phạm là gì?
+    - Vụ cháy do PCCC thụ lý mà phức tạp thì giải quyết sao?
+    - Khi có dấu hiệu hình sự thì có chuyển hồ sơ không?
+    - Vậy cơ quan nào tiếp nhận xử lý tiếp?
+    - Còn nếu nhiều tình tiết chưa rõ thì sao?
+    - Thế thì có tạm đình chỉ không?
+    - vu chay co dau hieu toi pham xu ly sao
+    - chay phuc tap thi giai quyet the nao
+    - quy dinh xu ly chay co dau hieu toi pham
+    - khi nao chuyen ho so vu chay sang dieu tra
+    - chay co yeu to hinh su thi lam gi
+    - Vụ cháy có dấu hiệu toi phạm thì xử lý sao?
+    - phong chái co dau hieu toi pham phuc tap thi xu ly the nao
+- intent: tuan_2_doi_19_21
+  examples: |
+    - Khi bảo vệ hiện trường mà phát hiện người trộm cắp thì xử lý thế nào?
+    - Xin hỏi nếu có người lấy cắp tài sản tại hiện trường cháy thì làm gì?
+    - Theo quy định, phát hiện hành vi trộm trong hiện trường thì xử lý ra sao?
+    - Cho tôi hỏi khi thấy người lấy đồ tại hiện trường cháy thì phải làm gì?
+    - Trong lúc giữ hiện trường, có người trộm tài sản thì xử lý thế nào?
+    - Nếu phát hiện hành vi trộm cắp tại hiện trường cháy thì giải quyết ra sao?
+    - Tôi không rõ khi gặp trộm tại hiện trường cháy thì xử lý thế nào?
+    - Lực lượng bảo vệ hiện trường gặp người lấy cắp thì phải làm gì?
+    - Quy định PCCC về xử lý hành vi trộm tại hiện trường là gì?
+    - Cơ sở tôi nếu xảy ra tình huống này thì xử lý ra sao?
+    - Vậy có cần bắt giữ người trộm ngay không?
+    - Còn nếu người đó chống đối thì xử lý thế nào?
+    - Thế thì có cần báo công an ngay không?
+    - gap nguoi lay cap tai hien truong thi lam gi
+    - hien truong chay co nguoi trom cap xu ly sao
+    - quy dinh xu ly trom cap tai hien truong chay
+    - bao ve hien truong ma co trom thi lam gi
+    - phat hien trom tai hien truong chay xu ly sao
+    - Phát hiện người lấy cắp tại hiên trường thì xử lý sao?
+    - phong chái ma co nguoi lay cap tai san thi xu ly the nao
+
+- intent: tuan_2_doi_19_22
+  examples: |
+    - Quy trình bàn giao hiện trường vụ cháy giữa các lực lượng ra sao?
+    - Xin hỏi việc bàn giao hiện trường cháy được thực hiện thế nào?
+    - Theo quy định, quy trình chuyển giao hiện trường giữa các lực lượng là gì?
+    - Cho tôi hỏi bàn giao hiện trường vụ cháy có những bước nào?
+    - Việc bàn giao hiện trường giữa PCCC và công an thực hiện ra sao?
+    - Khi kết thúc giai đoạn thì bàn giao hiện trường thế nào?
+    - Tôi không rõ quy trình bàn giao hiện trường cháy là gì?
+    - Quy định về bàn giao hiện trường giữa các lực lượng là gì?
+    - Cơ quan nào nhận bàn giao hiện trường sau chữa cháy?
+    - Bàn giao hiện trường có cần lập biên bản không?
+    - Vậy nếu nhiều lực lượng tham gia thì bàn giao thế nào?
+    - Còn trường hợp đặc biệt thì quy trình ra sao?
+    - Thế thì có cần đầy đủ chữ ký không?
+    - ban giao hien truong chay nhu the nao
+    - quy trinh giao hien truong giua cac luc luong
+    - hien truong chay ban giao ra sao
+    - quy dinh ban giao hien truong pccc
+    - giao hien truong vu chay can lam gi
+    - Bàn giao hiên trường vụ cháy thực hiên sao?
+    - phong chái thi hien truong ban giao nhu the nao
+
+- intent: tuan_2_doi_19_23
+  examples: |
+    - Bảo vệ hiện trường cháy trên tàu thuyền do lực lượng nào phụ trách?
+    - Xin hỏi cháy trên sông biển thì ai giữ hiện trường?
+    - Theo quy định, hiện trường cháy tàu thuyền do ai đảm nhiệm?
+    - Cho tôi hỏi lực lượng nào bảo vệ hiện trường cháy trên biển?
+    - Cháy tàu trên sông thì ai chịu trách nhiệm hiện trường?
+    - Hiện trường cháy trên thuyền do lực lượng nào quản lý?
+    - Tôi không rõ cháy trên biển thì ai giữ hiện trường?
+    - Quy định PCCC về hiện trường cháy tàu thuyền là gì?
+    - Trường hợp cháy tàu biển thì xử lý hiện trường ra sao?
+    - Lực lượng nào phối hợp giữ hiện trường trên sông?
+    - Vậy có cần lực lượng biên phòng không?
+    - Còn nếu tàu quốc tế thì xử lý thế nào?
+    - Thế thì ai chịu trách nhiệm chính?
+    - chay tren tau thuyen thi ai giu hien truong
+    - hien truong chay tren bien do luc luong nao dam nhiem
+    - quy dinh hien truong chay tau thuyen la gi
+    - chay tren song thi ai quan ly hien truong
+    - luc luong nao giu hien truong tren bien
+    - Cháy trên tàu thuyền thì ai giữ hiên trường?
+    - phong chái tren tau bien thi luc luong nao giu hien truong
+
+- intent: tuan_2_doi_19_24
+  examples: |
+    - Khi nào cần trưng cầu giám định pháp y trong vụ cháy?
+    - Xin hỏi trường hợp nào phải giám định pháp y hiện trường cháy?
+    - Theo quy định, khi nào cần yêu cầu giám định pháp y?
+    - Cho tôi hỏi lúc nào cần trưng cầu pháp y trong vụ cháy?
+    - Giám định pháp y hiện trường cháy áp dụng khi nào?
+    - Khi có dấu hiệu đặc biệt thì có cần giám định pháp y không?
+    - Tôi không rõ khi nào phải trưng cầu pháp y trong cháy?
+    - Quy định về giám định pháp y trong vụ cháy là gì?
+    - Trường hợp có nạn nhân tử vong thì có cần pháp y không?
+    - Giám định pháp y có bắt buộc không?
+    - Vậy nếu nghi ngờ nguyên nhân thì xử lý thế nào?
+    - Còn trường hợp không rõ danh tính thì sao?
+    - Thế thì ai quyết định trưng cầu pháp y?
+    - khi nao can giam dinh phap y vu chay
+    - truong hop nao phai trung cau phap y
+    - quy dinh giam dinh phap y trong chay
+    - khi nao can yeu cau phap y hien truong
+    - chay co can phap y khong
+    - Khi nào cần giám định pháp y hiện trương cháy?
+    - phong chái co nan nhan thi co can trung cau phap y khong
+
+- intent: tuan_2_doi_19_25
+  examples: |
+    - Cơ quan bảo hiểm có trách nhiệm gì khi giám định thiệt hại cháy?
+    - Xin hỏi bảo hiểm tham gia giám định thiệt hại thế nào?
+    - Theo quy định, trách nhiệm bảo hiểm trong vụ cháy là gì?
+    - Cho tôi hỏi công ty bảo hiểm làm gì tại hiện trường cháy?
+    - Bảo hiểm có trách nhiệm giám định thiệt hại ra sao?
+    - Khi xảy ra cháy thì bảo hiểm có vai trò gì?
+    - Tôi không rõ bảo hiểm xử lý thiệt hại cháy như thế nào?
+    - Quy định về trách nhiệm bảo hiểm trong vụ cháy là gì?
+    - Doanh nghiệp tôi có bảo hiểm thì họ làm gì khi cháy?
+    - Bảo hiểm có phải xuống hiện trường không?
+    - Vậy nếu không có bảo hiểm thì sao?
+    - Còn trường hợp tranh chấp thì xử lý thế nào?
+    - Thế thì bảo hiểm có quyền kết luận không?
+    - bao hiem giam dinh thiet hai chay nhu the nao
+    - trach nhiem bao hiem trong vu chay la gi
+    - cong ty bao hiem lam gi khi co chay
+    - quy dinh bao hiem giam dinh chay
+    - bao hiem co xu ly thiet hai chay khong
+    - Bảo hiểm giám định thiêt hại cháy ra sao?
+    - cong ty bao hiem phong chái thi co trach nhiem gi
+
+- intent: tuan_2_doi_19_26
+  examples: |
+    - Thực tập phương án chữa cháy có liên quan bảo vệ hiện trường không?
+    - Xin hỏi diễn tập chữa cháy có cần tính đến hiện trường không?
+    - Theo quy định, thực tập PCCC có liên quan đến bảo vệ hiện trường không?
+    - Cho tôi hỏi diễn tập chữa cháy có nội dung giữ hiện trường không?
+    - Việc thực tập phương án có liên quan gì đến hiện trường cháy?
+    - Khi diễn tập chữa cháy thì có cần giả định bảo vệ hiện trường không?
+    - Tôi không rõ diễn tập PCCC có tính đến hiện trường không?
+    - Quy định về thực tập phương án và hiện trường là gì?
+    - Doanh nghiệp tôi diễn tập thì có cần nội dung này không?
+    - Thực tập chữa cháy có cần phân công bảo vệ hiện trường không?
+    - Vậy có cần mô phỏng hiện trường không?
+    - Còn nếu quy mô lớn thì xử lý sao?
+    - Thế thì có cần phối hợp nhiều lực lượng không?
+    - thuc tap chua chay co lien quan hien truong khong
+    - dien tap pccc co can bao ve hien truong khong
+    - quy dinh dien tap va hien truong chay
+    - thuc tap pccc co can giu hien truong khong
+    - dien tap chay co lien quan gi den hien truong
+    - Thực tập chữa cháy có liên quan hiên trường không?
+    - dien tap phong chái co can bao ve hien truong khong
+
+- intent: tuan_2_doi_19_27
+  examples: |
+    - Cháy do sét đánh thì có cần bảo vệ hiện trường đặc biệt không?
+    - Xin hỏi trường hợp cháy do sét thì giữ hiện trường thế nào?
+    - Theo quy định, cháy do sét có cần bảo vệ hiện trường khác không?
+    - Cho tôi hỏi cháy do sét thì xác định nguyên nhân ra sao?
+    - Cháy do thiên tai như sét thì hiện trường có gì đặc biệt?
+    - Khi cháy do sét thì bảo vệ hiện trường có yêu cầu gì?
+    - Tôi không rõ cháy do sét có cần giữ hiện trường đặc biệt không?
+    - Quy định về cháy do sét và hiện trường là gì?
+    - Trường hợp cháy do sét đánh thì xử lý hiện trường ra sao?
+    - Cháy do sét có cần giám định đặc biệt không?
+    - Vậy nếu nghi ngờ không phải sét thì sao?
+    - Còn trường hợp có thiệt hại lớn thì xử lý thế nào?
+    - Thế thì có cần chuyên gia không?
+    - chay do set thi giu hien truong sao
+    - quy dinh hien truong chay do set
+    - chay do set co can bao ve dac biet khong
+    - xu ly hien truong chay do set the nao
+    - chay do thien tai thi hien truong ra sao
+    - Cháy do sét cần bảo vệ hiên trường thế nào?
+    - phong chái do set danh thi giu hien truong co gi dac biet
+
+- intent: tuan_2_doi_19_28
+  examples: |
+    - Người chứng kiến khám nghiệm hiện trường có quyền và nghĩa vụ gì?
+    - Xin hỏi người chứng kiến hiện trường phải làm gì?
+    - Theo quy định, quyền của người chứng kiến khám nghiệm là gì?
+    - Cho tôi hỏi nghĩa vụ của người chứng kiến hiện trường cháy?
+    - Người chứng kiến có trách nhiệm gì trong khám nghiệm?
+    - Khi tham gia chứng kiến hiện trường thì có quyền gì?
+    - Tôi không rõ người chứng kiến phải làm gì?
+    - Quy định về người chứng kiến hiện trường cháy là gì?
+    - Người chứng kiến có phải ký biên bản không?
+    - Có bắt buộc phải có người chứng kiến không?
+    - Vậy nếu họ từ chối thì sao?
+    - Còn trường hợp nhiều người chứng kiến thì sao?
+    - Thế thì quyền lợi của họ là gì?
+    - nguoi chung kien hien truong co quyen gi
+    - nghia vu nguoi chung kien la gi
+    - quy dinh nguoi chung kien hien truong chay
+    - nguoi chung kien co phai ky bien ban khong
+    - nguoi chung kien lam gi khi kham nghiem
+    - Người chứng kiên hiện trường có quyền gì?
+    - nguoi chung kien phong chái co nghia vu gi
+
+- intent: tuan_2_doi_19_29
+  examples: |
+    - Sau cháy, cơ sở kinh doanh có được ưu đãi gì không?
+    - Xin hỏi doanh nghiệp bị cháy có hỗ trợ gì không?
+    - Theo quy định, cơ sở sản xuất sau cháy có được ưu đãi gì?
+    - Cho tôi hỏi sau cháy có chính sách hỗ trợ kinh doanh không?
+    - Cơ sở bị cháy có được miễn giảm gì không?
+    - Sau cháy thì doanh nghiệp có được hỗ trợ gì?
+    - Tôi không rõ cơ sở kinh doanh bị cháy có ưu đãi không?
+    - Quy định về hỗ trợ sau cháy cho doanh nghiệp là gì?
+    - Doanh nghiệp tôi bị cháy thì có được hỗ trợ không?
+    - Có chính sách ưu đãi nào sau cháy không?
+    - Vậy nếu thiệt hại lớn thì có hỗ trợ thêm không?
+    - Còn trường hợp không bảo hiểm thì sao?
+    - Thế thì có hỗ trợ vay vốn không?
+    - co so sau chay co duoc uu dai khong
+    - doanh nghiep bi chay co duoc ho tro gi
+    - quy dinh ho tro sau chay cho kinh doanh
+    - sau chay co uu dai gi khong
+    - co so bi chay co duoc giam thue khong
+    - Cơ sở sau chay có ưu đai gì không?
+    - doanh nghiep phong chái thi co duoc ho tro gi
+
+- intent: tuan_2_doi_19_30
+  examples: |
+    - Khắc phục hậu quả cháy có được dùng ngân sách dự phòng không?
+    - Xin hỏi có được dùng quỹ dự phòng để xử lý hậu quả cháy không?
+    - Theo quy định, ngân sách dự phòng có dùng cho cháy không?
+    - Cho tôi hỏi nguồn dự phòng có được dùng sau cháy không?
+    - Việc khắc phục hậu quả cháy có dùng ngân sách không?
+    - Sau cháy có được cấp ngân sách dự phòng không?
+    - Tôi không rõ ngân sách dự phòng có áp dụng cho cháy không?
+    - Quy định về sử dụng ngân sách sau cháy là gì?
+    - Chính quyền có dùng quỹ dự phòng cho cháy không?
+    - Nguồn ngân sách nào hỗ trợ khắc phục cháy?
+    - Vậy nếu thiệt hại lớn thì có dùng dự phòng không?
+    - Còn trường hợp khẩn cấp thì sao?
+    - Thế thì ai quyết định dùng ngân sách?
+    - khac phuc chay co dung ngan sach du phong khong
+    - ngan sach du phong co dung cho vu chay khong
+    - quy dinh su dung ngan sach sau chay
+    - co duoc dung quy du phong khi co chay khong
+    - xu ly hau qua chay bang ngan sach nao
+    - Khắc phục hậu quả chay có dùng ngân sách không?
+    - phong chái thi co duoc dung ngan sach du phong khong
+- intent: tuan_2_doi_19_31
+  examples: |
+    - Sau khi xử lý xong hiện trường cháy, ai chịu trách nhiệm kiểm tra an toàn trước khi hoạt động lại?
+    - Cho hỏi sau khi khắc phục sự cố cháy thì ai kiểm tra để cho phép hoạt động lại?
+    - Theo quy định PCCC, đơn vị nào kiểm tra an toàn trước khi cho hoạt động trở lại?
+    - Ai có nghĩa vụ đánh giá an toàn sau khi dập cháy xong hiện trường?
+    - Sau khi chữa cháy xong thì bên nào xác nhận đủ điều kiện hoạt động lại?
+    - Tôi muốn biết ai chịu trách nhiệm kiểm tra an toàn sau cháy?
+    - Cơ sở tôi sau cháy thì ai kiểm tra trước khi mở lại?
+    - Sau khi xử lý cháy xong, việc kiểm tra an toàn do ai thực hiện?
+    - Xin hỏi ai là người xác nhận an toàn để tiếp tục hoạt động sau cháy?
+    - Doanh nghiệp cần ai kiểm tra an toàn sau khi khắc phục cháy?
+    - ai kiem tra an toan sau khi chua chay xong
+    - sau khi khac phuc chay xong thi ai cho phep hoat dong lai
+    - don vi nao kiem tra an toan truoc khi mo lai sau chay
+    - sau chay ai co trach nhiem kiem tra an toan
+    - kiem tra an toan sau chay do ai thuc hien
+    - kiểm tra an toàn sau cháy?
+    - ai cho hoạt động lại?
+    - Vậy sau khi kiểm tra xong thì ai ra quyết định cuối cùng?
+    - Còn nếu chưa đảm bảo an toàn thì có được hoạt động lại không?
+    - Thế thì trách nhiệm kiểm tra thuộc cơ quan nào?
+    - Sau khi khắc phục hiên trường cháy, ai kiểm tra an toàn?
+    - Sau khi chua chay xong hien truong ai kiem tra an toan?
+
+- intent: tuan_2_doi_19_32
+  examples: |
+    - Trường hợp vụ cháy có yếu tố nước ngoài thì bảo vệ hiện trường theo quy định nào?
+    - Khi cháy liên quan yếu tố nước ngoài thì áp dụng luật nào để bảo vệ hiện trường?
+    - Cho hỏi vụ cháy có yếu tố nước ngoài thì bảo vệ hiện trường theo pháp luật nào?
+    - Theo quy định, cháy có yếu tố nước ngoài thì việc bảo vệ hiện trường tuân theo gì?
+    - Nếu có yếu tố nước ngoài trong vụ cháy thì quy định bảo vệ hiện trường ra sao?
+    - Vụ cháy liên quan người nước ngoài thì bảo vệ hiện trường theo luật nào?
+    - Tôi không rõ cháy có yếu tố nước ngoài thì áp dụng quy định nào?
+    - Trường hợp cháy có yếu tố quốc tế thì bảo vệ hiện trường theo quy định gì?
+    - Khi có yếu tố nước ngoài thì việc giữ hiện trường phải theo quy định nào?
+    - Cháy có yếu tố nước ngoài thì căn cứ pháp lý bảo vệ hiện trường là gì?
+    - vu chay co yeu to nuoc ngoai thi bao ve hien truong theo quy dinh nao
+    - neu lien quan nguoi nuoc ngoai thi giu hien truong theo luat nao
+    - chay co yeu to nuoc ngoai ap dung quy dinh gi
+    - bao ve hien truong khi co yeu to nuoc ngoai theo gi
+    - truong hop chay quoc te thi theo quy dinh nao
+    - quy định bảo vệ hiện trường?
+    - cháy có yếu tố nước ngoài?
+    - Vậy nếu có yếu tố nước ngoài thì có khác gì so với bình thường?
+    - Còn trường hợp có người nước ngoài liên quan thì xử lý sao?
+    - Thế thì áp dụng luật Việt Nam hay quốc tế?
+    - Trường hợp vụ cháy có yếu tố nước ngoai thì bảo vệ hiện trường theo quy định nào?
+    - vu chay co yeu to nuoc ngoai bao ve hien truong theo quy đinh nao
+
+- intent: tuan_2_doi_19_33
+  examples: |
+    - Hành vi không báo cháy kịp thời gây hậu quả nghiêm trọng bị xử lý thế nào?
+    - Nếu không thông báo cháy kịp thời thì bị phạt ra sao?
+    - Cho hỏi không báo cháy dẫn đến hậu quả lớn thì xử lý thế nào?
+    - Theo luật PCCC, không thông báo cháy kịp thời bị xử phạt gì?
+    - Trường hợp không báo cháy gây thiệt hại thì bị xử lý như nào?
+    - Tôi lỡ không báo cháy kịp thời thì có bị phạt không?
+    - Không thông báo cháy đúng lúc thì hậu quả pháp lý ra sao?
+    - Hành vi chậm báo cháy gây hậu quả nghiêm trọng bị xử lý gì?
+    - Doanh nghiệp không báo cháy kịp thì bị phạt thế nào?
+    - Nếu cố tình không báo cháy thì bị xử lý ra sao?
+    - khong thong bao chay kip thoi bi xu ly the nao
+    - khong bao chay gay hau qua thi phat ra sao
+    - hanh vi khong bao chay kip thoi co bi phat khong
+    - khong thong bao chay thi bi gi
+    - bao chay cham bi xu ly nhu nao
+    - không báo cháy bị phạt?
+    - chậm báo cháy xử lý sao?
+    - Vậy nếu hậu quả nghiêm trọng thì mức phạt có nặng hơn không?
+    - Còn nếu vô ý không báo cháy thì xử lý khác không?
+    - Thế thì có bị truy cứu trách nhiệm hình sự không?
+    - Hành vi không thông báo cháy kip thoi bị xử lý thế nào?
+    - không thông báo cháy kịp thời có bị phat không
+
+- intent: tuan_2_doi_19_34
+  examples: |
+    - Không chấp hành yêu cầu của người bảo vệ hiện trường bị xử lý thế nào?
+    - Nếu không tuân thủ yêu cầu bảo vệ hiện trường thì bị phạt ra sao?
+    - Cho hỏi không làm theo người giữ hiện trường thì bị xử lý gì?
+    - Theo luật, không chấp hành yêu cầu tại hiện trường cháy bị phạt thế nào?
+    - Hành vi chống đối người bảo vệ hiện trường bị xử lý ra sao?
+    - Tôi không nghe theo yêu cầu bảo vệ hiện trường thì có vi phạm không?
+    - Không tuân thủ hướng dẫn tại hiện trường cháy bị xử lý thế nào?
+    - Nếu không chấp hành yêu cầu bảo vệ hiện trường thì hậu quả gì?
+    - Doanh nghiệp không tuân thủ yêu cầu bảo vệ hiện trường bị phạt sao?
+    - Không làm theo người bảo vệ hiện trường có bị xử lý không?
+    - khong chap hanh yeu cau bao ve hien truong bi xu ly the nao
+    - khong lam theo nguoi giu hien truong co bi phat khong
+    - khong tuan thu huong dan hien truong bi gi
+    - hanh vi chong doi bao ve hien truong bi xu ly sao
+    - khong nghe theo yeu cau hien truong co vi pham khong
+    - không chấp hành bị phạt?
+    - chống đối hiện trường?
+    - Vậy nếu chỉ vô ý không chấp hành thì có bị phạt không?
+    - Còn trường hợp không biết quy định thì xử lý sao?
+    - Thế thì mức xử phạt cụ thể là gì?
+    - Hành vi không chấp hành yêu cầu bao ve hien truong bị xử lý thế nào?
+    - khong chap hanh yeu cau hien truong bi phat nhu nao
+
+- intent: tuan_2_doi_19_35
+  examples: |
+    - Tự ý vào khu vực chữa cháy khi chưa được phép bị xử lý thế nào?
+    - Nếu vào khu vực chữa cháy trái phép thì bị phạt ra sao?
+    - Cho hỏi tự ý vào nơi đang chữa cháy có bị xử lý không?
+    - Theo quy định PCCC, vào khu vực chữa cháy khi chưa được phép bị phạt gì?
+    - Hành vi xâm nhập khu vực chữa cháy trái phép bị xử lý ra sao?
+    - Tôi lỡ vào khu vực chữa cháy thì có vi phạm không?
+    - Không được phép mà vẫn vào khu vực chữa cháy thì hậu quả gì?
+    - Vào khu vực đang chữa cháy trái phép bị xử lý thế nào?
+    - Doanh nghiệp để người vào khu vực chữa cháy bị phạt sao?
+    - Tự ý tiếp cận hiện trường chữa cháy có bị xử lý không?
+    - tu y vao khu vuc chua chay bi xu ly the nao
+    - vao noi dang chua chay trai phep bi phat ra sao
+    - vao khu vuc chua chay khi chua duoc phep co bi gi khong
+    - xam nhap hien truong chua chay bi xu ly sao
+    - vao khu chua chay trai phep bi phat khong
+    - vào khu chữa cháy bị phạt?
+    - tự ý vào hiện trường?
+    - Vậy nếu chỉ đứng gần khu chữa cháy thì có bị xử lý không?
+    - Còn trường hợp vô tình đi vào thì sao?
+    - Thế thì mức phạt cụ thể là bao nhiêu?
+    - Hành vi tự ý vao khu vực chữa cháy bị xử lý thế nào?
+    - vao khu chua chay khi chua duoc phep bi phat nhu nao
+
+- intent: tuan_2_doi_19_36
+  examples: |
+    - Không chấp hành quyết định huy động chữa cháy bị xử lý thế nào?
+    - Nếu không tham gia chữa cháy khi được huy động thì bị phạt ra sao?
+    - Cho hỏi không chấp hành lệnh huy động chữa cháy bị xử lý gì?
+    - Theo luật, từ chối tham gia chữa cháy khi được huy động bị phạt thế nào?
+    - Hành vi không thực hiện quyết định huy động chữa cháy bị xử lý ra sao?
+    - Tôi không tham gia chữa cháy khi được gọi thì có vi phạm không?
+    - Không chấp hành huy động chữa cháy thì hậu quả pháp lý gì?
+    - Doanh nghiệp không thực hiện lệnh huy động chữa cháy bị phạt sao?
+    - Từ chối tham gia chữa cháy khi được yêu cầu bị xử lý gì?
+    - Không tuân thủ quyết định huy động chữa cháy bị phạt thế nào?
+    - khong chap hanh huy dong chua chay bi xu ly the nao
+    - tu choi tham gia chua chay bi phat ra sao
+    - khong tham gia chua chay khi duoc huy dong co vi pham khong
+    - khong lam theo lenh chua chay bi xu ly sao
+    - khong thuc hien huy dong chua chay bi phat gi
+    - không tham gia chữa cháy?
+    - từ chối huy động?
+    - Vậy nếu có lý do chính đáng thì có bị phạt không?
+    - Còn trường hợp không biết quyết định thì xử lý sao?
+    - Thế thì mức phạt cụ thể là gì?
+    - Hành vi không chap hanh huy động chữa cháy bị xử lý thế nào?
+    - khong tham gia chua chay khi duoc huy dong bi phat nhu nao
+
+- intent: tuan_2_doi_19_37
+  examples: |
+    - Báo cháy giả bị xử lý thế nào theo quy định?
+    - Nếu báo cháy giả thì bị phạt ra sao?
+    - Cho hỏi hành vi báo cháy giả bị xử lý gì?
+    - Theo luật PCCC, báo cháy không đúng sự thật bị phạt thế nào?
+    - Hành vi báo tin cháy giả bị xử lý ra sao?
+    - Tôi lỡ báo cháy nhầm thì có bị phạt không?
+    - Báo cháy sai sự thật thì hậu quả pháp lý gì?
+    - Doanh nghiệp báo cháy giả bị xử lý như thế nào?
+    - Cố tình báo cháy giả thì bị phạt ra sao?
+    - Báo cháy không đúng gây hoang mang bị xử lý gì?
+    - bao chay gia bi xu ly the nao
+    - bao tin chay sai bi phat ra sao
+    - bao chay khong dung su that bi gi
+    - hanh vi bao chay gia co bi phat khong
+    - bao chay sai su that bi xu ly sao
+    - báo cháy giả phạt?
+    - báo cháy sai?
+    - Vậy nếu báo nhầm không cố ý thì có bị xử lý không?
+    - Còn trường hợp gây hậu quả lớn thì sao?
+    - Thế thì mức phạt cụ thể là bao nhiêu?
+    - Báo cháy gia bị xử lý thế nào?
+    - bao chay giả có bị phat không
+
+- intent: tuan_2_doi_19_38
+  examples: |
+    - Cản trở lực lượng chữa cháy làm nhiệm vụ bị xử lý thế nào?
+    - Nếu gây cản trở chữa cháy thì bị phạt ra sao?
+    - Cho hỏi hành vi cản trở lực lượng PCCC bị xử lý gì?
+    - Theo quy định, cản trở chữa cháy bị phạt thế nào?
+    - Hành vi gây khó khăn cho lực lượng chữa cháy bị xử lý ra sao?
+    - Tôi lỡ cản trở chữa cháy thì có vi phạm không?
+    - Cản trở hoạt động chữa cháy thì hậu quả pháp lý gì?
+    - Doanh nghiệp cản trở lực lượng chữa cháy bị phạt sao?
+    - Ngăn cản lực lượng chữa cháy làm nhiệm vụ bị xử lý gì?
+    - Cản trở công tác chữa cháy bị phạt thế nào?
+    - can tro luc luong chua chay bi xu ly the nao
+    - gay can tro chua chay bi phat ra sao
+    - can tro hoat dong chua chay co bi gi khong
+    - hanh vi can tro pccc bi xu ly sao
+    - ngan can luc luong chua chay bi phat gi
+    - cản trở chữa cháy phạt?
+    - ngăn cản PCCC?
+    - Vậy nếu chỉ vô ý cản trở thì có bị xử lý không?
+    - Còn trường hợp gây hậu quả nghiêm trọng thì sao?
+    - Thế thì có bị truy cứu hình sự không?
+    - Cản trở lực lượng chữa chay bị xử lý thế nào?
+    - can tro chua chay bi phat nhu nao
+
+- intent: tuan_2_doi_19_39
+  examples: |
+    - Không duy trì đường giao thông cho xe chữa cháy bị xử lý thế nào?
+    - Nếu để đường cản trở xe chữa cháy thì bị phạt ra sao?
+    - Cho hỏi không đảm bảo lối cho xe chữa cháy bị xử lý gì?
+    - Theo luật, không giữ đường cho xe chữa cháy bị phạt thế nào?
+    - Hành vi cản trở đường xe chữa cháy bị xử lý ra sao?
+    - Tôi không biết phải giữ đường cho xe chữa cháy thì có vi phạm không?
+    - Không đảm bảo đường giao thông cho xe chữa cháy thì hậu quả gì?
+    - Doanh nghiệp không duy trì lối xe chữa cháy bị phạt sao?
+    - Để vật cản trên đường xe chữa cháy bị xử lý gì?
+    - Không đảm bảo lối tiếp cận xe chữa cháy bị phạt thế nào?
+    - khong duy tri duong cho xe chua chay bi xu ly the nao
+    - de vat can tren duong xe chua chay bi phat ra sao
+    - khong giu loi cho xe chua chay co bi gi khong
+    - can tro duong xe chua chay bi xu ly sao
+    - khong dam bao duong xe chua chay bi phat gi
+    - đường xe chữa cháy?
+    - cản trở xe chữa cháy?
+    - Vậy nếu chỉ tạm thời bị chắn thì có bị phạt không?
+    - Còn trường hợp vô ý thì xử lý sao?
+    - Thế thì mức phạt cụ thể là gì?
+    - Không duy trì đường giao thông cho xe chua chay bị xử lý thế nào?
+    - khong dam bao duong cho xe chua chay bi phat nhu nao
+
+- intent: tuan_2_doi_19_40
+  examples: |
+    - Không khai báo thông tin cơ sở vào CSDL PCCC bị xử lý thế nào?
+    - Nếu không cập nhật dữ liệu PCCC thì bị phạt ra sao?
+    - Cho hỏi không khai báo cơ sở vào hệ thống PCCC bị xử lý gì?
+    - Theo quy định, không nhập dữ liệu PCCC bị phạt thế nào?
+    - Hành vi không đăng ký thông tin PCCC bị xử lý ra sao?
+    - Tôi chưa khai báo thông tin cơ sở thì có vi phạm không?
+    - Không cập nhật dữ liệu PCCC thì hậu quả pháp lý gì?
+    - Doanh nghiệp không khai báo dữ liệu PCCC bị phạt sao?
+    - Không nhập thông tin vào CSDL PCCC bị xử lý gì?
+    - Bỏ sót khai báo dữ liệu PCCC bị phạt thế nào?
+    - khong khai bao thong tin co so vao csdl pccc bi xu ly the nao
+    - khong cap nhat du lieu pccc bi phat ra sao
+    - khong nhap du lieu vao he thong pccc co bi gi khong
+    - khong dang ky thong tin pccc bi xu ly sao
+    - bo sot khai bao pccc bi phat gi
+    - khai báo PCCC?
+    - nhập dữ liệu PCCC?
+    - Vậy nếu khai báo chậm thì có bị phạt không?
+    - Còn trường hợp thiếu thông tin thì xử lý sao?
+    - Thế thì mức phạt cụ thể là gì?
+    - Không khai báo thông tin cơ sở vào CSDL PCCC bị xử lý thế nao?
+    - khong khai bao du lieu pccc bi phat nhu nao
+- intent: tuan_2_doi_19_41
+  examples: |
+    - Cố ý ngắt kết nối thiết bị truyền tin báo cháy với CSDL bị xử lý thế nào?
+    - Nếu cố tình ngắt hệ thống truyền tin báo cháy thì bị phạt ra sao?
+    - Cho hỏi hành vi ngắt kết nối thiết bị báo cháy với hệ thống dữ liệu bị xử lý gì?
+    - Theo quy định PCCC, ngắt truyền tin báo cháy bị phạt thế nào?
+    - Hành vi làm gián đoạn kết nối thiết bị báo cháy bị xử lý ra sao?
+    - Tôi lỡ ngắt kết nối hệ thống báo cháy thì có vi phạm không?
+    - Không duy trì kết nối truyền tin báo cháy thì hậu quả pháp lý gì?
+    - Doanh nghiệp ngắt kết nối báo cháy với hệ thống bị phạt sao?
+    - Cố ý làm mất kết nối truyền tin báo cháy bị xử lý gì?
+    - Ngắt kết nối thiết bị báo cháy trái phép bị phạt thế nào?
+    - co y ngat ket noi thiet bi bao chay bi xu ly the nao
+    - ngat he thong truyen tin bao chay bi phat ra sao
+    - lam mat ket noi bao chay co bi gi khong
+    - hanh vi ngat ket noi bao chay bi xu ly sao
+    - khong duy tri ket noi bao chay bi phat gi
+    - ngắt kết nối báo cháy?
+    - phạt ngắt hệ thống?
+    - Vậy nếu vô ý ngắt kết nối thì có bị xử lý không?
+    - Còn trường hợp gây gián đoạn tạm thời thì sao?
+    - Thế thì mức phạt cụ thể là gì?
+    - Hành vi cố ý ngat ket noi bao chay bị xử lý thế nào?
+    - ngat ket noi bao chay bi phat nhu nao
+
+- intent: tuan_2_doi_19_42
+  examples: |
+    - Không trang bị thiết bị truyền tin báo cháy khi bắt buộc thì bị xử lý thế nào?
+    - Nếu không lắp thiết bị truyền tin báo cháy theo quy định thì bị phạt ra sao?
+    - Cho hỏi không trang bị hệ thống truyền tin báo cháy bị xử lý gì?
+    - Theo luật PCCC, không lắp thiết bị báo cháy bắt buộc bị phạt thế nào?
+    - Hành vi thiếu thiết bị truyền tin báo cháy bị xử lý ra sao?
+    - Tôi chưa lắp thiết bị truyền tin báo cháy thì có vi phạm không?
+    - Không trang bị hệ thống báo cháy theo quy định thì hậu quả gì?
+    - Doanh nghiệp không lắp thiết bị truyền tin báo cháy bị phạt sao?
+    - Bỏ qua yêu cầu trang bị thiết bị báo cháy bị xử lý gì?
+    - Không có thiết bị truyền tin báo cháy bị phạt thế nào?
+    - khong trang bi thiet bi truyen tin bao chay bi xu ly the nao
+    - khong lap he thong bao chay bi phat ra sao
+    - thieu thiet bi bao chay co bi gi khong
+    - khong co he thong bao chay bi xu ly sao
+    - bo qua trang bi bao chay bi phat gi
+    - không lắp báo cháy?
+    - thiếu thiết bị?
+    - Vậy nếu chậm lắp đặt thì có bị phạt không?
+    - Còn trường hợp chưa kịp triển khai thì sao?
+    - Thế thì mức phạt cụ thể là gì?
+    - Không trang bị thiết bị truyen tin bao chay bị xử lý thế nào?
+    - khong lap bao chay bi phat nhu nao
+
+- intent: tuan_2_doi_19_43
+  examples: |
+    - Việc hỗ trợ tạm cư cho người dân sau cháy được thực hiện như thế nào?
+    - Sau vụ cháy, người dân được hỗ trợ chỗ ở tạm ra sao?
+    - Cho hỏi quy định hỗ trợ tạm cư sau cháy thực hiện thế nào?
+    - Theo quy định, hỗ trợ nơi ở tạm cho người bị cháy được làm ra sao?
+    - Khi khắc phục hậu quả cháy, việc bố trí tạm cư cho dân thế nào?
+    - Người dân bị cháy nhà thì được hỗ trợ chỗ ở như thế nào?
+    - Tôi muốn biết quy trình hỗ trợ tạm cư sau cháy?
+    - Sau cháy, việc lo chỗ ở tạm cho dân được thực hiện ra sao?
+    - Chính quyền hỗ trợ tạm cư cho người dân sau cháy như thế nào?
+    - Hỗ trợ chỗ ở tạm thời sau cháy được quy định ra sao?
+    - ho tro tam cu cho nguoi dan sau chay nhu the nao
+    - sau chay nguoi dan duoc bo tri cho o tam ra sao
+    - quy dinh ho tro tam cu sau chay nhu the nao
+    - bo tri noi o tam cho nguoi bi chay ra sao
+    - ho tro cho o sau chay duoc lam nhu the nao
+    - hỗ trợ tạm cư?
+    - bố trí chỗ ở?
+    - Vậy sau đó người dân có được hỗ trợ lâu dài không?
+    - Còn trường hợp thiệt hại nặng thì hỗ trợ khác không?
+    - Thế thì cơ quan nào thực hiện hỗ trợ?
+    - Việc hỗ trợ tam cu sau cháy được thực hiện thế nào?
+    - ho tro tam cu cho nguoi dan sau chay nhu the nao
+
+- intent: tuan_2_doi_19_44
+  examples: |
+    - Cháy gây ô nhiễm môi trường nghiêm trọng thì cơ quan nào xử lý?
+    - Nếu vụ cháy gây ô nhiễm nặng thì đơn vị nào chịu trách nhiệm?
+    - Cho hỏi cơ quan nào xử lý khi cháy gây ô nhiễm môi trường?
+    - Theo quy định, cháy gây ô nhiễm môi trường do ai xử lý?
+    - Hành vi cháy gây ô nhiễm nghiêm trọng thì cơ quan nào giải quyết?
+    - Tôi không rõ cháy gây ô nhiễm thì ai chịu trách nhiệm xử lý?
+    - Vụ cháy gây ô nhiễm môi trường thì cơ quan nào phụ trách?
+    - Khi cháy gây ảnh hưởng môi trường lớn thì ai xử lý?
+    - Doanh nghiệp gây cháy ô nhiễm thì cơ quan nào xử lý?
+    - Cháy gây tác động môi trường nghiêm trọng xử lý bởi ai?
+    - chay gay o nhiem moi truong thi co quan nao xu ly
+    - vu chay gay o nhiem nang thi don vi nao chiu trach nhiem
+    - chay anh huong moi truong thi ai xu ly
+    - gay o nhiem sau chay thi co quan nao giai quyet
+    - chay gay tac dong moi truong thi xu ly boi ai
+    - ô nhiễm sau cháy?
+    - ai xử lý môi trường?
+    - Vậy nếu ô nhiễm đặc biệt nghiêm trọng thì xử lý khác không?
+    - Còn trường hợp doanh nghiệp gây ra thì sao?
+    - Thế thì trách nhiệm chính thuộc cơ quan nào?
+    - Cháy gây o nhiem moi truong thì cơ quan nào xử lý?
+    - chay gay o nhiem moi truong bi xu ly the nao
+
+- intent: tuan_2_doi_19_45
+  examples: |
+    - Khắc phục hậu quả cháy có cần chờ kết quả điều tra không?
+    - Sau cháy, có phải đợi kết luận điều tra mới được khắc phục không?
+    - Cho hỏi việc khắc phục hậu quả cháy có phải chờ điều tra không?
+    - Theo luật, có cần chờ kết quả điều tra mới xử lý hậu quả cháy?
+    - Việc khắc phục sau cháy có phụ thuộc kết quả điều tra không?
+    - Tôi muốn khắc phục ngay sau cháy thì có cần chờ không?
+    - Có bắt buộc chờ kết luận điều tra mới khắc phục hậu quả không?
+    - Sau cháy, xử lý hậu quả có phải đợi cơ quan điều tra không?
+    - Doanh nghiệp có thể tự khắc phục trước khi có kết quả không?
+    - Khắc phục hậu quả cháy có phải chờ cơ quan chức năng không?
+    - khac phuc hau qua chay co can cho ket qua dieu tra khong
+    - sau chay co phai doi ket luan moi duoc khac phuc khong
+    - co can cho dieu tra moi xu ly hau qua chay khong
+    - khac phuc sau chay co phu thuoc dieu tra khong
+    - co bat buoc cho ket qua dieu tra khong
+    - phải chờ điều tra?
+    - khắc phục ngay?
+    - Vậy nếu khắc phục ngay có vi phạm không?
+    - Còn trường hợp khẩn cấp thì xử lý sao?
+    - Thế thì quy định cụ thể thế nào?
+    - Khắc phục hau qua chay có phải chờ điều tra không?
+    - khac phuc chay co can doi dieu tra khong
+
+- intent: tuan_2_doi_19_46
+  examples: |
+    - Khi phát hiện dấu vết mới về nguyên nhân cháy thì xử lý thế nào?
+    - Nếu trong quá trình khắc phục phát hiện dấu vết mới thì phải làm gì?
+    - Cho hỏi phát hiện thêm chứng cứ cháy thì xử lý ra sao?
+    - Theo quy định, phát hiện dấu vết mới tại hiện trường cháy thì làm gì?
+    - Khi có dấu hiệu mới liên quan nguyên nhân cháy thì xử lý thế nào?
+    - Tôi phát hiện thêm dấu vết cháy thì có cần báo không?
+    - Phát hiện thêm chứng cứ trong quá trình khắc phục thì làm sao?
+    - Dấu vết mới liên quan cháy cần xử lý theo quy trình nào?
+    - Doanh nghiệp phát hiện thêm dấu vết cháy thì phải làm gì?
+    - Khi phát hiện tình tiết mới của vụ cháy thì xử lý ra sao?
+    - phat hien dau vet moi ve chay thi xu ly the nao
+    - neu thay dau vet moi trong qua trinh khac phuc thi lam gi
+    - phat hien chung cu moi thi xu ly ra sao
+    - dau vet moi lien quan chay thi xu ly sao
+    - thay tinh tiet moi cua vu chay thi lam gi
+    - phát hiện dấu vết?
+    - xử lý thế nào?
+    - Vậy có cần báo ngay cho cơ quan chức năng không?
+    - Còn nếu tự ý xử lý dấu vết thì sao?
+    - Thế thì quy trình cụ thể là gì?
+    - Phát hiện dấu vet moi liên quan cháy xử lý thế nào?
+    - phat hien dau vet moi co can bao khong
+
+- intent: tuan_2_doi_19_47
+  examples: |
+    - Ai có thẩm quyền quyết định thu thập và bảo quản mẫu vật hiện trường cháy?
+    - Cơ quan nào quyết định việc lấy mẫu vật tại hiện trường cháy?
+    - Cho hỏi ai được quyền thu thập mẫu vật vụ cháy?
+    - Theo quy định, việc bảo quản mẫu vật hiện trường do ai quyết định?
+    - Ai chịu trách nhiệm quyết định lấy và giữ mẫu vật cháy?
+    - Tôi muốn biết ai có quyền thu thập mẫu vật hiện trường?
+    - Việc thu thập mẫu vật cháy do cơ quan nào quyết định?
+    - Ai có thẩm quyền quản lý mẫu vật tại hiện trường cháy?
+    - Doanh nghiệp có được tự thu thập mẫu vật không?
+    - Quyết định thu thập mẫu vật cháy thuộc về ai?
+    - ai co tham quyen thu thap mau vat hien truong chay
+    - co quan nao quyet dinh lay mau vat chay
+    - ai duoc quyen lay mau vat vu chay
+    - thu thap mau vat hien truong do ai quyet dinh
+    - bao quan mau vat chay do ai chiu trach nhiem
+    - thu thập mẫu vật?
+    - ai quyết định?
+    - Vậy nếu tự ý thu thập mẫu vật thì có vi phạm không?
+    - Còn trường hợp cần gấp thì xử lý sao?
+    - Thế thì cơ quan nào chịu trách nhiệm chính?
+    - Ai có thẩm quyền quyet dinh thu thap mau vat?
+    - thu thap mau vat chay bi quan ly boi ai
+
+- intent: tuan_2_doi_19_48
+  examples: |
+    - Việc niêm phong mẫu vật hiện trường phải có chữ ký của ai?
+    - Khi đóng gói mẫu vật cháy thì cần chữ ký của những ai?
+    - Cho hỏi niêm phong mẫu vật cần ai ký xác nhận?
+    - Theo quy định, đóng gói mẫu vật phải có chữ ký của ai?
+    - Ai phải ký khi niêm phong mẫu vật hiện trường cháy?
+    - Tôi không rõ đóng gói mẫu vật cần chữ ký ai?
+    - Niêm phong mẫu vật cháy cần xác nhận của ai?
+    - Việc ký xác nhận mẫu vật hiện trường do ai thực hiện?
+    - Doanh nghiệp có cần ký khi niêm phong mẫu vật không?
+    - Đóng gói mẫu vật cháy phải có chữ ký của bên nào?
+    - niem phong mau vat chay can chu ky cua ai
+    - dong goi mau vat hien truong can ai ky
+    - ky xac nhan mau vat do ai thuc hien
+    - mau vat chay can chu ky cua ben nao
+    - dong goi mau vat co can ky khong
+    - niêm phong mẫu vật?
+    - ai ký xác nhận?
+    - Vậy nếu thiếu chữ ký thì có hợp lệ không?
+    - Còn trường hợp ký sai thì xử lý sao?
+    - Thế thì cần bao nhiêu chữ ký?
+    - Niêm phong mau vat phải có chữ ký của ai?
+    - dong goi mau vat co can chu ky khong
+
+- intent: tuan_2_doi_19_49
+  examples: |
+    - Sơ đồ hiện trường cháy có được vẽ bằng phần mềm không?
+    - Có thể dùng phần mềm đồ họa để vẽ sơ đồ hiện trường cháy không?
+    - Cho hỏi sơ đồ hiện trường cháy có được vẽ bằng máy tính không?
+    - Theo quy định, có được dùng phần mềm để lập sơ đồ hiện trường không?
+    - Vẽ sơ đồ hiện trường cháy bằng công cụ đồ họa có hợp lệ không?
+    - Tôi muốn dùng phần mềm để vẽ sơ đồ cháy có được không?
+    - Sơ đồ hiện trường cháy có bắt buộc vẽ tay không?
+    - Có được sử dụng phần mềm khi lập sơ đồ hiện trường cháy không?
+    - Doanh nghiệp có thể dùng máy tính vẽ sơ đồ cháy không?
+    - Việc vẽ sơ đồ hiện trường cháy bằng phần mềm có được chấp nhận không?
+    - so do hien truong chay co duoc ve bang phan mem khong
+    - co the dung may tinh ve so do chay khong
+    - ve so do hien truong bang phan mem co hop le khong
+    - lap so do chay bang cong cu do hoa duoc khong
+    - so do hien truong co bat buoc ve tay khong
+    - vẽ sơ đồ bằng máy?
+    - dùng phần mềm?
+    - Vậy nếu vẽ tay thì có cần bổ sung bản mềm không?
+    - Còn trường hợp dùng phần mềm chuyên dụng thì sao?
+    - Thế thì quy định cụ thể thế nào?
+    - Sơ đồ hien truong có được vẽ bằng phần mềm không?
+    - ve so do chay bang phan mem co duoc chap nhan khong
+
+- intent: tuan_2_doi_19_50
+  examples: |
+    - Vụ cháy đặc biệt nghiêm trọng thì ai tham gia khám nghiệm hiện trường?
+    - Khi cháy gây thiệt hại lớn thì việc khám nghiệm có những ai tham gia?
+    - Cho hỏi vụ cháy nghiêm trọng thì thành phần khám nghiệm gồm ai?
+    - Theo quy định, vụ cháy lớn thì ai tham gia khám nghiệm hiện trường?
+    - Đối với cháy nghiêm trọng, lực lượng nào tham gia khám nghiệm?
+    - Tôi muốn biết ai tham gia khám nghiệm vụ cháy lớn?
+    - Khi cháy gây hậu quả nặng thì ai có mặt khám nghiệm hiện trường?
+    - Vụ cháy đặc biệt nghiêm trọng thì thành phần tham gia gồm những ai?
+    - Doanh nghiệp gặp cháy lớn thì cơ quan nào tham gia khám nghiệm?
+    - Thành phần tham gia khám nghiệm hiện trường cháy nghiêm trọng là ai?
+    - vu chay nghiem trong thi ai tham gia kham nghiem hien truong
+    - chay lon thi co nhung ai tham gia kham nghiem
+    - vu chay dac biet nghiem trong thi thanh phan gom ai
+    - chay gay hau qua nang thi ai co mat kham nghiem
+    - thanh phan kham nghiem hien truong chay la ai
+    - khám nghiệm hiện trường?
+    - ai tham gia?
+    - Vậy có cần nhiều cơ quan cùng tham gia không?
+    - Còn trường hợp rất nghiêm trọng thì sao?
+    - Thế thì có thêm lực lượng nào khác không?
+    - Vụ cháy dac biet nghiem trong ai tham gia kham nghiem?
+    - kham nghiem hien truong chay co nhung ai tham gia
+- intent: tuan_2_doi_19_51
+  examples: |
+    - Trong lúc bảo vệ hiện trường, nếu có người xin vào xác nhận tài sản thì xử lý ra sao?
+    - Cho hỏi khi đang giữ hiện trường, có cho người dân vào kiểm tra tài sản không?
+    - Trường hợp có người yêu cầu vào nhận diện tài sản tại hiện trường cháy thì xử lý thế nào?
+    - Theo quy định PCCC, người dân có được vào hiện trường để xác nhận tài sản không?
+    - Nếu người liên quan đề nghị vào hiện trường để nhận tài sản thì lực lượng bảo vệ phải làm gì?
+    - Xin hỏi lực lượng giữ hiện trường có cho phép vào kiểm tra tài sản không?
+    - Khi bảo vệ hiện trường cháy, có được cho chủ tài sản vào xác nhận không?
+    - Tôi không rõ có được cho người vào xác nhận tài sản trong hiện trường không?
+    - Lỡ có người đòi vào nhận tài sản trong hiện trường thì xử lý sao?
+    - Trong quá trình giữ hiện trường, việc cho người vào có bị cấm không?
+    - xử lý khi xin vào hiện trường?
+    - cho vào xác nhận tài sản?
+    - Vậy có trường hợp nào được phép vào không?
+    - Còn nếu họ insist đòi vào thì xử lý thế nào?
+    - Thế thì có cần lập biên bản khi cho vào không?
+    - trong qua trinh bao ve hien truong co duoc cho vao xac nhan tai san khong
+    - neu co nguoi xin vao hien truong de kiem tra tai san thi xu ly sao
+    - co duoc phep vao hien truong khi dang bao ve khong
+    - luc bao ve hien truong cho nguoi vao duoc khong
+    - xin vao hien truong de nhan tai san co duoc khong
+    - Trong quá trình bảo vệ hiện trường, có cho vào kiểm dịnh tài sản không?
+    - Người dân xin vào hiện trường xác nhận tài sản thì có được phép không hay bị cấm?
+
+- intent: tuan_2_doi_19_52
+  examples: |
+    - Sau khi khám nghiệm xong hiện trường thì có kết thúc bảo vệ ngay không?
+    - Kết thúc khám nghiệm rồi thì lực lượng có thể rút ngay không?
+    - Khi khám nghiệm hoàn tất, việc bảo vệ hiện trường còn tiếp tục không?
+    - Cho hỏi sau khám nghiệm có cần tiếp tục giữ hiện trường không?
+    - Theo quy định, có được dừng bảo vệ hiện trường ngay sau khám nghiệm không?
+    - Việc bảo vệ hiện trường có kết thúc ngay khi khám nghiệm xong không?
+    - Khám nghiệm xong rồi có giải tỏa hiện trường liền không?
+    - Tôi không biết có cần tiếp tục bảo vệ sau khám nghiệm không?
+    - Lỡ khám nghiệm xong mà chưa bàn giao thì có được dừng không?
+    - Sau khi hoàn tất kiểm tra hiện trường thì có phải giữ nữa không?
+    - kết thúc bảo vệ ngay không?
+    - xong khám nghiệm rồi sao?
+    - Vậy sau đó có cần bàn giao hiện trường không?
+    - Còn nếu chưa có quyết định thì có dừng bảo vệ không?
+    - Thế thì khi nào mới được kết thúc bảo vệ?
+    - sau khi kham nghiem xong co duoc dung bao ve hien truong khong
+    - ket thuc kham nghiem roi co duoc giai toa hien truong ngay khong
+    - co can tiep tuc bao ve sau khi kham nghiem khong
+    - luc nao thi duoc dung bao ve hien truong
+    - kham nghiem xong roi co rut luc luong ngay khong
+    - Sau khi khám nghiệm xong có được kết thúc ngay không hay phải chờ thêm?
+    - Việc bảo vệ hiện trường sau khám nghiệm có cần thiết không?
+
+- intent: tuan_2_doi_19_53
+  examples: |
+    - Nội dung cuối trong biên bản khám nghiệm hiện trường là gì?
+    - Phần kết thúc biên bản hiện trường cần ghi những gì?
+    - Cho hỏi mục cuối cùng của biên bản khám nghiệm ghi nội dung gì?
+    - Trong biên bản khám nghiệm, nội dung cuối phải thể hiện điều gì?
+    - Theo quy định, phần cuối biên bản hiện trường cần có gì?
+    - Biên bản khám nghiệm kết thúc bằng nội dung nào?
+    - Cần ghi gì ở phần cuối của biên bản hiện trường?
+    - Tôi chưa rõ nội dung cuối biên bản phải ghi gì?
+    - Lỡ ghi thiếu phần cuối biên bản thì có sao không?
+    - Nội dung kết thúc biên bản hiện trường gồm những gì?
+    - nội dung cuối biên bản là gì?
+    - phần cuối ghi gì?
+    - Vậy phần cuối có cần chữ ký không?
+    - Còn nếu thiếu nội dung cuối thì xử lý sao?
+    - Thế thì có cần xác nhận lại không?
+    - noi dung cuoi trong bien ban hien truong la gi
+    - phan ket thuc bien ban can ghi gi
+    - bien ban kham nghiem co phai ghi ket luan cuoi khong
+    - phan cuoi bien ban co bat buoc khong
+    - can ghi gi o cuoi bien ban hien truong
+    - Nội dung cuối trong biên bản có cần ghi kiểm dịnh không?
+    - Biên bản khám nghiệm hiện trường kết thúc bằng nội dung gì?
+
+- intent: tuan_2_doi_19_54
+  examples: |
+    - Khi cháy xảy ra nơi đông người thì bảo vệ hiện trường cần chú ý gì?
+    - Ở khu vực đông người tụ tập, việc giữ hiện trường cần lưu ý ra sao?
+    - Cho hỏi hiện trường cháy đông người thì cần làm gì để bảo vệ?
+    - Khi có nhiều người hiếu kỳ, việc bảo vệ hiện trường thực hiện thế nào?
+    - Theo quy định PCCC, khu đông người thì bảo vệ hiện trường ra sao?
+    - Cần lưu ý gì khi bảo vệ hiện trường có nhiều người tụ tập?
+    - Trong đám đông, việc giữ hiện trường có khó khăn gì cần chú ý?
+    - Tôi thấy đông người tụ tập thì xử lý bảo vệ hiện trường thế nào?
+    - Lỡ người dân kéo đến đông thì kiểm soát hiện trường ra sao?
+    - Khi hiện trường có nhiều người, có cần tăng cường lực lượng không?
+    - hiện trường đông người xử lý sao?
+    - bảo vệ khi đông người?
+    - Vậy có cần lập rào chắn không?
+    - Còn nếu người dân chen vào thì xử lý thế nào?
+    - Thế thì có cần phối hợp lực lượng khác không?
+    - khi hien truong dong nguoi thi bao ve the nao
+    - co nhieu nguoi tap trung thi xu ly hien truong ra sao
+    - bao ve hien truong o noi dong nguoi can lam gi
+    - kiem soat dam dong tai hien truong the nao
+    - khi nhieu nguoi vay quanh hien truong thi lam sao
+    - Khi đông người tụ tập có cần kiểm dịnh hiện trường không?
+    - Bảo vệ hiện trường ở nơi đông người cần chú ý điều gì nhất?
+
+- intent: tuan_2_doi_19_55
+  examples: |
+    - Khi mưa bão thì bảo vệ hiện trường cháy cần làm gì?
+    - Trong thời tiết xấu, việc giữ hiện trường thực hiện ra sao?
+    - Cho hỏi mưa lớn thì bảo vệ hiện trường thế nào?
+    - Khi có gió mạnh, mưa to thì cần biện pháp gì bảo vệ hiện trường?
+    - Theo quy định, thời tiết xấu ảnh hưởng bảo vệ hiện trường ra sao?
+    - Trời mưa thì có cần che chắn hiện trường không?
+    - Khi điều kiện thời tiết bất lợi thì xử lý hiện trường thế nào?
+    - Tôi lo mưa làm mất dấu vết thì phải làm sao?
+    - Lỡ mưa lớn làm ảnh hưởng hiện trường thì xử lý thế nào?
+    - Có cần dùng bạt che hiện trường khi mưa không?
+    - mưa bao thi lam sao?
+    - bao ve khi troi xau?
+    - Vậy có cần ghi nhận trước khi mưa không?
+    - Còn nếu mưa làm trôi dấu vết thì sao?
+    - Thế thì có cần ưu tiên khám nghiệm sớm không?
+    - khi troi mua thi bao ve hien truong the nao
+    - thoi tiet xau anh huong hien truong ra sao
+    - co can che chan hien truong khi mua khong
+    - mua lon co lam mat dau vet khong
+    - xu ly hien truong khi bao nhu the nao
+    - Khi trời mưa có cần kiểm dịnh hiện trường không?
+    - Bảo vệ hiện trường trong mưa bão cần biện pháp gì?
+- intent: tuan_2_doi_19_56
+  examples: |
+    - Khi phát hiện hàng hóa nguy hiểm chưa nổ tại hiện trường cháy thì xử lý ra sao?
+    - Nếu có chất dễ cháy nổ còn sót lại chưa phát nổ thì cần làm gì?
+    - Cho hỏi gặp vật liệu nguy hiểm chưa nổ tại hiện trường thì xử lý thế nào?
+    - Theo quy định PCCC, phát hiện chất nổ chưa phát nổ phải làm gì?
+    - Khi thấy hàng hóa nguy hiểm còn khả năng nổ thì có được tự xử lý không?
+    - Trong hiện trường có chất dễ cháy nổ, lực lượng cần làm gì trước tiên?
+    - Có cần di dời ngay các chất nguy hiểm chưa nổ không?
+    - Tôi lo có chất nổ chưa phát nổ thì phải xử lý sao?
+    - Lỡ phát hiện hóa chất nguy hiểm thì có cần phong tỏa không?
+    - Khi có nguy cơ nổ tiếp, việc bảo vệ hiện trường thực hiện thế nào?
+    - xử lý chất nguy hiểm?
+    - gặp hàng chưa nổ?
+    - Vậy có cần báo lực lượng chuyên trách không?
+    - Còn nếu không rõ là chất gì thì xử lý sao?
+    - Thế thì có được tự ý di chuyển không?
+    - khi phat hien chat nguy hiem chua no thi lam gi
+    - xu ly hang hoa de chay no con sot lai the nao
+    - co duoc tu y xu ly chat no khong
+    - can lam gi khi thay vat lieu nguy hiem
+    - hien truong co nguy co no thi xu ly ra sao
+    - Khi phát hiện chất nguy hiểm chưa nổ có cần kiểm dịnh không?
+    - Có được tự ý di chuyển hàng hóa nguy hiểm chưa phát nổ không?
+
+- intent: tuan_2_doi_19_57
+  examples: |
+    - Khi công trình có nguy cơ sập đổ thì bảo vệ hiện trường thế nào?
+    - Nếu kết cấu công trình phức tạp, dễ sập thì cần lưu ý gì?
+    - Cho hỏi hiện trường có nguy cơ sập thì xử lý ra sao?
+    - Theo quy định, công trình cháy có nguy cơ đổ sập cần làm gì?
+    - Khi giữ hiện trường tại nơi nguy hiểm, cần đảm bảo điều gì?
+    - Có cần hạn chế tiếp cận khu vực có nguy cơ sập không?
+    - Trong công trình phức tạp, bảo vệ hiện trường cần chú ý gì?
+    - Tôi không biết nếu có nguy cơ sập thì có nên vào không?
+    - Lỡ công trình yếu thì có cần phong tỏa rộng hơn không?
+    - Khi nguy cơ sập đổ cao thì xử lý hiện trường thế nào?
+    - nguy co sap xu ly sao?
+    - cong trinh phuc tap lam gi?
+    - Vậy có cần cảnh báo khu vực nguy hiểm không?
+    - Còn nếu công trình tiếp tục nứt thì sao?
+    - Thế thì có cần phối hợp xây dựng không?
+    - cong trinh co nguy co sap thi bao ve hien truong the nao
+    - khi ket cau phuc tap thi xu ly ra sao
+    - co duoc vao khu vuc nguy hiem khong
+    - can lam gi khi cong trinh de sap
+    - bao ve hien truong o noi nguy hiem the nao
+    - Khi công trình có nguy cơ sập có cần kiểm dịnh không?
+    - Bảo vệ hiện trường tại công trình nguy hiểm cần chú ý gì?
+
+- intent: tuan_2_doi_19_58
+  examples: |
+    - Cháy trên phương tiện đang chạy thì bảo vệ hiện trường ra sao?
+    - Khi cháy xe đang lưu thông thì xử lý hiện trường thế nào?
+    - Cho hỏi cháy phương tiện giao thông thì bảo vệ hiện trường có gì khác?
+    - Theo quy định, cháy trên xe đang di chuyển cần làm gì?
+    - Khi xe bị cháy trên đường thì giữ hiện trường ra sao?
+    - Có cần dừng phương tiện và phong tỏa khu vực không?
+    - Cháy tàu xe đang chạy thì xử lý hiện trường thế nào?
+    - Tôi không rõ cháy xe thì bảo vệ hiện trường có khác không?
+    - Lỡ cháy giữa đường đông xe thì xử lý sao?
+    - Khi cháy phương tiện giao thông thì cần lưu ý gì?
+    - chay tren xe xu ly sao?
+    - bao ve hien truong xe?
+    - Vậy có cần phối hợp giao thông không?
+    - Còn nếu xe đang chạy thì dừng thế nào?
+    - Thế thì có cần phân luồng không?
+    - chay tren phuong tien dang luu thong thi lam sao
+    - xu ly hien truong khi xe dang chay bi chay
+    - co can dung xe ngay khong
+    - bao ve hien truong tren duong the nao
+    - khi xe chay bi chay thi xu ly ra sao
+    - Khi cháy phương tiện có cần kiểm dịnh hiện trường không?
+    - Bảo vệ hiện trường cháy xe đang lưu thông có gì khác?
+
+- intent: tuan_2_doi_19_59
+  examples: |
+    - Vụ cháy có yếu tố khủng bố thì bảo vệ hiện trường thế nào?
+    - Nếu cháy do phá hoại thì việc giữ hiện trường ra sao?
+    - Cho hỏi vụ cháy phức tạp liên quan khủng bố xử lý thế nào?
+    - Theo quy định, cháy có yếu tố đặc biệt thì bảo vệ hiện trường ra sao?
+    - Khi nghi ngờ phá hoại thì có cần siết chặt hiện trường không?
+    - Có cần phối hợp lực lượng an ninh khi cháy do khủng bố không?
+    - Trong vụ cháy phức tạp, bảo vệ hiện trường cần làm gì?
+    - Tôi không biết có yếu tố khủng bố thì xử lý khác không?
+    - Lỡ nghi có phá hoại thì phải làm sao?
+    - Khi cháy liên quan an ninh thì xử lý hiện trường ra sao?
+    - chay khung bo xu ly sao?
+    - bao ve hien truong dac biet?
+    - Vậy có cần phong tỏa nghiêm ngặt không?
+    - Còn nếu có dấu hiệu phá hoại thì sao?
+    - Thế thì lực lượng nào tham gia?
+    - vu chay co yeu to khung bo thi xu ly the nao
+    - neu nghi ngo pha hoai thi lam gi
+    - bao ve hien truong dac biet ra sao
+    - co can phoi hop an ninh khong
+    - hien truong phuc tap thi xu ly sao
+    - Khi có yếu tố khủng bố có cần kiểm dịnh hiện trường không?
+    - Bảo vệ hiện trường vụ cháy đặc biệt cần làm gì?
+
+- intent: tuan_2_doi_19_60
+  examples: |
+    - Làm sao xác định điểm bắt đầu cháy tại hiện trường?
+    - Cách xác định điểm xuất phát cháy là gì?
+    - Cho hỏi làm thế nào tìm điểm cháy ban đầu?
+    - Theo quy định, xác định nguồn cháy thực hiện ra sao?
+    - Khi khám nghiệm, làm sao biết điểm cháy đầu tiên?
+    - Có phương pháp nào xác định điểm xuất phát cháy không?
+    - Xác định nơi bắt đầu cháy cần dựa vào gì?
+    - Tôi không biết tìm điểm cháy gốc như thế nào?
+    - Lỡ có nhiều dấu vết thì xác định sao?
+    - Khi hiện trường phức tạp thì tìm điểm cháy ra sao?
+    - tim diem chay the nao?
+    - xac dinh nguon chay?
+    - Vậy có cần giám định chuyên môn không?
+    - Còn nếu dấu vết bị xóa thì sao?
+    - Thế thì dựa vào yếu tố nào?
+    - lam sao xac dinh diem xuat phat chay
+    - tim diem chay ban dau nhu the nao
+    - can dua vao dau vet gi de xac dinh
+    - hien truong phuc tap thi tim sao
+    - co cach nao xac dinh nguon chay khong
+    - Làm sao để kiểm dịnh điểm xuất phát cháy chính xác?
+    - Xác định điểm xuất phát cháy dựa vào những yếu tố nào?
+- intent: tuan_2_doi_19_61
+  examples: |
+    - Khi có nhiều điểm xuất phát cháy thì xác định nguyên nhân thế nào?
+    - Nếu hiện trường có nhiều điểm cháy ban đầu thì cần lưu ý gì?
+    - Cho hỏi trường hợp cháy nhiều điểm thì xác định nguyên nhân ra sao?
+    - Theo quy định PCCC, nhiều điểm xuất phát thì xử lý thế nào?
+    - Khi có nhiều nguồn cháy thì có khó xác định nguyên nhân không?
+    - Trong vụ cháy nhiều điểm, cần chú ý điều gì khi điều tra?
+    - Có cần phân tích từng điểm cháy riêng không?
+    - Tôi không biết nhiều điểm cháy thì xác định nguyên nhân sao cho đúng?
+    - Lỡ có nhiều dấu hiệu cháy thì làm sao kết luận?
+    - Khi nhiều điểm cháy xuất hiện thì xử lý ra sao?
+    - nhieu diem chay xu ly sao?
+    - xac dinh nguyen nhan khi nhieu diem?
+    - Vậy có cần giám định từng khu vực không?
+    - Còn nếu các điểm cháy liên quan nhau thì sao?
+    - Thế thì kết luận nguyên nhân thế nào?
+    - khi co nhieu diem xuat phat chay thi lam sao
+    - xac dinh nguyen nhan chay khi nhieu diem ra sao
+    - co can tach rieng tung diem chay khong
+    - nhieu diem chay co kho xac dinh khong
+    - can dua vao dau vet nao khi co nhieu diem
+    - Khi có nhiều điểm cháy có cần kiểm dịnh từng điểm không?
+    - Xác định nguyên nhân khi có nhiều điểm xuất phát cháy cần lưu ý gì?
+
+- intent: tuan_2_doi_19_62
+  examples: |
+    - Việc bảo vệ hiện trường cháy có ý nghĩa gì với bồi thường thiệt hại?
+    - Bảo vệ hiện trường ảnh hưởng thế nào đến xác định trách nhiệm bồi thường?
+    - Cho hỏi giữ hiện trường có liên quan gì đến bồi thường không?
+    - Theo quy định, bảo vệ hiện trường giúp gì trong việc xác định trách nhiệm?
+    - Tại sao phải bảo vệ hiện trường để xác định thiệt hại?
+    - Bảo vệ hiện trường có giúp xác định lỗi và trách nhiệm không?
+    - Việc giữ nguyên hiện trường có quan trọng với bồi thường không?
+    - Tôi không rõ bảo vệ hiện trường có liên quan gì đến trách nhiệm?
+    - Lỡ không bảo vệ tốt thì có ảnh hưởng bồi thường không?
+    - Bảo vệ hiện trường giúp xác định thiệt hại như thế nào?
+    - y nghia bao ve hien truong?
+    - lien quan boi thuong khong?
+    - Vậy nếu hiện trường bị xáo trộn thì sao?
+    - Còn nếu mất dấu vết thì xác định trách nhiệm thế nào?
+    - Thế thì có cần giữ nguyên tuyệt đối không?
+    - bao ve hien truong co y nghia gi voi boi thuong
+    - giu hien truong co giup xac dinh trach nhiem khong
+    - neu hien truong bi thay doi thi sao
+    - co can giu nguyen hien truong khong
+    - viec bao ve hien truong co quan trong khong
+    - Bảo vệ hiện trường có giúp kiểm dịnh trách nhiệm không?
+    - Ý nghĩa của bảo vệ hiện trường trong bồi thường là gì?
+
+- intent: tuan_2_doi_19_63
+  examples: |
+    - Vụ cháy có người chết thì giám định pháp y thực hiện thế nào?
+    - Khi có nạn nhân tử vong do cháy thì khám nghiệm pháp y ra sao?
+    - Cho hỏi trường hợp cháy có người chết thì xử lý pháp y thế nào?
+    - Theo quy định, giám định pháp y trong vụ cháy được tiến hành ra sao?
+    - Khi có người chết trong cháy thì cần làm gì về pháp y?
+    - Việc khám nghiệm tử thi trong cháy được thực hiện thế nào?
+    - Có cần phối hợp cơ quan pháp y khi có người chết không?
+    - Tôi không rõ quy trình pháp y khi cháy có người chết?
+    - Lỡ có nạn nhân tử vong thì xử lý ra sao?
+    - Khi cháy gây chết người thì giám định thế nào?
+    - chay co nguoi chet lam sao?
+    - giam dinh phap y the nao?
+    - Vậy ai chịu trách nhiệm giám định?
+    - Còn nếu chưa rõ nguyên nhân chết thì sao?
+    - Thế thì có cần khám nghiệm hiện trường lại không?
+    - khi chay co nguoi chet thi giam dinh the nao
+    - xu ly phap y khi co nan nhan tu vong ra sao
+    - co can phoi hop co quan phap y khong
+    - kham nghiem tu thi trong chay the nao
+    - chay gay chet nguoi thi xu ly sao
+    - Khi có người chết có cần kiểm dịnh pháp y không?
+    - Giám định pháp y trong vụ cháy có người chết được làm ra sao?
+
+- intent: tuan_2_doi_19_64
+  examples: |
+    - Sau khi khắc phục hiện trường xong thì ai lập báo cáo tổng kết?
+    - Ai chịu trách nhiệm viết báo cáo sau khi xử lý hiện trường?
+    - Cho hỏi sau khắc phục xong thì đơn vị nào báo cáo?
+    - Theo quy định, ai lập báo cáo tổng kết khắc phục hậu quả cháy?
+    - Sau khi hoàn tất xử lý hiện trường thì ai báo cáo?
+    - Việc lập báo cáo tổng kết do ai thực hiện?
+    - Có phải chỉ huy chịu trách nhiệm báo cáo không?
+    - Tôi không rõ ai phải lập báo cáo sau vụ cháy?
+    - Lỡ không lập báo cáo thì có vi phạm không?
+    - Khi kết thúc khắc phục thì báo cáo do ai làm?
+    - ai lap bao cao?
+    - bao cao do ai lam?
+    - Vậy có cần gửi cấp trên không?
+    - Còn nếu nhiều đơn vị tham gia thì ai làm?
+    - Thế thì báo cáo gồm nội dung gì?
+    - sau khi khac phuc hien truong xong ai lap bao cao
+    - don vi nao chiu trach nhiem bao cao tong ket
+    - ai phai viet bao cao sau vu chay
+    - co can bao cao cap tren khong
+    - bao cao tong ket do ai thuc hien
+    - Sau khi khắc phục xong có cần kiểm dịnh trước khi báo cáo không?
+    - Ai chịu trách nhiệm lập báo cáo tổng kết công tác khắc phục?
+
+- intent: tuan_2_doi_19_65
+  examples: |
+    - Cháy do lỗi người khác thì có phải chờ xác định trách nhiệm mới khắc phục không?
+    - Nếu do bên thứ ba gây cháy thì có cần chờ mới xử lý hậu quả không?
+    - Cho hỏi cháy do người khác gây thì khắc phục có cần chờ không?
+    - Theo quy định, lỗi bên thứ ba thì xử lý hậu quả thế nào?
+    - Khi chưa xác định trách nhiệm thì có được khắc phục ngay không?
+    - Có phải chờ kết luận nguyên nhân mới được xử lý hậu quả không?
+    - Trường hợp cháy do người khác thì xử lý hậu quả ra sao?
+    - Tôi không biết có cần chờ xác định lỗi mới khắc phục không?
+    - Lỡ do người khác gây cháy thì có phải chờ không?
+    - Khi cháy có bên thứ ba liên quan thì xử lý thế nào?
+    - co phai cho moi khac phuc?
+    - loi nguoi khac xu ly sao?
+    - Vậy có được xử lý ngay không?
+    - Còn nếu chưa rõ lỗi thì sao?
+    - Thế thì ai chịu chi phí khắc phục?
+    - chay do nguoi thu ba thi co can cho khong
+    - neu chua xac dinh trach nhiem thi lam sao
+    - co duoc xu ly hau qua ngay khong
+    - loi nguoi khac thi khac phuc the nao
+    - co can cho ket luan moi lam khong
+    - Cháy do người khác có cần kiểm dịnh trách nhiệm trước không?
+    - Khắc phục hậu quả có phải chờ xác định lỗi của bên thứ ba không?
+- intent: tuan_2_doi_19_66
+  examples: |
+    - Vụ cháy nhỏ dưới 100 triệu có cần bảo vệ hiện trường không?
+    - Cháy thiệt hại ít thì có phải giữ hiện trường không?
+    - Cho hỏi cháy nhỏ có áp dụng bảo vệ hiện trường không?
+    - Theo quy định, thiệt hại dưới 100 triệu có cần bảo vệ hiện trường?
+    - Khi cháy nhỏ thì có cần giữ nguyên hiện trường không?
+    - Trường hợp thiệt hại ít thì có cần lập bảo vệ hiện trường không?
+    - Có bắt buộc bảo vệ hiện trường với vụ cháy nhỏ không?
+    - Tôi không biết cháy nhỏ có cần bảo vệ hiện trường không?
+    - Lỡ thiệt hại ít thì có được bỏ qua bảo vệ hiện trường không?
+    - Cháy quy mô nhỏ thì xử lý hiện trường thế nào?
+    - chay nho co can bao ve?
+    - duoi 100 trieu thi sao?
+    - Vậy có trường hợp nào miễn bảo vệ không?
+    - Còn nếu thiệt hại thấp thì xử lý ra sao?
+    - Thế thì có cần lập biên bản không?
+    - vu chay nho co can bao ve hien truong khong
+    - thiet hai duoi 100 trieu thi lam sao
+    - co can giu hien truong khi chay nho khong
+    - chay nho co bat buoc bao ve khong
+    - khi thiet hai it thi xu ly the nao
+    - Cháy nhỏ có cần kiểm dịnh hiện trường không?
+    - Vụ cháy thiệt hại ít có cần bảo vệ hiện trường không?
+
+- intent: tuan_2_doi_19_67
+  examples: |
+    - Trong lúc bảo vệ hiện trường, có người xin vào dọn tài sản thì xử lý sao?
+    - Khi người dân muốn vào thu dọn đồ trong hiện trường thì có cho phép không?
+    - Cho hỏi có được vào hiện trường để lấy tài sản không?
+    - Theo quy định, đang bảo vệ hiện trường có cho vào dọn tài sản không?
+    - Nếu chủ tài sản xin vào lấy đồ thì xử lý thế nào?
+    - Có được phép thu dọn tài sản khi hiện trường đang bị phong tỏa không?
+    - Khi đang giữ hiện trường, có cho người vào lấy đồ không?
+    - Tôi không rõ có được vào dọn tài sản trong hiện trường không?
+    - Lỡ người dân đòi vào lấy tài sản thì xử lý sao?
+    - Trong thời gian bảo vệ hiện trường thì việc thu dọn có được không?
+    - vao lay tai san duoc khong?
+    - don do trong hien truong?
+    - Vậy có trường hợp ngoại lệ không?
+    - Còn nếu cần gấp thì xử lý sao?
+    - Thế thì có cần lập biên bản khi cho vào không?
+    - dang bao ve hien truong co duoc vao lay tai san khong
+    - co cho nguoi dan vao don dep tai san khong
+    - neu xin vao lay do thi xu ly sao
+    - hien truong dang phong toa co duoc vao khong
+    - co duoc thu don tai san khi dang bao ve khong
+    - Có được vào hiện trường để lấy tài sản hay giấy phếp không?
+    - Người dân xin vào thu dọn tài sản trong hiện trường có được không?
+
+- intent: tuan_2_doi_19_68
+  examples: |
+    - Có được dùng drone để khám nghiệm hiện trường cháy không?
+    - Việc sử dụng thiết bị bay không người lái trong khám nghiệm có hợp pháp không?
+    - Cho hỏi có được dùng flycam tại hiện trường cháy không?
+    - Theo quy định, drone có được phép dùng khi khám nghiệm hiện trường?
+    - Có cần xin phép khi sử dụng drone tại hiện trường không?
+    - Dùng thiết bị bay để ghi nhận hiện trường có được không?
+    - Trong khám nghiệm hiện trường có được dùng drone không?
+    - Tôi không biết dùng drone có vi phạm không?
+    - Lỡ dùng flycam mà không xin phép thì sao?
+    - Có hạn chế gì khi sử dụng drone tại hiện trường cháy?
+    - dung drone duoc khong?
+    - flycam hien truong?
+    - Vậy có cần cấp phép trước không?
+    - Còn nếu quay phim thì sao?
+    - Thế thì ai được quyền sử dụng?
+    - co duoc dung drone trong kham nghiem hien truong khong
+    - su dung flycam tai hien truong co hop phap khong
+    - co can xin phep khi dung drone khong
+    - drone co bi cam tai hien truong khong
+    - dung thiet bi bay de ghi hinh co duoc khong
+    - Dùng drone có cần kiểm dịnh trước không?
+    - Sử dụng thiết bị bay không người lái trong khám nghiệm có được phép không?
+
+- intent: tuan_2_doi_19_69
+  examples: |
+    - Sau khám nghiệm, tang vật và dấu vết được bảo quản thế nào?
+    - Kết thúc khám nghiệm thì lưu giữ tang vật ra sao?
+    - Cho hỏi bảo quản dấu vết hiện trường sau khám nghiệm thế nào?
+    - Theo quy định, tang vật sau khám nghiệm được xử lý ra sao?
+    - Sau khi khám nghiệm xong thì bảo quản vật chứng thế nào?
+    - Dấu vết hiện trường có được niêm phong không?
+    - Việc lưu giữ tang vật sau khám nghiệm thực hiện thế nào?
+    - Tôi không rõ sau khám nghiệm thì giữ tang vật ra sao?
+    - Lỡ làm mất dấu vết thì xử lý thế nào?
+    - Sau khám nghiệm, vật chứng được quản lý ra sao?
+    - bao quan tang vat sao?
+    - dau vet giu the nao?
+    - Vậy có cần niêm phong không?
+    - Còn nếu cần giám định lại thì sao?
+    - Thế thì lưu giữ trong bao lâu?
+    - sau khi kham nghiem xong tang vat duoc bao quan the nao
+    - dau vet hien truong co duoc niem phong khong
+    - luu giu vat chung sau kham nghiem ra sao
+    - co can bao quan tang vat khong
+    - xu ly dau vet sau kham nghiem the nao
+    - Tang vật có cần kiểm dịnh sau khi bảo quản không?
+    - Sau khi khám nghiệm, việc bảo quản tang vật và dấu vết thực hiện ra sao?
+
+- intent: tuan_2_doi_19_70
+  examples: |
+    - Cháy tại cơ quan ngoại giao thì lực lượng nào tham gia bảo vệ hiện trường?
+    - Khi xảy ra cháy ở đại sứ quán thì ai cùng tham gia bảo vệ hiện trường?
+    - Cho hỏi vụ cháy tại cơ quan ngoại giao thì phối hợp lực lượng nào?
+    - Theo quy định, cháy tại cơ quan nước ngoài thì bảo vệ hiện trường ra sao?
+    - Có cần phối hợp lực lượng ngoại giao khi xảy ra cháy không?
+    - Khi cháy tại trụ sở ngoại giao thì xử lý hiện trường thế nào?
+    - Những lực lượng nào tham gia bảo vệ hiện trường tại cơ quan ngoại giao?
+    - Tôi không rõ cháy ở đại sứ quán thì ai xử lý hiện trường?
+    - Lỡ xảy ra cháy tại cơ quan nước ngoài thì làm sao?
+    - Khi liên quan ngoại giao thì bảo vệ hiện trường có khác không?
+    - chay co quan ngoai giao?
+    - luc luong nao tham gia?
+    - Vậy có cần phối hợp quốc tế không?
+    - Còn nếu có yếu tố nước ngoài thì sao?
+    - Thế thì quy trình có khác không?
+    - chay tai co quan ngoai giao thi xu ly the nao
+    - co can phoi hop luc luong ngoai giao khong
+    - hien truong co quan nuoc ngoai bao ve ra sao
+    - luc luong nao tham gia khi co yeu to ngoai giao
+    - xu ly hien truong khi lien quan nuoc ngoai the nao
+    - Cháy tại cơ quan ngoại giao có cần kiểm dịnh hiện trường không?
+    - Khi cháy tại trụ sở ngoại giao thì lực lượng nào tham gia bảo vệ hiện trường?
+- intent: tuan_1_doi_19_71
+  examples: |
+    - Đối tượng nào phải lập kế hoạch kiểm tra xác minh vụ cháy?
+    - Ai có trách nhiệm xây dựng kế hoạch kiểm tra vụ cháy?
+    - Cơ quan nào phải lập kế hoạch xác minh cháy?
+    - Quy định đối tượng lập kế hoạch kiểm tra cháy?
+    - Ai phải xây dựng kế hoạch kiểm tra cháy?
+    - Đơn vị nào lập kế hoạch xác minh vụ cháy?
+    - Chủ thể lập kế hoạch kiểm tra cháy là ai?
+    - Ai chịu trách nhiệm lập kế hoạch xác minh?
+    - Quy định về lập kế hoạch kiểm tra cháy?
+    - Ai phải chuẩn bị kế hoạch xác minh vụ cháy?
+    - ai lap ke hoach kiem tra chay
+    - doi tuong lap ke hoach chay
+    - ke hoach xac minh chay
+    - co quan lap ke hoach chay
+    - ai chiu trach nhiem lap ke hoach
+    - kế hoạch kiểm tra cháy
+    - xác minh vụ cháy
+    - lập kế hoạch PCCC
+    - đối tượng kế hoạch
+
+- intent: tuan_1_doi_19_72
+  examples: |
+    - Khi nào điều tra viên được xử phạt hành chính?
+    - Điều tra viên xử phạt hành chính trong trường hợp nào?
+    - Cán bộ điều tra khi nào được xử phạt vi phạm hành chính?
+    - Điều kiện để điều tra viên xử phạt hành chính?
+    - Khi nào cơ quan điều tra được xử phạt hành chính?
+    - Quy định thời điểm xử phạt hành chính của điều tra viên?
+    - Điều tra viên có quyền xử phạt khi nào?
+    - Trường hợp nào được xử phạt hành chính?
+    - Khi nào được áp dụng xử phạt hành chính?
+    - Điều tra viên xử phạt hành chính ra sao?
+    - khi nao xu phat hanh chinh
+    - dieu tra vien xu phat
+    - can bo dieu tra hanh chinh
+    - dieu kien xu phat hanh chinh
+    - truong hop xu phat
+    - xử phạt hành chính
+    - điều tra viên phạt
+    - vi phạm hành chính
+    - quyền xử phạt
+
+- intent: tuan_1_doi_19_73
+  examples: |
+    - Nếu không thống nhất dấu hiệu tội phạm thì xử lý thế nào?
+    - Tranh chấp giữa cơ quan chuyển và nhận hồ sơ giải quyết ra sao?
+    - Khi có mâu thuẫn về dấu hiệu vi phạm thì làm gì?
+    - Không thống nhất tội phạm hay hành chính thì xử lý sao?
+    - Quy định giải quyết khi có bất đồng giữa hai cơ quan?
+    - Khi hai cơ quan không đồng ý về hồ sơ thì làm gì?
+    - Xử lý bất đồng về dấu hiệu tội phạm thế nào?
+    - Trường hợp không thống nhất hồ sơ cháy xử lý ra sao?
+    - Quy trình giải quyết mâu thuẫn hồ sơ cháy?
+    - Cách xử lý khi không thống nhất dấu hiệu vi phạm?
+    - khong thong nhat dau hieu toi pham
+    - tranh chap ho so chay
+    - mau thuan co quan chay
+    - giai quyet bat dong ho so
+    - xu ly khong thong nhat
+    - không thống nhất hồ sơ
+    - dấu hiệu tội phạm
+    - tranh chấp hồ sơ
+    - giải quyết bất đồng
+
+- intent: tuan_1_doi_19_74
+  examples: |
+    - Công an tỉnh báo cáo xác minh cháy theo định kỳ nào?
+    - Chế độ báo cáo công tác xác minh cháy là gì?
+    - Bao lâu phải báo cáo công tác xác minh cháy?
+    - Định kỳ thống kê báo cáo vụ cháy ra sao?
+    - Công an địa phương báo cáo cháy theo chu kỳ nào?
+    - Quy định báo cáo xác minh cháy định kỳ?
+    - Khi nào phải báo cáo thống kê cháy?
+    - Chu kỳ báo cáo công tác cháy nổ?
+    - Công an tỉnh phải báo cáo khi nào?
+    - Tần suất báo cáo công tác PCCC?
+    - bao cao xac minh chay dinh ky
+    - thong ke chay bao lau
+    - cong an tinh bao cao chay
+    - dinh ky bao cao chay
+    - che do bao cao pccc
+    - báo cáo cháy
+    - thống kê PCCC
+    - định kỳ báo cáo
+    - công an báo cáo
+
+- intent: tuan_1_doi_19_75
+  examples: |
+    - Hồ sơ giải quyết tố giác cháy gồm những gì?
+    - Hồ sơ tin báo tội phạm về cháy gồm tài liệu gì?
+    - Thành phần hồ sơ giải quyết cháy theo tố giác?
+    - Hồ sơ xác minh cháy theo thủ tục tố giác gồm gì?
+    - Các tài liệu trong hồ sơ giải quyết cháy?
+    - Hồ sơ xử lý tin báo cháy cần gì?
+    - Nội dung hồ sơ tố giác cháy?
+    - Thành phần hồ sơ vụ cháy theo tố tụng?
+    - Hồ sơ xác minh cháy theo quy định gồm gì?
+    - Các giấy tờ trong hồ sơ cháy?
+    - ho so to giac chay
+    - tai lieu ho so chay
+    - thanh phan ho so chay
+    - xu ly tin bao chay
+    - ho so xac minh chay
+    - hồ sơ cháy
+    - tố giác cháy
+    - tài liệu cháy
+    - hồ sơ PCCC
+
+- intent: tuan_1_doi_19_76
+  examples: |
+    - Tài liệu nào thể hiện thỏa thuận bồi thường cháy?
+    - Giấy tờ nào chứng minh bồi thường thiệt hại cháy?
+    - Hồ sơ nào ghi nhận thỏa thuận bồi thường?
+    - Văn bản thể hiện bồi thường thiệt hại là gì?
+    - Tài liệu nào ghi nhận bồi thường cháy?
+    - Giấy tờ thỏa thuận bồi thường trong hồ sơ cháy?
+    - Hồ sơ bồi thường thiệt hại cháy gồm gì?
+    - Văn bản bồi thường thiệt hại cháy?
+    - Tài liệu chứng minh bồi thường cháy?
+    - Nội dung bồi thường thể hiện ở đâu?
+    - tai lieu boi thuong chay
+    - giay to boi thuong thiet hai
+    - thoa thuan boi thuong
+    - van ban boi thuong chay
+    - chung minh boi thuong
+    - bồi thường cháy
+    - thiệt hại cháy
+    - thỏa thuận bồi thường
+    - hồ sơ bồi thường
+
+- intent: tuan_1_doi_19_77
+  examples: |
+    - Quản lý hồ sơ cháy theo quy định nào?
+    - Sử dụng hồ sơ xác minh cháy theo quy định gì?
+    - Hồ sơ cháy được quản lý theo văn bản nào?
+    - Quy định quản lý hồ sơ PCCC?
+    - Việc sử dụng hồ sơ cháy theo quy định nào?
+    - Hồ sơ xác minh cháy tuân theo quy định gì?
+    - Căn cứ pháp lý quản lý hồ sơ cháy?
+    - Quy định lưu trữ hồ sơ cháy?
+    - Hồ sơ cháy quản lý theo luật nào?
+    - Sử dụng hồ sơ cháy theo quy định nào?
+    - quan ly ho so chay
+    - su dung ho so pccc
+    - quy dinh ho so chay
+    - luu tru ho so chay
+    - can cu phap ly ho so
+    - quản lý hồ sơ
+    - hồ sơ PCCC
+    - lưu trữ hồ sơ
+    - quy định hồ sơ
+
+- intent: tuan_1_doi_19_78
+  examples: |
+    - Cục PCCC có trách nhiệm gì trong xác minh cháy?
+    - Vai trò của Cục Cảnh sát PCCC trong giải quyết cháy?
+    - Cục PCCC làm gì khi xảy ra cháy?
+    - Trách nhiệm Cục PCCC và CNCH?
+    - Nhiệm vụ của Cục PCCC trong xác minh cháy?
+    - Cục PCCC chịu trách nhiệm gì?
+    - Vai trò của Cục PCCC?
+    - Cục PCCC tham gia xử lý cháy thế nào?
+    - Trách nhiệm cơ quan trung ương PCCC?
+    - Cục PCCC làm gì trong vụ cháy?
+    - cuc pccc trach nhiem gi
+    - vai tro cuc pccc
+    - nhiem vu cuc pccc
+    - cuc pccc xu ly chay
+    - trach nhiem pccc trung uong
+    - cục PCCC
+    - trách nhiệm PCCC
+    - vai trò PCCC
+    - xử lý cháy
+
+- intent: tuan_1_doi_19_79
+  examples: |
+    - Công an cấp tỉnh điều tra vụ cháy nào?
+    - Khi nào CA tỉnh chịu trách nhiệm xác minh cháy?
+    - Vụ cháy nào do CA tỉnh điều tra?
+    - Thẩm quyền CA tỉnh trong xác minh cháy?
+    - Công an tỉnh xử lý loại cháy nào?
+    - CA tỉnh chịu trách nhiệm vụ cháy nào?
+    - Quy định phân công CA tỉnh điều tra cháy?
+    - Vụ cháy thuộc thẩm quyền CA tỉnh?
+    - CA tỉnh xác minh cháy trong trường hợp nào?
+    - Trách nhiệm CA tỉnh trong vụ cháy?
+    - ca tinh dieu tra chay nao
+    - tham quyen ca tinh chay
+    - vu chay ca tinh xu ly
+    - phan cong ca tinh chay
+    - ca tinh xac minh chay
+    - công an tỉnh
+    - thẩm quyền cháy
+    - điều tra cháy
+    - xác minh cháy
+
+- intent: tuan_1_doi_19_80
+  examples: |
+    - Kỹ thuật hình sự có trách nhiệm gì trong vụ cháy?
+    - Vai trò của lực lượng kỹ thuật hình sự khi cháy?
+    - Kỹ thuật hình sự làm gì khi điều tra cháy?
+    - Trách nhiệm kỹ thuật hình sự trong PCCC?
+    - Nhiệm vụ của lực lượng KTHS trong cháy?
+    - KTHS tham gia xác minh cháy thế nào?
+    - Lực lượng kỹ thuật hình sự xử lý cháy ra sao?
+    - Vai trò KTHS trong điều tra cháy?
+    - Kỹ thuật hình sự hỗ trợ gì khi cháy?
+    - Trách nhiệm KTHS trong vụ cháy?
+    - ky thuat hinh su chay
+    - vai tro kth s chay
+    - nhiem vu kth s pccc
+    - kth s dieu tra chay
+    - luc luong kth s chay
+    - kỹ thuật hình sự
+    - KTHS cháy
+    - điều tra cháy
+    - hỗ trợ cháy

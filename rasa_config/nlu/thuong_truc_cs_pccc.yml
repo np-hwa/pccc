@@ -1,0 +1,2473 @@
+version: "3.1"
+
+nlu:
+- intent: thuong_truc_cs_pccc_1
+  examples: |
+    - Quy định về việc huy động lực lượng và phương tiện chữa cháy, CNCH là gì?
+    - Theo pháp luật, việc điều động lực lượng, phương tiện đi chữa cháy được quy định ra sao?
+    - Cho hỏi khi xảy ra cháy thì việc huy động xe và người được thực hiện như thế nào?
+    - Xin hỏi quy định về điều động lực lượng, phương tiện CNCH khi có sự cố?
+    - Khi có cháy thì cơ quan chức năng huy động lực lượng theo nguyên tắc nào?
+    - Doanh nghiệp tôi muốn biết việc huy động phương tiện chữa cháy được quy định thế nào?
+    - Trường hợp khẩn cấp thì việc điều động lực lượng chữa cháy có quy định gì không?
+    - Theo NĐ hiện hành, việc huy động lực lượng PCCC được thực hiện ra sao?
+    - Tôi không rõ việc gọi lực lượng và phương tiện chữa cháy có cần theo quy trình không?
+    - Việc điều xe chữa cháy và lực lượng CNCH được quy định cụ thể như nào?
+    - huy dong luc luong pccc nhu the nao
+    - quy dinh dieu dong phuong tien chua chay
+    - luc luong cnch duoc huy dong ra sao
+    - trinh tu huy dong xe chua chay nhu the nao
+    - quy dinh ve huy dong luc luong va phuong tien
+    - Huy động PCCC thế nào?
+    - Điều xe chữa cháy sao?
+    - Vậy sau khi huy động thì ai chịu trách nhiệm chỉ huy?
+    - Còn trường hợp thiếu phương tiện thì xử lý ra sao?
+    - Thế thì huy động lực lượng ngoài ngành có được không?
+    - Quy định về huy động lực lượng và phương tiện chữa cháy như thế nào vậy?
+    - Huy động lực lượng chũa cháy theo quy định ra sao?
+
+- intent: thuong_truc_cs_pccc_2
+  examples: |
+    - Trách nhiệm của chỉ huy ca trực khi đang trên đường đi chữa cháy là gì?
+    - Khi di chuyển đến hiện trường, chỉ huy ca trực phải làm gì theo quy định?
+    - Cho hỏi nhiệm vụ của chỉ huy ca trực trong quá trình đến nơi xảy ra cháy?
+    - Theo quy định, chỉ huy ca trực CNCH phải thực hiện trách nhiệm gì trên đường đi?
+    - Trong lúc di chuyển đến hiện trường, chỉ huy có обязан gì không?
+    - Chỉ huy ca trực cần làm gì khi đang đi xử lý sự cố cháy?
+    - Tôi muốn biết trách nhiệm của chỉ huy ca trực khi chưa tới hiện trường?
+    - Khi nhận tin báo cháy, chỉ huy ca trực phải xử lý như thế nào trên đường đi?
+    - Theo luật PCCC, chỉ huy ca trực có nhiệm vụ gì trước khi tới nơi cháy?
+    - Trên đường đến hiện trường, chỉ huy phải chỉ đạo những gì?
+    - chi huy ca truc phai lam gi tren duong di chua chay
+    - trach nhiem chi huy khi chua toi hien truong la gi
+    - nhiem vu chi huy ca truc tren duong di
+    - chi huy cnch lam gi khi dang di den noi su co
+    - quy dinh ve chi huy ca truc tren duong di
+    - Chỉ huy trên đường làm gì?
+    - Trách nhiệm chỉ huy ca trực?
+    - Vậy trước khi đến nơi thì có cần báo cáo gì không?
+    - Còn nếu có thay đổi tình huống thì xử lý sao?
+    - Thế thì chỉ huy có được điều chỉnh kế hoạch trên đường đi không?
+    - Trách nhiệm của chỉ huy ca trưc khi đang đi chữa cháy là gì?
+    - Chi huy ca truc tren duong di chua chay can lam gi?
+
+- intent: thuong_truc_cs_pccc_3
+  examples: |
+    - Nơi tiếp nhận và xử lý tin báo cháy cần đáp ứng điều kiện gì?
+    - Theo quy định, phòng trực nhận tin báo cháy phải có những yêu cầu nào?
+    - Cho hỏi nơi tiếp nhận thông tin CNCH cần đảm bảo những gì?
+    - Điều kiện cơ bản của nơi xử lý thông tin báo cháy là gì?
+    - Trung tâm nhận tin báo cháy cần đáp ứng tiêu chuẩn nào?
+    - Nơi trực nhận thông tin cháy nổ phải có yêu cầu ra sao?
+    - Tôi muốn biết tiêu chuẩn của nơi tiếp nhận tin báo cháy?
+    - Theo luật, nơi xử lý thông tin CNCH phải đảm bảo điều kiện gì?
+    - Phòng trực nhận tin báo cháy cần trang bị những gì?
+    - Điều kiện tối thiểu của nơi nhận tin báo cháy là gì?
+    - noi tiep nhan tin bao chay can dieu kien gi
+    - phong truc nhan tin bao chay can gi
+    - dieu kien noi xu ly thong tin cnch
+    - tieu chuan noi nhan tin bao chay la gi
+    - quy dinh phong truc bao chay
+    - Phòng nhận tin cần gì?
+    - Điều kiện nơi trực?
+    - Vậy nếu thiếu thiết bị thì có vi phạm không?
+    - Còn trường hợp mất điện thì xử lý thế nào?
+    - Thế thì nơi nhận tin có cần trực 24/24 không?
+    - Noi tiep nhan tin bao chay can dieu kien gi vay?
+    - Phong truc nhan tin bao chay can dieu kien gi?
+
+- intent: thuong_truc_cs_pccc_4
+  examples: |
+    - Quy định về nơi nghỉ ngơi của cán bộ trực PCCC là gì?
+    - Theo quy định, chỗ nghỉ của chiến sĩ trực chữa cháy phải bố trí ra sao?
+    - Cho hỏi nơi nghỉ của lực lượng trực CNCH cần đáp ứng gì?
+    - Vị trí bố trí nơi nghỉ cho cán bộ trực PCCC như thế nào?
+    - Theo luật, nơi nghỉ của chiến sĩ trực có yêu cầu gì không?
+    - Nơi nghỉ của cán bộ trực chữa cháy phải đặt ở đâu?
+    - Tôi muốn biết quy định về khu vực nghỉ ngơi của lực lượng trực?
+    - Chỗ nghỉ của lực lượng trực PCCC cần đảm bảo điều kiện gì?
+    - Theo quy định, nơi nghỉ phải gần khu vực nào?
+    - Bố trí nơi nghỉ cho chiến sĩ trực CNCH ra sao?
+    - noi nghi ngo cua can bo truc pccc o dau
+    - quy dinh cho nghi cua luc luong truc
+    - cho nghi cua chien si truc cnch nhu the nao
+    - vi tri noi nghi cua can bo truc
+    - dieu kien noi nghi cua luc luong pccc
+    - Nơi nghỉ PCCC đâu?
+    - Chỗ nghỉ trực?
+    - Vậy nếu bố trí xa khu trực thì có đúng không?
+    - Còn nếu thiếu phòng nghỉ thì xử lý sao?
+    - Thế thì nơi nghỉ có cần đảm bảo an toàn không?
+    - Noi nghi cua can bo truc pccc nhu the nao?
+    - Cho nghi cua chien si truc co quy dinh gi?
+
+- intent: thuong_truc_cs_pccc_5
+  examples: |
+    - Quy định về triển khai cứu nạn, cứu hộ tại hiện trường là gì?
+    - Theo luật, việc tổ chức CNCH tại nơi xảy ra sự cố được thực hiện ra sao?
+    - Cho hỏi khi xảy ra tai nạn thì triển khai cứu hộ như thế nào?
+    - Trình tự triển khai cứu nạn tại hiện trường được quy định thế nào?
+    - Việc tổ chức lực lượng CNCH tại chỗ phải đảm bảo gì?
+    - Tôi muốn biết cách triển khai cứu nạn tại nơi xảy ra sự cố?
+    - Theo quy định, khi đến hiện trường thì làm gì trước?
+    - Cách triển khai cứu hộ tại hiện trường tai nạn ra sao?
+    - Theo pháp luật, CNCH tại chỗ cần tuân thủ gì?
+    - Khi xảy ra sự cố thì triển khai cứu nạn như thế nào?
+    - trien khai cuu nan tai hien truong nhu the nao
+    - quy dinh cuu ho tai noi xay ra su co
+    - cach to chuc cnch tai hien truong
+    - trinh tu cuu nan cuu ho
+    - dieu kien trien khai cnch
+    - Triển khai CNCH sao?
+    - Cứu nạn thế nào?
+    - Vậy sau khi đến nơi thì làm gì trước?
+    - Còn nếu có nhiều nạn nhân thì xử lý ra sao?
+    - Thế thì ai là người chỉ huy tại hiện trường?
+    - Trien khai cuu nan tai hien truong nhu the nao vay?
+    - Trien khai cuu ho tai noi xay ra tai nan nhu nao?
+
+- intent: thuong_truc_cs_pccc_6
+  examples: |
+    - Việc bố trí lực lượng, phương tiện chữa cháy phải đảm bảo gì?
+    - Theo quy định, triển khai xe và người tại đám cháy cần yêu cầu gì?
+    - Cho hỏi việc sắp xếp lực lượng chữa cháy phải tuân thủ gì?
+    - Nguyên tắc bố trí phương tiện tại hiện trường cháy là gì?
+    - Khi chữa cháy thì bố trí lực lượng ra sao?
+    - Tôi muốn biết cách triển khai lực lượng tại đám cháy?
+    - Theo luật, việc bố trí xe chữa cháy cần đảm bảo điều gì?
+    - Cách sắp xếp lực lượng CNCH tại hiện trường như thế nào?
+    - Khi có cháy lớn thì bố trí lực lượng ra sao?
+    - Quy định về triển khai phương tiện tại đám cháy là gì?
+    - bo tri luc luong chua chay nhu the nao
+    - quy dinh sap xep phuong tien tai dam chay
+    - cach trien khai xe chua chay
+    - dieu kien bo tri luc luong cnch
+    - nguyen tac bo tri tai hien truong chay
+    - Bố trí lực lượng sao?
+    - Sắp xếp xe chữa cháy?
+    - Vậy nếu địa hình khó thì bố trí thế nào?
+    - Còn nếu thiếu lực lượng thì xử lý ra sao?
+    - Thế thì có cần đảm bảo an toàn không?
+    - Bo tri luc luong chua chay nhu the nao vay?
+    - Sap xep phuong tien chua chay ra sao?
+
+- intent: thuong_truc_cs_pccc_7
+  examples: |
+    - Cán bộ, chiến sĩ chữa cháy có trách nhiệm gì?
+    - Theo quy định, lực lượng CNCH phải thực hiện nhiệm vụ gì?
+    - Cho hỏi trách nhiệm của chiến sĩ PCCC là gì?
+    - Khi tham gia chữa cháy, cán bộ phải làm gì?
+    - Nhiệm vụ của lực lượng chữa cháy được quy định ra sao?
+    - Tôi muốn biết trách nhiệm của người tham gia CNCH?
+    - Theo luật, chiến sĩ PCCC phải tuân thủ gì?
+    - Khi làm nhiệm vụ, cán bộ chiến sĩ có nghĩa vụ gì?
+    - Trách nhiệm của lực lượng chữa cháy tại hiện trường là gì?
+    - Theo quy định, người tham gia chữa cháy cần làm gì?
+    - can bo chien si pccc co trach nhiem gi
+    - nhiem vu luc luong chua chay la gi
+    - trach nhiem chien si cnch
+    - nghia vu cua luc luong pccc
+    - quy dinh ve can bo chua chay
+    - Trách nhiệm PCCC?
+    - Nhiệm vụ CNCH?
+    - Vậy nếu không thực hiện đúng thì sao?
+    - Còn trường hợp vi phạm nhiệm vụ thì xử lý thế nào?
+    - Thế thì có bắt buộc tuân lệnh không?
+    - Can bo chien si pccc co trach nhiem gi vay?
+    - Nhiem vu cua chien si chua chay la gi?
+
+- intent: thuong_truc_cs_pccc_8
+  examples: |
+    - Quy định về việc giao quyền chỉ huy chữa cháy là gì?
+    - Khi có người chức vụ cao hơn đến thì việc chỉ huy thay đổi ra sao?
+    - Cho hỏi việc ủy quyền chỉ huy CNCH được quy định thế nào?
+    - Theo luật, khi có cấp trên đến hiện trường thì xử lý chỉ huy thế nào?
+    - Việc bàn giao quyền chỉ huy chữa cháy được thực hiện ra sao?
+    - Tôi muốn biết quy định về thay đổi chỉ huy tại hiện trường?
+    - Khi có người cấp cao hơn đến thì ai chỉ huy?
+    - Theo quy định, việc chuyển giao chỉ huy CNCH thế nào?
+    - Trường hợp có nhiều chỉ huy thì phân công ra sao?
+    - Quy định về quyền chỉ huy tại hiện trường cháy là gì?
+    - giao quyen chi huy chua chay nhu the nao
+    - quy dinh uy quyen chi huy cnch
+    - thay doi chi huy tai hien truong
+    - ai chi huy khi co cap tren den
+    - ban giao chi huy chua chay
+    - Giao quyền chỉ huy?
+    - Ai chỉ huy?
+    - Vậy nếu có nhiều lãnh đạo thì xử lý sao?
+    - Còn nếu chưa bàn giao thì ai chịu trách nhiệm?
+    - Thế thì có cần lập biên bản bàn giao không?
+    - Giao quyen chi huy chua chay nhu the nao vay?
+    - Uy quyen chi huy cnch ra sao?
+
+- intent: thuong_truc_cs_pccc_9
+  examples: |
+    - Quy định về thành lập tổ trinh sát đám cháy là gì?
+    - Khi xảy ra cháy thì có cần lập tổ trinh sát không?
+    - Cho hỏi việc lập tổ trinh sát CNCH được quy định thế nào?
+    - Theo luật, tổ trinh sát đám cháy được thành lập ra sao?
+    - Điều kiện thành lập tổ trinh sát tại hiện trường là gì?
+    - Tôi muốn biết khi nào cần lập tổ trinh sát?
+    - Quy định về tổ trinh sát trong chữa cháy là gì?
+    - Khi đến hiện trường thì có cần tổ trinh sát không?
+    - Theo quy định, ai lập tổ trinh sát đám cháy?
+    - Việc tổ chức tổ trinh sát CNCH ra sao?
+    - to trinh sat dam chay duoc lap nhu the nao
+    - quy dinh thanh lap to trinh sat
+    - khi nao can to trinh sat cnch
+    - dieu kien lap to trinh sat
+    - ai quyet dinh lap to trinh sat
+    - Lập tổ trinh sát?
+    - Khi nào cần trinh sát?
+    - Vậy nếu không lập tổ thì có sao không?
+    - Còn trường hợp cháy nhỏ có cần không?
+    - Thế thì ai chịu trách nhiệm lập tổ?
+    - To trinh sat dam chay duoc lap nhu the nao vay?
+    - Thanh lap to trinh sat cnch ra sao?
+
+- intent: thuong_truc_cs_pccc_10
+  examples: |
+    - Nhiệm vụ của tổ trinh sát đám cháy là gì?
+    - Theo quy định, tổ trinh sát phải thực hiện những gì?
+    - Cho hỏi tổ trinh sát CNCH có nhiệm vụ gì?
+    - Khi tham gia chữa cháy, tổ trinh sát làm gì?
+    - Theo luật, nhiệm vụ của tổ trinh sát tại hiện trường là gì?
+    - Tổ trinh sát đám cháy phải thực hiện công việc gì?
+    - Tôi muốn biết vai trò của tổ trinh sát CNCH?
+    - Khi có cháy, tổ trinh sát cần làm gì trước?
+    - Quy định về nhiệm vụ của tổ trinh sát là gì?
+    - Tổ trinh sát phải báo cáo những gì?
+    - to trinh sat dam chay lam gi
+    - nhiem vu to trinh sat cnch
+    - vai tro to trinh sat la gi
+    - cong viec to trinh sat tai hien truong
+    - to trinh sat phai bao cao gi
+    - Nhiệm vụ trinh sát?
+    - Trinh sát làm gì?
+    - Vậy sau khi trinh sát thì làm gì tiếp?
+    - Còn nếu phát hiện nguy hiểm thì xử lý sao?
+    - Thế thì có cần báo cáo ngay không?
+    - Nhiem vu cua to trinh sat dam chay la gi vay?
+    - To trinh sat dam chay lam gi?```
+- intent: thuong_truc_cs_pccc_11
+  examples: |
+    - Nhiệm vụ của tổ trinh sát tai nạn, sự cố được quy định như thế nào?
+    - Tổ trinh sát CNCH khi xảy ra tai nạn phải làm gì?
+    - Cho hỏi tổ trinh sát sự cố có nhiệm vụ gì theo quy định?
+    - Theo luật, tổ trinh sát tai nạn thực hiện những công việc gì?
+    - Khi có sự cố, tổ trinh sát phải đảm nhận nhiệm vụ gì?
+    - Tôi muốn biết vai trò của tổ trinh sát trong tai nạn, sự cố?
+    - Nhiệm vụ cụ thể của tổ trinh sát CNCH là gì?
+    - Khi tiếp cận hiện trường tai nạn, tổ trinh sát làm gì trước?
+    - Theo quy định, tổ trinh sát phải thu thập thông tin gì?
+    - Công việc của tổ trinh sát trong cứu nạn cứu hộ là gì?
+    - to trinh sat tai nan su co lam gi
+    - nhiem vu to trinh sat cnch la gi
+    - vai tro to trinh sat trong tai nan
+    - cong viec to trinh sat su co
+    - to trinh sat phai lam gi
+    - Trinh sát tai nạn làm gì?
+    - Nhiệm vụ trinh sát CNCH?
+    - Vậy sau khi trinh sát xong thì làm gì tiếp?
+    - Còn nếu tình huống phức tạp thì xử lý sao?
+    - Thế thì tổ trinh sát có cần báo cáo ngay không?
+    - Nhiem vu cua to trinh sat tai nan su co la gi vay?
+    - To trinh sat tai nan lam gi?
+
+- intent: thuong_truc_cs_pccc_12
+  examples: |
+    - Thời gian thực hiện nhiệm vụ của tổ trinh sát được quy định thế nào?
+    - Tổ trinh sát đám cháy làm nhiệm vụ trong bao lâu?
+    - Cho hỏi thời gian hoạt động của tổ trinh sát CNCH là bao nhiêu?
+    - Theo quy định, tổ trinh sát làm việc trong khoảng thời gian nào?
+    - Khi trinh sát đám cháy thì thời gian thực hiện ra sao?
+    - Tôi muốn biết tổ trinh sát phải làm việc trong bao lâu?
+    - Thời hạn thực hiện nhiệm vụ trinh sát được quy định thế nào?
+    - Tổ trinh sát tai nạn có giới hạn thời gian không?
+    - Theo luật, nhiệm vụ trinh sát kéo dài bao lâu?
+    - Khi nào thì kết thúc nhiệm vụ của tổ trinh sát?
+    - thoi gian to trinh sat lam nhiem vu
+    - to trinh sat lam viec bao lau
+    - quy dinh thoi gian trinh sat dam chay
+    - thoi han lam nhiem vu trinh sat
+    - to trinh sat cnch lam trong bao lau
+    - Trinh sát bao lâu?
+    - Thời gian trinh sát?
+    - Vậy khi nào được dừng nhiệm vụ trinh sát?
+    - Còn nếu chưa xong thì có kéo dài không?
+    - Thế thì thời gian có linh hoạt không?
+    - Thoi gian to trinh sat lam nhiem vu la bao lau?
+    - To trinh sat lam viec trong bao lau?
+
+- intent: thuong_truc_cs_pccc_13
+  examples: |
+    - Trách nhiệm của cán bộ, chiến sĩ làm nhiệm vụ trinh sát là gì?
+    - Khi thực hiện trinh sát đám cháy thì cán bộ phải làm gì?
+    - Cho hỏi trách nhiệm của chiến sĩ trinh sát CNCH?
+    - Theo quy định, người làm nhiệm vụ trinh sát phải tuân thủ gì?
+    - Cán bộ trinh sát tai nạn có trách nhiệm gì?
+    - Tôi muốn biết nghĩa vụ của lực lượng trinh sát?
+    - Khi trinh sát hiện trường, chiến sĩ phải thực hiện gì?
+    - Theo luật, trách nhiệm của tổ trinh sát là gì?
+    - Người làm nhiệm vụ trinh sát phải đảm bảo điều gì?
+    - Trách nhiệm của cán bộ khi tham gia trinh sát sự cố?
+    - can bo chien si trinh sat co trach nhiem gi
+    - nhiem vu cua nguoi lam trinh sat
+    - trach nhiem chien si trinh sat cnch
+    - quy dinh ve trach nhiem trinh sat
+    - nghia vu luc luong trinh sat
+    - Trách nhiệm trinh sát?
+    - Nghĩa vụ trinh sát?
+    - Vậy nếu làm sai thì xử lý thế nào?
+    - Còn nếu không tuân lệnh thì sao?
+    - Thế thì có bắt buộc báo cáo không?
+    - Can bo chien si trinh sat co trach nhiem gi vay?
+    - Trach nhiem cua chien si trinh sat la gi?
+
+- intent: thuong_truc_cs_pccc_14
+  examples: |
+    - Nguyên tắc cứu nạn cứu hộ được quy định như thế nào?
+    - Theo luật, CNCH phải tuân theo nguyên tắc gì?
+    - Cho hỏi các nguyên tắc khi cứu nạn cứu hộ là gì?
+    - Khi thực hiện CNCH cần tuân thủ những nguyên tắc nào?
+    - Tôi muốn biết nguyên tắc cơ bản của cứu nạn cứu hộ?
+    - Theo quy định, CNCH phải đảm bảo điều gì?
+    - Nguyên tắc triển khai cứu nạn tại hiện trường là gì?
+    - Khi cứu hộ, cần tuân theo quy tắc nào?
+    - Theo pháp luật, CNCH phải tuân thủ những gì?
+    - Nguyên tắc chung trong cứu nạn cứu hộ là gì?
+    - nguyen tac cuu nan cuu ho la gi
+    - quy dinh nguyen tac cnch
+    - cnch phai tuan theo gi
+    - nguyen tac lam nhiem vu cuu ho
+    - quy tac trong cuu nan
+    - Nguyên tắc CNCH?
+    - Quy tắc cứu hộ?
+    - Vậy nếu vi phạm nguyên tắc thì sao?
+    - Còn trường hợp khẩn cấp có áp dụng khác không?
+    - Thế thì nguyên tắc nào quan trọng nhất?
+    - Nguyen tac cuu nan cuu ho la gi vay?
+    - Nguyen tac cuu nan cuu ho nhu the nao?
+
+- intent: thuong_truc_cs_pccc_15
+  examples: |
+    - Việc kiểm tra, bảo dưỡng phương tiện PCCC được thực hiện khi nào?
+    - Theo quy định, thời điểm bảo trì thiết bị chữa cháy là lúc nào?
+    - Cho hỏi khi nào cần kiểm tra phương tiện CNCH?
+    - Phương tiện chữa cháy được bảo dưỡng vào thời gian nào?
+    - Tôi muốn biết lịch kiểm tra thiết bị PCCC?
+    - Khi nào cần bảo quản và bảo dưỡng phương tiện?
+    - Theo luật, việc kiểm tra phương tiện diễn ra lúc nào?
+    - Thời điểm kiểm tra thiết bị CNCH là khi nào?
+    - Việc bảo trì phương tiện chữa cháy thực hiện ra sao?
+    - Khi nào phải tiến hành kiểm tra phương tiện PCCC?
+    - kiem tra bao duong phuong tien khi nao
+    - thoi diem bao tri thiet bi pccc
+    - khi nao can kiem tra phuong tien cnch
+    - lich bao duong phuong tien chua chay
+    - quy dinh kiem tra thiet bi pccc
+    - Bảo dưỡng khi nào?
+    - Kiểm tra thiết bị lúc nào?
+    - Vậy nếu không kiểm tra định kỳ thì sao?
+    - Còn nếu thiết bị hỏng thì xử lý thế nào?
+    - Thế thì có bắt buộc kiểm tra thường xuyên không?
+    - Kiem tra bao duong phuong tien khi nao vay?
+    - Kiem tra bao duong phuong tien pccc khi nao?
+
+- intent: thuong_truc_cs_pccc_16
+  examples: |
+    - Trang phục và thiết bị bảo hộ của chiến sĩ chữa cháy gồm những gì?
+    - Theo quy định, cán bộ PCCC phải trang bị bảo hộ gì?
+    - Cho hỏi khi chữa cháy cần những thiết bị bảo hộ nào?
+    - Trang bị cá nhân của lực lượng CNCH gồm những gì?
+    - Tôi muốn biết đồ bảo hộ khi tham gia chữa cháy?
+    - Theo luật, chiến sĩ phải mặc và dùng thiết bị gì?
+    - Trang phục bảo hộ PCCC bao gồm những gì?
+    - Khi làm nhiệm vụ CNCH cần mang theo gì?
+    - Thiết bị bảo hộ cá nhân của cán bộ chữa cháy là gì?
+    - Danh mục trang bị bảo hộ PCCC gồm những gì?
+    - trang phuc bao ho pccc gom gi
+    - thiet bi bao ho cnch la gi
+    - do bao ho cua chien si chua chay
+    - trang bi ca nhan pccc
+    - dung cu bao ho khi chua chay
+    - Bảo hộ gồm gì?
+    - Trang phục PCCC?
+    - Vậy nếu thiếu bảo hộ thì có được làm nhiệm vụ không?
+    - Còn nếu thiết bị hỏng thì xử lý sao?
+    - Thế thì có bắt buộc mặc đầy đủ không?
+    - Trang phuc bao ho pccc gom gi vay?
+    - Trang phuc bao ho cua chien si gom nhung gi?
+
+- intent: thuong_truc_cs_pccc_17
+  examples: |
+    - Quy định về chế độ thường trực sẵn sàng chữa cháy là gì?
+    - Theo luật, lực lượng PCCC phải trực như thế nào?
+    - Cho hỏi chế độ trực CNCH được quy định ra sao?
+    - Thời gian và chế độ trực PCCC như thế nào?
+    - Tôi muốn biết quy định về trực sẵn sàng chữa cháy?
+    - Theo quy định, lực lượng phải trực bao nhiêu thời gian?
+    - Chế độ thường trực của cán bộ PCCC là gì?
+    - Khi trực CNCH cần tuân thủ gì?
+    - Quy định về ca trực chữa cháy ra sao?
+    - Trực sẵn sàng CNCH được tổ chức thế nào?
+    - che do thuong truc pccc la gi
+    - luc luong pccc truc nhu the nao
+    - quy dinh truc cnch
+    - thoi gian truc chua chay
+    - che do truc cua can bo pccc
+    - Trực PCCC thế nào?
+    - Ca trực ra sao?
+    - Vậy nếu không trực đủ thì sao?
+    - Còn nếu thiếu người trực thì xử lý thế nào?
+    - Thế thì có bắt buộc trực 24/24 không?
+    - Che do thuong truc pccc nhu the nao vay?
+    - Quy dinh truc san sang chua chay la gi?
+
+- intent: thuong_truc_cs_pccc_18
+  examples: |
+    - Cứu nạn, cứu hộ là gì theo quy định?
+    - Khái niệm CNCH được hiểu như thế nào?
+    - Cho hỏi định nghĩa cứu nạn cứu hộ là gì?
+    - Theo luật, CNCH được định nghĩa ra sao?
+    - Tôi muốn biết cứu nạn cứu hộ là gì?
+    - Cứu hộ cứu nạn nghĩa là gì trong PCCC?
+    - Khái niệm về CNCH là gì?
+    - Theo quy định, CNCH bao gồm những hoạt động nào?
+    - Giải thích cứu nạn cứu hộ là gì?
+    - CNCH được hiểu như thế nào?
+    - cuu nan cuu ho la gi
+    - dinh nghia cnch la gi
+    - giai thich cuu nan cuu ho
+    - khai niem cnch
+    - cnch duoc hieu nhu the nao
+    - CNCH là gì?
+    - Cứu hộ là gì?
+    - Vậy CNCH khác chữa cháy ở điểm nào?
+    - Còn trường hợp cứu người có tính là CNCH không?
+    - Thế thì CNCH áp dụng khi nào?
+    - Cuu nan cuu ho la gi vay?
+    - Cuu nan cuu ho la gi?
+
+- intent: thuong_truc_cs_pccc_19
+  examples: |
+    - Nguồn nước chữa cháy gồm những gì?
+    - Theo quy định, nước chữa cháy lấy từ đâu?
+    - Cho hỏi các nguồn cấp nước chữa cháy là gì?
+    - Nguồn nước phục vụ chữa cháy bao gồm những loại nào?
+    - Tôi muốn biết các nguồn nước dùng để chữa cháy?
+    - Theo luật, nguồn nước chữa cháy được quy định ra sao?
+    - Những nguồn nào được dùng để cấp nước chữa cháy?
+    - Nguồn nước PCCC gồm những gì?
+    - Theo quy định, nước chữa cháy có thể lấy từ đâu?
+    - Các loại nguồn nước dùng trong chữa cháy là gì?
+    - nguon nuoc chua chay gom gi
+    - nuoc chua chay lay tu dau
+    - cac nguon nuoc pccc
+    - nguon cap nuoc chua chay
+    - nuoc dung trong chua chay la gi
+    - Nguồn nước gì?
+    - Nước chữa cháy?
+    - Vậy nếu thiếu nước thì xử lý thế nào?
+    - Còn nếu nguồn nước xa thì làm sao?
+    - Thế thì có cần dự trữ nước không?
+    - Nguon nuoc chua chay gom nhung gi vay?
+    - Nuoc chua chay lay tu dau?
+
+- intent: thuong_truc_cs_pccc_20
+  examples: |
+    - Các loại hình cứu nạn cứu hộ gồm những gì?
+    - Theo quy định, CNCH có những loại hình nào?
+    - Cho hỏi các hình thức cứu nạn cứu hộ là gì?
+    - Những loại CNCH phổ biến hiện nay là gì?
+    - Tôi muốn biết các loại hình CNCH?
+    - Theo luật, cứu nạn cứu hộ được chia thành mấy loại?
+    - Các dạng cứu nạn cứu hộ được quy định ra sao?
+    - CNCH gồm những loại nào?
+    - Theo quy định, các loại hình CNCH là gì?
+    - Những hoạt động CNCH bao gồm những gì?
+    - cac loai hinh cuu nan cuu ho
+    - cnch gom nhung loai nao
+    - phan loai cuu nan cuu ho
+    - cac dang cuu ho cuu nan
+    - loai hinh cnch la gi
+    - Loại hình CNCH?
+    - CNCH gồm gì?
+    - Vậy mỗi loại hình áp dụng khi nào?
+    - Còn trường hợp đặc biệt thì phân loại sao?
+    - Thế thì có bao nhiêu loại hình CNCH?
+    - Cac loai hinh cuu nan cuu ho la gi vay?
+    - Cac loai hinh cuu nan cuu ho gom nhung gi?
+- intent: thuong_truc_cs_pccc_21
+  examples: |
+    - Lực lượng, người và phương tiện nào được phép huy động để chữa cháy?
+    - Theo quy định PCCC, những ai và tài sản nào được huy động chữa cháy?
+    - Cho hỏi các lực lượng nào có thể được điều động tham gia chữa cháy?
+    - Những phương tiện và con người nào được phép tham gia chữa cháy?
+    - Cơ quan tôi có thể bị huy động phương tiện để chữa cháy không?
+    - Pháp luật quy định những đối tượng nào được huy động chữa cháy?
+    - Xin hỏi ai được quyền tham gia chữa cháy khi có huy động?
+    - Khi cháy xảy ra thì có thể huy động những nguồn lực nào?
+    - Lực lượng PCCC có thể huy động tài sản của ai để chữa cháy?
+    - Tôi không rõ những ai được phép huy động tham gia chữa cháy?
+    - huy dong luc luong chua chay gom nhung ai
+    - phuong tien nao duoc dung de chua chay theo quy dinh
+    - ai duoc phep tham gia chua chay khi co lenh
+    - luc luong nao co the duoc huy dong chua chay
+    - tai san nao duoc phep su dung khi chua chay
+    - Lực lượng chữa cháy gồm ai?
+    - Huy động gì để chữa cháy?
+    - Vậy ngoài lực lượng chuyên nghiệp thì ai được huy động nữa?
+    - Còn tài sản cá nhân có được huy động không?
+    - Thế thì phương tiện dân sự có được dùng chữa cháy không?
+    - Lực lượng, người và phương tiện nào được huy động chửa cháy?
+    - Những ai và tài sản nào được phép tham gia phòng chái nổ?
+
+- intent: thuong_truc_cs_pccc_22
+  examples: |
+    - Khi được huy động chữa cháy thì cơ quan, cá nhân phải làm gì?
+    - Trách nhiệm của tổ chức khi tham gia chữa cháy theo huy động là gì?
+    - Hộ gia đình khi được gọi chữa cháy có nghĩa vụ gì không?
+    - Theo luật PCCC, cá nhân được huy động phải thực hiện trách nhiệm gì?
+    - Cho hỏi khi bị huy động chữa cháy thì phải tuân thủ những gì?
+    - Doanh nghiệp tôi nếu bị huy động chữa cháy thì cần làm gì?
+    - Những nghĩa vụ của người tham gia chữa cháy theo huy động là gì?
+    - Xin hỏi trách nhiệm của các bên khi tham gia chữa cháy?
+    - Người dân khi được huy động chữa cháy có phải chấp hành không?
+    - Tôi không biết khi được gọi chữa cháy thì phải làm gì?
+    - trach nhiem khi duoc huy dong chua chay la gi
+    - nguoi dan tham gia chua chay can lam gi theo quy dinh
+    - to chuc khi tham gia chua chay phai thuc hien gi
+    - ho gia dinh duoc huy dong thi co nghia vu gi
+    - ca nhan tham gia chua chay co trach nhiem nao
+    - Trách nhiệm khi chữa cháy?
+    - Nghĩa vụ tham gia PCCC?
+    - Vậy sau khi được huy động thì phải tuân theo ai chỉ huy?
+    - Còn nếu không chấp hành huy động thì sao?
+    - Thế thì có bắt buộc phải tham gia chữa cháy không?
+    - Trách nhiệm khi tham gia chửa cháy là gì?
+    - Người tham gia phòng chái nổ phải làm gì?
+
+- intent: thuong_truc_cs_pccc_23
+  examples: |
+    - Tài sản, phương tiện sau khi huy động chữa cháy xong được xử lý thế nào?
+    - Theo quy định, phương tiện mượn chữa cháy xong thì giải quyết ra sao?
+    - Cho hỏi tài sản của cá nhân dùng chữa cháy xong có được trả lại không?
+    - Sau khi chữa cháy, tài sản huy động được hoàn trả như thế nào?
+    - Pháp luật quy định xử lý phương tiện tham gia chữa cháy ra sao?
+    - Xe, máy móc dùng chữa cháy xong thì xử lý thế nào?
+    - Tài sản của doanh nghiệp tham gia chữa cháy có được bồi hoàn không?
+    - Xin hỏi sau chữa cháy thì phương tiện huy động được giải quyết ra sao?
+    - Khi kết thúc chữa cháy thì tài sản được xử lý như thế nào?
+    - Tôi không rõ tài sản bị huy động chữa cháy sẽ được xử lý ra sao?
+    - xu ly tai san sau khi chua chay xong nhu the nao
+    - phuong tien duoc huy dong xong thi tra lai ra sao
+    - tai san ca nhan tham gia chua chay duoc giai quyet the nao
+    - ket thuc chua chay thi phuong tien xu ly ra sao
+    - tai san sau khi dung chua chay co duoc hoan tra khong
+    - Xử lý tài sản sau chữa cháy?
+    - Trả lại phương tiện không?
+    - Vậy nếu tài sản bị hỏng thì giải quyết thế nào?
+    - Còn trường hợp mất mát tài sản thì xử lý ra sao?
+    - Thế thì có được bồi thường khi tài sản hư hỏng không?
+    - Phương tiện sau khi chửa cháy xử lý sao?
+    - Tai san sau khi phong chái nổ xong xu ly sao?
+
+- intent: thuong_truc_cs_pccc_24
+  examples: |
+    - Người tham gia chữa cháy có được ưu tiên khi đi phương tiện công cộng không?
+    - Theo luật PCCC, lực lượng chữa cháy có được ưu tiên giao thông không?
+    - Cho hỏi người được huy động chữa cháy có quyền ưu tiên đi lại không?
+    - Khi đi xe buýt, người chữa cháy có được ưu tiên không?
+    - Lực lượng chữa cháy có được ưu tiên trên phương tiện công cộng không?
+    - Cá nhân tham gia chữa cháy có được ưu tiên di chuyển không?
+    - Xin hỏi quyền ưu tiên của người chữa cháy khi đi lại là gì?
+    - Người tham gia chữa cháy có được ưu tiên giao thông không?
+    - Doanh nghiệp cử người chữa cháy thì họ có được ưu tiên không?
+    - Tôi không biết người chữa cháy có được ưu tiên không?
+    - nguoi tham gia chua chay co duoc uu tien di lai khong
+    - luc luong chua chay co duoc uu tien tren xe cong cong khong
+    - tham gia chua chay thi co duoc uu tien giao thong khong
+    - nguoi duoc huy dong chua chay co quyen uu tien khong
+    - co duoc uu tien khi di phuong tien cong cong khong
+    - Có ưu tiên không?
+    - Đi xe công cộng có ưu tiên?
+    - Vậy khi tham gia chữa cháy có được đi trước không?
+    - Còn nếu không phải lực lượng chuyên nghiệp thì sao?
+    - Thế thì người dân tham gia chữa cháy có ưu tiên không?
+    - Người chửa cháy có được ưu tiên không?
+    - Nguoi tham gia phong chái no co uu tien khong?
+
+- intent: thuong_truc_cs_pccc_25
+  examples: |
+    - Thẩm quyền huy động lực lượng chữa cháy được quy định ra sao?
+    - Ai có quyền huy động người và phương tiện để chữa cháy?
+    - Theo luật, cơ quan nào được quyền huy động chữa cháy?
+    - Cho hỏi thẩm quyền điều động lực lượng chữa cháy là của ai?
+    - Ai được phép huy động tài sản tham gia chữa cháy?
+    - Quy định về thẩm quyền huy động trong PCCC là gì?
+    - Xin hỏi người nào có quyền ra lệnh huy động chữa cháy?
+    - Khi xảy ra cháy thì ai có quyền huy động lực lượng?
+    - Doanh nghiệp tôi có thể tự huy động chữa cháy không?
+    - Tôi không rõ ai có thẩm quyền huy động chữa cháy?
+    - ai co quyen huy dong luc luong chua chay
+    - tham quyen huy dong trong pccc la gi
+    - co quan nao duoc phep dieu dong chua chay
+    - ai duoc ra lenh huy dong phuong tien chua chay
+    - quyen huy dong chua chay thuoc ve ai
+    - Ai được huy động?
+    - Thẩm quyền PCCC?
+    - Vậy cấp xã có được quyền huy động không?
+    - Còn trường hợp khẩn cấp thì ai quyết định huy động?
+    - Thế thì người đứng đầu cơ sở có quyền không?
+    - Tham quyen huy dong chửa cháy la gi?
+    - Ai co quyen huy dong phong chái no?
+
+- intent: thuong_truc_cs_pccc_26
+  examples: |
+    - Thủ tục huy động lực lượng chữa cháy được thực hiện thế nào?
+    - Quy trình huy động người và phương tiện chữa cháy ra sao?
+    - Cho hỏi thủ tục huy động CNCH theo quy định thế nào?
+    - Khi cần huy động chữa cháy thì làm theo trình tự gì?
+    - Các bước huy động lực lượng chữa cháy là gì?
+    - Theo luật PCCC, thủ tục huy động được quy định ra sao?
+    - Xin hỏi quy trình huy động tài sản chữa cháy thế nào?
+    - Khi xảy ra cháy thì thủ tục huy động thực hiện thế nào?
+    - Doanh nghiệp tôi cần biết quy trình huy động chữa cháy?
+    - Tôi không rõ thủ tục huy động chữa cháy gồm những gì?
+    - thu tuc huy dong chua chay nhu the nao
+    - quy trinh dieu dong luc luong chua chay ra sao
+    - cac buoc huy dong phuong tien chua chay la gi
+    - huy dong cnch theo trinh tu nao
+    - lam sao de huy dong luc luong chua chay
+    - Thủ tục huy động?
+    - Quy trình CNCH?
+    - Vậy khi huy động có cần văn bản không?
+    - Còn trường hợp khẩn cấp thì làm sao?
+    - Thế thì có cần xin phép trước khi huy động không?
+    - Thu tuc huy dong chửa cháy ra sao?
+    - Quy trinh phong chái no nhu the nao?
+
+- intent: thuong_truc_cs_pccc_27
+  examples: |
+    - Huy động lực lượng quân đội chữa cháy được quy định thế nào?
+    - Khi nào được huy động quân đội tham gia chữa cháy?
+    - Theo luật, việc điều động quân đội chữa cháy ra sao?
+    - Cho hỏi quy định huy động quân đội trong PCCC là gì?
+    - Quân đội có thể tham gia chữa cháy khi nào?
+    - Thủ tục huy động quân đội chữa cháy được quy định ra sao?
+    - Xin hỏi ai có quyền huy động quân đội chữa cháy?
+    - Khi cháy lớn có được gọi quân đội hỗ trợ không?
+    - Doanh nghiệp tôi có thể đề nghị quân đội chữa cháy không?
+    - Tôi không biết khi nào quân đội được huy động chữa cháy?
+    - khi nao huy dong quan doi chua chay
+    - quy dinh ve quan doi tham gia chua chay la gi
+    - ai duoc phep dieu dong quan doi chua chay
+    - quan doi co tham gia chua chay khong
+    - huy dong luc luong quan doi theo quy dinh nao
+    - Quân đội chữa cháy?
+    - Huy động quân đội?
+    - Vậy quân đội tham gia thì do ai chỉ huy?
+    - Còn trường hợp bình thường có được huy động không?
+    - Thế thì có cần xin phép cấp trên không?
+    - Huy dong quan doi chửa cháy the nao?
+    - Quan doi tham gia phong chái no ra sao?
+
+- intent: thuong_truc_cs_pccc_28
+  examples: |
+    - Tổ chức chữa cháy tại công trình lưỡng dụng do Bộ Quốc phòng quản lý thế nào?
+    - Công trình lưỡng dụng thuộc Bộ Quốc phòng chữa cháy ra sao?
+    - Cho hỏi cách tổ chức chữa cháy tại công trình quân đội lưỡng dụng?
+    - Quy định chữa cháy tại công trình lưỡng dụng là gì?
+    - Khi cháy tại công trình lưỡng dụng thì xử lý thế nào?
+    - Theo luật, việc chữa cháy tại công trình quân đội ra sao?
+    - Xin hỏi tổ chức chữa cháy trong khu quân sự lưỡng dụng thế nào?
+    - Công trình vừa dân sự vừa quân sự chữa cháy theo quy định nào?
+    - Doanh nghiệp trong khu quân đội chữa cháy thế nào?
+    - Tôi không rõ chữa cháy tại công trình lưỡng dụng ra sao?
+    - cong trinh luong dung chua chay nhu the nao
+    - quy dinh ve chua chay trong khu quan doi la gi
+    - to chuc chua chay cong trinh luong dung ra sao
+    - cong trinh quan doi chua chay theo quy dinh nao
+    - xu ly chay tai cong trinh luong dung the nao
+    - Chữa cháy công trình quân đội?
+    - Công trình lưỡng dụng PCCC?
+    - Vậy khi xảy ra cháy thì bên nào chịu trách nhiệm chính?
+    - Còn lực lượng dân sự có được tham gia không?
+    - Thế thì phối hợp chữa cháy ra sao?
+    - Cong trinh luong dung chửa cháy sao?
+    - Phong chái no trong khu quan doi nhu the nao?
+
+- intent: thuong_truc_cs_pccc_29
+  examples: |
+    - Chữa cháy tại cơ quan ngoại giao được quy định thế nào?
+    - Trụ sở đại sứ quán cháy thì xử lý ra sao?
+    - Cho hỏi quy định chữa cháy tại cơ quan lãnh sự là gì?
+    - Nhà ở của nhân viên ngoại giao cháy thì xử lý thế nào?
+    - Theo luật, chữa cháy tại tổ chức quốc tế ra sao?
+    - Khi cháy tại cơ quan ngoại giao thì lực lượng nào xử lý?
+    - Xin hỏi quy định PCCC với cơ quan đại diện nước ngoài?
+    - Cơ quan lãnh sự cháy thì có quy định riêng không?
+    - Doanh nghiệp gần đại sứ quán cần biết quy định chữa cháy?
+    - Tôi không rõ chữa cháy tại cơ quan ngoại giao thế nào?
+    - chua chay tai co quan ngoai giao nhu the nao
+    - quy dinh ve pccc tai dai su quan la gi
+    - nha o nhan vien ngoai giao chay xu ly sao
+    - co quan lanh su chua chay theo quy dinh nao
+    - xu ly chay tai to chuc quoc te the nao
+    - Cháy đại sứ quán xử lý?
+    - PCCC cơ quan ngoại giao?
+    - Vậy có cần xin phép khi chữa cháy không?
+    - Còn lực lượng trong nước có được vào không?
+    - Thế thì phối hợp chữa cháy ra sao?
+    - Chua chay tai co quan ngoai giao sao?
+    - Phong chái no tai dai su quan the nao?
+
+- intent: thuong_truc_cs_pccc_30
+  examples: |
+    - Lực lượng nào được huy động tham gia cứu nạn cứu hộ?
+    - Theo quy định CNCH, ai được phép tham gia cứu nạn?
+    - Cho hỏi những người nào được huy động CNCH?
+    - Những phương tiện nào được dùng cho cứu nạn cứu hộ?
+    - Cơ quan tôi có thể bị huy động tham gia CNCH không?
+    - Pháp luật quy định lực lượng CNCH gồm những ai?
+    - Xin hỏi ai được tham gia cứu nạn cứu hộ khi huy động?
+    - Khi có tai nạn thì có thể huy động những lực lượng nào?
+    - Lực lượng CNCH có thể huy động tài sản của ai?
+    - Tôi không rõ ai được phép tham gia CNCH?
+    - luc luong nao tham gia cuu nan cuu ho
+    - ai duoc phep huy dong cnch
+    - phuong tien nao dung cho cuu nan cuu ho
+    - huy dong cnch gom nhung ai
+    - tai san nao duoc dung cho cuu ho
+    - Lực lượng CNCH?
+    - Huy động cứu hộ?
+    - Vậy ngoài công an thì ai tham gia CNCH?
+    - Còn phương tiện cá nhân có được dùng không?
+    - Thế thì doanh nghiệp có bị huy động CNCH không?
+    - Luc luong cuu nan chửa ho gom ai?
+    - Ai tham gia phong chái no cuu ho?
+- intent: thuong_truc_cs_pccc_31
+  examples: |
+    - Cơ quan, tổ chức, cá nhân khi được huy động CNCH phải có trách nhiệm gì?
+    - Khi được điều động tham gia cứu nạn cứu hộ thì phải làm gì theo quy định?
+    - Cho hỏi trách nhiệm của người được huy động CNCH là gì?
+    - Theo luật, tổ chức và cá nhân tham gia cứu hộ phải thực hiện nghĩa vụ gì?
+    - Hộ gia đình khi được gọi tham gia CNCH cần làm gì?
+    - Tôi muốn biết trách nhiệm của đơn vị khi được huy động cứu hộ?
+    - Khi tham gia CNCH theo lệnh, cần tuân thủ những gì?
+    - Theo quy định, người được huy động có nghĩa vụ gì?
+    - Trách nhiệm của lực lượng ngoài ngành khi tham gia CNCH là gì?
+    - Khi được huy động thì có bắt buộc tham gia không?
+    - trach nhiem cua nguoi duoc huy dong cnch
+    - nguoi tham gia cuu nan cuu ho phai lam gi
+    - quy dinh ve nghia vu khi tham gia cnch
+    - ho gia dinh tham gia cuu ho lam gi
+    - don vi duoc huy dong co trach nhiem gi
+    - Trách nhiệm CNCH?
+    - Nghĩa vụ tham gia?
+    - Vậy nếu không tham gia thì sao?
+    - Còn nếu không đủ điều kiện thì xử lý thế nào?
+    - Thế thì có được từ chối không?
+    - Trach nhiem cua nguoi duoc huy dong cuu nan cuu ho la gi?
+    - Nguoi duoc huy dong cnch phai lam gi?
+
+- intent: thuong_truc_cs_pccc_32
+  examples: |
+    - Phương tiện, tài sản huy động CNCH xong được xử lý như thế nào?
+    - Sau khi tham gia cứu hộ, tài sản được huy động sẽ được giải quyết ra sao?
+    - Cho hỏi tài sản cá nhân tham gia CNCH xong thì xử lý thế nào?
+    - Theo quy định, phương tiện được huy động cứu nạn sẽ được hoàn trả ra sao?
+    - Tài sản của tổ chức tham gia CNCH sau đó xử lý như thế nào?
+    - Tôi muốn biết phương tiện sau khi cứu hộ xong được xử lý ra sao?
+    - Khi sử dụng tài sản cá nhân để CNCH thì sau đó thế nào?
+    - Theo luật, tài sản huy động CNCH được giải quyết ra sao?
+    - Phương tiện tham gia CNCH có được bồi thường không?
+    - Sau khi kết thúc CNCH thì tài sản được xử lý thế nào?
+    - tai san huy dong cnch xu ly the nao
+    - phuong tien tham gia cuu ho xong ra sao
+    - xu ly tai san sau khi cuu nan cuu ho
+    - tai san ca nhan tham gia cnch xu ly
+    - quy dinh tra lai tai san cnch
+    - Tài sản sau CNCH?
+    - Xe cứu hộ xong?
+    - Vậy nếu tài sản bị hư hỏng thì sao?
+    - Còn nếu mất mát thì xử lý thế nào?
+    - Thế thì có được đền bù không?
+    - Tai san huy dong cnch xong xu ly the nao vay?
+    - Phuong tien tham gia cuu ho xong xu ly sao?
+
+- intent: thuong_truc_cs_pccc_33
+  examples: |
+    - Người được huy động CNCH có được ưu tiên giao thông không?
+    - Khi đi làm nhiệm vụ CNCH có được ưu tiên trên phương tiện công cộng không?
+    - Cho hỏi lực lượng tham gia CNCH có quyền ưu tiên không?
+    - Theo luật, người làm nhiệm vụ cứu hộ có được ưu tiên đi lại không?
+    - Khi tham gia CNCH thì có được ưu tiên khi di chuyển không?
+    - Tôi muốn biết người làm nhiệm vụ CNCH có được ưu tiên gì?
+    - Theo quy định, lực lượng CNCH có quyền ưu tiên giao thông không?
+    - Người được huy động CNCH có được đi trước không?
+    - Khi di chuyển bằng phương tiện công cộng có được ưu tiên không?
+    - Quy định về ưu tiên cho lực lượng CNCH là gì?
+    - nguoi tham gia cnch co duoc uu tien khong
+    - luc luong cuu ho co uu tien giao thong
+    - cnch co duoc di truoc khong
+    - uu tien cho nguoi lam nhiem vu cuu ho
+    - quy dinh uu tien cnch
+    - Ưu tiên CNCH?
+    - Đi trước không?
+    - Vậy nếu không được ưu tiên thì sao?
+    - Còn trường hợp khẩn cấp thì xử lý thế nào?
+    - Thế thì có áp dụng mọi phương tiện không?
+    - Nguoi duoc huy dong cnch co duoc uu tien khong?
+    - Luc luong cuu ho co duoc uu tien giao thong khong?
+
+- intent: thuong_truc_cs_pccc_34
+  examples: |
+    - Thẩm quyền huy động lực lượng CNCH được quy định như thế nào?
+    - Ai có quyền điều động người và phương tiện tham gia CNCH?
+    - Cho hỏi cơ quan nào được quyền huy động lực lượng cứu hộ?
+    - Theo luật, ai có thẩm quyền huy động tài sản CNCH?
+    - Việc huy động lực lượng CNCH do ai quyết định?
+    - Tôi muốn biết ai được quyền huy động phương tiện cứu hộ?
+    - Theo quy định, thẩm quyền huy động CNCH thuộc về ai?
+    - Ai có quyền điều động tài sản tham gia cứu nạn?
+    - Quy định về người có thẩm quyền huy động CNCH là gì?
+    - Khi xảy ra sự cố thì ai được quyền huy động lực lượng?
+    - ai co quyen huy dong cnch
+    - tham quyen dieu dong luc luong cuu ho
+    - co quan nao duoc huy dong phuong tien
+    - ai quyet dinh huy dong cnch
+    - quy dinh tham quyen cnch
+    - Ai huy động CNCH?
+    - Thẩm quyền ai?
+    - Vậy nếu huy động sai thẩm quyền thì sao?
+    - Còn nếu nhiều cơ quan cùng huy động thì thế nào?
+    - Thế thì có cần văn bản không?
+    - Ai co tham quyen huy dong cuu nan cuu ho?
+    - Tham quyen huy dong cnch la gi?
+
+- intent: thuong_truc_cs_pccc_35
+  examples: |
+    - Trực chỉ huy chữa cháy, CNCH được quy định như thế nào?
+    - Theo luật, chế độ trực chỉ huy PCCC ra sao?
+    - Cho hỏi quy định về trực chỉ huy chữa cháy là gì?
+    - Chỉ huy trực CNCH phải thực hiện những gì?
+    - Tôi muốn biết quy định về ca trực chỉ huy?
+    - Theo quy định, trực chỉ huy phải đảm bảo điều gì?
+    - Nhiệm vụ của chỉ huy trực chữa cháy là gì?
+    - Chế độ trực chỉ huy CNCH được tổ chức ra sao?
+    - Theo luật, chỉ huy trực phải có mặt thế nào?
+    - Quy định về phân công trực chỉ huy là gì?
+    - truc chi huy chua chay nhu the nao
+    - quy dinh truc chi huy cnch
+    - che do truc chi huy pccc
+    - nhiem vu chi huy truc
+    - phan cong truc chi huy
+    - Trực chỉ huy?
+    - Ca trực chỉ huy?
+    - Vậy nếu vắng mặt chỉ huy thì sao?
+    - Còn nếu thay ca thì xử lý thế nào?
+    - Thế thì có bắt buộc trực 24/24 không?
+    - Truc chi huy chua chay nhu the nao vay?
+    - Quy dinh truc chi huy cnch la gi?
+
+- intent: thuong_truc_cs_pccc_36
+  examples: |
+    - Việc tiếp nhận và xử lý tin báo cháy được quy định thế nào?
+    - Theo luật, xử lý thông tin CNCH phải thực hiện ra sao?
+    - Cho hỏi quy trình nhận và xử lý tin báo cháy là gì?
+    - Cách xử lý thông tin báo cháy theo quy định như thế nào?
+    - Tôi muốn biết quy định về tiếp nhận tin CNCH?
+    - Khi nhận tin báo cháy thì phải xử lý thế nào?
+    - Theo quy định, thông tin CNCH được xử lý ra sao?
+    - Quy trình tiếp nhận và xử lý tin báo sự cố là gì?
+    - Xử lý thông tin báo cháy cần tuân thủ gì?
+    - Việc nhận và xử lý tin báo CNCH được quy định thế nào?
+    - tiep nhan va xu ly tin bao chay
+    - quy trinh xu ly thong tin cnch
+    - cach nhan tin bao chay
+    - xu ly thong tin su co pccc
+    - quy dinh xu ly tin bao
+    - Nhận tin báo?
+    - Xử lý tin sao?
+    - Vậy nếu thông tin sai thì sao?
+    - Còn nếu nhiều tin cùng lúc thì xử lý thế nào?
+    - Thế thì có cần ghi nhận lại không?
+    - Tiep nhan va xu ly tin bao chay nhu the nao vay?
+    - Xu ly tin bao chay va cnch ra sao?
+
+- intent: thuong_truc_cs_pccc_37
+  examples: |
+    - Bộ phận tiếp nhận tin báo cháy được bố trí ở đâu?
+    - Theo quy định, nơi đặt bộ phận nhận tin CNCH là ở đâu?
+    - Cho hỏi phòng tiếp nhận thông tin báo cháy đặt tại đâu?
+    - Vị trí bố trí bộ phận nhận tin CNCH như thế nào?
+    - Tôi muốn biết nơi đặt trung tâm nhận tin báo cháy?
+    - Theo luật, bộ phận xử lý tin CNCH đặt ở đâu?
+    - Nơi tiếp nhận tin báo cháy được bố trí ra sao?
+    - Quy định về vị trí bộ phận nhận tin là gì?
+    - Phòng trực nhận tin báo cháy đặt tại đâu?
+    - Bộ phận nhận và xử lý tin CNCH nằm ở đâu?
+    - bo phan nhan tin bao chay o dau
+    - vi tri dat phong truc cnch
+    - noi tiep nhan thong tin pccc
+    - bo tri phong nhan tin bao chay
+    - quy dinh vi tri nhan tin
+    - Bộ phận ở đâu?
+    - Phòng nhận tin?
+    - Vậy nếu đặt xa hiện trường thì sao?
+    - Còn nếu nhiều điểm nhận tin thì thế nào?
+    - Thế thì có yêu cầu cố định không?
+    - Bo phan tiep nhan tin bao chay dat o dau vay?
+    - Phong nhan tin bao chay o dau?
+
+- intent: thuong_truc_cs_pccc_38
+  examples: |
+    - Thông tin báo cháy được tiếp nhận như thế nào?
+    - Theo quy định, cách nhận tin CNCH ra sao?
+    - Cho hỏi quy trình tiếp nhận tin báo cháy là gì?
+    - Cách tiếp nhận thông tin cứu nạn cứu hộ như thế nào?
+    - Tôi muốn biết cách nhận tin báo sự cố?
+    - Theo luật, thông tin CNCH được tiếp nhận ra sao?
+    - Quy trình nhận tin báo cháy thực hiện thế nào?
+    - Khi có tin báo cháy thì tiếp nhận bằng cách nào?
+    - Việc tiếp nhận thông tin CNCH phải làm thế nào?
+    - Quy định về cách nhận tin báo cháy là gì?
+    - tiep nhan thong tin bao chay nhu the nao
+    - cach nhan tin cnch
+    - quy trinh nhan tin bao chay
+    - thong tin su co duoc nhan ra sao
+    - cach tiep nhan thong tin pccc
+    - Nhận tin thế nào?
+    - Tiếp nhận ra sao?
+    - Vậy nếu thông tin không rõ thì sao?
+    - Còn nếu mất liên lạc thì xử lý thế nào?
+    - Thế thì có cần xác minh không?
+    - Tiep nhan thong tin bao chay nhu the nao vay?
+    - Cach tiep nhan tin bao chay ra sao?
+
+- intent: thuong_truc_cs_pccc_39
+  examples: |
+    - Nội dung thông tin báo cháy cần gồm những gì?
+    - Theo quy định, tin báo CNCH phải có thông tin gì?
+    - Cho hỏi nội dung cần tiếp nhận khi có tin báo cháy?
+    - Thông tin báo sự cố cần những dữ liệu gì?
+    - Tôi muốn biết nội dung của tin báo cháy?
+    - Theo luật, tin báo CNCH phải cung cấp những gì?
+    - Khi nhận tin báo cháy cần ghi nhận nội dung gì?
+    - Nội dung thông tin CNCH gồm những gì?
+    - Quy định về nội dung tin báo cháy là gì?
+    - Tin báo sự cố cần có thông tin gì?
+    - noi dung tin bao chay gom gi
+    - thong tin cnch can gi
+    - du lieu can nhan khi bao chay
+    - noi dung tin bao su co
+    - quy dinh thong tin bao chay
+    - Nội dung tin?
+    - Tin báo gồm gì?
+    - Vậy nếu thiếu thông tin thì sao?
+    - Còn nếu sai thông tin thì xử lý thế nào?
+    - Thế thì có cần xác nhận lại không?
+    - Noi dung tin bao chay gom nhung gi vay?
+    - Thong tin bao chay can gi?
+
+- intent: thuong_truc_cs_pccc_40
+  examples: |
+    - Khi nhận tin báo cháy ngoài địa bàn thì xử lý thế nào?
+    - Theo quy định, nếu tin báo không thuộc khu vực thì làm gì?
+    - Cho hỏi xử lý tin báo cháy không thuộc phạm vi ra sao?
+    - Khi nhận thông tin CNCH ngoài địa bàn thì xử lý thế nào?
+    - Tôi muốn biết cách xử lý tin báo không đúng địa bàn?
+    - Theo luật, tin báo sự cố ngoài phạm vi phải làm gì?
+    - Khi nhận tin không thuộc trách nhiệm thì xử lý ra sao?
+    - Quy trình xử lý tin báo ngoài địa bàn là gì?
+    - Nếu nhận tin sai khu vực thì phải làm gì?
+    - Xử lý thông tin CNCH không thuộc địa bàn thế nào?
+    - xu ly tin bao chay ngoai dia ban
+    - tin bao khong thuoc pham vi xu ly sao
+    - cach xu ly tin bao sai khu vuc
+    - thong tin cnch ngoai dia ban lam gi
+    - quy dinh xu ly tin ngoai pham vi
+    - Ngoài địa bàn xử lý?
+    - Tin sai khu vực?
+    - Vậy có cần chuyển tin đi nơi khác không?
+    - Còn nếu không chuyển thì sao?
+    - Thế thì ai chịu trách nhiệm tiếp nhận?
+    - Xu ly tin bao chay ngoai dia ban nhu the nao vay?
+    - Tin bao chay khong thuoc dia ban xu ly sao?
+- intent: thuong_truc_cs_pccc_41
+  examples: |
+    - Hậu cần phục vụ chữa cháy, cứu nạn cứu hộ bao gồm những nội dung gì?
+    - Theo quy định PCCC, công tác hậu cần cho chữa cháy gồm những gì?
+    - Cho hỏi hậu cần CNCH bao gồm các yếu tố nào?
+    - Những nội dung nào thuộc hậu cần phục vụ chữa cháy và cứu hộ?
+    - Hậu cần hỗ trợ lực lượng chữa cháy gồm những gì?
+    - Pháp luật quy định hậu cần chữa cháy gồm những phần nào?
+    - Xin hỏi công tác hậu cần trong CNCH là gì?
+    - Khi chữa cháy thì hậu cần cần chuẩn bị những gì?
+    - Doanh nghiệp tôi muốn biết hậu cần PCCC gồm gì?
+    - Tôi không rõ hậu cần phục vụ chữa cháy gồm những gì?
+    - hau can chua chay gom nhung gi
+    - cong tac hau can trong cnch la gi
+    - hau can phuc vu cuu nan gom gi
+    - can chuan bi gi cho hau can chua chay
+    - noi dung hau can pccc gom nhung gi
+    - Hậu cần PCCC?
+    - Hậu cần CNCH gồm gì?
+    - Vậy hậu cần có bao gồm lương thực, thiết bị không?
+    - Còn phần đảm bảo phương tiện có thuộc hậu cần không?
+    - Thế thì hậu cần phục vụ cứu hộ gồm những gì cụ thể?
+    - Hậu cần chửa cháy gồm gì?
+    - Noi dung phong chái no ve hau can la gi?
+
+- intent: thuong_truc_cs_pccc_42
+  examples: |
+    - Y tế phục vụ chữa cháy, cứu nạn cứu hộ gồm những gì?
+    - Theo quy định, công tác y tế trong CNCH bao gồm gì?
+    - Cho hỏi nội dung y tế phục vụ chữa cháy là gì?
+    - Những hoạt động y tế nào hỗ trợ chữa cháy, cứu hộ?
+    - Y tế tham gia CNCH cần thực hiện những gì?
+    - Pháp luật quy định y tế phục vụ PCCC gồm gì?
+    - Xin hỏi nhiệm vụ y tế khi chữa cháy là gì?
+    - Khi có cháy thì lực lượng y tế làm gì?
+    - Doanh nghiệp tôi muốn biết vai trò y tế trong CNCH?
+    - Tôi không rõ y tế phục vụ chữa cháy gồm những gì?
+    - y te phuc vu chua chay gom gi
+    - cong tac y te trong cnch la gi
+    - luc luong y te lam gi khi co chay
+    - ho tro y te trong cuu nan gom gi
+    - nhiem vu y te trong pccc la gi
+    - Y tế CNCH?
+    - Vai trò y tế?
+    - Vậy y tế có tham gia sơ cứu tại hiện trường không?
+    - Còn việc vận chuyển nạn nhân thuộc y tế không?
+    - Thế thì y tế trong chữa cháy gồm những nhiệm vụ gì?
+    - Y te chửa cháy gồm gì?
+    - Vai tro phong chái no cua y te la gi?
+
+- intent: thuong_truc_cs_pccc_43
+  examples: |
+    - Trách nhiệm của lực lượng Công an nhân dân khi tham gia CNCH là gì?
+    - Công an nhân dân có nhiệm vụ gì trong cứu nạn cứu hộ?
+    - Theo luật, lực lượng công an phải làm gì khi tham gia cứu hộ?
+    - Cho hỏi trách nhiệm của công an trong CNCH là gì?
+    - Khi tham gia cứu nạn, công an phải thực hiện nhiệm vụ gì?
+    - Pháp luật quy định trách nhiệm công an trong CNCH ra sao?
+    - Xin hỏi công an nhân dân làm gì khi cứu nạn cứu hộ?
+    - Vai trò của công an trong chữa cháy và cứu hộ là gì?
+    - Đơn vị công an có trách nhiệm gì khi tham gia CNCH?
+    - Tôi không rõ công an có trách nhiệm gì trong CNCH?
+    - cong an tham gia cuu nan co trach nhiem gi
+    - luc luong cong an lam gi khi cnch
+    - nhiem vu cua cong an trong cuu ho la gi
+    - cong an co vai tro gi trong chua chay
+    - trach nhiem cong an trong pccc la gi
+    - Công an CNCH làm gì?
+    - Trách nhiệm công an?
+    - Vậy công an có chỉ huy CNCH không?
+    - Còn khi phối hợp thì công an làm gì?
+    - Thế thì trách nhiệm chính của công an là gì?
+    - Cong an tham gia chửa cháy lam gi?
+    - Trach nhiem phong chái no cua cong an la gi?
+
+- intent: thuong_truc_cs_pccc_44
+  examples: |
+    - Các cơ quan như y tế, điện lực có trách nhiệm gì trong CNCH?
+    - Theo quy định, cơ quan liên quan phải làm gì khi cứu nạn?
+    - Cho hỏi trách nhiệm của điện lực, cấp nước khi có sự cố là gì?
+    - Những tổ chức liên quan CNCH có nghĩa vụ gì?
+    - Cơ quan giao thông, môi trường phải làm gì khi xảy ra tai nạn?
+    - Pháp luật quy định trách nhiệm các đơn vị hỗ trợ CNCH ra sao?
+    - Xin hỏi vai trò của các cơ quan phối hợp CNCH là gì?
+    - Khi cứu nạn, các đơn vị liên quan cần thực hiện gì?
+    - Doanh nghiệp điện lực có trách nhiệm gì trong CNCH?
+    - Tôi không rõ các cơ quan liên quan phải làm gì khi cứu hộ?
+    - cac co quan lien quan cnch co trach nhiem gi
+    - dien luc cap nuoc phai lam gi khi co su co
+    - vai tro co quan ho tro cuu nan la gi
+    - to chuc lien quan cnch lam gi
+    - trach nhiem cac don vi trong pccc la gi
+    - Cơ quan hỗ trợ CNCH?
+    - Trách nhiệm liên quan?
+    - Vậy các đơn vị phải phối hợp như thế nào?
+    - Còn nếu không phối hợp thì sao?
+    - Thế thì trách nhiệm cụ thể của từng cơ quan là gì?
+    - Dien luc tham gia chửa cháy lam gi?
+    - Vai tro phong chái no cua cac co quan la gi?
+
+- intent: thuong_truc_cs_pccc_45
+  examples: |
+    - Khi nhận tin báo tai nạn thì lực lượng PCCC phải làm gì?
+    - Theo quy định, nhận tin báo CNCH thì xử lý ra sao?
+    - Cho hỏi khi có tin báo cháy thì lực lượng phải làm gì?
+    - Lực lượng chữa cháy cần thực hiện gì khi có tin báo?
+    - Khi nhận thông tin sự cố thì phải xử lý thế nào?
+    - Pháp luật quy định xử lý tin báo CNCH ra sao?
+    - Xin hỏi lực lượng PCCC phải làm gì khi nhận tin?
+    - Khi có tai nạn báo về thì quy trình xử lý là gì?
+    - Đơn vị PCCC nhận tin báo thì cần làm gì?
+    - Tôi không rõ nhận tin báo cháy thì phải làm gì?
+    - nhan tin bao chua chay thi lam gi
+    - xu ly tin bao cnch ra sao
+    - khi co thong tin su co thi lam gi
+    - luc luong pccc phai lam gi khi co tin
+    - quy trinh nhan tin bao chua chay la gi
+    - Nhận tin báo làm gì?
+    - Xử lý tin CNCH?
+    - Vậy sau khi nhận tin thì triển khai ra sao?
+    - Còn nếu tin báo sai thì xử lý thế nào?
+    - Thế thì có cần xác minh tin báo không?
+    - Nhan tin bao chửa cháy lam gi?
+    - Xu ly tin phong chái no the nao?
+
+- intent: thuong_truc_cs_pccc_46
+  examples: |
+    - Khi xảy ra cháy thì ai là người chỉ huy CNCH?
+    - Theo luật, người nào chỉ huy cứu nạn cứu hộ khi có cháy?
+    - Cho hỏi ai chịu trách nhiệm chỉ huy CNCH?
+    - Người chỉ huy cứu nạn khi cháy là ai?
+    - Khi có sự cố thì ai điều hành cứu hộ?
+    - Pháp luật quy định người chỉ huy CNCH là ai?
+    - Xin hỏi ai có quyền chỉ huy cứu nạn khi cháy?
+    - Khi cháy xảy ra thì ai đứng ra chỉ huy?
+    - Đơn vị nào giữ vai trò chỉ huy CNCH?
+    - Tôi không rõ ai là người chỉ huy cứu hộ?
+    - ai chi huy cuu nan khi co chay
+    - nguoi chi huy cnch la ai
+    - khi xay ra chay ai dieu hanh cuu ho
+    - ai co quyen chi huy cuu nan
+    - luc luong nao chi huy chua chay
+    - Ai chỉ huy CNCH?
+    - Người chỉ huy là ai?
+    - Vậy khi chưa có công an thì ai chỉ huy?
+    - Còn nếu nhiều lực lượng thì ai đứng đầu?
+    - Thế thì quyền chỉ huy thuộc về ai?
+    - Ai chi huy chửa cháy khi co su co?
+    - Nguoi chi huy phong chái no la ai?
+
+- intent: thuong_truc_cs_pccc_47
+  examples: |
+    - Người chỉ huy CNCH có quyền hạn và nhiệm vụ gì?
+    - Theo quy định, chức trách của người chỉ huy cứu hộ là gì?
+    - Cho hỏi người chỉ huy CNCH được làm những gì?
+    - Nhiệm vụ của người chỉ huy cứu nạn là gì?
+    - Quyền hạn của chỉ huy CNCH được quy định ra sao?
+    - Pháp luật quy định trách nhiệm người chỉ huy CNCH thế nào?
+    - Xin hỏi vai trò của người chỉ huy cứu hộ là gì?
+    - Người chỉ huy CNCH có quyền điều động lực lượng không?
+    - Đơn vị tôi muốn biết quyền hạn của chỉ huy CNCH?
+    - Tôi không rõ người chỉ huy CNCH làm gì?
+    - nguoi chi huy cnch co nhiem vu gi
+    - quyen han cua chi huy cuu nan la gi
+    - chi huy cnch duoc lam gi
+    - trach nhiem chi huy cuu ho la gi
+    - vai tro chi huy pccc la gi
+    - Quyền chỉ huy CNCH?
+    - Nhiệm vụ chỉ huy?
+    - Vậy chỉ huy có quyền huy động lực lượng không?
+    - Còn khi khẩn cấp thì quyền hạn ra sao?
+    - Thế thì chỉ huy chịu trách nhiệm gì?
+    - Chi huy chửa cháy co quyen gi?
+    - Vai tro phong chái no cua chi huy la gi?
+
+- intent: thuong_truc_cs_pccc_48
+  examples: |
+    - Khi chưa có công an thì người đứng đầu cơ sở phải làm gì?
+    - Trưởng thôn có nhiệm vụ gì khi xảy ra sự cố chưa có CNCH?
+    - Cho hỏi tổ trưởng dân phố xử lý thế nào khi có tai nạn?
+    - Khi chưa có lực lượng chuyên nghiệp thì ai chịu trách nhiệm?
+    - Người đứng đầu cơ sở phải làm gì khi chưa có chỉ huy CNCH?
+    - Pháp luật quy định trách nhiệm ban đầu khi chưa có công an?
+    - Xin hỏi khi chưa có lực lượng CNCH thì xử lý thế nào?
+    - Khi xảy ra sự cố thì trưởng thôn phải làm gì trước?
+    - Doanh nghiệp tôi cần làm gì khi chưa có lực lượng CNCH?
+    - Tôi không rõ ai chịu trách nhiệm ban đầu khi có tai nạn?
+    - khi chua co cong an thi ai xu ly su co
+    - truong thon phai lam gi khi co tai nan
+    - nguoi dung dau co so lam gi khi chua co cnch
+    - ai chiu trach nhiem ban dau khi co su co
+    - xu ly tai nan khi chua co luc luong chuyen nghiep
+    - Ai xử lý ban đầu?
+    - Trưởng thôn làm gì?
+    - Vậy khi chưa có chỉ huy thì ai điều hành?
+    - Còn người dân có phải tham gia không?
+    - Thế thì trách nhiệm ban đầu thuộc về ai?
+    - Truong thon xu ly chửa cháy sao?
+    - Nguoi dan phong chái no ban dau lam gi?
+
+- intent: thuong_truc_cs_pccc_49
+  examples: |
+    - Quy định bố trí cán bộ trực chữa cháy CNCH như thế nào?
+    - Theo luật, việc trực sẵn sàng PCCC được quy định ra sao?
+    - Cho hỏi cách bố trí chiến sĩ trực CNCH thế nào?
+    - Lực lượng PCCC phải trực sẵn sàng như thế nào?
+    - Quy định về trực ban chữa cháy là gì?
+    - Pháp luật quy định việc bố trí trực CNCH ra sao?
+    - Xin hỏi cán bộ chiến sĩ phải trực như thế nào?
+    - Khi trực PCCC cần đảm bảo những gì?
+    - Đơn vị tôi cần biết quy định trực chữa cháy?
+    - Tôi không rõ việc bố trí trực CNCH ra sao?
+    - bo tri truc pccc nhu the nao
+    - quy dinh truc chua chay la gi
+    - can bo chien si truc cnch ra sao
+    - truc san sang chua chay nhu the nao
+    - luc luong pccc truc theo quy dinh gi
+    - Trực PCCC thế nào?
+    - Bố trí trực CNCH?
+    - Vậy phải trực 24/24 không?
+    - Còn khi thiếu người thì xử lý sao?
+    - Thế thì trực có phân ca không?
+    - Bo tri truc chửa cháy ra sao?
+    - Quy dinh phong chái no ve truc la gi?
+
+- intent: thuong_truc_cs_pccc_50
+  examples: |
+    - Trách nhiệm của người chỉ huy trực CNCH là gì?
+    - Người chỉ huy trực chữa cháy phải làm gì?
+    - Theo quy định, chỉ huy trực PCCC có nhiệm vụ gì?
+    - Cho hỏi trách nhiệm của chỉ huy trực là gì?
+    - Khi trực CNCH thì người chỉ huy cần làm gì?
+    - Pháp luật quy định vai trò chỉ huy trực ra sao?
+    - Xin hỏi người chỉ huy trực chịu trách nhiệm gì?
+    - Chỉ huy trực có quyền hạn gì khi chữa cháy?
+    - Đơn vị tôi cần biết trách nhiệm chỉ huy trực CNCH?
+    - Tôi không rõ chỉ huy trực phải làm gì?
+    - chi huy truc cnch co nhiem vu gi
+    - nguoi chi huy truc chua chay lam gi
+    - trach nhiem chi huy truc pccc la gi
+    - chi huy truc co quyen gi
+    - vai tro chi huy truc la gi
+    - Chỉ huy trực làm gì?
+    - Trách nhiệm trực CNCH?
+    - Vậy khi có sự cố thì chỉ huy trực xử lý ra sao?
+    - Còn nếu vắng mặt thì ai thay thế?
+    - Thế thì chỉ huy trực chịu trách nhiệm gì?
+    - Chi huy truc chửa cháy lam gi?
+    - Vai tro phong chái no cua chi huy truc la gi?
+- intent: thuong_truc_cs_pccc_51
+  examples: |
+    - Thời gian cán bộ, chiến sĩ lên xe và nổ máy sau lệnh báo động là bao lâu?
+    - Theo quy định, từ khi có báo động đến khi xuất xe mất bao nhiêu thời gian?
+    - Cho hỏi thời gian chuẩn bị xuất phát của lực lượng PCCC là bao lâu?
+    - Khi có lệnh, cán bộ chiến sĩ phải lên phương tiện trong thời gian nào?
+    - Tôi muốn biết thời gian phản ứng sau báo động là bao nhiêu?
+    - Theo luật, thời gian nổ máy sẵn sàng xuất xe là bao lâu?
+    - Thời gian chuẩn bị xuất phát chữa cháy được quy định ra sao?
+    - Khi nhận lệnh báo cháy thì bao lâu phải xuất xe?
+    - Thời gian lên xe và khởi động phương tiện là bao nhiêu?
+    - Quy định thời gian phản ứng của lực lượng CNCH là gì?
+    - thoi gian len xe sau bao dong la bao lau
+    - bao lau phai no may san sang xuat xe
+    - thoi gian phan ung cua luc luong pccc
+    - quy dinh thoi gian xuat xe
+    - luc luong cnch len xe trong bao lau
+    - Lên xe bao lâu?
+    - Xuất xe mấy giây?
+    - Vậy nếu chậm thì có bị xử lý không?
+    - Còn nếu xe gặp sự cố thì xử lý thế nào?
+    - Thế thì có quy định thời gian tối đa không?
+    - Thoi gian len xe va no may la bao lau vay?
+    - Bao lau phai xuat xe sau khi bao dong?
+
+- intent: thuong_truc_cs_pccc_52
+  examples: |
+    - Trách nhiệm của cán bộ chiến sĩ trực sẵn sàng CNCH là gì?
+    - Khi trực chữa cháy thì cán bộ phải thực hiện nhiệm vụ gì?
+    - Cho hỏi nghĩa vụ của lực lượng trực PCCC?
+    - Theo quy định, cán bộ trực phải làm gì?
+    - Tôi muốn biết trách nhiệm của chiến sĩ khi trực CNCH?
+    - Khi trực sẵn sàng chữa cháy cần tuân thủ gì?
+    - Theo luật, lực lượng trực có trách nhiệm gì?
+    - Nhiệm vụ của cán bộ trực chữa cháy là gì?
+    - Khi trực CNCH thì phải đảm bảo những gì?
+    - Quy định về trách nhiệm của lực lượng trực là gì?
+    - trach nhiem can bo truc pccc
+    - nhiem vu chien si truc cnch
+    - luc luong truc phai lam gi
+    - nghia vu khi truc chua chay
+    - quy dinh trach nhiem truc
+    - Trách nhiệm trực?
+    - Nhiệm vụ ca trực?
+    - Vậy nếu không làm đúng thì sao?
+    - Còn nếu vắng trực thì xử lý thế nào?
+    - Thế thì có bắt buộc trực liên tục không?
+    - Trach nhiem can bo chien si truc la gi vay?
+    - Can bo truc cnch phai lam gi?
+
+- intent: thuong_truc_cs_pccc_53
+  examples: |
+    - Khi huấn luyện, cán bộ trực CNCH cần đảm bảo điều gì?
+    - Trong thời gian thực tập phương án, lực lượng trực phải tuân thủ gì?
+    - Cho hỏi khi huấn luyện PCCC thì cần đảm bảo những gì?
+    - Theo quy định, cán bộ trực khi thực tập phương án phải làm gì?
+    - Tôi muốn biết yêu cầu đối với lực lượng trực khi huấn luyện?
+    - Khi tham gia thực tập chữa cháy cần đảm bảo điều gì?
+    - Theo luật, trong huấn luyện CNCH phải tuân thủ gì?
+    - Cán bộ trực trong thời gian huấn luyện cần đảm bảo gì?
+    - Khi tập phương án chữa cháy cần chú ý điều gì?
+    - Quy định khi huấn luyện CNCH là gì?
+    - khi huan luyen pccc can dam bao gi
+    - luc luong truc khi thuc tap lam gi
+    - quy dinh huan luyen cnch
+    - dam bao gi khi tap phuong an
+    - yeu cau khi huan luyen pccc
+    - Huấn luyện cần gì?
+    - Tập phương án sao?
+    - Vậy nếu vi phạm trong huấn luyện thì sao?
+    - Còn nếu thiếu thiết bị thì xử lý thế nào?
+    - Thế thì có cần đầy đủ lực lượng không?
+    - Khi huan luyen cnch can dam bao gi vay?
+    - Huan luyen pccc can dam bao dieu gi?
+
+- intent: thuong_truc_cs_pccc_54
+  examples: |
+    - Quy định về chia ca trực PCCC như thế nào?
+    - Theo luật, việc phân ca trực CNCH được thực hiện ra sao?
+    - Cho hỏi cách chia ca trực chữa cháy?
+    - Cách tổ chức ca trực PCCC theo quy định là gì?
+    - Tôi muốn biết quy định phân ca trực?
+    - Theo quy định, ca trực được chia thế nào?
+    - Việc chia ca trực CNCH có nguyên tắc gì?
+    - Phân công ca trực chữa cháy ra sao?
+    - Theo luật, lực lượng trực được chia ca thế nào?
+    - Quy định về lịch trực PCCC là gì?
+    - chia ca truc pccc nhu the nao
+    - phan ca truc cnch ra sao
+    - quy dinh lich truc chua chay
+    - cach to chuc ca truc
+    - luc luong truc duoc chia the nao
+    - Chia ca sao?
+    - Lịch trực thế nào?
+    - Vậy nếu thiếu người thì chia ca ra sao?
+    - Còn nếu đổi ca thì xử lý thế nào?
+    - Thế thì có bắt buộc đủ ca không?
+    - Chia ca truc pccc nhu the nao vay?
+    - Phan ca truc chua chay ra sao?
+
+- intent: thuong_truc_cs_pccc_55
+  examples: |
+    - Thời gian của ca trực CNCH được tính như thế nào?
+    - Theo quy định, ca trực chữa cháy kéo dài bao lâu?
+    - Cho hỏi cách tính thời gian ca trực PCCC?
+    - Ca trực CNCH được tính từ lúc nào đến lúc nào?
+    - Tôi muốn biết thời gian một ca trực là bao nhiêu?
+    - Theo luật, thời gian ca trực được quy định ra sao?
+    - Cách xác định thời gian trực chữa cháy là gì?
+    - Ca trực PCCC được tính như thế nào?
+    - Thời gian trực CNCH tính ra sao?
+    - Quy định về thời gian ca trực là gì?
+    - thoi gian ca truc pccc la bao lau
+    - cach tinh ca truc cnch
+    - ca truc duoc tinh tu khi nao
+    - thoi gian truc chua chay
+    - quy dinh ca truc pccc
+    - Ca trực bao lâu?
+    - Tính ca sao?
+    - Vậy nếu trực quá giờ thì sao?
+    - Còn nếu đổi ca giữa chừng thì tính sao?
+    - Thế thì có quy định tối đa không?
+    - Thoi gian ca truc pccc tinh nhu the nao vay?
+    - Ca truc cnch duoc tinh nhu the nao?
+
+- intent: thuong_truc_cs_pccc_56
+  examples: |
+    - Việc bàn giao ca trực CNCH được thực hiện như thế nào?
+    - Theo quy định, quy trình bàn giao ca trực chữa cháy ra sao?
+    - Cho hỏi cách bàn giao ca trực PCCC?
+    - Khi смен ca trực thì thực hiện bàn giao thế nào?
+    - Tôi muốn biết quy định bàn giao ca trực?
+    - Theo luật, việc bàn giao ca trực được thực hiện ra sao?
+    - Khi đổi ca trực cần làm những gì?
+    - Bàn giao ca trực CNCH phải đảm bảo gì?
+    - Quy định về giao nhận ca trực là gì?
+    - Khi hết ca trực thì bàn giao thế nào?
+    - ban giao ca truc pccc nhu the nao
+    - quy trinh doi ca truc
+    - cach giao nhan ca truc cnch
+    - quy dinh ban giao ca truc
+    - het ca truc lam gi
+    - Bàn giao ca?
+    - Đổi ca sao?
+    - Vậy nếu bàn giao thiếu thì sao?
+    - Còn nếu chưa xong việc thì xử lý thế nào?
+    - Thế thì có cần ghi chép không?
+    - Ban giao ca truc pccc nhu the nao vay?
+    - Giao nhan ca truc cnch ra sao?
+
+- intent: thuong_truc_cs_pccc_57
+  examples: |
+    - Trong thời gian trực CNCH cần phải làm gì?
+    - Khi trực chữa cháy thì cán bộ phải thực hiện những gì?
+    - Cho hỏi trong ca trực PCCC cần làm gì?
+    - Khi trực sẵn sàng CNCH cần đảm bảo điều gì?
+    - Tôi muốn biết nhiệm vụ trong thời gian trực?
+    - Theo quy định, trong ca trực phải làm gì?
+    - Khi trực chữa cháy cần tuân thủ gì?
+    - Lực lượng trực CNCH cần thực hiện những nhiệm vụ gì?
+    - Trong ca trực cần đảm bảo những gì?
+    - Quy định về công việc trong ca trực là gì?
+    - trong ca truc pccc phai lam gi
+    - nhiem vu khi truc cnch
+    - luc luong truc lam gi
+    - quy dinh cong viec ca truc
+    - dam bao gi khi truc
+    - Trực làm gì?
+    - Ca trực làm gì?
+    - Vậy nếu bỏ vị trí thì sao?
+    - Còn nếu không tuân thủ quy định thì xử lý thế nào?
+    - Thế thì có cần luôn sẵn sàng không?
+    - Trong ca truc pccc phai lam gi vay?
+    - Trong thoi gian truc cnch can lam gi?
+
+- intent: thuong_truc_cs_pccc_58
+  examples: |
+    - Công an cấp xã khi xảy ra cháy có trách nhiệm gì?
+    - Theo quy định, công an xã phải làm gì khi có sự cố?
+    - Cho hỏi trách nhiệm của công an cấp xã khi có tai nạn?
+    - Khi xảy ra cháy, công an xã cần thực hiện nhiệm vụ gì?
+    - Tôi muốn biết nghĩa vụ của công an xã trong CNCH?
+    - Theo luật, công an cấp xã có trách nhiệm gì?
+    - Khi có sự cố, công an xã phải xử lý thế nào?
+    - Trách nhiệm của công an xã tại hiện trường là gì?
+    - Công an cấp xã phải làm gì khi có cháy?
+    - Quy định về nhiệm vụ công an xã CNCH là gì?
+    - cong an xa co trach nhiem gi khi co chay
+    - nhiem vu cong an cap xa cnch
+    - cong an xa lam gi khi co su co
+    - trach nhiem cong an xa
+    - quy dinh cong an xa pccc
+    - Công an xã làm gì?
+    - Trách nhiệm xã?
+    - Vậy nếu không xử lý kịp thì sao?
+    - Còn nếu thiếu lực lượng thì xử lý thế nào?
+    - Thế thì có phải báo cấp trên không?
+    - Cong an cap xa co trach nhiem gi vay?
+    - Cong an xa lam gi khi co chay?
+
+- intent: thuong_truc_cs_pccc_59
+  examples: |
+    - Sau khi huấn luyện xong thì cần làm gì?
+    - Khi hoàn thành nhiệm vụ CNCH về đơn vị phải làm gì?
+    - Cho hỏi sau khi thực tập phương án thì cần thực hiện gì?
+    - Theo quy định, sau khi chữa cháy xong phải làm gì?
+    - Tôi muốn biết công việc sau khi kết thúc nhiệm vụ?
+    - Khi về đơn vị sau CNCH cần làm gì?
+    - Theo luật, sau huấn luyện phải thực hiện gì?
+    - Sau khi làm nhiệm vụ về cần xử lý những gì?
+    - Quy định về công việc sau nhiệm vụ là gì?
+    - Khi kết thúc CNCH thì cần làm gì?
+    - sau khi huan luyen xong lam gi
+    - sau khi cnch ve don vi lam gi
+    - quy dinh sau khi lam nhiem vu
+    - sau khi chua chay xong lam gi
+    - cong viec sau nhiem vu
+    - Sau nhiệm vụ làm gì?
+    - Về đơn vị làm gì?
+    - Vậy nếu chưa báo cáo thì sao?
+    - Còn nếu thiết bị hỏng thì xử lý thế nào?
+    - Thế thì có cần kiểm tra lại không?
+    - Sau khi lam nhiem vu cnch xong lam gi vay?
+    - Sau khi huan luyen pccc can lam gi?
+
+- intent: thuong_truc_cs_pccc_60
+  examples: |
+    - Nhiệm vụ của người làm liên lạc khi chữa cháy là gì?
+    - Theo quy định, cán bộ liên lạc CNCH phải làm gì?
+    - Cho hỏi trách nhiệm của chiến sĩ liên lạc?
+    - Khi tham gia chữa cháy, người liên lạc phải thực hiện gì?
+    - Tôi muốn biết nhiệm vụ của người phụ trách liên lạc?
+    - Theo luật, cán bộ liên lạc có trách nhiệm gì?
+    - Khi CNCH, nhiệm vụ liên lạc là gì?
+    - Người làm nhiệm vụ liên lạc cần đảm bảo gì?
+    - Trách nhiệm của liên lạc viên trong CNCH là gì?
+    - Quy định về nhiệm vụ liên lạc là gì?
+    - nhiem vu nguoi lien lac pccc
+    - can bo lien lac cnch lam gi
+    - trach nhiem lien lac vien
+    - cong viec lien lac khi chua chay
+    - quy dinh nhiem vu lien lac
+    - Liên lạc làm gì?
+    - Nhiệm vụ liên lạc?
+    - Vậy nếu mất liên lạc thì sao?
+    - Còn nếu thông tin sai thì xử lý thế nào?
+    - Thế thì có cần báo cáo liên tục không?
+    - Nhiem vu cua nguoi lien lac la gi vay?
+    - Nguoi lam lien lac cnch phai lam gi?
+- intent: thuong_truc_cs_pccc_61
+  examples: |
+    - Việc bố trí trực chỉ huy tại Phòng Cảnh sát PCCC cấp tỉnh được quy định thế nào?
+    - Theo quy định, trực chỉ huy tại cấp tỉnh phải bố trí ra sao?
+    - Cho hỏi cách tổ chức trực chỉ huy ở Phòng Cảnh sát PCCC như thế nào?
+    - Quy định về trực chỉ huy tại đơn vị PCCC cấp tỉnh là gì?
+    - Phòng Cảnh sát PCCC cấp tỉnh phải bố trí trực chỉ huy thế nào?
+    - Xin hỏi trực chỉ huy tại cấp tỉnh có yêu cầu gì?
+    - Cách sắp xếp trực chỉ huy trong lực lượng PCCC cấp tỉnh ra sao?
+    - Theo luật, việc bố trí chỉ huy trực PCCC cấp tỉnh thế nào?
+    - Đơn vị cấp tỉnh phải tổ chức trực chỉ huy ra sao?
+    - Tôi không rõ quy định trực chỉ huy cấp tỉnh thế nào?
+    - bo tri truc chi huy cap tinh nhu the nao
+    - quy dinh truc chi huy pccc cap tinh la gi
+    - cach sap xep truc chi huy tai phong pccc
+    - truc chi huy cap tinh phai dam bao gi
+    - to chuc truc chi huy cap tinh ra sao
+    - Trực chỉ huy cấp tỉnh?
+    - Bố trí chỉ huy thế nào?
+    - Vậy trực chỉ huy có cần đủ ca không?
+    - Còn khi thiếu người thì xử lý ra sao?
+    - Thế thì có quy định số lượng chỉ huy trực không?
+    - Truc chi huy cap tinh nhu the nao?
+    - Bo tri phong chái no cap tinh ra sao?
+
+- intent: thuong_truc_cs_pccc_62
+  examples: |
+    - Bộ phận nhận tin báo cháy phải đảm bảo quân số trực như thế nào?
+    - Theo quy định, lực lượng trực nhận tin cần bao nhiêu người?
+    - Cho hỏi quân số trực tiếp nhận thông tin cháy được bố trí ra sao?
+    - Bộ phận tiếp nhận tin báo phải trực đủ quân số thế nào?
+    - Quy định về số lượng trực nhận tin cháy là gì?
+    - Xin hỏi trực nhận tin báo cháy cần đảm bảo bao nhiêu người?
+    - Lực lượng trực tiếp nhận thông tin CNCH phải đủ quân số ra sao?
+    - Theo luật, bộ phận nhận tin phải trực thế nào?
+    - Đơn vị tôi cần biết quân số trực nhận tin cháy?
+    - Tôi không rõ bộ phận nhận tin phải trực bao nhiêu người?
+    - quan so truc nhan tin bao chay la bao nhieu
+    - bo phan tiep nhan tin phai truc ra sao
+    - can bao nhieu nguoi truc nhan tin chay
+    - luc luong truc cnch phai dam bao gi
+    - quy dinh quan so truc pccc la gi
+    - Trực nhận tin bao nhiêu?
+    - Quân số trực?
+    - Vậy có yêu cầu tối thiểu bao nhiêu người không?
+    - Còn khi thiếu quân số thì xử lý sao?
+    - Thế thì có cần trực 24/24 không?
+    - Quan so truc nhan tin chửa cháy bao nhieu?
+    - Bo phan phong chái no truc bao nhieu nguoi?
+
+- intent: thuong_truc_cs_pccc_63
+  examples: |
+    - Thông tin báo cháy được tiếp nhận qua những kênh nào?
+    - Theo quy định, tin báo CNCH được nhận qua hệ thống nào?
+    - Cho hỏi các phương thức tiếp nhận tin báo cháy là gì?
+    - Những cách nào để gửi tin báo cháy đến lực lượng PCCC?
+    - Tin báo sự cố CNCH được tiếp nhận bằng những phương tiện nào?
+    - Pháp luật quy định kênh tiếp nhận tin báo cháy ra sao?
+    - Xin hỏi thông tin báo cháy được nhận qua đâu?
+    - Người dân có thể báo cháy qua những hình thức nào?
+    - Đơn vị tôi cần biết các kênh tiếp nhận tin CNCH?
+    - Tôi không rõ tin báo cháy được tiếp nhận bằng cách nào?
+    - tin bao chay duoc nhan qua kenh nao
+    - phuong thuc bao tin cnch la gi
+    - bao chay bang cach nao den pccc
+    - he thong tiep nhan tin bao chay gom gi
+    - nguoi dan bao chay qua dau
+    - Báo cháy qua đâu?
+    - Kênh tiếp nhận tin?
+    - Vậy có thể báo qua điện thoại không?
+    - Còn ứng dụng báo cháy có được dùng không?
+    - Thế thì có những hệ thống nào tiếp nhận tin?
+    - Tiep nhan tin chửa cháy qua dau?
+    - Bao phong chái no bang cach nao?
+
+- intent: thuong_truc_cs_pccc_64
+  examples: |
+    - Cán bộ trực cần tiếp nhận những thông tin gì khi có cháy?
+    - Theo quy định, nội dung cần ghi nhận khi có tin báo cháy là gì?
+    - Cho hỏi cán bộ trực phải hỏi những gì khi nhận tin?
+    - Khi có sự cố, cán bộ trực cần thu thập thông tin nào?
+    - Những nội dung cần tiếp nhận khi có tin CNCH là gì?
+    - Pháp luật quy định thông tin cần thu thập khi cháy ra sao?
+    - Xin hỏi cán bộ trực phải ghi nhận những gì?
+    - Khi nhận tin báo cháy thì cần hỏi những nội dung nào?
+    - Đơn vị tôi cần biết nội dung tiếp nhận tin cháy?
+    - Tôi không rõ cán bộ trực phải tiếp nhận gì?
+    - can bo truc phai nhan thong tin gi khi co chay
+    - noi dung tiep nhan tin bao chay la gi
+    - can hoi gi khi nhan tin cnch
+    - thong tin can thu thap khi co su co la gi
+    - quy dinh tiep nhan tin pccc gom gi
+    - Nhận tin cần gì?
+    - Hỏi gì khi có cháy?
+    - Vậy có cần xác minh thông tin không?
+    - Còn nếu thông tin thiếu thì xử lý sao?
+    - Thế thì phải ghi nhận đầy đủ những gì?
+    - Can bo truc nhan tin chửa cháy gom gi?
+    - Noi dung phong chái no can tiep nhan la gi?
+
+- intent: thuong_truc_cs_pccc_65
+  examples: |
+    - Nếu nhận tin cháy ngoài địa bàn thì cán bộ trực phải làm gì?
+    - Theo quy định, tin báo không thuộc phạm vi quản lý xử lý thế nào?
+    - Cho hỏi khi nhận tin ngoài địa bàn thì xử lý ra sao?
+    - Cán bộ trực phải làm gì khi tin báo không đúng địa bàn?
+    - Khi nhận tin CNCH ngoài khu vực thì giải quyết thế nào?
+    - Pháp luật quy định xử lý tin báo sai địa bàn ra sao?
+    - Xin hỏi cán bộ trực cần làm gì khi nhận tin ngoài phạm vi?
+    - Khi có tin báo cháy không thuộc đơn vị thì xử lý thế nào?
+    - Đơn vị tôi cần biết cách xử lý tin ngoài địa bàn?
+    - Tôi không rõ khi nhận tin sai địa bàn phải làm gì?
+    - nhan tin chay ngoai dia ban thi lam gi
+    - xu ly tin bao sai khu vuc ra sao
+    - can bo truc lam gi khi tin khong thuoc dia ban
+    - xu ly tin cnch ngoai pham vi the nao
+    - quy dinh xu ly tin sai dia ban la gi
+    - Tin ngoài địa bàn?
+    - Xử lý sao?
+    - Vậy có cần chuyển tin cho đơn vị khác không?
+    - Còn nếu chậm chuyển tin thì sao?
+    - Thế thì phải báo cáo ai khi nhận tin ngoài địa bàn?
+    - Nhan tin chửa cháy sai dia ban lam gi?
+    - Xu ly phong chái no ngoai khu vuc ra sao?
+
+- intent: thuong_truc_cs_pccc_66
+  examples: |
+    - Trách nhiệm của CBCS trực tiếp nhận và xử lý tin là gì?
+    - Theo quy định, cán bộ trực phải chịu trách nhiệm gì?
+    - Cho hỏi nghĩa vụ của CBCS khi nhận tin báo cháy là gì?
+    - Cán bộ trực tiếp nhận thông tin phải làm gì?
+    - Trách nhiệm xử lý thông tin CNCH được quy định ra sao?
+    - Pháp luật quy định trách nhiệm CBCS trực thế nào?
+    - Xin hỏi cán bộ trực phải đảm bảo những gì?
+    - Khi nhận tin báo, CBCS phải thực hiện trách nhiệm gì?
+    - Đơn vị tôi cần biết trách nhiệm người trực nhận tin?
+    - Tôi không rõ CBCS trực phải làm gì?
+    - cbcs truc co trach nhiem gi khi nhan tin
+    - nghia vu can bo truc pccc la gi
+    - xu ly tin bao chay can lam gi
+    - trach nhiem cbcs truc la gi
+    - can bo truc phai dam bao gi
+    - Trách nhiệm CBCS?
+    - Trực làm gì?
+    - Vậy nếu xử lý sai thông tin thì sao?
+    - Còn khi chậm xử lý thì trách nhiệm thế nào?
+    - Thế thì CBCS phải chịu trách nhiệm gì cụ thể?
+    - CBCS truc nhan tin chửa cháy lam gi?
+    - Trach nhiem phong chái no cua cbcs la gi?
+
+- intent: thuong_truc_cs_pccc_67
+  examples: |
+    - Cán bộ trực tại Trung tâm chỉ huy cấp tỉnh xử lý tin qua CSDL thế nào?
+    - Theo quy định, nhận tin qua ứng dụng báo cháy thì xử lý ra sao?
+    - Cho hỏi khi nhận tin qua hệ thống thì cán bộ trực làm gì?
+    - Trung tâm chỉ huy cấp tỉnh xử lý tin CNCH như thế nào?
+    - Khi có tin từ hệ thống dữ liệu thì phải xử lý ra sao?
+    - Pháp luật quy định xử lý tin qua CSDL thế nào?
+    - Xin hỏi cán bộ trực xử lý tin báo qua ứng dụng ra sao?
+    - Khi nhận tin qua hệ thống báo cháy thì làm gì?
+    - Đơn vị tôi cần biết cách xử lý tin qua hệ thống?
+    - Tôi không rõ nhận tin qua CSDL xử lý thế nào?
+    - nhan tin qua csdl thi xu ly ra sao
+    - xu ly tin bao chay qua ung dung nhu the nao
+    - trung tam chi huy xu ly tin the nao
+    - nhan tin he thong thi lam gi
+    - quy dinh xu ly tin qua he thong la gi
+    - Xử lý tin hệ thống?
+    - Nhận tin app?
+    - Vậy có cần xác minh lại tin từ hệ thống không?
+    - Còn nếu hệ thống lỗi thì xử lý sao?
+    - Thế thì có phải báo cáo lại không?
+    - Xu ly tin chửa cháy qua he thong sao?
+    - Nhan tin phong chái no qua ung dung the nao?
+
+- intent: thuong_truc_cs_pccc_68
+  examples: |
+    - Khi nhận tin qua điện thoại đơn vị thì CBCS xử lý thế nào?
+    - Theo quy định, người dân báo trực tiếp thì xử lý ra sao?
+    - Cho hỏi khi nhận tin trực tiếp từ dân thì phải làm gì?
+    - Đội chữa cháy nhận tin qua SĐT thì xử lý thế nào?
+    - Khi có người dân báo cháy trực tiếp thì phải làm gì?
+    - Pháp luật quy định xử lý tin báo trực tiếp ra sao?
+    - Xin hỏi CBCS xử lý tin qua điện thoại như thế nào?
+    - Khi nhận tin trực tiếp tại đơn vị thì cần làm gì?
+    - Đơn vị tôi cần biết xử lý tin báo qua SĐT?
+    - Tôi không rõ nhận tin trực tiếp xử lý ra sao?
+    - nhan tin qua dien thoai thi xu ly sao
+    - nguoi dan bao chay truc tiep thi lam gi
+    - xu ly tin bao truc tiep ra sao
+    - doi chua chay nhan tin sdt lam gi
+    - quy dinh xu ly tin truc tiep la gi
+    - Nhận tin SĐT?
+    - Xử lý tin trực tiếp?
+    - Vậy có cần ghi chép lại thông tin không?
+    - Còn nếu thông tin không rõ thì sao?
+    - Thế thì có phải báo cáo ngay không?
+    - Nhan tin chửa cháy qua sdt lam gi?
+    - Xu ly phong chái no khi nguoi dan bao sao?
+
+- intent: thuong_truc_cs_pccc_69
+  examples: |
+    - Phương tiện trực sẵn sàng chữa cháy cần đáp ứng yêu cầu gì?
+    - Theo quy định, xe chữa cháy trực phải đảm bảo điều kiện gì?
+    - Cho hỏi yêu cầu với phương tiện trực CNCH là gì?
+    - Phương tiện bố trí trực PCCC phải đạt tiêu chuẩn nào?
+    - Xe chữa cháy trực cần đáp ứng những yêu cầu gì?
+    - Pháp luật quy định điều kiện phương tiện trực CNCH ra sao?
+    - Xin hỏi phương tiện trực phải đảm bảo gì?
+    - Khi bố trí phương tiện trực cần những tiêu chí nào?
+    - Đơn vị tôi cần biết yêu cầu phương tiện trực?
+    - Tôi không rõ phương tiện trực phải đáp ứng gì?
+    - phuong tien truc chua chay can gi
+    - xe chua chay truc phai dam bao gi
+    - dieu kien phuong tien cnch la gi
+    - tieu chuan xe truc pccc la gi
+    - phuong tien truc phai dap ung gi
+    - Xe trực cần gì?
+    - Phương tiện CNCH?
+    - Vậy có yêu cầu về bảo dưỡng không?
+    - Còn nếu xe hỏng thì xử lý sao?
+    - Thế thì phương tiện phải luôn sẵn sàng không?
+    - Xe truc chửa cháy can gi?
+    - Phuong tien phong chái no can dieu kien gi?
+
+- intent: thuong_truc_cs_pccc_70
+  examples: |
+    - Một tổ trực xe chữa cháy gồm bao nhiêu CBCS?
+    - Theo quy định, số lượng CBCS trong tổ trực là bao nhiêu?
+    - Cho hỏi tổ trực xe chữa cháy có bao nhiêu người?
+    - Lực lượng trực trên xe chữa cháy cần bao nhiêu CBCS?
+    - Quy định số người trong tổ trực xe chữa cháy là gì?
+    - Pháp luật quy định quân số tổ trực ra sao?
+    - Xin hỏi một tổ trực PCCC có bao nhiêu người?
+    - Khi trực xe chữa cháy thì cần bao nhiêu CBCS?
+    - Đơn vị tôi cần biết số người trong tổ trực?
+    - Tôi không rõ tổ trực xe chữa cháy có bao nhiêu người?
+    - to truc xe chua chay co bao nhieu nguoi
+    - so luong cbcs truc tren xe la bao nhieu
+    - to truc pccc gom bao nhieu nguoi
+    - can bao nhieu nguoi truc xe chua chay
+    - quy dinh quan so to truc la gi
+    - Tổ trực bao nhiêu?
+    - CBCS trên xe?
+    - Vậy có quy định tối thiểu không?
+    - Còn khi thiếu người thì xử lý sao?
+    - Thế thì mỗi ca trực có bao nhiêu người?
+    - To truc xe chửa cháy bao nhieu nguoi?
+    - So nguoi phong chái no tren xe la bao nhieu?
+- intent: thuong_truc_cs_pccc_71
+  examples: |
+    - Một tổ trực ca nô, xuồng chữa cháy và CNCH có bao nhiêu người?
+    - Theo quy định, tổ trực trên ca nô, xuồng CC & CNCH gồm mấy người?
+    - Xin hỏi số lượng người trong tổ trực ca nô chữa cháy là bao nhiêu?
+    - Tổ trực xuồng cứu nạn cứu hộ cần bao nhiêu cán bộ chiến sĩ?
+    - Đơn vị tôi muốn biết tổ trực ca nô CNCH có bao nhiêu người?
+    - Quy định pháp luật về số người trong tổ trực ca nô CC & CNCH là gì?
+    - Một tổ trực trên phương tiện đường thủy PCCC gồm mấy người vậy?
+    - Số lượng nhân sự tối thiểu cho ca nô chữa cháy là bao nhiêu?
+    - Cho hỏi tổ trực xuồng CNCH cần bao nhiêu người tham gia?
+    - Tôi không rõ tổ trực ca nô PCCC có bao nhiêu người?
+    - tổ trực ca nô pccc bao nhiêu người
+    - xuong cnch can bao nhieu nguoi truc
+    - to truc ca no chua chay gom may nguoi
+    - Vậy nếu thiếu người thì có được xuất phát không?
+    - Còn trường hợp tăng cường thì số lượng có thay đổi không?
+    - Thế thì tổ trực tối thiểu phải đủ mấy người?
+    - tổ trực ca nô?
+    - số người ca nô cnch?
+    - Một tổ trực ca nô phòng chái chữa cháy có bao nhiêu người?
+    - Tổ trực xuồng CNCH bao nhiêu ngườ?
+
+- intent: thuong_truc_cs_pccc_72
+  examples: |
+    - Trách nhiệm của người trực chỉ huy chữa cháy và CNCH là gì?
+    - Người trực chỉ huy CC & CNCH phải thực hiện nhiệm vụ gì?
+    - Theo quy định, chỉ huy trực chữa cháy có trách nhiệm như thế nào?
+    - Xin hỏi nhiệm vụ của người trực chỉ huy CNCH là gì?
+    - Người chỉ huy ca trực PCCC cần làm những gì?
+    - Trách nhiệm của chỉ huy trực khi có sự cố cháy nổ ra sao?
+    - Cho tôi biết nhiệm vụ của người trực chỉ huy CC & CNCH?
+    - Người trực chỉ huy có обязан gì khi điều hành chữa cháy?
+    - Quy định về trách nhiệm chỉ huy ca trực PCCC là gì?
+    - Tôi không rõ chỉ huy trực CNCH cần làm gì?
+    - nguoi truc chi huy pccc co trach nhiem gi
+    - chi huy truc cnch lam gi
+    - nhiem vu chi huy ca truc la gi
+    - Vậy khi có tình huống khẩn cấp thì chỉ huy làm gì trước?
+    - Còn nếu xảy ra sai sót thì trách nhiệm thuộc về ai?
+    - Thế thì chỉ huy trực có quyền gì trong xử lý tình huống?
+    - nhiệm vụ chỉ huy?
+    - chỉ huy làm gì?
+    - Trách nhiệm của chỉ huy trực phòng chái nổ là gì?
+    - Chỉ huy trực CNCH có trác nhiệm gì?
+
+- intent: thuong_truc_cs_pccc_73
+  examples: |
+    - Thời gian CBCS lên xe chữa cháy và nổ máy là bao lâu?
+    - Quy định thời gian xuất phát xe chữa cháy từ khi báo động là bao lâu?
+    - Từ lúc có lệnh báo động, CBCS phải lên xe trong bao lâu?
+    - Xin hỏi thời gian chuẩn bị xuất phát xe chữa cháy là bao nhiêu?
+    - Theo luật, thời gian nổ máy xe PCCC là bao lâu?
+    - CBCS phải lên xe chữa cháy trong mấy phút kể từ báo động?
+    - Thời gian phản ứng khi có lệnh xuất xe chữa cháy là bao nhiêu?
+    - Cho hỏi thời gian lên xe chữa cháy theo quy định là bao lâu?
+    - Tôi không biết thời gian chuẩn bị xe chữa cháy là bao lâu?
+    - Xe chữa cháy phải xuất phát trong bao lâu sau lệnh?
+    - thoi gian len xe chua chay bao lau
+    - bao dong thi bao lau xuat xe
+    - pccc len xe trong bao nhieu phut
+    - Vậy nếu chậm thời gian thì có bị xử lý không?
+    - Còn trường hợp xe gặp sự cố thì xử lý thế nào?
+    - Thế thì thời gian tính từ lúc nào?
+    - thời gian xuất xe?
+    - bao lâu lên xe?
+    - Thời gian lên xe chữa cháy có quy đinh bao lâu?
+    - CBCS lên xe chua chay trong bao lau?
+
+- intent: thuong_truc_cs_pccc_74
+  examples: |
+    - Thời gian xuất phát của tàu, ca nô, xuồng CC & CNCH là bao lâu?
+    - Theo quy định, tàu chữa cháy phải xuất phát trong bao lâu?
+    - Xuồng CNCH phải rời bến trong thời gian bao nhiêu?
+    - Thời gian chuẩn bị xuất phát ca nô PCCC là bao lâu?
+    - Xin hỏi tàu chữa cháy xuất phát sau bao lâu từ báo động?
+    - Ca nô CNCH cần bao lâu để sẵn sàng xuất phát?
+    - Quy định về thời gian xuất bến của phương tiện thủy PCCC?
+    - Tôi không rõ tàu CNCH xuất phát trong bao lâu?
+    - Thời gian phản ứng của xuồng cứu nạn là bao nhiêu?
+    - Cho hỏi thời gian xuất phát ca nô chữa cháy là bao lâu?
+    - tau chua chay xuat phat bao lau
+    - ca no cnch roi ben trong bao lau
+    - thoi gian xuat ben pccc la bao nhieu
+    - Vậy nếu chậm xuất phát thì xử lý thế nào?
+    - Còn nếu thời tiết xấu thì có thay đổi không?
+    - Thế thì tính thời gian từ lúc nào?
+    - thời gian tàu xuất phát?
+    - xuồng cnch bao lâu?
+    - Thời gian xuất phat ca nô có quy đinh không?
+    - Xuồng CNCH xuất phát bao lau?
+
+- intent: thuong_truc_cs_pccc_75
+  examples: |
+    - Nguyên tắc chia ca trực CC, CNCH cho sĩ quan là gì?
+    - Việc phân ca trực PCCC tuân theo nguyên tắc nào?
+    - Theo quy định, chia ca trực CNCH phải đảm bảo gì?
+    - Xin hỏi nguyên tắc bố trí ca trực chữa cháy là gì?
+    - Cách chia ca trực cho CBCS PCCC theo luật ra sao?
+    - Nguyên tắc tổ chức ca trực CNCH là như thế nào?
+    - Đơn vị tôi muốn biết cách chia ca trực PCCC?
+    - Quy định về phân công ca trực chữa cháy là gì?
+    - Tôi không rõ nguyên tắc chia ca trực CNCH?
+    - Chia ca trực PCCC cần tuân thủ điều gì?
+    - chia ca truc pccc theo nguyen tac nao
+    - phan ca truc cnch nhu the nao
+    - nguyen tac chia ca truc la gi
+    - Vậy nếu thiếu người thì chia ca ra sao?
+    - Còn trường hợp tăng cường lực lượng thì thế nào?
+    - Thế thì có quy định số giờ trực không?
+    - chia ca truc?
+    - ca truc pccc?
+    - Nguyên tắc chia ca trưc phòng chái chữa cháy?
+    - Chia ca truc CNCH theo quy đinh gì?
+
+- intent: thuong_truc_cs_pccc_76
+  examples: |
+    - Khung thời gian của một ca trực được tính như thế nào?
+    - Một ca trực PCCC kéo dài bao lâu?
+    - Theo quy định, thời gian ca trực CNCH là bao nhiêu?
+    - Xin hỏi cách tính thời gian ca trực chữa cháy?
+    - Ca trực PCCC được tính từ lúc nào đến lúc nào?
+    - Thời lượng một ca trực CNCH theo luật là bao lâu?
+    - Quy định về thời gian ca trực chữa cháy là gì?
+    - Tôi không rõ ca trực PCCC kéo dài bao nhiêu giờ?
+    - Ca trực CNCH được tính theo quy định nào?
+    - Cho hỏi thời gian mỗi ca trực là bao nhiêu?
+    - ca truc pccc bao nhieu gio
+    - thoi gian ca truc cnch la bao lau
+    - ca truc tinh tu luc nao
+    - Vậy nếu đổi ca giữa chừng thì tính sao?
+    - Còn trường hợp trực tăng cường thì thế nào?
+    - Thế thì ca trực có cố định không?
+    - thời gian ca trực?
+    - ca trực bao lâu?
+    - Ca trưc chữa cháy có quy đinh bao lâu?
+    - Thoi gian ca truc pccc bao nhieu?
+
+- intent: thuong_truc_cs_pccc_77
+  examples: |
+    - Trong thời gian trực, CBCS phải làm những hoạt động gì?
+    - Khi trực sẵn sàng CC & CNCH, cán bộ chiến sĩ làm gì?
+    - Theo quy định, trong ca trực PCCC phải thực hiện nhiệm vụ gì?
+    - Xin hỏi trong thời gian trực CNCH cần làm gì?
+    - CBCS trực PCCC có phải tham gia huấn luyện không?
+    - Trong ca trực chữa cháy, cần thực hiện các hoạt động nào?
+    - Quy định về nhiệm vụ trong thời gian trực là gì?
+    - Tôi không rõ khi trực PCCC phải làm gì?
+    - Khi trực CNCH có phải kiểm tra phương tiện không?
+    - Cho hỏi hoạt động trong ca trực chữa cháy là gì?
+    - trong ca truc pccc lam gi
+    - truc cnch phai lam gi
+    - hoat dong khi truc la gi
+    - Vậy nếu không thực hiện đầy đủ thì sao?
+    - Còn trường hợp nghỉ giữa ca thì thế nào?
+    - Thế thì có bắt buộc huấn luyện không?
+    - làm gì khi trực?
+    - hoạt động ca trực?
+    - Trong ca trưc phòng chái chữa cháy cần làm gì?
+    - CBCS truc CNCH phai lam gi?
+
+- intent: thuong_truc_cs_pccc_78
+  examples: |
+    - Nếu có tin báo cháy khi đang bàn giao ca thì xử lý thế nào?
+    - Đang giao ca mà có cháy thì ai xử lý?
+    - Quy định xử lý tin báo cháy lúc bàn giao ca là gì?
+    - Xin hỏi khi đang đổi ca mà có sự cố thì làm sao?
+    - Khi bàn giao ca trực mà có cháy xảy ra thì xử lý ra sao?
+    - Trường hợp đang giao ca mà nhận tin CNCH thì ai chịu trách nhiệm?
+    - Theo luật, xử lý tin báo cháy khi giao ca thế nào?
+    - Tôi không rõ đang bàn giao ca thì xử lý tin báo ra sao?
+    - Có cháy đúng lúc giao ca thì đơn vị xử lý thế nào?
+    - Cho hỏi quy trình xử lý khi cháy lúc giao ca?
+    - dang giao ca co chay thi lam sao
+    - giao ca gap su co xu ly sao
+    - tin bao chay luc giao ca lam gi
+    - Vậy ai là người chịu trách nhiệm chính?
+    - Còn nếu cả hai ca đều có mặt thì xử lý sao?
+    - Thế thì có hoãn bàn giao không?
+    - xử lý giao ca?
+    - cháy lúc giao ca?
+    - Đang ban giao ca gặp cháy thì xử ly sao?
+    - Giao ca mà có sự cố xử lí như nào?
+
+- intent: thuong_truc_cs_pccc_79
+  examples: |
+    - Khi có lệnh điều xe chữa cháy, tối thiểu bao nhiêu xe xuất phát?
+    - Số lượng xe chữa cháy tối thiểu khi đi làm nhiệm vụ là bao nhiêu?
+    - Theo quy định, phải xuất bao nhiêu xe chữa cháy?
+    - Xin hỏi số xe tối thiểu khi chữa cháy là bao nhiêu?
+    - Khi nhận lệnh, đơn vị phải điều bao nhiêu xe chữa cháy?
+    - Quy định về số xe chữa cháy xuất phát là gì?
+    - Tôi không rõ phải xuất bao nhiêu xe khi có cháy?
+    - Cho hỏi số lượng xe chữa cháy tối thiểu?
+    - Khi huy động xe PCCC thì cần bao nhiêu xe?
+    - Xe chữa cháy xuất phát tối thiểu là mấy chiếc?
+    - so xe chua chay toi thieu la bao nhieu
+    - xuat xe pccc bao nhieu chiec
+    - dieu xe chua chay toi thieu may xe
+    - Vậy nếu thiếu xe thì xử lý sao?
+    - Còn trường hợp cháy lớn thì có tăng xe không?
+    - Thế thì quy định áp dụng chung hay tùy địa phương?
+    - số xe tối thiểu?
+    - bao nhiêu xe?
+    - So xe chữa cháy tối thiêu là bao nhiêu?
+    - Xe chua chay xuat phat may chiec?
+
+- intent: thuong_truc_cs_pccc_80
+  examples: |
+    - Trên đường đi chữa cháy, chỉ huy ca trực phải làm gì?
+    - Khi di chuyển đến hiện trường, chỉ huy trực có trách nhiệm gì?
+    - Theo quy định, chỉ huy ca trực làm gì trên đường đến nơi cháy?
+    - Xin hỏi nhiệm vụ của chỉ huy khi đang đến hiện trường?
+    - Chỉ huy trực CNCH phải làm gì khi đang di chuyển?
+    - Trách nhiệm của chỉ huy ca trực khi trên đường là gì?
+    - Khi đến nơi xảy ra sự cố, chỉ huy đã phải chuẩn bị gì từ trước?
+    - Tôi không rõ chỉ huy trực phải làm gì khi đang di chuyển?
+    - Quy định nhiệm vụ chỉ huy trên đường đến đám cháy là gì?
+    - Cho hỏi chỉ huy trực phải xử lý gì trên đường đi?
+    - chi huy truc tren duong lam gi
+    - tren duong den hien truong chi huy lam gi
+    - nhiem vu chi huy khi di chuyen la gi
+    - Vậy nếu nhận thêm thông tin thì xử lý sao?
+    - Còn nếu thay đổi tình huống thì làm gì?
+    - Thế thì có phải báo cáo cấp trên không?
+    - chỉ huy làm gì?
+    - trách nhiệm trên đường?
+    - Chỉ huy trưc khi đi chữa cháy có trach nhiệm gì?
+    - Chi huy CNCH tren duong phai lam gi?
+- intent: thuong_truc_cs_pccc_81
+  examples: |
+    - Cán bộ trực tại Trung tâm chỉ huy cấp tỉnh tiếp nhận tin báo cháy qua đâu?
+    - Theo quy định, CBCS trực trung tâm chỉ huy nhận tin CNCH bằng phương thức nào?
+    - Cho hỏi Trung tâm chỉ huy Công an cấp tỉnh nhận thông tin cháy qua kênh nào?
+    - Những hệ thống nào dùng để tiếp nhận tin báo cháy tại trung tâm chỉ huy?
+    - CBCS trực tại trung tâm tiếp nhận thông tin CNCH từ đâu?
+    - Pháp luật quy định việc tiếp nhận tin báo cháy tại trung tâm qua đâu?
+    - Xin hỏi các kênh tiếp nhận tin của trung tâm chỉ huy là gì?
+    - Trung tâm chỉ huy cấp tỉnh nhận tin báo cháy bằng cách nào?
+    - Đơn vị tôi muốn biết trung tâm nhận tin CNCH qua đâu?
+    - Tôi không rõ trung tâm chỉ huy nhận tin báo cháy qua đâu?
+    - trung tam chi huy nhan tin bao chay qua dau
+    - cbcs truc nhan tin cnch bang cach nao
+    - he thong tiep nhan tin bao chay la gi
+    - trung tam nhan tin qua kenh nao
+    - tiep nhan thong tin chay bang cach nao
+    - Nhận tin qua đâu?
+    - Trung tâm nhận tin?
+    - Vậy có nhận qua ứng dụng báo cháy không?
+    - Còn có nhận qua điện thoại không?
+    - Thế thì trung tâm nhận tin bằng những cách nào?
+    - Trung tam nhan tin chửa cháy qua dau?
+    - Nhan tin phong chái no tai trung tam bang cach nao?
+
+- intent: thuong_truc_cs_pccc_82
+  examples: |
+    - Khi nhận tin qua CSDL PCCC thì cán bộ trực thao tác thế nào?
+    - Theo quy định, xử lý tin trên hệ thống dữ liệu PCCC ra sao?
+    - Cho hỏi CBCS trực trung tâm thao tác trên hệ thống báo cháy như thế nào?
+    - Khi nhận tin qua ứng dụng báo cháy thì xử lý trên hệ thống ra sao?
+    - Quy trình thao tác trên hệ thống CSDL PCCC khi nhận tin là gì?
+    - Pháp luật quy định xử lý tin qua hệ thống dữ liệu thế nào?
+    - Xin hỏi cách thao tác khi nhận tin CNCH qua hệ thống?
+    - Khi có tin từ hệ thống báo cháy thì cán bộ trực làm gì?
+    - Đơn vị tôi cần biết thao tác xử lý tin qua hệ thống?
+    - Tôi không rõ nhận tin qua CSDL thì xử lý thế nào?
+    - nhan tin qua csdl pccc thi thao tac ra sao
+    - xu ly tin bao chay tren he thong nhu the nao
+    - thao tac tren ung dung bao chay la gi
+    - cbcs truc lam gi khi co tin tu he thong
+    - quy trinh xu ly tin qua csdl la gi
+    - Xử lý tin hệ thống?
+    - Thao tác CSDL?
+    - Vậy có cần xác nhận thông tin trên hệ thống không?
+    - Còn nếu dữ liệu sai thì xử lý sao?
+    - Thế thì thao tác trên hệ thống gồm những bước gì?
+    - Xu ly tin chửa cháy tren he thong sao?
+    - Thao tac phong chái no tren csdl nhu the nao?
+
+- intent: thuong_truc_cs_pccc_83
+  examples: |
+    - Khi nhận tin qua tổng đài 113,114,115 thì cán bộ trực xử lý thế nào?
+    - Theo quy định, tiếp nhận tin qua điện thoại khẩn cấp phải làm gì?
+    - Cho hỏi khi nhận cuộc gọi báo cháy thì thao tác ra sao?
+    - CBCS trực nhận tin qua tổng đài thì xử lý như thế nào?
+    - Khi chưa có CSDL, nhận tin qua điện thoại xử lý ra sao?
+    - Pháp luật quy định xử lý tin qua tổng đài thế nào?
+    - Xin hỏi cán bộ trực làm gì khi nhận cuộc gọi báo cháy?
+    - Khi nhận tin CNCH qua số 114 thì xử lý ra sao?
+    - Đơn vị tôi cần biết quy trình nhận tin qua tổng đài?
+    - Tôi không rõ nhận tin qua điện thoại phải làm gì?
+    - nhan tin qua tong dai 114 thi lam gi
+    - xu ly cuoc goi bao chay ra sao
+    - cbcs truc nhan tin dien thoai lam gi
+    - quy trinh xu ly tin qua tong dai la gi
+    - nhan tin cnch qua dien thoai nhu the nao
+    - Nhận tin 114?
+    - Xử lý cuộc gọi?
+    - Vậy có cần ghi âm cuộc gọi không?
+    - Còn nếu thông tin không rõ thì sao?
+    - Thế thì có cần xác minh lại không?
+    - Nhan tin chửa cháy qua tong dai lam gi?
+    - Xu ly phong chái no qua dien thoai sao?
+
+- intent: thuong_truc_cs_pccc_84
+  examples: |
+    - Cán bộ trực tại Phòng Cảnh sát PCCC nhận tin báo cháy qua đâu?
+    - Theo quy định, phòng PCCC tiếp nhận tin CNCH bằng cách nào?
+    - Cho hỏi Phòng Cảnh sát PCCC nhận thông tin cháy qua kênh nào?
+    - Những phương thức tiếp nhận tin tại phòng PCCC là gì?
+    - CBCS trực tại phòng nhận tin CNCH từ đâu?
+    - Pháp luật quy định phòng PCCC nhận tin qua đâu?
+    - Xin hỏi các kênh nhận tin của phòng PCCC là gì?
+    - Phòng Cảnh sát PCCC tiếp nhận tin báo cháy như thế nào?
+    - Đơn vị tôi cần biết phòng PCCC nhận tin CNCH qua đâu?
+    - Tôi không rõ phòng PCCC nhận tin bằng cách nào?
+    - phong pccc nhan tin bao chay qua dau
+    - cbcs truc phong nhan tin cnch bang cach nao
+    - he thong tiep nhan tin tai phong la gi
+    - phong pccc nhan tin qua kenh nao
+    - tiep nhan tin chay tai phong bang cach nao
+    - Phòng nhận tin?
+    - Kênh nhận tin PCCC?
+    - Vậy phòng có nhận qua trung tâm không?
+    - Còn có nhận trực tiếp từ dân không?
+    - Thế thì phòng nhận tin bằng những cách nào?
+    - Phong nhan tin chửa cháy qua dau?
+    - Nhan tin phong chái no tai phong bang cach nao?
+
+- intent: thuong_truc_cs_pccc_85
+  examples: |
+    - Khi nhận tin từ trung tâm chỉ huy thì phòng PCCC xử lý thế nào?
+    - Theo quy định, nhận tin từ trung tâm thì CBCS làm gì?
+    - Cho hỏi phòng PCCC tiếp nhận tin từ trung tâm ra sao?
+    - Khi trung tâm chuyển tin thì phòng xử lý thế nào?
+    - CBCS phòng PCCC nhận tin từ trung tâm thì làm gì?
+    - Pháp luật quy định xử lý tin từ trung tâm ra sao?
+    - Xin hỏi quy trình nhận tin từ trung tâm chỉ huy là gì?
+    - Khi có tin chuyển từ trung tâm thì phòng phải làm gì?
+    - Đơn vị tôi cần biết cách xử lý tin từ trung tâm?
+    - Tôi không rõ nhận tin từ trung tâm phải làm gì?
+    - nhan tin tu trung tam thi phong xu ly sao
+    - cbcs phong nhan tin trung tam lam gi
+    - xu ly tin tu trung tam ra sao
+    - quy trinh nhan tin tu trung tam la gi
+    - phong pccc lam gi khi co tin chuyen den
+    - Nhận tin từ trung tâm?
+    - Xử lý ra sao?
+    - Vậy có cần xác nhận lại thông tin không?
+    - Còn nếu thông tin thiếu thì sao?
+    - Thế thì phòng phải làm những bước gì?
+    - Nhan tin tu trung tam chửa cháy lam gi?
+    - Xu ly phong chái no tu trung tam sao?
+
+- intent: thuong_truc_cs_pccc_86
+  examples: |
+    - Khi nhận tin qua CSDL tại phòng PCCC thì thao tác thế nào?
+    - Theo quy định, xử lý tin trên hệ thống tại phòng ra sao?
+    - Cho hỏi CBCS phòng thao tác trên hệ thống báo cháy thế nào?
+    - Khi nhận tin qua ứng dụng thì phòng xử lý ra sao?
+    - Quy trình thao tác trên hệ thống tại phòng PCCC là gì?
+    - Pháp luật quy định xử lý tin qua hệ thống tại phòng thế nào?
+    - Xin hỏi cách thao tác khi nhận tin CNCH tại phòng?
+    - Khi có tin từ hệ thống thì phòng phải làm gì?
+    - Đơn vị tôi cần biết thao tác xử lý tin tại phòng?
+    - Tôi không rõ nhận tin qua hệ thống tại phòng xử lý ra sao?
+    - nhan tin qua he thong tai phong xu ly sao
+    - thao tac tren csdl pccc tai phong la gi
+    - xu ly tin bao chay tren he thong tai phong
+    - cbcs phong lam gi khi co tin he thong
+    - quy trinh xu ly tin tai phong la gi
+    - Xử lý hệ thống?
+    - Thao tác phòng?
+    - Vậy có cần xác nhận dữ liệu không?
+    - Còn nếu hệ thống lỗi thì sao?
+    - Thế thì các bước thao tác là gì?
+    - Xu ly tin chửa cháy tai phong tren he thong sao?
+    - Thao tac phong chái no tai phong tren csdl the nao?
+
+- intent: thuong_truc_cs_pccc_87
+  examples: |
+    - Khi nhận tin qua số 114 thì phòng PCCC xử lý thế nào?
+    - Theo quy định, nhận tin từ đội khu vực thì làm gì?
+    - Cho hỏi khi nhận tin qua điện thoại thì CBCS làm gì?
+    - Khi đội khu vực báo tin thì phòng xử lý ra sao?
+    - CBCS phòng nhận tin qua SĐT thì thực hiện gì?
+    - Pháp luật quy định xử lý tin qua điện thoại tại phòng ra sao?
+    - Xin hỏi quy trình nhận tin qua 114 tại phòng là gì?
+    - Khi có tin từ đội CNCH thì phòng phải làm gì?
+    - Đơn vị tôi cần biết xử lý tin qua điện thoại?
+    - Tôi không rõ nhận tin qua 114 phải làm gì?
+    - nhan tin qua 114 thi phong lam gi
+    - xu ly tin tu doi khu vuc ra sao
+    - cbcs phong nhan tin sdt lam gi
+    - quy trinh xu ly tin dien thoai la gi
+    - phong pccc lam gi khi co tin goi den
+    - Nhận tin 114 phòng?
+    - Xử lý SĐT?
+    - Vậy có cần ghi chép thông tin không?
+    - Còn nếu thông tin sai thì sao?
+    - Thế thì có cần báo cáo ngay không?
+    - Nhan tin chửa cháy qua sdt phong lam gi?
+    - Xu ly phong chái no qua dien thoai tai phong sao?
+
+- intent: thuong_truc_cs_pccc_88
+  examples: |
+    - Khi người dân báo trực tiếp thì CBCS phòng xử lý thế nào?
+    - Theo quy định, nhận tin trực tiếp từ dân phải làm gì?
+    - Cho hỏi khi dân đến báo cháy thì xử lý ra sao?
+    - CBCS trực phòng nhận tin trực tiếp thì làm gì?
+    - Khi có người đến báo sự cố thì phòng xử lý thế nào?
+    - Pháp luật quy định xử lý tin trực tiếp tại phòng ra sao?
+    - Xin hỏi quy trình nhận tin trực tiếp từ người dân là gì?
+    - Khi dân báo trực tiếp thì cần làm gì?
+    - Đơn vị tôi cần biết xử lý tin trực tiếp?
+    - Tôi không rõ nhận tin trực tiếp phải làm gì?
+    - nguoi dan bao truc tiep thi phong lam gi
+    - xu ly tin truc tiep tai phong ra sao
+    - cbcs nhan tin truc tiep lam gi
+    - quy trinh xu ly tin tu nguoi dan la gi
+    - phong pccc lam gi khi dan bao tin
+    - Báo trực tiếp?
+    - Xử lý dân báo?
+    - Vậy có cần ghi nhận thông tin không?
+    - Còn nếu thông tin thiếu thì sao?
+    - Thế thì có phải báo cáo ngay không?
+    - Nhan tin chửa cháy truc tiep phong lam gi?
+    - Xu ly phong chái no khi dan bao tai phong sao?
+
+- intent: thuong_truc_cs_pccc_89
+  examples: |
+    - Đội CNCH khu vực nhận tin báo cháy qua đâu?
+    - Theo quy định, đội khu vực tiếp nhận tin CNCH bằng cách nào?
+    - Cho hỏi đội chữa cháy nhận thông tin qua kênh nào?
+    - Những phương thức nhận tin tại đội CNCH là gì?
+    - CBCS đội khu vực nhận tin từ đâu?
+    - Pháp luật quy định đội CNCH nhận tin qua đâu?
+    - Xin hỏi các kênh tiếp nhận tin tại đội là gì?
+    - Đội CNCH trên sông nhận tin báo cháy như thế nào?
+    - Đơn vị tôi cần biết đội khu vực nhận tin qua đâu?
+    - Tôi không rõ đội CNCH nhận tin bằng cách nào?
+    - doi cnch nhan tin bao chay qua dau
+    - cbcs doi khu vuc nhan tin bang cach nao
+    - he thong tiep nhan tin tai doi la gi
+    - doi nhan tin qua kenh nao
+    - tiep nhan tin chay tai doi bang cach nao
+    - Đội nhận tin?
+    - Kênh đội CNCH?
+    - Vậy đội có nhận tin trực tiếp không?
+    - Còn có nhận qua điện thoại không?
+    - Thế thì đội nhận tin bằng cách nào?
+    - Doi nhan tin chửa cháy qua dau?
+    - Nhan tin phong chái no tai doi bang cach nao?
+
+- intent: thuong_truc_cs_pccc_90
+  examples: |
+    - Khi nhận tin qua CSDL tại đội CNCH thì thao tác thế nào?
+    - Theo quy định, xử lý tin trên hệ thống tại đội ra sao?
+    - Cho hỏi CBCS đội thao tác trên hệ thống báo cháy thế nào?
+    - Khi nhận tin qua ứng dụng thì đội xử lý ra sao?
+    - Quy trình thao tác trên hệ thống tại đội CNCH là gì?
+    - Pháp luật quy định xử lý tin qua hệ thống tại đội thế nào?
+    - Xin hỏi cách thao tác khi nhận tin CNCH tại đội?
+    - Khi có tin từ hệ thống thì đội phải làm gì?
+    - Đơn vị tôi cần biết thao tác xử lý tin tại đội?
+    - Tôi không rõ nhận tin qua hệ thống tại đội xử lý ra sao?
+    - nhan tin qua he thong tai doi xu ly sao
+    - thao tac tren csdl tai doi la gi
+    - xu ly tin bao chay tren he thong tai doi
+    - cbcs doi lam gi khi co tin he thong
+    - quy trinh xu ly tin tai doi la gi
+    - Xử lý hệ thống đội?
+    - Thao tác đội?
+    - Vậy có cần xác minh thông tin không?
+    - Còn nếu hệ thống lỗi thì sao?
+    - Thế thì các bước thao tác là gì?
+    - Xu ly tin chửa cháy tai doi tren he thong sao?
+    - Thao tac phong chái no tai doi tren csdl the nao?
+- intent: thuong_truc_cs_pccc_91
+  examples: |
+    - Khi nhận tin qua điện thoại hoặc người dân báo trực tiếp thì đội CNCH xử lý thế nào?
+    - Theo quy định, đội khu vực nhận tin từ dân hoặc qua số điện thoại phải làm gì?
+    - Cho hỏi khi tiếp nhận tin báo cháy qua SĐT thì CBCS đội xử lý ra sao?
+    - Khi người dân đến báo trực tiếp tại đội thì thực hiện như thế nào?
+    - CBCS đội CNCH nhận tin qua điện thoại hoặc trực tiếp thì làm gì?
+    - Pháp luật quy định xử lý tin qua SĐT hoặc trực tiếp tại đội ra sao?
+    - Xin hỏi quy trình nhận tin tại đội CNCH khi dân báo trực tiếp?
+    - Khi có tin báo qua điện thoại thì đội phải xử lý như thế nào?
+    - Đơn vị tôi cần biết cách xử lý tin qua SĐT tại đội?
+    - Tôi không rõ nhận tin trực tiếp hoặc qua điện thoại thì làm gì?
+    - nhan tin qua sdt tai doi xu ly sao
+    - nguoi dan bao truc tiep tai doi lam gi
+    - cbcs doi nhan tin dien thoai lam gi
+    - xu ly tin truc tiep tai doi ra sao
+    - quy trinh nhan tin tai doi la gi
+    - Nhận tin đội?
+    - Xử lý SĐT đội?
+    - Vậy có cần ghi chép thông tin không?
+    - Còn nếu thông tin thiếu thì xử lý sao?
+    - Thế thì có cần báo cáo ngay không?
+    - Nhan tin chửa cháy qua sdt tai doi lam gi?
+    - Xu ly phong chái no khi dan bao tai doi sao?
+
+- intent: thuong_truc_cs_pccc_92
+  examples: |
+    - CBCS nhận tin báo cháy thì chuyển phiếu chiến thuật cho ai?
+    - Theo quy định, phiếu chiến thuật chữa cháy được chuyển cho ai?
+    - Cho hỏi khi tiếp nhận tin CNCH thì chuyển phiếu cho người nào?
+    - CBCS trực nhận tin phải chuyển phiếu chiến thuật cho ai?
+    - Khi có tin báo cháy thì phiếu chiến thuật gửi cho ai?
+    - Pháp luật quy định việc chuyển phiếu chiến thuật như thế nào?
+    - Xin hỏi phiếu chữa cháy sau khi lập thì chuyển cho ai?
+    - Khi tiếp nhận thông tin thì chuyển phiếu CNCH cho ai?
+    - Đơn vị tôi cần biết người nhận phiếu chiến thuật là ai?
+    - Tôi không rõ phiếu chiến thuật phải chuyển cho ai?
+    - chuyen phieu chien thuat cho ai
+    - cbcs nhan tin chuyen phieu cho ai
+    - phieu chua chay gui cho ai
+    - phieu cnch dua cho nguoi nao
+    - quy dinh chuyen phieu la gi
+    - Chuyển phiếu?
+    - Gửi cho ai?
+    - Vậy có cần ký nhận không?
+    - Còn nếu khẩn cấp thì xử lý sao?
+    - Thế thì ai chịu trách nhiệm nhận phiếu?
+    - Chuyen phieu chửa cháy cho ai?
+    - Gui phieu phong chái no cho nguoi nao?
+
+- intent: thuong_truc_cs_pccc_93
+  examples: |
+    - CBCS tiếp nhận tin báo cháy có trách nhiệm gì?
+    - Theo quy định, cán bộ trực nhận tin CNCH phải làm gì?
+    - Cho hỏi trách nhiệm của người nhận tin báo cháy là gì?
+    - CBCS trực tiếp nhận thông tin phải thực hiện những gì?
+    - Khi nhận tin CNCH thì trách nhiệm cụ thể là gì?
+    - Pháp luật quy định trách nhiệm CBCS nhận tin ra sao?
+    - Xin hỏi nhiệm vụ của cán bộ nhận tin báo cháy?
+    - Khi có tin báo thì CBCS phải làm gì?
+    - Đơn vị tôi cần biết trách nhiệm người nhận tin?
+    - Tôi không rõ nhận tin thì phải làm gì?
+    - trach nhiem cbcs nhan tin la gi
+    - nguoi nhan tin bao chay phai lam gi
+    - nhiem vu tiep nhan tin cnch la gi
+    - cbcs truc phai lam gi khi co tin
+    - quy dinh trach nhiem la gi
+    - Trách nhiệm?
+    - Làm gì khi nhận tin?
+    - Vậy có cần báo cáo ngay không?
+    - Còn nếu thông tin sai thì sao?
+    - Thế thì có cần xác minh không?
+    - Trach nhiem nhan tin chửa cháy la gi?
+    - Nhiem vu phong chái no khi tiep nhan tin la gi?
+
+- intent: thuong_truc_cs_pccc_94
+  examples: |
+    - Phương tiện chữa cháy được bố trí như thế nào?
+    - Theo quy định, xe chữa cháy phải sắp xếp ra sao?
+    - Cho hỏi phương tiện CNCH được bố trí thế nào?
+    - Các phương tiện chữa cháy phải bố trí như thế nào?
+    - Quy định về bố trí phương tiện chữa cháy là gì?
+    - Pháp luật quy định sắp xếp phương tiện CNCH ra sao?
+    - Xin hỏi cách bố trí xe chữa cháy trong đơn vị?
+    - Phương tiện phải đặt ở đâu để sẵn sàng?
+    - Đơn vị tôi cần biết cách bố trí phương tiện?
+    - Tôi không rõ phương tiện phải bố trí ra sao?
+    - bo tri phuong tien chua chay the nao
+    - xe chua chay sap xep ra sao
+    - phuong tien cnch dat o dau
+    - quy dinh bo tri phuong tien la gi
+    - sap xep xe chua chay nhu the nao
+    - Bố trí phương tiện?
+    - Sắp xếp xe?
+    - Vậy có cần đảm bảo sẵn sàng không?
+    - Còn nếu thiếu phương tiện thì sao?
+    - Thế thì bố trí theo nguyên tắc nào?
+    - Bo tri phuong tien chửa cháy sao?
+    - Sap xep phong chái no phuong tien the nao?
+
+- intent: thuong_truc_cs_pccc_95
+  examples: |
+    - Trực chữa cháy phải bố trí tối thiểu mấy tổ?
+    - Theo quy định, CBCS trực CNCH cần bao nhiêu tổ trực?
+    - Cho hỏi tối thiểu số tổ trực chữa cháy là bao nhiêu?
+    - Quy định về số tổ trực PCCC là gì?
+    - CBCS trực sẵn sàng chữa cháy cần mấy tổ?
+    - Pháp luật quy định số tổ trực CNCH ra sao?
+    - Xin hỏi tối thiểu phải có bao nhiêu tổ trực?
+    - Khi trực chiến phải bố trí mấy tổ?
+    - Đơn vị tôi cần biết số tổ trực tối thiểu?
+    - Tôi không rõ cần bao nhiêu tổ trực?
+    - toi thieu may to truc chua chay
+    - so to truc cnch la bao nhieu
+    - quy dinh to truc la gi
+    - cbcs truc can may to
+    - truc chien phai co may to
+    - Mấy tổ trực?
+    - Tối thiểu bao nhiêu?
+    - Vậy có thể tăng thêm không?
+    - Còn nếu thiếu người thì sao?
+    - Thế thì bố trí tổ trực thế nào?
+    - May to truc chửa cháy la du?
+    - So to phong chái no toi thieu la bao nhieu?
+
+- intent: thuong_truc_cs_pccc_96
+  examples: |
+    - CBCS trực xe chữa cháy được bố trí thế nào?
+    - Theo quy định, lực lượng trực xe chữa cháy gồm những ai?
+    - Cho hỏi cách bố trí người trực xe chữa cháy?
+    - Quy định về trực xe chữa cháy ra sao?
+    - CBCS trực xe cần bao nhiêu người?
+    - Pháp luật quy định bố trí trực xe chữa cháy thế nào?
+    - Xin hỏi thành phần tổ trực xe chữa cháy?
+    - Khi trực xe thì bố trí lực lượng ra sao?
+    - Đơn vị tôi cần biết cách bố trí trực xe?
+    - Tôi không rõ trực xe chữa cháy gồm ai?
+    - truc xe chua chay bo tri sao
+    - cbcs truc xe gom ai
+    - so nguoi truc xe la bao nhieu
+    - quy dinh truc xe la gi
+    - bo tri luc luong tren xe sao
+    - Trực xe?
+    - Bố trí người?
+    - Vậy có cần đủ lái xe không?
+    - Còn nếu thiếu người thì sao?
+    - Thế thì phân công thế nào?
+    - Truc xe chửa cháy bo tri sao?
+    - Bo tri phong chái no tren xe the nao?
+
+- intent: thuong_truc_cs_pccc_97
+  examples: |
+    - CBCS trực ca nô chữa cháy được bố trí thế nào?
+    - Theo quy định, lực lượng trực ca nô CNCH gồm những ai?
+    - Cho hỏi cách bố trí người trực ca nô chữa cháy?
+    - Quy định về trực ca nô chữa cháy ra sao?
+    - CBCS trực ca nô cần bao nhiêu người?
+    - Pháp luật quy định bố trí trực ca nô CNCH thế nào?
+    - Xin hỏi thành phần tổ trực ca nô?
+    - Khi trực ca nô thì bố trí lực lượng ra sao?
+    - Đơn vị tôi cần biết cách bố trí trực ca nô?
+    - Tôi không rõ trực ca nô gồm ai?
+    - truc ca no chua chay bo tri sao
+    - cbcs truc ca no gom ai
+    - so nguoi truc ca no la bao nhieu
+    - quy dinh truc ca no la gi
+    - bo tri luc luong tren ca no sao
+    - Trực ca nô?
+    - Bố trí ca nô?
+    - Vậy có cần lái ca nô không?
+    - Còn nếu thiếu người thì sao?
+    - Thế thì phân công thế nào?
+    - Truc ca no chửa cháy bo tri sao?
+    - Bo tri phong chái no tren ca no the nao?
+
+- intent: thuong_truc_cs_pccc_98
+  examples: |
+    - CBCS trực xuồng chữa cháy được bố trí thế nào?
+    - Theo quy định, lực lượng trực xuồng CNCH gồm những ai?
+    - Cho hỏi cách bố trí người trực xuồng chữa cháy?
+    - Quy định về trực xuồng chữa cháy ra sao?
+    - CBCS trực xuồng cần bao nhiêu người?
+    - Pháp luật quy định bố trí trực xuồng CNCH thế nào?
+    - Xin hỏi thành phần tổ trực xuồng?
+    - Khi trực xuồng thì bố trí lực lượng ra sao?
+    - Đơn vị tôi cần biết cách bố trí trực xuồng?
+    - Tôi không rõ trực xuồng gồm ai?
+    - truc xuong chua chay bo tri sao
+    - cbcs truc xuong gom ai
+    - so nguoi truc xuong la bao nhieu
+    - quy dinh truc xuong la gi
+    - bo tri luc luong tren xuong sao
+    - Trực xuồng?
+    - Bố trí xuồng?
+    - Vậy có cần lái xuồng không?
+    - Còn nếu thiếu người thì sao?
+    - Thế thì phân công thế nào?
+    - Truc xuong chửa cháy bo tri sao?
+    - Bo tri phong chái no tren xuong the nao?
+
+- intent: thuong_truc_cs_pccc_99
+  examples: |
+    - CBCS trực tàu chữa cháy được bố trí thế nào?
+    - Theo quy định, lực lượng trực tàu CNCH gồm những ai?
+    - Cho hỏi cách bố trí người trực tàu chữa cháy?
+    - Quy định về trực tàu chữa cháy ra sao?
+    - CBCS trực tàu cần bao nhiêu người?
+    - Pháp luật quy định bố trí trực tàu CNCH thế nào?
+    - Xin hỏi thành phần tổ trực tàu?
+    - Khi trực tàu thì bố trí lực lượng ra sao?
+    - Đơn vị tôi cần biết cách bố trí trực tàu?
+    - Tôi không rõ trực tàu gồm ai?
+    - truc tau chua chay bo tri sao
+    - cbcs truc tau gom ai
+    - so nguoi truc tau la bao nhieu
+    - quy dinh truc tau la gi
+    - bo tri luc luong tren tau sao
+    - Trực tàu?
+    - Bố trí tàu?
+    - Vậy có cần thuyền trưởng không?
+    - Còn nếu thiếu người thì sao?
+    - Thế thì phân công thế nào?
+    - Truc tau chửa cháy bo tri sao?
+    - Bo tri phong chái no tren tau the nao?
+
+- intent: thuong_truc_cs_pccc_100
+  examples: |
+    - Trách nhiệm của chỉ huy chữa cháy là gì?
+    - Theo quy định, người chỉ huy CNCH phải làm gì?
+    - Cho hỏi nhiệm vụ của người chỉ huy chữa cháy?
+    - Quy định về trách nhiệm chỉ huy CNCH ra sao?
+    - Người chỉ huy chữa cháy có trách nhiệm gì?
+    - Pháp luật quy định trách nhiệm chỉ huy thế nào?
+    - Xin hỏi vai trò của chỉ huy chữa cháy?
+    - Khi xảy ra cháy thì chỉ huy phải làm gì?
+    - Đơn vị tôi cần biết trách nhiệm chỉ huy?
+    - Tôi không rõ chỉ huy phải làm gì?
+    - trach nhiem chi huy chua chay la gi
+    - nguoi chi huy cnch phai lam gi
+    - nhiem vu chi huy la gi
+    - quy dinh chi huy la gi
+    - chi huy phai lam gi khi co chay
+    - Trách nhiệm chỉ huy?
+    - Làm gì khi chỉ huy?
+    - Vậy có quyền điều động lực lượng không?
+    - Còn nếu tình huống phức tạp thì sao?
+    - Thế thì chỉ huy quyết định những gì?
+    - Trach nhiem chi huy chửa cháy la gi?
+    - Nhiem vu phong chái no cua chi huy la gi?

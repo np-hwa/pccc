@@ -1,0 +1,63 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời về Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có được phép Chữa cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở các thành viên cơ quan này không
+  steps:
+  - intent: chua_chay_cac_co_quan_ngoai_gia_1
+  - action: utter_chua_chay_cac_co_quan_ngoai_gia_1
+
+- rule: Trả lời về Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có trách nhiệm gì khi xảy ra cháy tại các cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở các thành viên cơ quan này.
+  steps:
+  - intent: chua_chay_cac_co_quan_ngoai_gia_2
+  - action: utter_chua_chay_cac_co_quan_ngoai_gia_2
+
+- rule: Trả lời về Khi CC và CNCH Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam phải tuân thủ quy định gì
+  steps:
+  - intent: chua_chay_cac_co_quan_ngoai_gia_3
+  - action: utter_chua_chay_cac_co_quan_ngoai_gia_3
+
+- rule: Trả lời về Khi xảy ra cháy tại các cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở các thành viên cơ quan này Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam phải làm gì.
+  steps:
+  - intent: chua_chay_cac_co_quan_ngoai_gia_4
+  - action: utter_chua_chay_cac_co_quan_ngoai_gia_4
+
+- rule: Trả lời về Khi xảy ra cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam phải làm gì.
+  steps:
+  - intent: chua_chay_cac_co_quan_ngoai_gia_5
+  - action: utter_chua_chay_cac_co_quan_ngoai_gia_5
+
+- rule: Trả lời về Khi xảy ra cháy tại nhà ở các thành viên cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam phải làm gì.
+  steps:
+  - intent: chua_chay_cac_co_quan_ngoai_gia_6
+  - action: utter_chua_chay_cac_co_quan_ngoai_gia_6
+
+- rule: Trả lời về Chữa cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở các thành viên cơ quan này quy định tại điều nào của luật PCCC và CNCH 2024
+  steps:
+  - intent: chua_chay_cac_co_quan_ngoai_gia_7
+  - action: utter_chua_chay_cac_co_quan_ngoai_gia_7
+
+- rule: Trả lời về Chức năng, nhiệm vụ của lực lượng Cảnh sát PCCC và CNCH khi xảy ra cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở các thành viên cơ quan này quy định tại điều nào của luật PCCC và CNCH 2024
+  steps:
+  - intent: chua_chay_cac_co_quan_ngoai_gia_8
+  - action: utter_chua_chay_cac_co_quan_ngoai_gia_8
+
+- rule: Trả lời về Khi nhận được tin báo cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở các thành viên cơ quan này lực lượng Cảnh sát PCCC và CNCH của Việt Nam cần làm gì
+  steps:
+  - intent: chua_chay_cac_co_quan_ngoai_gia_9
+  - action: utter_chua_chay_cac_co_quan_ngoai_gia_9
+
+- rule: Trả lời về Trách nhiệm của lực lượng chữa cháy và CNCH của Việt Nam khi xảy ra cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở các thành viên cơ quan này
+  steps:
+  - intent: chua_chay_cac_co_quan_ngoai_gia_10
+  - action: utter_chua_chay_cac_co_quan_ngoai_gia_10
+
+- rule: Trả lời về Trách nhiệm của lực lượng chữa cháy và CNCH của Việt Nam khi xảy ra cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở các thành viên cơ quan này
+  steps:
+  - intent: chua_chay_cac_co_quan_ngoai_gia_11
+  - action: utter_chua_chay_cac_co_quan_ngoai_gia_11
+
+- rule: Trả lời về Trách nhiệm của Bộ Ngoại giao khi Chữa cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở các thành viên cơ quan này.
+  steps:
+  - intent: chua_chay_cac_co_quan_ngoai_gia_12
+  - action: utter_chua_chay_cac_co_quan_ngoai_gia_12
+

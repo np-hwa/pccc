@@ -1,0 +1,403 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời Khi vụ cháy xảy ra tại khu vực đông dân cư, việc bảo vệ hiện trường cần lưu ý gì
+  steps:
+  - intent: tuan_2_doi_19_1
+  - action: utter_tuan_2_doi_19_1
+
+- rule: Trả lời Trong quá trình bảo vệ hiện trường, nếu phát hiện người còn sống cần cứu nạn thì xử lý thế nào
+  steps:
+  - intent: tuan_2_doi_19_2
+  - action: utter_tuan_2_doi_19_2
+
+- rule: Trả lời Việc bảo vệ hiện trường vụ cháy đối với công trình di tích lịch sử - văn hóa có điểm gì đặc biệt
+  steps:
+  - intent: tuan_2_doi_19_3
+  - action: utter_tuan_2_doi_19_3
+
+- rule: Trả lời Trách nhiệm của lực lượng quân đội trong việc bảo vệ hiện trường vụ cháy tại khu vực do quân đội quản lý
+  steps:
+  - intent: tuan_2_doi_19_4
+  - action: utter_tuan_2_doi_19_4
+
+- rule: Trả lời Việc sử dụng chó nghiệp vụ trong khám nghiệm hiện trường vụ cháy được quy định thế nào
+  steps:
+  - intent: tuan_2_doi_19_5
+  - action: utter_tuan_2_doi_19_5
+
+- rule: Trả lời Khi vụ cháy xảy ra tại cơ sở có nguy hiểm về cháy nổ, việc bảo vệ hiện trường có yêu cầu gì đặc biệt
+  steps:
+  - intent: tuan_2_doi_19_6
+  - action: utter_tuan_2_doi_19_6
+
+- rule: Trả lời Trường hợp vụ cháy gây hư hỏng công trình lân cận, trách nhiệm bảo vệ hiện trường thuộc về ai
+  steps:
+  - intent: tuan_2_doi_19_7
+  - action: utter_tuan_2_doi_19_7
+
+- rule: Trả lời Thẩm quyền quyết định phong tỏa hiện trường vụ cháy thuộc về ai
+  steps:
+  - intent: tuan_2_doi_19_8
+  - action: utter_tuan_2_doi_19_8
+
+- rule: Trả lời Đối với vụ cháy rừng, việc bảo vệ hiện trường có điểm gì khác
+  steps:
+  - intent: tuan_2_doi_19_9
+  - action: utter_tuan_2_doi_19_9
+
+- rule: Trả lời Trong khắc phục hậu quả vụ cháy, việc hỗ trợ tạm cư cho người dân được thực hiện như thế nào
+  steps:
+  - intent: tuan_2_doi_19_10
+  - action: utter_tuan_2_doi_19_10
+
+- rule: Trả lời Đối với vụ cháy gây ô nhiễm môi trường nghiêm trọng, cơ quan nào có trách nhiệm xử lý
+  steps:
+  - intent: tuan_2_doi_19_11
+  - action: utter_tuan_2_doi_19_11
+
+- rule: Trả lời Sau khi kết thúc khám nghiệm hiện trường, người chủ trì có trách nhiệm báo cáo kết quả cho ai
+  steps:
+  - intent: tuan_2_doi_19_12
+  - action: utter_tuan_2_doi_19_12
+
+- rule: Trả lời Hồ sơ, tài liệu ban đầu sau khi xác định sơ bộ được chuyển giao cho đơn vị thụ lý trong thời gian nào
+  steps:
+  - intent: tuan_2_doi_19_13
+  - action: utter_tuan_2_doi_19_13
+
+- rule: Trả lời Trong khám nghiệm hiện trường, việc xác định vật chuẩn (điểm làm mốc) nhằm mục đích gì
+  steps:
+  - intent: tuan_2_doi_19_14
+  - action: utter_tuan_2_doi_19_14
+
+- rule: Trả lời Khi thu thập mẫu vật tại hiện trường, ngoài dấu vết, cần thu thập thêm gì để phục vụ giám định
+  steps:
+  - intent: tuan_2_doi_19_15
+  - action: utter_tuan_2_doi_19_15
+
+- rule: Trả lời Sau khi khám nghiệm, ai có quyền quyết định việc kết thúc hay tiếp tục bảo vệ hiện trường
+  steps:
+  - intent: tuan_2_doi_19_16
+  - action: utter_tuan_2_doi_19_16
+
+- rule: Trả lời Mục đích của việc lấy lời khai người làm chứng là gì
+  steps:
+  - intent: tuan_2_doi_19_17
+  - action: utter_tuan_2_doi_19_17
+
+- rule: Trả lời Khi nào Cơ quan CS PCCC và CNCH ra Quyết định tạm đình chỉ việc giải quyết vụ cháy
+  steps:
+  - intent: tuan_2_doi_19_18
+  - action: utter_tuan_2_doi_19_18
+
+- rule: Trả lời Khi chuyển giao hồ sơ vụ án cho Cơ quan điều tra, thủ tục bắt buộc là gì
+  steps:
+  - intent: tuan_2_doi_19_19
+  - action: utter_tuan_2_doi_19_19
+
+- rule: Trả lời Vụ cháy do Phòng CS PCCC và CNCH thụ lý có dấu hiệu tội phạm và nhiều tình tiết phức tạp thì xử lý thế nào
+  steps:
+  - intent: tuan_2_doi_19_20
+  - action: utter_tuan_2_doi_19_20
+
+- rule: Trả lời Trong quá trình bảo vệ hiện trường, nếu phát hiện người có hành vi lấy cắp tài sản thì xử lý thế nào
+  steps:
+  - intent: tuan_2_doi_19_21
+  - action: utter_tuan_2_doi_19_21
+
+- rule: Trả lời Quy trình bàn giao hiện trường vụ cháy giữa các lực lượng được thực hiện như thế nào
+  steps:
+  - intent: tuan_2_doi_19_22
+  - action: utter_tuan_2_doi_19_22
+
+- rule: Trả lời Việc bảo vệ hiện trường vụ cháy đối với tàu, thuyền trên sông, biển do lực lượng nào đảm nhiệm
+  steps:
+  - intent: tuan_2_doi_19_23
+  - action: utter_tuan_2_doi_19_23
+
+- rule: Trả lời Khi nào cần trưng cầu giám định pháp y về hiện trường vụ cháy
+  steps:
+  - intent: tuan_2_doi_19_24
+  - action: utter_tuan_2_doi_19_24
+
+- rule: Trả lời Trách nhiệm của cơ quan bảo hiểm trong việc giám định thiệt hại tại hiện trường vụ cháy
+  steps:
+  - intent: tuan_2_doi_19_25
+  - action: utter_tuan_2_doi_19_25
+
+- rule: Trả lời Việc tổ chức thực tập phương án chữa cháy có liên quan đến công tác bảo vệ hiện trường không
+  steps:
+  - intent: tuan_2_doi_19_26
+  - action: utter_tuan_2_doi_19_26
+
+- rule: Trả lời Trường hợp vụ cháy do sét đánh, việc xác định nguyên nhân có cần bảo vệ hiện trường đặc biệt không
+  steps:
+  - intent: tuan_2_doi_19_27
+  - action: utter_tuan_2_doi_19_27
+
+- rule: Trả lời Quyền và nghĩa vụ của người chứng kiến việc khám nghiệm hiện trường vụ cháy
+  steps:
+  - intent: tuan_2_doi_19_28
+  - action: utter_tuan_2_doi_19_28
+
+- rule: Trả lời Việc khắc phục hậu quả đối với cơ sở sản xuất kinh doanh sau cháy có được ưu đãi gì không
+  steps:
+  - intent: tuan_2_doi_19_29
+  - action: utter_tuan_2_doi_19_29
+
+- rule: Trả lời Việc khắc phục hậu quả vụ cháy có được sử dụng nguồn ngân sách dự phòng không
+  steps:
+  - intent: tuan_2_doi_19_30
+  - action: utter_tuan_2_doi_19_30
+
+- rule: Trả lời Sau khi khắc phục xong hiện trường, ai có trách nhiệm kiểm tra an toàn trước khi cho phép hoạt động trở lại
+  steps:
+  - intent: tuan_2_doi_19_31
+  - action: utter_tuan_2_doi_19_31
+
+- rule: Trả lời Trường hợp vụ cháy có yếu tố nước ngoài, việc bảo vệ hiện trường tuân thủ quy định nào
+  steps:
+  - intent: tuan_2_doi_19_32
+  - action: utter_tuan_2_doi_19_32
+
+- rule: Trả lời Hành vi không thông báo kịp thời vụ cháy dẫn đến hậu quả nghiêm trọng bị xử lý thế nào
+  steps:
+  - intent: tuan_2_doi_19_33
+  - action: utter_tuan_2_doi_19_33
+
+- rule: Trả lời Hành vi không chấp hành yêu cầu của người bảo vệ hiện trường bị xử lý thế nào
+  steps:
+  - intent: tuan_2_doi_19_34
+  - action: utter_tuan_2_doi_19_34
+
+- rule: Trả lời Hành vi tự ý vào khu vực chữa cháy khi không được phép bị phạt thế nào
+  steps:
+  - intent: tuan_2_doi_19_35
+  - action: utter_tuan_2_doi_19_35
+
+- rule: Trả lời Hành vi không chấp hành quyết định huy động tham gia chữa cháy bị phạt thế nào
+  steps:
+  - intent: tuan_2_doi_19_36
+  - action: utter_tuan_2_doi_19_36
+
+- rule: Trả lời Hành vi báo cháy giả bị xử lý thế nào
+  steps:
+  - intent: tuan_2_doi_19_37
+  - action: utter_tuan_2_doi_19_37
+
+- rule: Trả lời Hành vi cản trở lực lượng chữa cháy làm nhiệm vụ bị phạt thế nào
+  steps:
+  - intent: tuan_2_doi_19_38
+  - action: utter_tuan_2_doi_19_38
+
+- rule: Trả lời Hành vi không duy trì đường giao thông cho xe chữa cháy hoạt động bị phạt thế nào
+  steps:
+  - intent: tuan_2_doi_19_39
+  - action: utter_tuan_2_doi_19_39
+
+- rule: Trả lời Hành vi không khai báo thông tin của cơ sở vào Cơ sở dữ liệu về PCCC bị phạt thế nào
+  steps:
+  - intent: tuan_2_doi_19_40
+  - action: utter_tuan_2_doi_19_40
+
+- rule: Trả lời Hành vi cố ý ngắt kết nối thiết bị truyền tin báo cháy với hệ thống cơ sở dữ liệu bị phạt thế nào
+  steps:
+  - intent: tuan_2_doi_19_41
+  - action: utter_tuan_2_doi_19_41
+
+- rule: Trả lời Hành vi không trang bị thiết bị truyền tin báo cháy khi thuộc diện phải trang bị bị phạt thế nào
+  steps:
+  - intent: tuan_2_doi_19_42
+  - action: utter_tuan_2_doi_19_42
+
+- rule: Trả lời Trong khắc phục hậu quả vụ cháy, việc hỗ trợ tạm cư cho người dân được thực hiện như thế nào
+  steps:
+  - intent: tuan_2_doi_19_43
+  - action: utter_tuan_2_doi_19_43
+
+- rule: Trả lời Đối với vụ cháy gây ô nhiễm môi trường nghiêm trọng, cơ quan nào có trách nhiệm xử lý
+  steps:
+  - intent: tuan_2_doi_19_44
+  - action: utter_tuan_2_doi_19_44
+
+- rule: Trả lời Việc khắc phục hậu quả vụ cháy có phải chờ kết quả điều tra chính thức không
+  steps:
+  - intent: tuan_2_doi_19_45
+  - action: utter_tuan_2_doi_19_45
+
+- rule: Trả lời Trong quá trình khắc phục, nếu phát hiện dấu vết mới liên quan đến nguyên nhân cháy, cần xử lý thế nào
+  steps:
+  - intent: tuan_2_doi_19_46
+  - action: utter_tuan_2_doi_19_46
+
+- rule: Trả lời Ai có thẩm quyền quyết định việc thu thập, bảo quản mẫu vật tại hiện trường
+  steps:
+  - intent: tuan_2_doi_19_47
+  - action: utter_tuan_2_doi_19_47
+
+- rule: Trả lời Việc đóng gói, niêm phong mẫu vật phải có chữ ký của ai
+  steps:
+  - intent: tuan_2_doi_19_48
+  - action: utter_tuan_2_doi_19_48
+
+- rule: Trả lời Sơ đồ hiện trường vụ cháy có thể được vẽ bằng phần mềm đồ họa không
+  steps:
+  - intent: tuan_2_doi_19_49
+  - action: utter_tuan_2_doi_19_49
+
+- rule: Trả lời Đối với vụ cháy gây thiệt hại đặc biệt nghiêm trọng, việc khám nghiệm hiện trường có sự tham gia của ai
+  steps:
+  - intent: tuan_2_doi_19_50
+  - action: utter_tuan_2_doi_19_50
+
+- rule: Trả lời Trong quá trình bảo vệ hiện trường, nếu có người yêu cầu được vào để xác nhận tài sản, lực lượng bảo vệ cần xử lý thế nào
+  steps:
+  - intent: tuan_2_doi_19_51
+  - action: utter_tuan_2_doi_19_51
+
+- rule: Trả lời Sau khi kết thúc khám nghiệm, việc bảo vệ hiện trường có thể kết thúc ngay không
+  steps:
+  - intent: tuan_2_doi_19_52
+  - action: utter_tuan_2_doi_19_52
+
+- rule: Trả lời Nội dung cuối cùng trong biên bản khám nghiệm hiện trường cần thể hiện điều gì
+  steps:
+  - intent: tuan_2_doi_19_53
+  - action: utter_tuan_2_doi_19_53
+
+- rule: Trả lời Khi vụ cháy xảy ra tại khu vực có nhiều người tụ tập đông, việc bảo vệ hiện trường cần lưu ý gì
+  steps:
+  - intent: tuan_2_doi_19_54
+  - action: utter_tuan_2_doi_19_54
+
+- rule: Trả lời Nếu vụ cháy xảy ra trong điều kiện thời tiết xấu (mưa bão), việc bảo vệ hiện trường cần thực hiện biện pháp gì
+  steps:
+  - intent: tuan_2_doi_19_55
+  - action: utter_tuan_2_doi_19_55
+
+- rule: Trả lời Khi phát hiện tại hiện trường có nhiều chất, hàng hóa nguy hiểm về cháy nổ chưa phát nổ, cần xử lý thế nào
+  steps:
+  - intent: tuan_2_doi_19_56
+  - action: utter_tuan_2_doi_19_56
+
+- rule: Trả lời Khi vụ cháy xảy ra tại công trình có kết cấu phức tạp, nguy cơ sập đổ, việc bảo vệ hiện trường cần lưu ý gì
+  steps:
+  - intent: tuan_2_doi_19_57
+  - action: utter_tuan_2_doi_19_57
+
+- rule: Trả lời Khi vụ cháy xảy ra trên phương tiện giao thông đang lưu thông, việc bảo vệ hiện trường có gì khác
+  steps:
+  - intent: tuan_2_doi_19_58
+  - action: utter_tuan_2_doi_19_58
+
+- rule: Trả lời Đối với vụ cháy do nguyên nhân đặc biệt phức tạp (có yếu tố khủng bố, phá hoại), việc bảo vệ hiện trường được thực hiện như thế nào
+  steps:
+  - intent: tuan_2_doi_19_59
+  - action: utter_tuan_2_doi_19_59
+
+- rule: Trả lời Làm thế nào để xác định chính xác điểm xuất phát cháy khi khám nghiệm hiện trường
+  steps:
+  - intent: tuan_2_doi_19_60
+  - action: utter_tuan_2_doi_19_60
+
+- rule: Trả lời Trong trường hợp vụ cháy có nhiều điểm xuất phát, việc xác định nguyên nhân cháy cần lưu ý gì
+  steps:
+  - intent: tuan_2_doi_19_61
+  - action: utter_tuan_2_doi_19_61
+
+- rule: Trả lời Việc bảo vệ hiện trường vụ cháy có ý nghĩa như thế nào đối với việc xác định trách nhiệm bồi thường thiệt hại
+  steps:
+  - intent: tuan_2_doi_19_62
+  - action: utter_tuan_2_doi_19_62
+
+- rule: Trả lời Đối với vụ cháy có người chết, việc giám định pháp y được tiến hành như thế nào
+  steps:
+  - intent: tuan_2_doi_19_63
+  - action: utter_tuan_2_doi_19_63
+
+- rule: Trả lời Sau khi khắc phục xong hiện trường, ai có trách nhiệm lập báo cáo tổng kết công tác khắc phục
+  steps:
+  - intent: tuan_2_doi_19_64
+  - action: utter_tuan_2_doi_19_64
+
+- rule: Trả lời Đối với vụ cháy do lỗi của người thứ ba, việc khắc phục hậu quả có phải chờ xác định trách nhiệm không
+  steps:
+  - intent: tuan_2_doi_19_65
+  - action: utter_tuan_2_doi_19_65
+
+- rule: Trả lời Việc bảo vệ hiện trường có được áp dụng đối với các vụ cháy nhỏ, thiệt hại dưới 100 triệu đồng không
+  steps:
+  - intent: tuan_2_doi_19_66
+  - action: utter_tuan_2_doi_19_66
+
+- rule: Trả lời Trong quá trình bảo vệ hiện trường, nếu có người yêu cầu được vào để thu dọn tài sản của mình, cần xử lý thế nào
+  steps:
+  - intent: tuan_2_doi_19_67
+  - action: utter_tuan_2_doi_19_67
+
+- rule: Trả lời Việc sử dụng thiết bị bay không người lái (drone) trong khám nghiệm hiện trường vụ cháy có được phép không
+  steps:
+  - intent: tuan_2_doi_19_68
+  - action: utter_tuan_2_doi_19_68
+
+- rule: Trả lời Sau khi kết thúc khám nghiệm, việc bảo quản tang vật, dấu vết được thực hiện như thế nào
+  steps:
+  - intent: tuan_2_doi_19_69
+  - action: utter_tuan_2_doi_19_69
+
+- rule: Trả lời Khi vụ cháy xảy ra tại trụ sở cơ quan đại diện ngoại giao, việc bảo vệ hiện trường có sự tham gia của lực lượng nào
+  steps:
+  - intent: tuan_2_doi_19_70
+  - action: utter_tuan_2_doi_19_70
+
+- rule: Trả lời Việc hợp tác quốc tế trong khám nghiệm hiện trường vụ cháy được thực hiện như thế nào
+  steps:
+  - intent: tuan_2_doi_19_71
+  - action: utter_tuan_2_doi_19_71
+
+- rule: Trả lời Sau cháy, nếu phát hiện có nguy cơ cháy lan sang công trình lân cận do đống đổ nát, cần xử lý thế nào
+  steps:
+  - intent: tuan_2_doi_19_72
+  - action: utter_tuan_2_doi_19_72
+
+- rule: Trả lời Khi vụ cháy làm hư hỏng hệ thống cấp nước chữa cháy khu vực, ai có trách nhiệm sửa chữa, khôi phục
+  steps:
+  - intent: tuan_2_doi_19_73
+  - action: utter_tuan_2_doi_19_73
+
+- rule: Trả lời Đối với vụ cháy làm hư hỏng trụ sở cơ quan nhà nước, việc khôi phục được thực hiện như thế nào
+  steps:
+  - intent: tuan_2_doi_19_74
+  - action: utter_tuan_2_doi_19_74
+
+- rule: Trả lời Sau vụ cháy, việc tổ chức sơ kết, rút kinh nghiệm về công tác bảo vệ hiện trường được thực hiện như thế nào
+  steps:
+  - intent: tuan_2_doi_19_75
+  - action: utter_tuan_2_doi_19_75
+
+- rule: Trả lời Việc đánh giá hiệu quả công tác bảo vệ hiện trường dựa trên tiêu chí nào
+  steps:
+  - intent: tuan_2_doi_19_76
+  - action: utter_tuan_2_doi_19_76
+
+- rule: Trả lời Trong khám nghiệm hiện trường, việc xác định vị trí nạn nhân cần đánh dấu như thế nào
+  steps:
+  - intent: tuan_2_doi_19_77
+  - action: utter_tuan_2_doi_19_77
+
+- rule: Trả lời Khi phát hiện mẫu vật nghi là chất cháy, cần bảo quản như thế nào
+  steps:
+  - intent: tuan_2_doi_19_78
+  - action: utter_tuan_2_doi_19_78
+
+- rule: Trả lời Trong trường hợp vụ cháy có nghi vấn cố ý gây cháy, việc khám nghiệm hiện trường có điểm gì khác biệt
+  steps:
+  - intent: tuan_2_doi_19_79
+  - action: utter_tuan_2_doi_19_79
+
+- rule: Trả lời Việc bảo vệ hiện trường vụ cháy có liên quan đến công tác cứu nạn, cứu hộ như thế nào
+  steps:
+  - intent: tuan_2_doi_19_80
+  - action: utter_tuan_2_doi_19_80
+

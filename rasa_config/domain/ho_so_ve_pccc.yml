@@ -1,0 +1,167 @@
+version: '3.1'
+
+intents:
+- ho_so_ve_pccc_1
+- ho_so_ve_pccc_2
+- ho_so_ve_pccc_3
+- ho_so_ve_pccc_4
+- ho_so_ve_pccc_5
+- ho_so_ve_pccc_6
+- ho_so_ve_pccc_7
+- ho_so_ve_pccc_8
+- ho_so_ve_pccc_9
+- ho_so_ve_pccc_10
+- ho_so_ve_pccc_11
+- ho_so_ve_pccc_12
+- ho_so_ve_pccc_13
+- ho_so_ve_pccc_14
+- ho_so_ve_pccc_15
+- ho_so_ve_pccc_16
+- ho_so_ve_pccc_17
+- ho_so_ve_pccc_18
+- ho_so_ve_pccc_19
+- ho_so_ve_pccc_20
+- ho_so_ve_pccc_21
+- ho_so_ve_pccc_22
+- ho_so_ve_pccc_23
+- ho_so_ve_pccc_24
+- ho_so_ve_pccc_25
+
+responses:
+  utter_ho_so_ve_pccc_1:
+  - text: |
+      Căn cứ theo khoản 1, Điều 4, Nghị định 105/2025/NĐ-CP:
+      a) Phiếu thông tin của cơ sở theo Mẫu số PC01 kèm theo Nghị định này;
+      b) Nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ; 
+      c) Văn bản thẩm duyệt thiết kế về phòng cháy và chữa cháy hoặc văn bản thẩm định thiết kế về phòng cháy và chữa cháy, văn bản chấp thuận kết quả nghiệm thu về phòng cháy và chữa cháy của cơ quan quản lý chuyên ngành đối với công trình thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế về phòng cháy và chữa cháy;
+      d) Quyết định thành lập Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở hoặc Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành hoặc văn bản phân công người thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở; thông báo kết quả huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      đ) Phương án chữa cháy, cứu nạn, cứu hộ của cơ sở theo Mẫu số PC06 kèm theo Nghị định này;
+      e) Sổ theo dõi phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định của Bộ trưởng Bộ Công an;
+      g) Biên bản tự kiểm tra về phòng cháy, chữa cháy của cơ sở theo Mẫu số PC02 kèm theo Nghị định này;
+      h) Báo cáo kết quả thực hiện công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ của cơ sở theo Mẫu số PC04 kèm theo Nghị định này;
+      i) Giấy Chứng nhận bảo hiểm cháy, nổ bắt buộc đối với cơ sở phải mua bảo hiểm cháy, nổ bắt buộc;
+      k) Bản vẽ hoàn công hệ thống, hạng mục liên quan đến phòng cháy và chữa cháy đối với công trình thuộc diện phải thẩm định thiết kế về phòng cháy và chữa cháy;
+      l) Thông báo kết quả xác minh, giải quyết vụ cháy của cơ quan Công an (nếu có);
+      m) Biên bản kiểm tra về phòng cháy, chữa cháy của Ủy ban nhân dân cấp xã hoặc cơ quan Công an, cơ quan chuyên môn về xây dựng trực tiếp quản lý cơ sở;
+      n) Biên bản vi phạm hành chính, quyết định xử phạt vi phạm hành chính về phòng cháy, chữa cháy và cứu nạn, cứu hộ, quyết định tạm đình chỉ, đình chỉ hoạt động, phục hồi hoạt động của người có thẩm quyền, văn bản kiến nghị về phòng cháy, chữa cháy của Ủy ban nhân dân cấp xã hoặc cơ quan Công an, cơ quan chuyên môn về xây dựng trực tiếp quản lý cơ sở (nếu có);
+      o) Văn bản thể hiện việc phân công người thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở (nếu có).
+  utter_ho_so_ve_pccc_2:
+  - text: |
+      Căn cứ khoản 2, Điều 4, Nghị định 105/2025/ND-CP:
+      Người đứng đầu cơ sở lập, quản lý, cập nhật hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ của cơ sở gồm các tài liệu quy định tại khoản 1 Điều này
+  utter_ho_so_ve_pccc_3:
+  - text: |
+      Căn cứ điểm a, khoản 3, Điều 4, Nghị định 105/2025/ND-CP:
+      Cơ quan chuyên môn về xây dựng lập hồ sơ quản lý về phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với cơ sở thuộc phạm vi quản lý gồm các tài liệu quy định tại các điểm h, k, m, n và điểm o khoản 1 Điều này
+  utter_ho_so_ve_pccc_4:
+  - text: |
+      Căn cứ điểm b, khoản 3, Điều 4, Nghị định 105/2025/ND-CP:
+      Cơ quan Công an lập hồ sơ quản lý về phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với cơ sở thuộc phạm vi quản lý gồm các tài liệu quy định tại các điểm a, h, k, l, m, n và điểm o khoản 1 Điều này, các tài liệu khác theo quy định về công tác hồ sơ nghiệp vụ Công an nhân dân
+  utter_ho_so_ve_pccc_5:
+  - text: |
+      Căn cứ điểm c, khoản 3, Điều 4, Nghị định 105/2025/ND-CP:
+      Ủy ban nhân dân cấp xã lập hồ sơ quản lý về phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với cơ sở thuộc phạm vi quản lý gồm các tài liệu quy định tại các điểm a, h, k, l, m, n và điểm o khoản 1 Điều này
+  utter_ho_so_ve_pccc_6:
+  - text: |
+      Căn cứ khoản 2, Điều 9, Nghi định 106/2025/NĐ-CP quy định: Phạt tiền từ 1.000.000 đồng đến 3.000.000 đồng đối với hành vi không đủ tài liệu trong hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  utter_ho_so_ve_pccc_7:
+  - text: |
+      Căn cứ khoản 2, Điều 9, Nghi định 106/2025/NĐ-CP quy định: Phạt tiền từ 5.000.000 đồng đến 7.000.000 đồng đối với hành vi không lập hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  utter_ho_so_ve_pccc_8:
+  - text: |
+      Căn cứ điểm a, khoản 1, điều 10 , Nghi định 106/2025/NĐ-CP quy định: Phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng khi không xuất trình hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ phục vụ kiểm tra về phòng cháy, chữa cháy
+  utter_ho_so_ve_pccc_9:
+  - text: |
+      Căn cứ  khoản 5, điều 26 , Nghi định 106/2025/NĐ-CP quy định: Phạt tiền từ 20.000.000 đồng đến 25.000.000 đồng đối với hành vi không xây dựng phương án chữa cháy, cứu nạn, cứu hộ của cơ sở, phương tiện giao thông
+  utter_ho_so_ve_pccc_10:
+  - text: |
+      Căn cứ điểm c,  khoản 1, điều 26 , Nghi định 106/2025/NĐ-CP quy định: Phạt tiền 3.000.000 đồng đến 5.000.000 đồng đối với hành vi không phê duyệt hoặc phê duyệt phương án chữa cháy, cứu nạn, cứu hộ của cơ sở, phương tiện giao thông không đúng thẩm quyền
+  utter_ho_so_ve_pccc_11:
+  - text: |
+      Căn cứ theo Điều 46, Luật số 55/2024/QH15:
+      1. Người được huy động, người tham gia chữa cháy, cứu nạn, cứu hộ không thuộc lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ được hưởng chế độ bồi dưỡng, hỗ trợ khi tham gia chữa cháy, cứu nạn, cứu hộ.
+      2. Cơ quan, tổ chức, cá nhân tham gia, phối hợp, cộng tác, hỗ trợ, giúp đỡ cơ quan nhà nước thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ có thành tích thì được khen thưởng, bị thiệt hại về tài sản thì được đền bù theo quy định của pháp luật.
+      3. Người được huy động, người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ bị tai nạn, bị thương, chết thì được hưởng chế độ theo quy định sau đây:
+      a) Người đã tham gia bảo hiểm xã hội, bảo hiểm y tế và đủ điều kiện hưởng bảo hiểm thì được chi trả chế độ từ quỹ bảo hiểm theo quy định của pháp luật;
+      b) Người chưa tham gia bảo hiểm y tế mà bị tai nạn, bị thương thì được hỗ trợ thanh toán chi phí khám bệnh, chữa bệnh; trường hợp chưa tham gia bảo hiểm xã hội nếu bị tai nạn làm suy giảm khả năng lao động theo kết luận của Hội đồng giám định y khoa thì được xét trợ cấp tùy theo mức độ suy giảm khả năng lao động; nếu chết thì thân nhân được hưởng chế độ tiền tuất, tiền mai táng phí;
+      c) Người bị thương, chết khi thực hiện nhiệm vụ thì được xem xét hưởng chế độ, chính sách như thương binh hoặc được xem xét để công nhận là liệt sĩ và hưởng các quyền theo quy định của pháp luật về ưu đãi người có công với cách mạng.
+      4. Chính phủ quy định chi tiết khoản 1 và khoản 3 Điều này.
+  utter_ho_so_ve_pccc_12:
+  - text: |
+      Căn cứ theo Điều 28, Luật số 55/2024/QH15:
+      1. Người có chức vụ cao nhất của lực lượng Công an nhân dân được phân công chỉ huy chữa cháy có mặt tại nơi xảy ra cháy là người chỉ huy chữa cháy.
+      2. Trường hợp tại nơi xảy ra cháy, lực lượng Công an nhân dân chưa đến thì người chỉ huy chữa cháy được quy định như sau:
+      a) Cháy tại cơ sở thì người đứng đầu cơ sở là người chỉ huy chữa cháy; trường hợp người đứng đầu cơ sở vắng mặt thì Đội trưởng Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở hoặc Đội trưởng Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành hoặc người được ủy quyền là người chỉ huy chữa cháy;
+      b) Cháy phương tiện giao thông đang lưu thông thì người chỉ huy phương tiện, chủ phương tiện là người chỉ huy chữa cháy; trường hợp người chỉ huy phương tiện, chủ phương tiện vắng mặt thì người điều khiển phương tiện là người chỉ huy chữa cháy;
+      c) Cháy tại thôn, tổ dân phố không thuộc các trường hợp quy định tại điểm a và điểm b khoản này thì Trưởng thôn, Tổ trưởng tổ dân phố là người chỉ huy chữa cháy; trường hợp Trưởng thôn, Tổ trưởng tổ dân phố vắng mặt thì Đội trưởng Đội dân phòng hoặc người được ủy quyền là người chỉ huy chữa cháy.
+  utter_ho_so_ve_pccc_13:
+  - text: |
+      Căn cứ điểm  khoản 3, 4,  Điều 28, Luật số 55/2024/QH15:
+      3. Người chỉ huy chữa cháy thuộc lực lượng Công an nhân dân thực hiện quyền chỉ huy bằng mệnh lệnh, chịu trách nhiệm về quyết định của mình và có các quyền sau đây:
+      a) Sử dụng lực lượng, phương tiện của cơ quan Công an thuộc phạm vi quản lý tham gia chữa cháy;
+      b) Huy động theo thẩm quyền hoặc đề nghị người có thẩm quyền huy động lực lượng, người, phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân tham gia chữa cháy theo quy định của pháp luật;
+      c) Xác định, quyết định khu vực chữa cháy, các biện pháp chữa cháy, việc sử dụng địa hình, địa vật lân cận để chữa cháy;
+      d) Cấm người và phương tiện không có nhiệm vụ vào khu vực chữa cháy;
+      đ) Quyết định việc di chuyển, phá dỡ chướng ngại vật, tài sản để cứu nạn, cứu hộ, ngăn chặn nguy cơ cháy lan theo quy định của pháp luật.
+      4. Người chỉ huy chữa cháy quy định tại khoản 2 Điều này chịu trách nhiệm về quyết định của mình và có các quyền sau đây:
+      a) Sử dụng lực lượng, phương tiện thuộc phạm vi quản lý tham gia chữa cháy;
+      b) Đề nghị người có thẩm quyền huy động lực lượng, người, phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân tham gia chữa cháy theo quy định của pháp luật;
+      c) Quyết định việc di chuyển, phá dỡ chướng ngại vật, tài sản để cứu nạn, cứu hộ, ngăn chặn nguy cơ cháy lan theo quy định của pháp luật.
+  utter_ho_so_ve_pccc_14:
+  - text: |
+      Căn cứ điểm  khoản 1,  Điều 29, Luật số 55/2024/QH15:
+      a) Tổ chức cấp cứu ngay người bị nạn; cứu trợ, giúp đỡ người bị thiệt hại ổn định đời sống;
+      b) Thực hiện các biện pháp bảo đảm vệ sinh môi trường, trật tự, an toàn xã hội;
+      c) Phục hồi kịp thời hoạt động sản xuất, kinh doanh, dịch vụ và các hoạt động khác.
+  utter_ho_so_ve_pccc_15:
+  - text: |
+      Căn cứ điểm  khoản 1,  Điều 49, Luật số 55/2024/QH15:
+      1. Nguồn tài chính bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ bao gồm:
+      a) Ngân sách nhà nước;
+      b) Nguồn thu từ bảo hiểm cháy, nổ bắt buộc trích lại cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      c) Đóng góp tự nguyện, tài trợ bằng tiền, hiện vật của cơ quan, tổ chức, cá nhân trong nước, tổ chức, cá nhân nước ngoài;
+      d) Hỗ trợ từ Quỹ phòng, chống thiên tai theo quy định của pháp luật về phòng, chống thiên tai và các quỹ hợp pháp khác;
+      đ) Nguồn tài chính huy động hợp pháp khác theo quy định của pháp luật.
+  utter_ho_so_ve_pccc_16:
+  - text: |
+      Căn cứ Khoản 1, Điều 3, Nghị định 105/NĐ-CP                                                                                                       
+      a) Quy định việc quản lý, sử dụng điện, nguồn lửa, nguồn nhiệt, thiết bị, dụng cụ sinh lửa, sinh nhiệt, chất dễ cháy, nổ;
+      b) Quy định việc quản lý, sử dụng phương tiện, thiết bị phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      c) Quy định nội dung cần thực hiện khi có cháy, nổ, tai nạn, sự cố xảy ra.
+  utter_ho_so_ve_pccc_17:
+  - text: |
+      Căn cứ Khoản 2, Điều 3, Nghị định 105/NĐ-CP                                                                                                    
+      Quy định việc bố trí, sắp xếp hàng hóa nguy hiểm về cháy, nổ trên phương tiện giao thông
+      a) Quy định việc quản lý, sử dụng điện, nguồn lửa, nguồn nhiệt, thiết bị, dụng cụ sinh lửa, sinh nhiệt, chất dễ cháy, nổ;
+      b) Quy định việc quản lý, sử dụng phương tiện, thiết bị phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      c) Quy định nội dung cần thực hiện khi có cháy, nổ, tai nạn, sự cố xảy ra.
+      d, Quy định việc bố trí, sắp xếp hàng hóa nguy hiểm về cháy, nổ trên phương tiện giao thông.
+  utter_ho_so_ve_pccc_18:
+  - text: |
+      Căn cứ Khoản 3, Điều 3, Nghị định 105/NĐ-CP:  Người đứng đầu cơ sở, chủ phương tiện giao thông ban hành hoặc tham mưu người có thẩm quyền ban hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_ho_so_ve_pccc_19:
+  - text: |
+      Căn cứ Khoản 1, Điều 15, Nghị định 105/NĐ-CP: Phương án chữa cháy, cứu nạn, cứu hộ của cơ sở do người đứng đầu cơ sở tổ chức xây dựng và phê duyệt theo Mẫu số PC06 kèm theo Nghị định này
+  utter_ho_so_ve_pccc_20:
+  - text: |
+      Căn cứ Khoản1, Điều 15, Nghị dịnh 105/NĐ-CP: Phương án chữa cháy, cứu nạn, cứu hộ của cơ sở do người đứng đầu cơ sở tổ chức xây dựng và phê duyệt theo Mẫu số PC06 kèm theo Nghị định này bảo đảm các nội dung sau đây:
+      a) Thông tin về cơ sở: tên cơ sở, địa chỉ, họ và tên người đứng đầu cơ sở, số điện thoại liên hệ, thống kê lực lượng, phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ tại chỗ của cơ sở, nguồn nước phục vụ chữa cháy trong và ngoài cơ sở, chất chữa cháy;
+      b) Tính chất, đặc điểm nguy hiểm về cháy, nổ, độc, tai nạn, sự cố; sơ đồ thể hiện đường, lối thoát nạn, vị trí trụ, bể, điểm, bến để xe chữa cháy, máy bơm chữa cháy lấy nước chữa cháy, vị trí bố trí phương tiện, thiết bị báo cháy, chữa cháy, cứu nạn, cứu hộ theo từng khu vực, hạng mục công trình trong cơ sở;
+      c) Số điện thoại của các cơ quan cần thông báo khi có tình huống cháy, tai nạn, sự cố xảy ra; 
+      d) Giả định tình huống cháy, tai nạn, sự cố xảy ra trong và ngoài giờ làm việc tại khu vực, hạng mục, công trình có nguy hiểm về cháy, nổ trong cơ sở; dự kiến việc sử dụng lực lượng, phương tiện tại chỗ, tổ chức thoát nạn, chữa cháy, cứu nạn, cứu hộ phù hợp với từng tình huống cháy, tai nạn, sự cố;
+      đ) Những vấn đề cần lưu ý để bảo đảm an toàn cho người, phương tiện khi tổ chức chữa cháy, cứu nạn, cứu hộ đối với chất, hàng hoá nguy hiểm về cháy, nổ được bảo quản, sử dụng trong cơ sở gồm: khả năng gây nổ, phát sinh khói, khí độc, nguy cơ hình thành môi trường nguy hiểm nổ gây sập đổ công trình.
+  utter_ho_so_ve_pccc_21:
+  - text: |
+      Theo Khoản 4, Điều 4 Nghị định 105/2025/NĐ-CP ngày 15/5/2025 của Chính ph quy định: Tài liệu có trong hồ sơ quy định tại khoản 2 và khoản 3 Điều này được lưu trữ dưới dạng tài liệu giấy hoặc tài liệu điện tử hoặc kết hợp tài liệu giấy và tài liệu điện tử theo quy định của pháp luật về lưu trữ.
+  utter_ho_so_ve_pccc_22:
+  - text: |
+      Phương án CC&CNCH của cơ sở được xây dựng theo mẫu PC06 và được quy định tại Nghị định 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ.
+  utter_ho_so_ve_pccc_23:
+  - text: |
+      Báo cáo kết quả thực hiện công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ của cơ sở được thực hiện theo mẫu PC04 ban hành kèm theo Nghị định 105/2025/NĐ-CP
+  utter_ho_so_ve_pccc_24:
+  - text: |
+      Biên bản tự kiểm tra về phòng cháy, chữa cháy  của cơ sở được thực hiện theo mẫu PC02 ban hành kèm theo Nghị định 105/2025/NĐ-CP
+  utter_ho_so_ve_pccc_25:
+  - text: |
+      Phiếu thông tin  của cơ sở được thực hiện theo mẫu PC01 ban hành kèm theo Nghị định 105/2025/NĐ-CP

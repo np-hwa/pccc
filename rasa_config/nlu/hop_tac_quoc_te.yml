@@ -1,0 +1,1202 @@
+version: "3.1"
+
+nlu:
+- intent: hop_tac_quoc_te_1
+  examples: |
+    - Nhà nước Việt Nam có thực hiện hợp tác quốc tế về PCCC và CNCH không?
+    - Việt Nam có tham gia hợp tác với nước ngoài trong lĩnh vực phòng cháy chữa cháy không?
+    - Cho hỏi Nhà nước có chính sách hợp tác quốc tế về PCCC và CNCH không?
+    - Xin hỏi pháp luật có quy định về việc hợp tác quốc tế trong lĩnh vực PCCC không?
+    - Theo luật PCCC và CNCH 2024, Việt Nam có thực hiện hợp tác quốc tế trong lĩnh vực này không?
+    - Việt Nam có hợp tác quốc tế về PCCC không?
+    - Vậy Nhà nước có chủ trương hợp tác với các nước về lĩnh vực cứu nạn cứu hộ không?
+    - Còn chính sách hợp tác quốc tế trong CNCH thì được quy định thế nào?
+    - Thế thì luật PCCC 2024 có điều khoản nào về hợp tác quốc tế không?
+    - nha nuoc viet nam co thuc hien hop tac quoc te ve phong chay chua chay khong
+    - viet nam co chinh sach hop tac voi nuoc ngoai trong linh vuc cnch khong
+    - phap luat co quy dinh ve hop tac quoc te trong pccc va cnch khong
+    - nha nuoc co chu truong hop tac quoc te ve phong chay chua chay khong
+    - Nhà nước Việt Nam có thực hiện hợp tác quốc tế về phòng cháy, chữa cháy và cứu nạn, cứu hộ theo luật PCCC 2024 không?
+    - Pháp luật Việt Nam có cho phép hợp tác với nước ngoài trong lĩnh vực PCCC và CNCH không?
+    - Tôi muốn biết Việt Nam có hợp tác quốc tế về PCCC và cứu nạn cứu hộ không?
+    - Hợp tác quốc tế về CNCH có được Nhà nước thực hiện không?
+    - Luật PCCC và CNCH 2024 có quy định về hợp tac quốc tế không?
+    - nha nuoc viet nam co chinh sach hop tac quoc te ve cuu nan cuu ho khong
+    - Nhà nước Việt Nam có thực hiện hợp tác quốc tế về PCCC và CNCH theo luật số 55/2024/QH15 không?
+    - Chính sách hợp tác quốc tế trong lĩnh vực phòng chái chữa cháy được quy định thế nào?
+
+- intent: hop_tac_quoc_te_2
+  examples: |
+    - Nguyên tắc tôn trọng chủ quyền trong hợp tác quốc tế về PCCC và CNCH được quy định như thế nào?
+    - Hợp tác quốc tế về PCCC có phải tuân theo nguyên tắc tôn trọng chủ quyền quốc gia không?
+    - Cho hỏi nguyên tắc tôn trọng chủ quyền áp dụng trong hợp tác quốc tế về CNCH ra sao?
+    - Xin hỏi pháp luật quy định thế nào về nguyên tắc chủ quyền trong hợp tác PCCC quốc tế?
+    - Theo luật PCCC và CNCH 2024, nguyên tắc tôn trọng chủ quyền trong hợp tác quốc tế được quy định như thế nào?
+    - Nguyên tắc chủ quyền trong hợp tác PCCC quốc tế?
+    - Vậy ngoài nguyên tắc chủ quyền thì hợp tác quốc tế về PCCC còn phải tuân thủ nguyên tắc nào?
+    - Còn nguyên tắc không can thiệp nội bộ có được áp dụng trong hợp tác PCCC quốc tế không?
+    - Thế thì nguyên tắc tôn trọng chủ quyền quốc gia trong CNCH được hiểu như thế nào?
+    - nguyen tac ton trong chu quyen trong hop tac quoc te ve pccc duoc quy dinh the nao
+    - hop tac quoc te ve cnch co phai tuan thu nguyen tac chu quyen quoc gia khong
+    - phap luat quy dinh nguyen tac chu quyen trong hop tac pccc quoc te ra sao
+    - nguyen tac ton trong chu quyen ap dung trong hop tac cnch quoc te nhu the nao
+    - Luật PCCC và CNCH 2024 quy định nguyên tắc tôn trọng chủ quyền quốc gia trong hợp tác quốc tế như thế nào?
+    - Hợp tác quốc tế về PCCC và CNCH có phải đảm bảo nguyên tắc tôn trọng chủ quyền không?
+    - Tôi muốn biết nguyên tắc tôn trọng chủ quyền trong hợp tác PCCC quốc tế được áp dụng ra sao?
+    - Nguyên tắc chủ quyền trong hợp tác phòng cháy quốc tế?
+    - Pháp luật PCCC quy định nguyên tắc tôn trọng chủ quyền trong hợp tác quốc tế thế nào?
+    - nguyen tac ton trong chu quyen quoc gia duoc ap dung trong hop tac pccc va cnch quoc te ra sao
+    - Nguyên tắc tôn trọng chủ quyền trong hợp tác quốc tế về PCCC và CNCH theo luật 55/2024/QH15?
+    - Hợp tác quôc tế về PCCC phải tuân theo nguyên tắc tôn trọng chủ quyền như thế nào?
+
+- intent: hop_tac_quoc_te_3
+  examples: |
+    - Hợp tác quốc tế về PCCC và CNCH tạo điều kiện cho những chủ thể nào?
+    - Những đối tượng nào được tạo điều kiện trong hợp tác quốc tế về PCCC và CNCH?
+    - Cho hỏi hợp tác quốc tế về CNCH tạo điều kiện cho ai tham gia?
+    - Xin hỏi luật PCCC 2024 quy định những chủ thể nào được hưởng lợi từ hợp tác quốc tế?
+    - Theo pháp luật, hợp tác quốc tế về PCCC tạo điều kiện cho những tổ chức, cá nhân nào?
+    - Hợp tác PCCC quốc tế tạo điều kiện cho ai?
+    - Vậy ngoài các cơ quan nhà nước thì tổ chức tư nhân có được tạo điều kiện trong hợp tác PCCC quốc tế không?
+    - Còn cá nhân có được tạo điều kiện tham gia hợp tác quốc tế về CNCH không?
+    - Thế thì những chủ thể nào được quy định trong hợp tác quốc tế về PCCC theo luật 2024?
+    - hop tac quoc te ve pccc tao dieu kien cho nhung chu the nao
+    - nhung doi tuong nao duoc tao dieu kien trong hop tac quoc te ve cnch
+    - luat pccc 2024 quy dinh nhung to chuc ca nhan nao duoc tao dieu kien hop tac quoc te
+    - hop tac quoc te ve phong chay chua chay tao dieu kien cho ai tham gia
+    - Hợp tác quốc tế về PCCC và CNCH theo luật 2024 tạo điều kiện cho những chủ thể nào tham gia?
+    - Pháp luật quy định hợp tác quốc tế về PCCC tạo điều kiện cho những đối tượng nào?
+    - Tôi muốn biết các chủ thể được tạo điều kiện trong hợp tác quốc tế về PCCC và CNCH là ai?
+    - Chủ thể được tạo điều kiện trong hợp tác PCCC quốc tế?
+    - Luật PCCC và CNCH 2024 quy định hợp tác quốc tế tạo điều kiện cho chủ thể nào?
+    - nhung chu the nao duoc tao dieu kien trong hop tac quoc te ve pccc va cnch theo luat 2024
+    - Hợp tác quốc tế về PCCC và CNCH tạo điều kiện cho những chủ thể nào theo luật số 55/2024/QH15?
+    - Hợp tác quốc tế về PCCC tạo diều kiện cho những chủ thể nào?
+
+- intent: hop_tac_quoc_te_4
+  examples: |
+    - Nội dung phát triển trong hợp tác quốc tế về PCCC và CNCH được quy định ra sao?
+    - Hợp tác quốc tế về PCCC và CNCH bao gồm những nội dung phát triển nào?
+    - Cho hỏi pháp luật quy định nội dung phát triển trong hợp tác quốc tế về CNCH như thế nào?
+    - Xin hỏi luật PCCC 2024 quy định những nội dung phát triển nào trong hợp tác quốc tế?
+    - Theo quy định, nội dung phát triển của hợp tác quốc tế về PCCC và CNCH gồm những gì?
+    - Nội dung phát triển trong hợp tác PCCC quốc tế?
+    - Vậy ngoài các nội dung phát triển đã quy định thì có thể bổ sung thêm không?
+    - Còn nội dung nào khác được quy định trong hợp tác quốc tế về CNCH không?
+    - Thế thì các lĩnh vực phát triển trong hợp tác PCCC quốc tế theo luật 2024 là gì?
+    - noi dung phat trien trong hop tac quoc te ve pccc va cnch duoc quy dinh ra sao
+    - hop tac quoc te ve pccc bao gom nhung noi dung phat trien nao
+    - luat pccc 2024 quy dinh noi dung phat trien nao trong hop tac quoc te ve cnch
+    - cac linh vuc phat trien trong hop tac quoc te ve phong chay chua chay la gi
+    - Luật PCCC và CNCH 2024 quy định nội dung phát triển trong hợp tác quốc tế gồm những gì?
+    - Pháp luật quy định những nội dung phát triển nào được đề cập trong hợp tác quốc tế về PCCC?
+    - Tôi cần biết nội dung phát triển trong hợp tác quốc tế về PCCC và CNCH theo luật 2024?
+    - Các nội dung phát triển trong hợp tác PCCC quốc tế gồm gì?
+    - Nội dung phát triển của hợp tác quốc tế về PCCC và CNCH theo luật số 55/2024/QH15?
+    - noi dung phat trien cua hop tac quoc te ve pccc va cnch theo luat 2024 la gi
+    - Hợp tác quôc tế về PCCC và CNCH có những nội dung phát triển nào được quy định?
+    - Những nội dung phát triễn trong hợp tác quốc tế về PCCC và CNCH được quy định thế nào?
+
+- intent: hop_tac_quoc_te_5
+  examples: |
+    - Những hoạt động nào được ưu tiên trong hợp tác quốc tế về PCCC và CNCH?
+    - Hợp tác quốc tế về PCCC ưu tiên thực hiện những hoạt động nào?
+    - Cho hỏi luật PCCC 2024 quy định ưu tiên những hoạt động gì trong hợp tác quốc tế về CNCH?
+    - Xin hỏi trong hợp tác quốc tế về PCCC thì hoạt động nào được ưu tiên theo pháp luật?
+    - Theo quy định, những lĩnh vực hoạt động nào được ưu tiên trong hợp tác PCCC quốc tế?
+    - Ưu tiên hoạt động nào trong hợp tác PCCC quốc tế?
+    - Vậy ngoài các hoạt động được ưu tiên thì còn hoạt động nào khác không?
+    - Còn tiêu chí để xác định hoạt động ưu tiên trong hợp tác PCCC quốc tế là gì?
+    - Thế thì các hoạt động được ưu tiên trong hợp tác CNCH quốc tế gồm những gì?
+    - nhung hoat dong nao duoc uu tien trong hop tac quoc te ve pccc va cnch
+    - hop tac quoc te ve pccc uu tien thuc hien nhung hoat dong nao
+    - luat pccc 2024 quy dinh uu tien nhung hoat dong gi trong hop tac quoc te
+    - cac hoat dong duoc uu tien trong hop tac quoc te ve phong chay chua chay la gi
+    - Luật PCCC và CNCH 2024 quy định ưu tiên những hoạt động nào trong hợp tác quốc tế?
+    - Pháp luật quy định những hoạt động nào được ưu tiên trong hợp tác quốc tế về PCCC?
+    - Tôi muốn biết các hoạt động được ưu tiên trong hợp tác PCCC và CNCH quốc tế là gì?
+    - Hoạt động ưu tiên trong hợp tác PCCC quốc tế?
+    - Những hoạt động ưu tiên trong hợp tác quốc tế PCCC và CNCH theo luật 55/2024/QH15?
+    - nhung hoat dong uu tien trong hop tac quoc te ve pccc va cnch theo luat 2024
+    - Hợp tác quốc tế về PCCC và CNCH ưu tiên những hoạt đông nào theo pháp luật?
+    - Những hoạt động được ưu tien trong hợp tác quốc tế về PCCC và CNCH là gì?
+
+- intent: hop_tac_quoc_te_6
+  examples: |
+    - Hợp tác quốc tế về PCCC và CNCH có bao gồm việc trao đổi thông tin không?
+    - Trao đổi thông tin có được quy định là một nội dung của hợp tác quốc tế về PCCC không?
+    - Cho hỏi hợp tác quốc tế về CNCH có hoạt động trao đổi thông tin không?
+    - Xin hỏi luật PCCC 2024 có quy định trao đổi thông tin trong hợp tác quốc tế không?
+    - Theo pháp luật, hợp tác quốc tế về PCCC có bao gồm nội dung trao đổi thông tin không?
+    - Hợp tác PCCC quốc tế có trao đổi thông tin không?
+    - Vậy việc trao đổi thông tin trong hợp tác PCCC quốc tế được thực hiện như thế nào?
+    - Còn thông tin nào được phép trao đổi trong hợp tác quốc tế về CNCH?
+    - Thế thì trao đổi thông tin về PCCC với nước ngoài có được luật 2024 quy định không?
+    - hop tac quoc te ve pccc co bao gom viec trao doi thong tin khong
+    - trao doi thong tin co duoc quy dinh la noi dung hop tac quoc te ve cnch khong
+    - luat pccc 2024 co quy dinh trao doi thong tin trong hop tac quoc te khong
+    - hop tac quoc te ve phong chay chua chay co hoat dong trao doi thong tin khong
+    - Luật PCCC và CNCH 2024 có quy định trao đổi thông tin là nội dung của hợp tác quốc tế không?
+    - Pháp luật quy định hợp tác quốc tế về PCCC có bao gồm trao đổi thông tin không?
+    - Tôi muốn biết hợp tác quốc tế về PCCC và CNCH có quy định về trao đổi thông tin không?
+    - Trao đổi thông tin trong hợp tác PCCC quốc tế?
+    - Hợp tác quốc tế về PCCC và CNCH có bao gồm trao đổi thông tin theo luật 55/2024/QH15?
+    - hop tac quoc te ve pccc va cnch co bao gom noi dung trao doi thong tin khong
+    - Hợp tác quôc tế về PCCC có nội dung trao đổi thông tin theo quy định không?
+    - Hợp tác quốc tế về PCCC và CNCH có bao gồm việc trao đỗi thông tin không?
+
+- intent: hop_tac_quoc_te_7
+  examples: |
+    - Hợp tác quốc tế có bao gồm hỗ trợ chữa cháy và cứu nạn không?
+    - Hỗ trợ chữa cháy và CNCH có được quy định là nội dung hợp tác quốc tế không?
+    - Cho hỏi hợp tác quốc tế về PCCC có bao gồm việc hỗ trợ lực lượng chữa cháy không?
+    - Xin hỏi luật PCCC 2024 có quy định hỗ trợ cứu nạn cứu hộ trong hợp tác quốc tế không?
+    - Theo pháp luật, hợp tác quốc tế về CNCH có bao gồm nội dung hỗ trợ chữa cháy không?
+    - Hợp tác PCCC quốc tế có hỗ trợ chữa cháy không?
+    - Vậy hỗ trợ chữa cháy trong hợp tác quốc tế được thực hiện theo quy trình nào?
+    - Còn hỗ trợ cứu nạn cứu hộ trong hợp tác quốc tế thì được quy định thế nào?
+    - Thế thì nội dung hỗ trợ trong hợp tác quốc tế về PCCC và CNCH gồm những gì?
+    - hop tac quoc te ve pccc co bao gom ho tro chua chay va cuu nan khong
+    - ho tro chua chay co duoc quy dinh la noi dung hop tac quoc te ve cnch khong
+    - luat pccc 2024 co quy dinh ho tro cuu nan cuu ho trong hop tac quoc te khong
+    - hop tac quoc te ve phong chay chua chay co noi dung ho tro luc luong chua chay khong
+    - Luật PCCC và CNCH 2024 có quy định hỗ trợ chữa cháy và cứu nạn là nội dung hợp tác quốc tế không?
+    - Pháp luật có quy định hỗ trợ chữa cháy và CNCH trong khuôn khổ hợp tác quốc tế không?
+    - Tôi muốn biết hợp tác quốc tế về PCCC có bao gồm nội dung hỗ trợ cứu nạn cứu hộ không?
+    - Hỗ trợ chữa cháy trong hợp tác PCCC quốc tế?
+    - Hợp tác quốc tế về PCCC có bao gồm hỗ trợ chữa cháy và cứu nạn theo luật 55/2024/QH15?
+    - hop tac quoc te co bao gom noi dung ho tro chua chay va cuu nan cuu ho khong
+    - Hợp tác quôc tế về PCCC có nội dung hỗ trợ chữa cháy và cứu nạn không?
+    - Hợp tác quốc tế về PCCC có bao gồm hỗ trợ chưa cháy và cứu nạn không?
+
+- intent: hop_tac_quoc_te_8
+  examples: |
+    - Việc đào tạo, huấn luyện và chuyển giao công nghệ trong hợp tác quốc tế về PCCC được quy định như thế nào?
+    - Hợp tác quốc tế về PCCC có bao gồm đào tạo huấn luyện và chuyển giao công nghệ không?
+    - Cho hỏi luật PCCC 2024 quy định về đào tạo và chuyển giao công nghệ trong hợp tác quốc tế như thế nào?
+    - Xin hỏi chuyển giao công nghệ PCCC trong hợp tác quốc tế được pháp luật quy định ra sao?
+    - Theo quy định, đào tạo huấn luyện trong hợp tác quốc tế về CNCH được thực hiện thế nào?
+    - Đào tạo và chuyển giao công nghệ PCCC trong hợp tác quốc tế?
+    - Vậy chuyển giao công nghệ PCCC trong hợp tác quốc tế được thực hiện theo hình thức nào?
+    - Còn đào tạo nhân lực PCCC trong khuôn khổ hợp tác quốc tế được quy định thế nào?
+    - Thế thì nội dung huấn luyện và chuyển giao công nghệ trong hợp tác PCCC quốc tế gồm gì?
+    - dao tao huan luyen va chuyen giao cong nghe trong hop tac quoc te ve pccc duoc quy dinh the nao
+    - hop tac quoc te ve pccc co bao gom dao tao huan luyen va chuyen giao cong nghe khong
+    - luat pccc 2024 quy dinh ve chuyen giao cong nghe trong hop tac quoc te ve cnch ra sao
+    - noi dung dao tao nhan luc pccc trong hop tac quoc te duoc quy dinh nhu the nao
+    - Luật PCCC và CNCH 2024 quy định về đào tạo, huấn luyện và chuyển giao công nghệ trong hợp tác quốc tế như thế nào?
+    - Pháp luật quy định nội dung đào tạo và chuyển giao công nghệ PCCC trong hợp tác quốc tế ra sao?
+    - Tôi muốn biết việc đào tạo và chuyển giao công nghệ trong hợp tác PCCC quốc tế được quy định thế nào?
+    - Chuyển giao công nghệ PCCC trong hợp tác quốc tế?
+    - Đào tạo huấn luyện và chuyển giao công nghệ PCCC trong hợp tác quốc tế theo luật 55/2024/QH15?
+    - dao tao huan luyen chuyen giao cong nghe pccc trong hop tac quoc te duoc quy dinh ra sao
+    - Hợp tác quôc tế về PCCC có nội dung đào tạo huấn luyện và chuyển giao công nghệ không?
+    - Việc đào tạo, huấn luyện và chuyển giao công nghẹ trong hợp tác PCCC quốc tế được quy định thế nào?
+
+- intent: hop_tac_quoc_te_9
+  examples: |
+    - Hợp tác quốc tế về PCCC và CNCH có bao gồm xây dựng hạ tầng và trang bị phương tiện không?
+    - Xây dựng hạ tầng và trang bị phương tiện PCCC có được quy định trong hợp tác quốc tế không?
+    - Cho hỏi hợp tác quốc tế về CNCH có bao gồm nội dung đầu tư xây dựng hạ tầng không?
+    - Xin hỏi luật PCCC 2024 có quy định trang bị phương tiện trong hợp tác quốc tế không?
+    - Theo pháp luật, hợp tác quốc tế về PCCC có bao gồm xây dựng cơ sở hạ tầng không?
+    - Hợp tác PCCC quốc tế có trang bị phương tiện không?
+    - Vậy xây dựng hạ tầng PCCC trong hợp tác quốc tế được thực hiện theo hình thức nào?
+    - Còn trang bị phương tiện chữa cháy trong hợp tác quốc tế được quy định ra sao?
+    - Thế thì nội dung xây dựng hạ tầng và trang bị phương tiện trong hợp tác PCCC quốc tế là gì?
+    - hop tac quoc te ve pccc co bao gom xay dung ha tang va trang bi phuong tien khong
+    - xay dung ha tang va trang bi phuong tien pccc co duoc quy dinh trong hop tac quoc te khong
+    - luat pccc 2024 co quy dinh trang bi phuong tien trong hop tac quoc te ve cnch khong
+    - noi dung dau tu xay dung ha tang pccc trong hop tac quoc te duoc quy dinh the nao
+    - Luật PCCC và CNCH 2024 có quy định xây dựng hạ tầng và trang bị phương tiện trong hợp tác quốc tế không?
+    - Pháp luật quy định về xây dựng hạ tầng và trang bị phương tiện PCCC trong hợp tác quốc tế ra sao?
+    - Tôi muốn biết hợp tác quốc tế về PCCC có bao gồm nội dung xây dựng hạ tầng không?
+    - Trang bị phương tiện PCCC trong hợp tác quốc tế?
+    - Hợp tác quốc tế về PCCC có bao gồm xây dựng hạ tầng và trang bị phương tiện theo luật 55/2024/QH15?
+    - hop tac quoc te ve pccc va cnch co noi dung xay dung ha tang va trang bi phuong tien khong
+    - Hợp tác quôc tế về PCCC có xây dựng hạ tầng và trang bị phương tiện không?
+    - Hợp tác quốc tế về PCCC và CNCH có bao gồm xây dựng hạ tầng và trang bị phương tiện không?
+
+- intent: hop_tac_quoc_te_10
+  examples: |
+    - Cơ quan nào chủ trì thực hiện hợp tác quốc tế về PCCC và CNCH?
+    - Ai là đơn vị chủ trì trong hợp tác quốc tế về phòng cháy chữa cháy?
+    - Cho hỏi pháp luật quy định cơ quan nào chịu trách nhiệm chủ trì hợp tác quốc tế về PCCC?
+    - Xin hỏi theo luật PCCC 2024 thì cơ quan nào đầu mối thực hiện hợp tác quốc tế về CNCH?
+    - Theo quy định, đơn vị nào được giao chủ trì hợp tác quốc tế trong lĩnh vực PCCC và CNCH?
+    - Cơ quan chủ trì hợp tác PCCC quốc tế là gì?
+    - Vậy cơ quan chủ trì hợp tác quốc tế về PCCC có phải phối hợp với bộ ngành nào không?
+    - Còn trách nhiệm của cơ quan chủ trì hợp tác quốc tế về CNCH là gì?
+    - Thế thì ai đứng đầu thực hiện hợp tác quốc tế trong lĩnh vực phòng cháy chữa cháy?
+    - co quan nao chu tri thuc hien hop tac quoc te ve pccc va cnch
+    - don vi nao chiu trach nhiem chu tri hop tac quoc te ve phong chay chua chay
+    - luat pccc 2024 quy dinh co quan nao dau moi thuc hien hop tac quoc te ve cnch
+    - ai la co quan chu tri trong hop tac quoc te ve pccc theo quy dinh
+    - Luật PCCC và CNCH 2024 quy định cơ quan nào chủ trì thực hiện hợp tác quốc tế trong lĩnh vực này?
+    - Pháp luật quy định đơn vị nào chịu trách nhiệm chủ trì hợp tác quốc tế về PCCC và CNCH?
+    - Tôi muốn biết cơ quan nào được giao chủ trì hợp tác quốc tế về PCCC theo luật 2024?
+    - Ai chủ trì hợp tác PCCC quốc tế?
+    - Cơ quan chủ trì hợp tác quốc tế về PCCC và CNCH theo luật số 55/2024/QH15 là gì?
+    - co quan nao duoc giao chu tri thuc hien hop tac quoc te ve pccc va cnch
+    - Cơ quan nào chủ trì thực hiện hợp tác quôc tế về PCCC và CNCH theo pháp luật?
+    - Cơ quan nào chủ trì thực hiện hợp tác quốc tế về PCCC và CNCH theo luật 2024?
+
+- intent: hop_tac_quoc_te_11
+  examples: |
+    - Lực lượng Cảnh sát PCCC và CNCH có được phép huy động cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam khi có tình huống CNCH không?
+    - Cảnh sát PCCC có quyền huy động cơ quan ngoại giao tham gia cứu nạn cứu hộ không?
+    - Cho hỏi lực lượng PCCC Việt Nam có được phép điều động cơ quan đại diện ngoại giao khi có tình huống CNCH không?
+    - Xin hỏi luật PCCC 2024 có cho phép huy động cơ quan lãnh sự tham gia cứu nạn cứu hộ không?
+    - Theo pháp luật, cảnh sát PCCC có được huy động tổ chức quốc tế tại Việt Nam khi CNCH không?
+    - Cảnh sát PCCC có huy động được cơ quan ngoại giao không?
+    - Vậy quy trình huy động cơ quan ngoại giao khi có tình huống CNCH được thực hiện ra sao?
+    - Còn điều kiện để huy động cơ quan đại diện lãnh sự tham gia cứu nạn là gì?
+    - Thế thì lực lượng CNCH có thể huy động tổ chức quốc tế tại Việt Nam trong những trường hợp nào?
+    - canh sat pccc co duoc phep huy dong co quan ngoai giao lanh su khi co tinh huong cnch khong
+    - luc luong pccc viet nam co quyen dieu dong co quan dai dien lanh su tham gia cuu nan khong
+    - luat pccc 2024 co cho phep huy dong to chuc quoc te tai viet nam khi cnch khong
+    - canh sat cnch co the huy dong co quan dai dien ngoai giao khi can cuu nan cuu ho khong
+    - Lực lượng Cảnh sát PCCC và CNCH có được phép huy động cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam tham gia CNCH không?
+    - Pháp luật có cho phép cảnh sát PCCC huy động cơ quan ngoại giao khi có tình huống cứu nạn không?
+    - Tôi muốn biết lực lượng CNCH có được phép huy động cơ quan lãnh sự nước ngoài tại Việt Nam không?
+    - Huy động cơ quan ngoại giao khi có CNCH được không?
+    - Lực lượng PCCC có quyền huy động cơ quan đại diện ngoại giao khi CNCH theo luật 55/2024/QH15?
+    - luc luong canh sat pccc co duoc huy dong co quan dai dien to chuc quoc te khi co tinh huong cnch khong
+    - Lực lượng Cảnh sát PCCC có được huy động cơ quan đại diẹn ngoại giao khi có tình huống CNCH không?
+    - Canh sat PCCC và CNCH có được phép huy động cơ quan đại diện ngoại giao tham gia cứu nạn không?
+
+- intent: hop_tac_quoc_te_12
+  examples: |
+    - Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có được lực lượng Cảnh sát PCCC và CNCH Việt Nam huấn luyện nghiệp vụ không?
+    - Cảnh sát PCCC Việt Nam có huấn luyện nghiệp vụ PCCC cho cơ quan ngoại giao tại Việt Nam không?
+    - Cho hỏi cơ quan đại diện lãnh sự tại Việt Nam có được huấn luyện PCCC và CNCH không?
+    - Xin hỏi lực lượng Cảnh sát PCCC Việt Nam có thực hiện huấn luyện cho tổ chức quốc tế không?
+    - Theo pháp luật, tổ chức quốc tế tại Việt Nam có nhu cầu huấn luyện PCCC thì có được đáp ứng không?
+    - Cơ quan ngoại giao có được huấn luyện PCCC không?
+    - Vậy cơ quan nào thực hiện huấn luyện PCCC cho cơ quan đại diện ngoại giao tại Việt Nam?
+    - Còn điều kiện để cơ quan lãnh sự được huấn luyện nghiệp vụ PCCC là gì?
+    - Thế thì cơ quan đại diện ngoại giao có thể đề nghị huấn luyện PCCC và CNCH không?
+    - co quan dai dien ngoai giao lanh su to chuc quoc te co duoc canh sat pccc huan luyen nghiep vu khong
+    - canh sat pccc viet nam co huan luyen nghiep vu phong chay chua chay cho co quan ngoai giao khong
+    - to chuc quoc te tai viet nam co duoc huan luyen pccc va cnch khong
+    - luc luong pccc viet nam co thuc hien huan luyen cho lanh su quan nuoc ngoai tai viet nam khong
+    - Lực lượng Cảnh sát PCCC và CNCH Việt Nam có thực hiện huấn luyện nghiệp vụ PCCC cho cơ quan đại diện ngoại giao, lãnh sự và tổ chức quốc tế tại Việt Nam không?
+    - Pháp luật có quy định cảnh sát PCCC huấn luyện nghiệp vụ cho cơ quan ngoại giao tại Việt Nam không?
+    - Tôi muốn biết cơ quan lãnh sự nước ngoài có được lực lượng PCCC Việt Nam huấn luyện không?
+    - Huấn luyện PCCC cho cơ quan ngoại giao tại Việt Nam?
+    - Cơ quan đại diện ngoại giao tại Việt Nam có được huấn luyện PCCC và CNCH theo luật 55/2024/QH15?
+    - co quan lanh su nuoc ngoai tai viet nam co duoc huan luyen nghiep vu pccc va cnch khong
+    - Lực lượng Cảnh sát PCCC có huấn luyện nghiệp vụ cho cơ quan đại diện ngọai giao tại Việt Nam không?
+    - Cơ quan đại diện ngoại giao tại Việt Nam có nhu cầu huấn luyện PCCC thì có được Cảnh sát PCCC huấn luyện không?
+
+- intent: hop_tac_quoc_te_13
+  examples: |
+    - Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam được huấn luyện nghiệp vụ PCCC và CNCH những nội dung gì?
+    - Nội dung huấn luyện PCCC cho cơ quan ngoại giao tại Việt Nam gồm những gì?
+    - Cho hỏi chương trình huấn luyện PCCC và CNCH cho cơ quan lãnh sự gồm nội dung gì?
+    - Xin hỏi luật PCCC 2024 quy định nội dung huấn luyện cho tổ chức quốc tế tại Việt Nam là gì?
+    - Theo quy định, cơ quan đại diện ngoại giao tại Việt Nam được huấn luyện những nội dung PCCC nào?
+    - Nội dung huấn luyện PCCC cho cơ quan ngoại giao?
+    - Vậy nội dung huấn luyện CNCH cho cơ quan lãnh sự có gì khác so với tổ chức trong nước không?
+    - Còn ngoài nội dung bắt buộc thì cơ quan ngoại giao có được yêu cầu huấn luyện thêm không?
+    - Thế thì nội dung cụ thể trong chương trình huấn luyện PCCC cho tổ chức quốc tế là gì?
+    - noi dung huan luyen pccc va cnch cho co quan dai dien ngoai giao tai viet nam gom gi
+    - chuong trinh huan luyen phong chay chua chay cho lanh su quan gom nhung noi dung gi
+    - luat pccc 2024 quy dinh noi dung huan luyen cho to chuc quoc te tai viet nam la gi
+    - co quan ngoai giao tai viet nam duoc huan luyen nhung noi dung pccc nao
+    - Luật PCCC và CNCH 2024 quy định nội dung huấn luyện PCCC cho cơ quan đại diện ngoại giao và tổ chức quốc tế tại Việt Nam là gì?
+    - Pháp luật quy định nội dung huấn luyện nghiệp vụ PCCC cho cơ quan lãnh sự tại Việt Nam gồm những gì?
+    - Tôi muốn biết cơ quan đại diện ngoại giao tại Việt Nam được huấn luyện nội dung PCCC gì?
+    - Chương trình huấn luyện PCCC cho cơ quan ngoại giao?
+    - Nội dung huấn luyện PCCC và CNCH cho cơ quan đại diện ngoại giao theo luật 55/2024/QH15?
+    - noi dung huan luyen nghiep vu pccc cho co quan lanh su va to chuc quoc te tai viet nam
+    - Cơ quan đại diện ngoại giao tại Việt Nam được huấn luyện nội dung gì về PCCC và CNCH?
+    - Cơ quan đại diện ngoại giao tại Việt Nam được huấn luyện nội dung PCCC và CNCH gì theo quy định?
+
+- intent: hop_tac_quoc_te_14
+  examples: |
+    - Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có được đóng góp tài chính cho hoạt động PCCC và CNCH không?
+    - Cơ quan ngoại giao tại Việt Nam có thể đóng góp nguồn tài chính cho PCCC không?
+    - Cho hỏi luật PCCC 2024 có cho phép tổ chức quốc tế đóng góp tài chính bảo đảm cho PCCC không?
+    - Xin hỏi cơ quan đại diện lãnh sự có được đóng góp kinh phí cho hoạt động cứu nạn cứu hộ không?
+    - Theo pháp luật, tổ chức quốc tế tại Việt Nam có được đóng góp tài chính cho PCCC không?
+    - Cơ quan ngoại giao có đóng góp tài chính PCCC được không?
+    - Vậy việc đóng góp tài chính của cơ quan ngoại giao cho PCCC được thực hiện theo thủ tục nào?
+    - Còn mức đóng góp tài chính tối đa của tổ chức quốc tế cho PCCC là bao nhiêu?
+    - Thế thì cơ quan đại diện lãnh sự có thể đóng góp tài chính cho CNCH không?
+    - co quan dai dien ngoai giao lanh su co duoc dong gop tai chinh cho hoat dong pccc va cnch khong
+    - to chuc quoc te tai viet nam co the dong gop kinh phi bao dam cho hoat dong pccc khong
+    - luat pccc 2024 co cho phep co quan lanh su dong gop tai chinh cho cuu nan cuu ho khong
+    - co quan ngoai giao tai viet nam co duoc dong gop nguon tai chinh cho pccc khong
+    - Luật PCCC và CNCH 2024 có quy định cho phép cơ quan đại diện ngoại giao đóng góp tài chính cho PCCC không?
+    - Pháp luật có quy định cơ quan lãnh sự và tổ chức quốc tế được đóng góp tài chính cho PCCC không?
+    - Tôi muốn biết tổ chức quốc tế tại Việt Nam có được đóng góp kinh phí cho hoạt động PCCC không?
+    - Đóng góp tài chính PCCC của cơ quan ngoại giao?
+    - Cơ quan ngoại giao có được đóng góp tài chính bảo đảm PCCC và CNCH theo luật 55/2024/QH15?
+    - co quan dai dien ngoai giao co the dong gop nguon tai chinh bao dam cho hoat dong cnch khong
+    - Cơ quan đại diện ngoại giao tại Việt Nam có được đóng góp tài chính cho PCCC và CNCH không?
+    - Cơ quan đại diện ngoại giao tại Việt Nam có được đóng góp nguồn tài chính bảo đảm PCCC không?
+
+- intent: hop_tac_quoc_te_15
+  examples: |
+    - Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có được đầu tư, tài trợ cho hoạt động PCCC và CNCH không?
+    - Cơ quan ngoại giao có thể đầu tư hoặc tài trợ cho hoạt động phòng cháy chữa cháy không?
+    - Cho hỏi luật PCCC 2024 có cho phép tổ chức quốc tế tài trợ cho hoạt động CNCH không?
+    - Xin hỏi cơ quan đại diện lãnh sự có được đầu tư, đóng góp cho PCCC tại Việt Nam không?
+    - Theo pháp luật, cơ quan ngoại giao tại Việt Nam có được tài trợ cho hoạt động PCCC không?
+    - Cơ quan ngoại giao có tài trợ PCCC được không?
+    - Vậy hình thức đầu tư tài trợ của tổ chức quốc tế cho PCCC được pháp luật quy định thế nào?
+    - Còn thủ tục để cơ quan lãnh sự đầu tư cho hoạt động CNCH là gì?
+    - Thế thì cơ quan đại diện ngoại giao có thể tài trợ thiết bị PCCC không?
+    - co quan dai dien ngoai giao lanh su co duoc dau tu tai tro cho hoat dong pccc va cnch khong
+    - to chuc quoc te tai viet nam co the tai tro cho hoat dong phong chay chua chay khong
+    - luat pccc 2024 co cho phep co quan ngoai giao dau tu dong gop cho pccc khong
+    - co quan lanh su nuoc ngoai tai viet nam co duoc tai tro cho hoat dong cnch khong
+    - Luật PCCC và CNCH 2024 có quy định cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế được đầu tư tài trợ cho PCCC không?
+    - Pháp luật có cho phép tổ chức quốc tế tại Việt Nam đầu tư, tài trợ cho hoạt động PCCC và CNCH không?
+    - Tôi muốn biết cơ quan lãnh sự có được đầu tư hoặc tài trợ cho PCCC tại Việt Nam không?
+    - Tài trợ đầu tư PCCC của cơ quan ngoại giao?
+    - Cơ quan ngoại giao có được đầu tư tài trợ cho PCCC và CNCH theo luật 55/2024/QH15?
+    - co quan dai dien ngoai giao co duoc dau tu tai tro cho hoat dong pccc va cnch tai viet nam khong
+    - Cơ quan đại diện ngoại giao có được đầu tư, tài trợ cho hoạt động PCCC và CNCH không?
+    - Cơ quan đại diện ngoại giao có được đầu tư, tài trợ, đóng góp cho hoạt đông PCCC và CNCH không?
+
+- intent: hop_tac_quoc_te_16
+  examples: |
+    - Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có được đầu tư, tài trợ, tham gia hoạt động khoa học và công nghệ trong PCCC và CNCH không?
+    - Cơ quan ngoại giao tại Việt Nam có thể tham gia hoạt động khoa học công nghệ PCCC không?
+    - Cho hỏi tổ chức quốc tế có được đầu tư vào nghiên cứu khoa học PCCC tại Việt Nam không?
+    - Xin hỏi luật PCCC 2024 có cho phép cơ quan lãnh sự tài trợ cho hoạt động công nghệ PCCC không?
+    - Theo pháp luật, tổ chức quốc tế tại Việt Nam có được tham gia nghiên cứu khoa học CNCH không?
+    - Cơ quan ngoại giao có tham gia khoa học công nghệ PCCC được không?
+    - Vậy hình thức tham gia khoa học công nghệ PCCC của cơ quan ngoại giao được quy định thế nào?
+    - Còn điều kiện để tổ chức quốc tế tài trợ nghiên cứu công nghệ CNCH là gì?
+    - Thế thì cơ quan đại diện lãnh sự có được đầu tư vào công nghệ chữa cháy không?
+    - co quan dai dien ngoai giao lanh su co duoc dau tu tai tro tham gia khoa hoc cong nghe pccc khong
+    - to chuc quoc te tai viet nam co the tham gia nghien cuu khoa hoc cong nghe cnch khong
+    - luat pccc 2024 co cho phep co quan ngoai giao tai tro nghien cuu cong nghe pccc khong
+    - co quan lanh su nuoc ngoai co duoc dau tu vao hoat dong khoa hoc cong nghe cnch khong
+    - Luật PCCC và CNCH 2024 có quy định cơ quan đại diện ngoại giao được tham gia hoạt động khoa học công nghệ trong PCCC không?
+    - Pháp luật có cho phép tổ chức quốc tế tài trợ và tham gia nghiên cứu khoa học công nghệ PCCC không?
+    - Tôi muốn biết cơ quan lãnh sự tại Việt Nam có được đầu tư tài trợ cho khoa học công nghệ CNCH không?
+    - Tài trợ khoa học công nghệ PCCC của cơ quan ngoại giao?
+    - Cơ quan ngoại giao có được tham gia hoạt động khoa học công nghệ PCCC theo luật 55/2024/QH15?
+    - co quan ngoai giao co duoc dau tu tai tro tham gia hoat dong khoa hoc cong nghe trong pccc va cnch khong
+    - Cơ quan đại diện ngoại giao có được đầu tư, tài trợ tham gia hoạt động khoa học công nghệ PCCC không?
+    - Cơ quan đại diện ngoại giao có được tài trợ, tham gia hoạt đông khoa học và công nghệ trong PCCC không?
+
+- intent: hop_tac_quoc_te_17
+  examples: |
+    - Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế được huy động CNCH có được ưu tiên trên phương tiện giao thông công cộng không?
+    - Khi được huy động cứu nạn cứu hộ, cơ quan ngoại giao có được ưu tiên đi trên phương tiện giao thông không?
+    - Cho hỏi luật PCCC có quy định ưu tiên giao thông cho tổ chức quốc tế khi tham gia CNCH không?
+    - Xin hỏi cơ quan đại diện lãnh sự khi được huy động CNCH có được ưu tiên trên đường không?
+    - Theo pháp luật, tổ chức quốc tế khi tham gia cứu nạn có được ưu tiên phương tiện giao thông không?
+    - Tổ chức quốc tế CNCH có được ưu tiên giao thông không?
+    - Vậy quyền ưu tiên giao thông của cơ quan ngoại giao khi CNCH được thực hiện thế nào?
+    - Còn ngoài ưu tiên giao thông thì cơ quan được huy động CNCH có quyền ưu đãi nào khác không?
+    - Thế thì điều kiện để được hưởng ưu tiên giao thông khi tham gia CNCH là gì?
+    - co quan ngoai giao lanh su to chuc quoc te duoc huy dong cnch co duoc uu tien tren phuong tien giao thong khong
+    - khi duoc huy dong cuu nan cuu ho co quan ngoai giao co duoc uu tien di tren duong khong
+    - luat pccc co quy dinh uu tien giao thong cho to chuc quoc te khi tham gia cnch khong
+    - co quan dai dien lanh su khi tham gia cnch co duoc uu tien tren phuong tien giao thong cong cong khong
+    - Luật PCCC và CNCH 2024 quy định cơ quan ngoại giao được huy động CNCH có được ưu tiên giao thông không?
+    - Pháp luật có quy định ưu tiên giao thông cho cơ quan đại diện ngoại giao khi tham gia cứu nạn cứu hộ không?
+    - Tôi muốn biết tổ chức quốc tế khi được huy động CNCH có được ưu tiên phương tiện giao thông không?
+    - Ưu tiên giao thông cho cơ quan ngoại giao khi CNCH?
+    - Cơ quan ngoại giao được huy động CNCH có ưu tiên giao thông theo luật 55/2024/QH15?
+    - co quan lanh su duoc huy dong cnch co duoc uu tien di tren phuong tien giao thong cong cong khong
+    - Cơ quan ngoại giao được huy động CNCH có được ưu tiên trên phương tiện giao thông công cộng không?
+    - Cơ quan đại diện ngoại giao được huy động CNCH có được ưu tiên khi đi trên phương tiên giao thông không?
+
+- intent: hop_tac_quoc_te_18
+  examples: |
+    - Chính phủ quy định thủ tục huy động cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tham gia cứu nạn cứu hộ như thế nào?
+    - Thủ tục để huy động cơ quan ngoại giao tham gia CNCH được Chính phủ quy định ra sao?
+    - Cho hỏi Chính phủ có hướng dẫn chi tiết thủ tục huy động tổ chức quốc tế vào cứu nạn không?
+    - Xin hỏi pháp luật quy định Chính phủ chi tiết hóa thủ tục huy động cơ quan lãnh sự CNCH không?
+    - Theo quy định, Chính phủ ban hành thủ tục huy động cơ quan đại diện ngoại giao tham gia CNCH thế nào?
+    - Thủ tục huy động cơ quan ngoại giao CNCH do Chính phủ quy định?
+    - Vậy ngoài Chính phủ thì bộ ngành nào có thẩm quyền quy định thủ tục huy động CNCH quốc tế?
+    - Còn nội dung cụ thể của thủ tục huy động cơ quan lãnh sự tham gia cứu nạn là gì?
+    - Thế thì Chính phủ đã ban hành nghị định nào quy định thủ tục huy động tổ chức quốc tế CNCH chưa?
+    - chinh phu quy dinh thu tuc huy dong co quan dai dien ngoai giao lanh su tham gia cnch nhu the nao
+    - thu tuc huy dong co quan ngoai giao tham gia cuu nan cuu ho duoc chinh phu quy dinh ra sao
+    - chinh phu co huong dan chi tiet ve thu tuc huy dong to chuc quoc te vao cuu nan khong
+    - thu tuc de huy dong co quan lanh su tham gia cnch duoc quy dinh the nao
+    - Chính phủ quy định chi tiết thủ tục huy động cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tham gia CNCH như thế nào theo luật PCCC 2024?
+    - Pháp luật quy định Chính phủ hướng dẫn chi tiết thủ tục huy động cơ quan ngoại giao CNCH ra sao?
+    - Tôi muốn biết Chính phủ quy định thủ tục huy động tổ chức quốc tế tham gia cứu nạn cứu hộ thế nào?
+    - Thủ tục Chính phủ quy định huy động CNCH quốc tế?
+    - Chính phủ quy định thủ tục huy động cơ quan ngoại giao tham gia CNCH theo luật 55/2024/QH15?
+    - chinh phu quy dinh chi tiet thu tuc huy dong co quan dai dien to chuc quoc te tham gia cnch nhu the nao
+    - Chính phủ quy định thủ tục huy động cơ quan đại diện ngoại giao tham gia CNCH như thế nào?
+    - Chính phủ quy định thủ tục huy động cơ quan đại diện ngọai giao tham gia cứu nạn cứu hộ thế nào?
+
+- intent: hop_tac_quoc_te_19
+  examples: |
+    - Thành viên đội PCCC và CNCH của cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có phải đối tượng được huấn luyện nghiệp vụ không?
+    - Thành viên đội PCCC của cơ quan ngoại giao tại Việt Nam có được huấn luyện nghiệp vụ CNCH không?
+    - Cho hỏi luật PCCC 2024 có quy định thành viên đội PCCC cơ quan lãnh sự là đối tượng huấn luyện không?
+    - Xin hỏi thành viên đội chữa cháy của tổ chức quốc tế tại Việt Nam có thuộc diện huấn luyện không?
+    - Theo pháp luật, thành viên đội PCCC cơ quan đại diện ngoại giao có là đối tượng huấn luyện không?
+    - Thành viên đội PCCC cơ quan ngoại giao có được huấn luyện không?
+    - Vậy thành viên đội CNCH cơ quan lãnh sự cần đáp ứng điều kiện gì để được huấn luyện?
+    - Còn chương trình huấn luyện cho thành viên đội PCCC cơ quan ngoại giao gồm nội dung gì?
+    - Thế thì thành viên đội cứu nạn cứu hộ của tổ chức quốc tế có bắt buộc phải huấn luyện không?
+    - thanh vien doi pccc cnch cua co quan ngoai giao lanh su co la doi tuong duoc huan luyen nghiep vu khong
+    - thanh vien doi chua chay cua co quan dai dien lanh su tai viet nam co duoc huan luyen nghiep vu cnch khong
+    - luat pccc 2024 quy dinh thanh vien doi pccc co quan ngoai giao co thuoc doi tuong huan luyen khong
+    - thanh vien doi cuu nan cuu ho cua to chuc quoc te tai viet nam co phai doi tuong duoc huan luyen khong
+    - Luật PCCC và CNCH 2024 có quy định thành viên đội PCCC và CNCH của cơ quan đại diện ngoại giao là đối tượng được huấn luyện không?
+    - Pháp luật có quy định thành viên đội chữa cháy của cơ quan lãnh sự tại Việt Nam là đối tượng huấn luyện không?
+    - Tôi muốn biết thành viên đội PCCC của tổ chức quốc tế tại Việt Nam có phải đối tượng huấn luyện không?
+    - Thành viên đội PCCC cơ quan ngoại giao là đối tượng huấn luyện?
+    - Thành viên đội PCCC cơ quan đại diện ngoại giao có là đối tượng huấn luyện theo luật 55/2024/QH15?
+    - thanh vien doi pccc va cnch cua co quan dai dien ngoai giao tai viet nam co phai doi tuong huan luyen nghiep vu khong
+    - Thành viên đội PCCC và CNCH của cơ quan đại diện ngoại giao có phải đối tượng được huấn luyện không?
+    - Thành viên đội PCCC và CNCH của cơ quan đại diện ngoại giao có phải đối tương được huấn luyện không?
+
+- intent: hop_tac_quoc_te_20
+  examples: |
+    - Người đứng đầu cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có phải đối tượng được huấn luyện nghiệp vụ PCCC và CNCH không?
+    - Người đứng đầu cơ quan ngoại giao tại Việt Nam có được huấn luyện nghiệp vụ PCCC không?
+    - Cho hỏi luật PCCC 2024 có quy định người đứng đầu tổ chức quốc tế là đối tượng huấn luyện CNCH không?
+    - Xin hỏi lãnh đạo cơ quan đại diện lãnh sự tại Việt Nam có phải tham gia huấn luyện PCCC không?
+    - Theo pháp luật, người đứng đầu cơ quan ngoại giao tại Việt Nam có là đối tượng huấn luyện không?
+    - Người đứng đầu cơ quan ngoại giao có phải huấn luyện PCCC không?
+    - Vậy người đứng đầu cơ quan lãnh sự có bắt buộc phải tham gia huấn luyện CNCH không?
+    - Còn hình thức huấn luyện PCCC cho người đứng đầu tổ chức quốc tế là gì?
+    - Thế thì người đứng đầu đại sứ quán có nằm trong danh sách đối tượng huấn luyện PCCC không?
+    - nguoi dung dau co quan ngoai giao lanh su to chuc quoc te co phai doi tuong duoc huan luyen pccc va cnch khong
+    - lanh dao co quan dai dien lanh su tai viet nam co phai tham gia huan luyen nghiep vu pccc khong
+    - luat pccc 2024 quy dinh nguoi dung dau to chuc quoc te co la doi tuong huan luyen cnch khong
+    - nguoi dung dau co quan ngoai giao tai viet nam co la doi tuong duoc huan luyen pccc khong
+    - Luật PCCC và CNCH 2024 có quy định người đứng đầu cơ quan đại diện ngoại giao, lãnh sự là đối tượng được huấn luyện không?
+    - Pháp luật có quy định người đứng đầu tổ chức quốc tế tại Việt Nam phải được huấn luyện PCCC không?
+    - Tôi muốn biết người đứng đầu cơ quan lãnh sự nước ngoài có phải đối tượng huấn luyện PCCC không?
+    - Người đứng đầu cơ quan ngoại giao là đối tượng huấn luyện PCCC?
+    - Người đứng đầu cơ quan đại diện ngoại giao có là đối tượng huấn luyện theo luật 55/2024/QH15?
+    - nguoi dung dau co quan dai dien ngoai giao lanh su tai viet nam co phai doi tuong duoc huan luyen nghiep vu pccc khong
+    - Người đứng đầu cơ quan đại diện ngoại giao tại Việt Nam có phải đối tượng được huấn luyện PCCC không?
+    - Người đứng đầu cơ quan đại diện ngoại giao tại Việt Nam có phải đôi tượng được huấn luyện PCCC không?
+
+- intent: hop_tac_quoc_te_21
+  examples: |
+    - Người được phân công thực hiện nhiệm vụ PCCC và CNCH tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế có phải đối tượng huấn luyện không?
+    - Người phụ trách PCCC tại cơ quan ngoại giao tại Việt Nam có phải tham gia huấn luyện nghiệp vụ không?
+    - Cho hỏi nhân viên được phân công PCCC tại cơ quan lãnh sự có là đối tượng huấn luyện không?
+    - Xin hỏi luật PCCC 2024 có quy định người làm nhiệm vụ CNCH tại tổ chức quốc tế là đối tượng huấn luyện không?
+    - Theo pháp luật, người phân công thực hiện PCCC tại cơ quan ngoại giao có phải học huấn luyện không?
+    - Người phụ trách PCCC cơ quan ngoại giao có phải huấn luyện không?
+    - Vậy người được phân công PCCC tại tổ chức quốc tế có bắt buộc tham gia huấn luyện không?
+    - Còn nội dung huấn luyện cho người phụ trách CNCH tại cơ quan lãnh sự gồm gì?
+    - Thế thì nhân viên được giao nhiệm vụ PCCC tại cơ quan ngoại giao có nằm trong diện bắt buộc huấn luyện không?
+    - nguoi phan cong thuc hien nhiem vu pccc cnch tai co quan ngoai giao co phai doi tuong huan luyen khong
+    - nhan vien phu trach pccc tai co quan lanh su nuoc ngoai co la doi tuong duoc huan luyen nghiep vu khong
+    - luat pccc 2024 quy dinh nguoi lam nhiem vu cnch tai to chuc quoc te la doi tuong huan luyen khong
+    - nguoi phu trach phong chay chua chay tai co quan ngoai giao co phai tham gia huan luyen khong
+    - Luật PCCC và CNCH 2024 có quy định người được phân công nhiệm vụ PCCC tại cơ quan ngoại giao là đối tượng huấn luyện không?
+    - Pháp luật quy định người thực hiện nhiệm vụ CNCH tại tổ chức quốc tế có phải đối tượng huấn luyện không?
+    - Tôi muốn biết người được phân công PCCC tại cơ quan đại diện lãnh sự có là đối tượng huấn luyện không?
+    - Người phân công PCCC cơ quan ngoại giao là đối tượng huấn luyện?
+    - Người phân công CNCH tại cơ quan ngoại giao có là đối tượng huấn luyện theo luật 55/2024/QH15?
+    - nguoi phan cong thuc hien nhiem vu pccc cnch tai to chuc quoc te tai viet nam co la doi tuong huan luyen khong
+    - Người được phân công thực hiện nhiệm vụ PCCC tại cơ quan đại diện ngoại giao có phải đối tượng huấn luyện không?
+    - Người được phân công thực hiện nhiệm vụ PCCC tại cơ quan đại diện ngoại giao có phải đôi tượng được huấn luyện không?
+
+- intent: hop_tac_quoc_te_22
+  examples: |
+    - Người được phân công kiểm tra về PCCC tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế có phải đối tượng huấn luyện không?
+    - Người phụ trách kiểm tra PCCC tại cơ quan ngoại giao có phải tham gia huấn luyện nghiệp vụ không?
+    - Cho hỏi nhân viên kiểm tra PCCC tại cơ quan lãnh sự có là đối tượng được huấn luyện không?
+    - Xin hỏi luật PCCC 2024 quy định người kiểm tra phòng cháy tại tổ chức quốc tế có phải huấn luyện không?
+    - Theo pháp luật, người phân công kiểm tra PCCC tại cơ quan đại diện ngoại giao có thuộc diện huấn luyện không?
+    - Người kiểm tra PCCC cơ quan ngoại giao có phải huấn luyện không?
+    - Vậy người được giao kiểm tra PCCC tại cơ quan lãnh sự có bắt buộc tham gia huấn luyện không?
+    - Còn nội dung huấn luyện cho người kiểm tra PCCC tại cơ quan ngoại giao gồm những gì?
+    - Thế thì nhân viên kiểm tra phòng cháy tại tổ chức quốc tế có nằm trong danh sách bắt buộc huấn luyện không?
+    - nguoi phan cong kiem tra pccc tai co quan dai dien ngoai giao lanh su co la doi tuong huan luyen khong
+    - nhan vien kiem tra phong chay chua chay tai co quan lanh su nuoc ngoai co phai huan luyen nghiep vu khong
+    - luat pccc 2024 quy dinh nguoi kiem tra pccc tai to chuc quoc te co phai tham gia huan luyen khong
+    - nguoi phu trach kiem tra phong chay tai co quan ngoai giao co la doi tuong duoc huan luyen khong
+    - Luật PCCC và CNCH 2024 có quy định người kiểm tra PCCC tại cơ quan đại diện ngoại giao là đối tượng huấn luyện không?
+    - Pháp luật quy định người thực hiện kiểm tra PCCC tại cơ quan lãnh sự có phải đối tượng huấn luyện không?
+    - Tôi muốn biết người phân công kiểm tra PCCC tại tổ chức quốc tế có là đối tượng huấn luyện nghiệp vụ không?
+    - Người kiểm tra PCCC cơ quan ngoại giao là đối tượng huấn luyện?
+    - Người kiểm tra PCCC tại cơ quan ngoại giao có là đối tượng huấn luyện theo luật 55/2024/QH15?
+    - nguoi phan cong kiem tra pccc tai co quan dai dien lanh su to chuc quoc te tai viet nam co la doi tuong huan luyen khong
+    - Người được phân công kiểm tra PCCC tại cơ quan đại diện ngoại giao có phải đối tượng được huấn luyện không?
+    - Người được phân công kiểm tra về PCCC tại cơ quan đại diện ngoại giao có phải đôi tượng được huấn luyện không?
+
+- intent: hop_tac_quoc_te_23
+  examples: |
+    - Người nước ngoài sinh sống tại Việt Nam khi tham gia hoạt động PCCC và CNCH phải tuân thủ pháp luật nào?
+    - Người nước ngoài sinh sống ở Việt Nam tham gia chữa cháy thì phải theo luật Việt Nam không?
+    - Cho hỏi luật PCCC 2024 quy định người nước ngoài cư trú tại Việt Nam khi tham gia CNCH tuân thủ pháp luật gì?
+    - Xin hỏi người ngoại quốc sinh sống tại Việt Nam có phải chấp hành luật PCCC Việt Nam không?
+    - Theo luật số 55/2024/QH15, người nước ngoài tại Việt Nam tham gia hoạt động PCCC áp dụng quy định nào?
+    - Người nước ngoài tại Việt Nam tham gia PCCC theo luật nào?
+    - Vậy người nước ngoài tham gia CNCH tại Việt Nam có được áp dụng luật nước họ không?
+    - Còn người nước ngoài vi phạm PCCC tại Việt Nam thì xử lý theo pháp luật nào?
+    - Thế thì người ngoại quốc khi tham gia chữa cháy ở Việt Nam có bắt buộc tuân thủ luật PCCC Việt Nam không?
+    - nguoi nuoc ngoai song tai viet nam khi tham gia hoat dong pccc phai tuan thu phap luat nao
+    - nguoi nuoc ngoai cu tru tai viet nam tham gia chua chay thi phai theo luat viet nam khong
+    - luat pccc 2024 quy dinh nguoi nuoc ngoai tai viet nam khi tham gia cnch ap dung phap luat gi
+    - nguoi ngoai quoc sinh song o viet nam co phai chap hanh luat pccc viet nam khong
+    - Luật PCCC và CNCH năm 2024 quy định người nước ngoài sinh sống tại Việt Nam phải tuân thủ pháp luật nào khi tham gia PCCC?
+    - Pháp luật Việt Nam quy định người nước ngoài tham gia hoạt động PCCC tại Việt Nam phải áp dụng quy định nào?
+    - Tôi muốn biết người nước ngoài cư trú tại Việt Nam tham gia CNCH thì tuân thủ luật gì?
+    - Người nước ngoài ở Việt Nam tham gia PCCC theo luật nào?
+    - Người nước ngoài sống tại Việt Nam tham gia PCCC tuân thủ pháp luật nào theo luật 55/2024/QH15?
+    - nguoi nuoc ngoai sinh song tai viet nam phai tuan thu phap luat nao khi tham gia hoat dong cnch
+    - Theo luật PCCC và CNCH 2024, người nước ngoài sinh sống tại Việt Nam tham gia PCCC phải tuân theo pháp luật nào?
+    - Người nước ngòai sinh sống tại Việt Nam khi tham gia PCCC và CNCH phải tuân thủ pháp luật nào?
+
+- intent: hop_tac_quoc_te_24
+  examples: |
+    - Tổ chức nước ngoài hoạt động tại Việt Nam khi thực hiện PCCC phải áp dụng quy định nào?
+    - Tổ chức nước ngoài hoạt động ở Việt Nam có phải tuân thủ luật PCCC Việt Nam không?
+    - Cho hỏi luật PCCC 2024 quy định tổ chức ngoại quốc hoạt động tại Việt Nam khi thực hiện PCCC áp dụng luật gì?
+    - Xin hỏi tổ chức có yếu tố nước ngoài hoạt động tại Việt Nam phải chấp hành quy định PCCC nào?
+    - Theo luật số 55/2024/QH15, tổ chức nước ngoài tại Việt Nam khi thực hiện PCCC áp dụng quy định gì?
+    - Tổ chức nước ngoài tại Việt Nam thực hiện PCCC theo luật nào?
+    - Vậy tổ chức nước ngoài vi phạm PCCC tại Việt Nam thì xử lý theo pháp luật nào?
+    - Còn tổ chức nước ngoài có được áp dụng tiêu chuẩn PCCC nước họ tại Việt Nam không?
+    - Thế thì tổ chức ngoại quốc hoạt động tại Việt Nam có bắt buộc áp dụng quy định PCCC Việt Nam không?
+    - to chuc nuoc ngoai hoat dong tai viet nam khi thuc hien pccc phai ap dung quy dinh nao
+    - to chuc co yeu to nuoc ngoai hoat dong tai viet nam co phai tuan thu luat pccc viet nam khong
+    - luat pccc 2024 quy dinh to chuc ngoai quoc tai viet nam khi thuc hien pccc ap dung luat gi
+    - to chuc nuoc ngoai hoat dong o viet nam co phai chap hanh quy dinh pccc cua viet nam khong
+    - Luật PCCC và CNCH năm 2024 quy định tổ chức nước ngoài hoạt động tại Việt Nam phải áp dụng quy định nào khi thực hiện PCCC?
+    - Pháp luật Việt Nam quy định tổ chức nước ngoài tại Việt Nam phải tuân thủ quy định PCCC nào?
+    - Tôi muốn biết tổ chức nước ngoài hoạt động tại Việt Nam khi thực hiện PCCC phải áp dụng quy định gì?
+    - Tổ chức nước ngoài tại Việt Nam thực hiện PCCC theo quy định nào?
+    - Tổ chức nước ngoài hoạt động tại Việt Nam thực hiện PCCC theo quy định nào theo luật 55/2024/QH15?
+    - to chuc nuoc ngoai hoat dong tai viet nam phai ap dung quy dinh nao khi thuc hien phong chay chua chay
+    - Theo luật PCCC và CNCH 2024, tổ chức nước ngoài hoạt động tại Việt Nam khi thực hiện PCCC áp dụng quy định nào?
+    - Tổ chức nước ngòai hoạt động tại Việt Nam khi thực hiện PCCC phải áp dụng quy định nào?
+
+- intent: hop_tac_quoc_te_25
+  examples: |
+    - Doanh nghiệp có vốn đầu tư nước ngoài tại Việt Nam có phải tuân thủ quy định PCCC không?
+    - Công ty FDI hoạt động tại Việt Nam có phải chấp hành luật PCCC Việt Nam không?
+    - Cho hỏi luật PCCC 2024 có quy định doanh nghiệp vốn ngoại tại Việt Nam phải tuân thủ PCCC không?
+    - Xin hỏi doanh nghiệp có vốn đầu tư nước ngoài tại Việt Nam có bắt buộc áp dụng quy định PCCC không?
+    - Theo luật số 55/2024/QH15, công ty vốn nước ngoài hoạt động tại Việt Nam có phải tuân thủ PCCC không?
+    - Doanh nghiệp FDI tại Việt Nam có tuân thủ PCCC không?
+    - Vậy doanh nghiệp có vốn nước ngoài vi phạm PCCC tại Việt Nam thì xử lý thế nào?
+    - Còn doanh nghiệp FDI có được áp dụng tiêu chuẩn PCCC của nước đầu tư không?
+    - Thế thì công ty có vốn đầu tư ngoại tại Việt Nam bắt buộc phải tuân thủ luật PCCC Việt Nam không?
+    - doanh nghiep co von dau tu nuoc ngoai tai viet nam co phai tuan thu quy dinh pccc khong
+    - cong ty fdi hoat dong tai viet nam co phai chap hanh luat pccc viet nam khong
+    - luat pccc 2024 quy dinh doanh nghiep von ngoai tai viet nam co phai tuan thu pccc khong
+    - doanh nghiep co von nuoc ngoai tai viet nam co bat buoc ap dung quy dinh pccc cua viet nam khong
+    - Luật PCCC và CNCH năm 2024 quy định doanh nghiệp có vốn đầu tư nước ngoài tại Việt Nam có phải tuân thủ quy định PCCC không?
+    - Pháp luật Việt Nam quy định doanh nghiệp FDI hoạt động tại Việt Nam phải tuân thủ quy định PCCC nào?
+    - Tôi muốn biết công ty có vốn đầu tư nước ngoài tại Việt Nam có phải chấp hành luật PCCC không?
+    - Doanh nghiệp vốn ngoại tại Việt Nam có phải tuân thủ PCCC?
+    - Doanh nghiệp vốn nước ngoài tại Việt Nam tuân thủ PCCC theo luật 55/2024/QH15 không?
+    - doanh nghiep von dau tu nuoc ngoai tai viet nam phai tuan thu quy dinh pccc nao theo luat 2024
+    - Theo luật PCCC và CNCH 2024, doanh nghiệp có vốn đầu tư nước ngoài tại Việt Nam có phải tuân thủ PCCC không?
+    - Doanh nghiệp có vốn đầu tư nước ngòai tại Việt Nam có phải tuân thủ quy định PCCC không?
+
+- intent: hop_tac_quoc_te_26
+  examples: |
+    - Cá nhân nước ngoài tham gia cứu nạn tại Việt Nam có phải tuân thủ pháp luật Việt Nam không?
+    - Người nước ngoài tham gia cứu nạn cứu hộ ở Việt Nam có phải theo luật Việt Nam không?
+    - Cho hỏi luật PCCC 2024 quy định cá nhân ngoại quốc tham gia CNCH tại Việt Nam tuân thủ luật gì?
+    - Xin hỏi người nước ngoài tham gia hoạt động cứu nạn tại Việt Nam có áp dụng pháp luật Việt Nam không?
+    - Theo luật số 55/2024/QH15, cá nhân nước ngoài tham gia cứu nạn tại Việt Nam phải tuân thủ quy định nào?
+    - Người nước ngoài tham gia cứu nạn ở Việt Nam theo luật nào?
+    - Vậy cá nhân nước ngoài vi phạm CNCH tại Việt Nam thì xử lý theo pháp luật nào?
+    - Còn cá nhân ngoại quốc tham gia cứu hộ có được áp dụng luật nước họ không?
+    - Thế thì người nước ngoài khi tham gia cứu nạn ở Việt Nam có bắt buộc chấp hành luật CNCH Việt Nam không?
+    - ca nhan nuoc ngoai tham gia cuu nan tai viet nam co phai tuan thu phap luat viet nam khong
+    - nguoi nuoc ngoai tham gia cuu nan cuu ho o viet nam co phai theo luat viet nam khong
+    - luat pccc 2024 quy dinh ca nhan ngoai quoc tham gia cnch tai viet nam tuan thu luat gi
+    - nguoi nuoc ngoai tham gia hoat dong cuu nan tai viet nam co ap dung phap luat viet nam khong
+    - Luật PCCC và CNCH năm 2024 quy định cá nhân nước ngoài tham gia cứu nạn tại Việt Nam phải tuân thủ pháp luật nào?
+    - Pháp luật Việt Nam quy định cá nhân nước ngoài tham gia CNCH tại Việt Nam phải áp dụng quy định nào?
+    - Tôi muốn biết người nước ngoài tham gia cứu nạn tại Việt Nam có phải tuân thủ pháp luật Việt Nam không?
+    - Cá nhân nước ngoài tham gia cứu nạn ở Việt Nam theo luật nào?
+    - Cá nhân nước ngoài tham gia cứu nạn tại Việt Nam tuân thủ luật nào theo luật 55/2024/QH15?
+    - ca nhan nuoc ngoai tham gia hoat dong cnch tai viet nam phai tuan thu phap luat nao
+    - Theo luật PCCC và CNCH 2024, cá nhân nước ngoài tham gia cứu nạn tại Việt Nam phải tuân thủ pháp luật nào?
+    - Cá nhân nước ngòai tham gia cứu nạn tại Việt Nam có phải tuân thủ pháp luật Việt Nam không?
+
+- intent: hop_tac_quoc_te_27
+  examples: |
+    - Hoạt động PCCC có yếu tố nước ngoài trên lãnh thổ Việt Nam được điều chỉnh bởi pháp luật nào?
+    - Hoạt động phòng cháy chữa cháy có yếu tố nước ngoài tại Việt Nam áp dụng luật gì?
+    - Cho hỏi luật PCCC 2024 quy định pháp luật nào điều chỉnh hoạt động PCCC có yếu tố nước ngoài không?
+    - Xin hỏi hoạt động CNCH có yếu tố nước ngoài tại Việt Nam phải tuân thủ quy định nào?
+    - Theo luật số 55/2024/QH15, hoạt động PCCC có yếu tố nước ngoài trên lãnh thổ Việt Nam được điều chỉnh bởi pháp luật nào?
+    - PCCC có yếu tố nước ngoài tại Việt Nam theo luật nào?
+    - Vậy khi có xung đột pháp luật trong PCCC có yếu tố nước ngoài thì giải quyết thế nào?
+    - Còn CNCH có yếu tố nước ngoài tại Việt Nam có phải tuân thủ luật Việt Nam không?
+    - Thế thì pháp luật nào điều chỉnh hoạt động chữa cháy có yếu tố nước ngoài trên đất Việt Nam?
+    - hoat dong pccc co yeu to nuoc ngoai tren lanh tho viet nam duoc dieu chinh boi phap luat nao
+    - hoat dong phong chay chua chay co yeu to nuoc ngoai tai viet nam ap dung luat gi
+    - luat pccc 2024 quy dinh phap luat nao dieu chinh hoat dong pccc co yeu to nuoc ngoai
+    - hoat dong cnch co yeu to nuoc ngoai tai viet nam phai tuan thu quy dinh nao
+    - Luật PCCC và CNCH năm 2024 quy định hoạt động PCCC có yếu tố nước ngoài tại Việt Nam được điều chỉnh bởi pháp luật nào?
+    - Pháp luật nào được áp dụng để điều chỉnh hoạt động PCCC có yếu tố nước ngoài trên lãnh thổ Việt Nam?
+    - Tôi muốn biết hoạt động CNCH có yếu tố nước ngoài tại Việt Nam phải tuân thủ pháp luật nào?
+    - PCCC có yếu tố nước ngoài tại Việt Nam áp dụng luật nào?
+    - Hoạt động PCCC có yếu tố nước ngoài tại Việt Nam được điều chỉnh bởi luật nào theo luật 55/2024/QH15?
+    - hoat dong pccc co yeu to nuoc ngoai tren lanh tho viet nam phai tuan thu phap luat nao theo luat 2024
+    - Theo luật PCCC và CNCH 2024, hoạt động PCCC có yếu tố nước ngoài tại Việt Nam áp dụng pháp luật nào?
+    - Hoạt động PCCC có yếu tố nước ngòai trên lãnh thổ Việt Nam được điều chỉnh bởi pháp luật nào?
+
+- intent: hop_tac_quoc_te_28
+  examples: |
+    - Người nước ngoài có được áp dụng pháp luật nước họ khi chữa cháy tại Việt Nam không?
+    - Người ngoại quốc khi chữa cháy ở Việt Nam có được dùng luật nước mình không?
+    - Cho hỏi luật PCCC 2024 có cho phép người nước ngoài áp dụng pháp luật của họ khi chữa cháy tại Việt Nam không?
+    - Xin hỏi người nước ngoài khi tham gia chữa cháy ở Việt Nam có thể áp dụng quy định nước họ không?
+    - Theo luật số 55/2024/QH15, người nước ngoài chữa cháy tại Việt Nam có được áp dụng luật nước họ không?
+    - Người nước ngoài chữa cháy ở Việt Nam dùng luật nào?
+    - Vậy nếu pháp luật nước ngoài và Việt Nam khác nhau về PCCC thì người nước ngoài áp dụng luật nào?
+    - Còn trường hợp nào người nước ngoài được áp dụng luật nước họ khi CNCH tại Việt Nam không?
+    - Thế thì người nước ngoài có bắt buộc phải bỏ quy định nước họ để theo luật PCCC Việt Nam không?
+    - nguoi nuoc ngoai co duoc ap dung phap luat nuoc ho khi chua chay tai viet nam khong
+    - nguoi ngoai quoc khi chua chay o viet nam co duoc dung luat nuoc minh khong
+    - luat pccc 2024 co cho phep nguoi nuoc ngoai ap dung phap luat cua ho khi chua chay tai viet nam khong
+    - nguoi nuoc ngoai khi tham gia chua chay o viet nam co the ap dung quy dinh nuoc ho khong
+    - Luật PCCC và CNCH năm 2024 có quy định người nước ngoài được áp dụng pháp luật nước họ khi chữa cháy tại Việt Nam không?
+    - Pháp luật Việt Nam có cho phép người nước ngoài áp dụng quy định PCCC của nước họ khi chữa cháy ở Việt Nam không?
+    - Tôi muốn biết người nước ngoài khi chữa cháy ở Việt Nam có được áp dụng luật nước mình không?
+    - Người nước ngoài chữa cháy ở Việt Nam có dùng luật nước họ không?
+    - Người nước ngoài có được áp dụng luật nước họ khi chữa cháy tại Việt Nam theo luật 55/2024/QH15?
+    - nguoi nuoc ngoai co the ap dung phap luat nuoc ho khi tham gia chua chay tai viet nam khong
+    - Theo luật PCCC và CNCH 2024, người nước ngoài có được áp dụng pháp luật nước mình khi chữa cháy tại Việt Nam không?
+    - Người nước ngòai có được áp dụng pháp luật nước họ khi chữa cháy tại Việt Nam không?
+
+- intent: hop_tac_quoc_te_29
+  examples: |
+    - Tổ chức quốc tế tham gia CNCH tại Việt Nam có phải tuân thủ pháp luật Việt Nam không?
+    - Tổ chức quốc tế khi tham gia cứu nạn cứu hộ ở Việt Nam có bắt buộc theo luật Việt Nam không?
+    - Cho hỏi luật PCCC 2024 có quy định tổ chức quốc tế tham gia CNCH phải tuân thủ pháp luật Việt Nam không?
+    - Xin hỏi tổ chức quốc tế khi thực hiện cứu nạn cứu hộ tại Việt Nam áp dụng quy định nào?
+    - Theo luật số 55/2024/QH15, tổ chức quốc tế tham gia CNCH tại Việt Nam có phải tuân thủ pháp luật Việt Nam không?
+    - Tổ chức quốc tế CNCH ở Việt Nam theo luật nào?
+    - Vậy tổ chức quốc tế vi phạm quy định CNCH tại Việt Nam thì xử lý thế nào?
+    - Còn tổ chức quốc tế có được áp dụng tiêu chuẩn CNCH quốc tế thay vì luật Việt Nam không?
+    - Thế thì tổ chức quốc tế khi tham gia cứu nạn ở Việt Nam có bắt buộc chấp hành luật PCCC Việt Nam không?
+    - to chuc quoc te tham gia cnch tai viet nam co phai tuan thu phap luat viet nam khong
+    - to chuc quoc te khi tham gia cuu nan cuu ho o viet nam co bat buoc theo luat viet nam khong
+    - luat pccc 2024 co quy dinh to chuc quoc te tham gia cnch phai tuan thu phap luat viet nam khong
+    - to chuc quoc te khi thuc hien cuu nan cuu ho tai viet nam ap dung quy dinh nao
+    - Luật PCCC và CNCH năm 2024 quy định tổ chức quốc tế tham gia CNCH tại Việt Nam có phải tuân thủ pháp luật Việt Nam không?
+    - Pháp luật Việt Nam quy định tổ chức quốc tế tham gia cứu nạn cứu hộ tại Việt Nam phải áp dụng quy định nào?
+    - Tôi muốn biết tổ chức quốc tế khi tham gia CNCH tại Việt Nam có phải tuân thủ pháp luật Việt Nam không?
+    - Tổ chức quốc tế tham gia cứu nạn ở Việt Nam theo luật nào?
+    - Tổ chức quốc tế tham gia CNCH tại Việt Nam có tuân thủ pháp luật Việt Nam theo luật 55/2024/QH15?
+    - to chuc quoc te tham gia hoat dong cnch tai viet nam phai tuan thu phap luat nao
+    - Theo luật PCCC và CNCH 2024, tổ chức quốc tế tham gia CNCH tại Việt Nam phải tuân thủ pháp luật nào?
+    - Tổ chức quốc tế tham gia CNCH tại Việt Nam có phải tuân thủ pháp luật Việt Nam không?
+
+- intent: hop_tac_quoc_te_30
+  examples: |
+    - Công dân nước ngoài làm việc tại công trình ở Việt Nam có phải chấp hành quy định PCCC không?
+    - Lao động nước ngoài tại công trình Việt Nam có bắt buộc tuân thủ luật PCCC không?
+    - Cho hỏi luật PCCC 2024 có quy định người nước ngoài làm việc tại Việt Nam phải chấp hành PCCC không?
+    - Xin hỏi công dân ngoại quốc làm tại công trình ở Việt Nam có phải theo quy định PCCC Việt Nam không?
+    - Theo luật số 55/2024/QH15, công dân nước ngoài làm việc tại công trình Việt Nam có phải tuân thủ PCCC không?
+    - Người nước ngoài làm ở công trình Việt Nam có tuân thủ PCCC không?
+    - Vậy lao động nước ngoài vi phạm PCCC tại công trình Việt Nam thì xử lý theo luật nào?
+    - Còn công dân nước ngoài có được miễn trừ quy định PCCC khi làm việc tại công trình ở Việt Nam không?
+    - Thế thì người nước ngoài làm tại công trình xây dựng ở Việt Nam có bắt buộc chấp hành PCCC không?
+    - cong dan nuoc ngoai lam viec tai cong trinh o viet nam co phai chap hanh quy dinh pccc khong
+    - lao dong nuoc ngoai tai cong trinh viet nam co bat buoc tuan thu luat pccc khong
+    - luat pccc 2024 co quy dinh nguoi nuoc ngoai lam viec tai viet nam phai chap hanh pccc khong
+    - cong dan ngoai quoc lam tai cong trinh o viet nam co phai theo quy dinh pccc viet nam khong
+    - Luật PCCC và CNCH năm 2024 quy định công dân nước ngoài làm việc tại công trình ở Việt Nam có phải chấp hành PCCC không?
+    - Pháp luật Việt Nam quy định người nước ngoài làm việc tại công trình Việt Nam phải tuân thủ quy định PCCC nào?
+    - Tôi muốn biết công dân nước ngoài làm tại công trình ở Việt Nam có bắt buộc tuân thủ PCCC không?
+    - Người nước ngoài ở công trình Việt Nam có chấp hành PCCC không?
+    - Công dân nước ngoài làm việc tại công trình Việt Nam tuân thủ PCCC theo luật 55/2024/QH15?
+    - cong dan nuoc ngoai lam viec tai cong trinh o viet nam phai chap hanh quy dinh pccc nao theo luat 2024
+    - Theo luật PCCC và CNCH 2024, công dân nước ngoài làm việc tại công trình ở Việt Nam có phải chấp hành PCCC không?
+    - Công dân nước ngòai làm việc tại công trình ở Việt Nam có phải chấp hành quy định PCCC không?
+
+- intent: hop_tac_quoc_te_31
+  examples: |
+    - Hoạt động cứu hộ có yếu tố nước ngoài tại Việt Nam áp dụng hệ thống pháp luật nào?
+    - Cứu hộ có yếu tố nước ngoài ở Việt Nam theo hệ thống pháp luật nào?
+    - Cho hỏi luật PCCC 2024 quy định hệ thống pháp luật nào áp dụng cho cứu hộ có yếu tố nước ngoài không?
+    - Xin hỏi hoạt động cứu nạn cứu hộ có yếu tố nước ngoài tại Việt Nam phải tuân thủ pháp luật nào?
+    - Theo luật số 55/2024/QH15, hoạt động cứu hộ có yếu tố nước ngoài tại Việt Nam áp dụng luật nào?
+    - Cứu hộ có yếu tố nước ngoài tại Việt Nam theo luật nào?
+    - Vậy khi có xung đột pháp luật trong cứu hộ có yếu tố nước ngoài tại Việt Nam thì giải quyết thế nào?
+    - Còn hệ thống pháp luật áp dụng cho CNCH có yếu tố nước ngoài tại Việt Nam gồm những gì?
+    - Thế thì pháp luật nào điều chỉnh hoạt động cứu hộ có yếu tố nước ngoài trên lãnh thổ Việt Nam?
+    - hoat dong cuu ho co yeu to nuoc ngoai tai viet nam ap dung he thong phap luat nao
+    - cuu ho co yeu to nuoc ngoai o viet nam theo he thong phap luat nao
+    - luat pccc 2024 quy dinh he thong phap luat nao ap dung cho cuu ho co yeu to nuoc ngoai
+    - hoat dong cuu nan cuu ho co yeu to nuoc ngoai tai viet nam phai tuan thu phap luat nao
+    - Luật PCCC và CNCH năm 2024 quy định hoạt động cứu hộ có yếu tố nước ngoài tại Việt Nam áp dụng hệ thống pháp luật nào?
+    - Pháp luật nào được áp dụng cho hoạt động cứu hộ có yếu tố nước ngoài trên lãnh thổ Việt Nam?
+    - Tôi muốn biết hoạt động cứu hộ có yếu tố nước ngoài tại Việt Nam phải áp dụng pháp luật nào?
+    - Cứu hộ có yếu tố nước ngoài ở Việt Nam áp dụng luật nào?
+    - Cứu hộ có yếu tố nước ngoài tại Việt Nam áp dụng hệ thống pháp luật nào theo luật 55/2024/QH15?
+    - hoat dong cuu ho co yeu to nuoc ngoai tren lanh tho viet nam phai tuan thu phap luat nao theo luat 2024
+    - Theo luật PCCC và CNCH 2024, hoạt động cứu hộ có yếu tố nước ngoài tại Việt Nam áp dụng pháp luật nào?
+    - Hoạt động cứu hộ có yếu tố nước ngòai tại Việt Nam áp dụng hệ thống pháp luật nào?
+
+- intent: hop_tac_quoc_te_32
+  examples: |
+    - Tổ chức nước ngoài đầu tư xây dựng công trình tại Việt Nam có chịu điều chỉnh của luật PCCC không?
+    - Tổ chức nước ngoài xây công trình ở Việt Nam có phải tuân thủ luật PCCC Việt Nam không?
+    - Cho hỏi luật PCCC 2024 có quy định tổ chức nước ngoài xây dựng công trình tại Việt Nam phải tuân thủ PCCC không?
+    - Xin hỏi nhà đầu tư nước ngoài xây dựng công trình tại Việt Nam có chịu điều chỉnh của luật PCCC không?
+    - Theo luật số 55/2024/QH15, tổ chức nước ngoài đầu tư xây dựng tại Việt Nam có phải tuân thủ luật PCCC không?
+    - Tổ chức nước ngoài xây dựng ở Việt Nam có tuân thủ PCCC không?
+    - Vậy tổ chức nước ngoài vi phạm PCCC khi xây dựng công trình tại Việt Nam thì xử lý thế nào?
+    - Còn tổ chức nước ngoài có được áp dụng tiêu chuẩn PCCC xây dựng của nước họ không?
+    - Thế thì nhà đầu tư ngoại khi xây công trình tại Việt Nam có bắt buộc chấp hành luật PCCC không?
+    - to chuc nuoc ngoai dau tu xay dung cong trinh tai viet nam co chiu dieu chinh cua luat pccc khong
+    - to chuc nuoc ngoai xay cong trinh o viet nam co phai tuan thu luat pccc viet nam khong
+    - luat pccc 2024 co quy dinh to chuc nuoc ngoai xay dung cong trinh tai viet nam phai tuan thu pccc khong
+    - nha dau tu nuoc ngoai xay dung cong trinh tai viet nam co chiu dieu chinh cua luat pccc khong
+    - Luật PCCC và CNCH năm 2024 có quy định tổ chức nước ngoài đầu tư xây dựng công trình tại Việt Nam phải tuân thủ luật PCCC không?
+    - Pháp luật Việt Nam quy định tổ chức nước ngoài đầu tư xây dựng tại Việt Nam có chịu điều chỉnh của luật PCCC không?
+    - Tôi muốn biết tổ chức nước ngoài xây dựng công trình tại Việt Nam có phải tuân thủ luật PCCC không?
+    - Tổ chức ngoại xây dựng ở Việt Nam có chịu luật PCCC không?
+    - Tổ chức nước ngoài xây công trình tại Việt Nam có chịu luật PCCC theo luật 55/2024/QH15?
+    - to chuc nuoc ngoai dau tu xay dung tai viet nam co phai tuan thu quy dinh pccc cua viet nam khong
+    - Theo luật PCCC và CNCH 2024, tổ chức nước ngoài đầu tư xây dựng công trình tại Việt Nam có chịu điều chỉnh của luật PCCC không?
+    - Tổ chức nước ngòai đầu tư xây dựng công trình tại Việt Nam có chịu điều chỉnh của luật PCCC không?
+
+- intent: hop_tac_quoc_te_33
+  examples: |
+    - Cá nhân nước ngoài cư trú tại Việt Nam có trách nhiệm tuân thủ pháp luật PCCC không?
+    - Người nước ngoài cư trú ở Việt Nam có phải tuân theo quy định PCCC Việt Nam không?
+    - Cho hỏi luật PCCC 2024 có quy định cá nhân nước ngoài cư trú tại Việt Nam phải tuân thủ PCCC không?
+    - Xin hỏi người ngoại quốc cư trú tại Việt Nam có trách nhiệm gì đối với PCCC theo pháp luật?
+    - Theo luật số 55/2024/QH15, cá nhân nước ngoài cư trú tại Việt Nam có trách nhiệm tuân thủ PCCC không?
+    - Người nước ngoài ở Việt Nam có tuân thủ PCCC không?
+    - Vậy cá nhân nước ngoài vi phạm PCCC khi cư trú tại Việt Nam thì bị xử lý thế nào?
+    - Còn cá nhân nước ngoài cư trú tại Việt Nam có trách nhiệm PCCC gì khác không?
+    - Thế thì người nước ngoài cư trú tại Việt Nam có bắt buộc chấp hành luật PCCC không?
+    - ca nhan nuoc ngoai cu tru tai viet nam co trach nhiem tuan thu phap luat pccc khong
+    - nguoi nuoc ngoai cu tru o viet nam co phai tuan theo quy dinh pccc viet nam khong
+    - luat pccc 2024 co quy dinh ca nhan nuoc ngoai cu tru tai viet nam phai tuan thu pccc khong
+    - nguoi ngoai quoc cu tru tai viet nam co trach nhiem gi doi voi pccc theo phap luat khong
+    - Luật PCCC và CNCH năm 2024 quy định cá nhân nước ngoài cư trú tại Việt Nam có trách nhiệm tuân thủ pháp luật PCCC không?
+    - Pháp luật Việt Nam quy định cá nhân nước ngoài cư trú tại Việt Nam có trách nhiệm tuân thủ PCCC không?
+    - Tôi muốn biết người nước ngoài cư trú tại Việt Nam có trách nhiệm tuân thủ quy định PCCC không?
+    - Cá nhân nước ngoài cư trú ở Việt Nam có tuân thủ PCCC không?
+    - Cá nhân nước ngoài cư trú tại Việt Nam có trách nhiệm tuân thủ PCCC theo luật 55/2024/QH15?
+    - ca nhan nuoc ngoai cu tru tai viet nam co trach nhiem tuan thu phap luat pccc va cnch khong
+    - Theo luật PCCC và CNCH 2024, cá nhân nước ngoài cư trú tại Việt Nam có trách nhiệm tuân thủ pháp luật PCCC không?
+    - Cá nhân nước ngòai cư trú tại Việt Nam có trách nhiệm tuân thủ pháp luật PCCC không?
+
+- intent: hop_tac_quoc_te_34
+  examples: |
+    - Hoạt động PCCC trên lãnh thổ Việt Nam có áp dụng thống nhất pháp luật không?
+    - Pháp luật PCCC có được áp dụng thống nhất trên toàn lãnh thổ Việt Nam không?
+    - Cho hỏi luật PCCC 2024 có quy định áp dụng thống nhất pháp luật PCCC trên lãnh thổ không?
+    - Xin hỏi hoạt động CNCH trên lãnh thổ Việt Nam có được điều chỉnh thống nhất bởi một hệ thống pháp luật không?
+    - Theo luật số 55/2024/QH15, hoạt động PCCC trên lãnh thổ Việt Nam có áp dụng thống nhất pháp luật không?
+    - PCCC tại Việt Nam có áp dụng thống nhất luật không?
+    - Vậy việc áp dụng thống nhất pháp luật PCCC có ý nghĩa gì trong thực tiễn?
+    - Còn có ngoại lệ nào đối với nguyên tắc áp dụng thống nhất pháp luật PCCC không?
+    - Thế thì nguyên tắc áp dụng thống nhất pháp luật PCCC trên lãnh thổ Việt Nam được thực hiện thế nào?
+    - hoat dong pccc tren lanh tho viet nam co ap dung thong nhat phap luat khong
+    - phap luat pccc co duoc ap dung thong nhat tren toan lanh tho viet nam khong
+    - luat pccc 2024 co quy dinh ap dung thong nhat phap luat pccc tren lanh tho khong
+    - hoat dong cnch tren lanh tho viet nam co duoc dieu chinh thong nhat boi mot he thong phap luat khong
+    - Luật PCCC và CNCH năm 2024 quy định hoạt động PCCC trên lãnh thổ Việt Nam có áp dụng thống nhất pháp luật không?
+    - Pháp luật có quy định áp dụng thống nhất đối với hoạt động PCCC trên lãnh thổ Việt Nam không?
+    - Tôi muốn biết hoạt động PCCC trên lãnh thổ Việt Nam có được áp dụng thống nhất pháp luật không?
+    - PCCC tại Việt Nam có áp dụng pháp luật thống nhất không?
+    - Hoạt động PCCC tại Việt Nam có áp dụng thống nhất pháp luật theo luật 55/2024/QH15?
+    - hoat dong pccc tren lanh tho viet nam co duoc ap dung thong nhat phap luat theo luat 2024 khong
+    - Theo luật PCCC và CNCH 2024, hoạt động PCCC trên lãnh thổ Việt Nam có áp dụng thống nhất pháp luật không?
+    - Hoạt động PCCC trên lãnh thổ Việt Nam có áp dụng thống nhất pháp luật theo luật PCCC và CNCH 2024 không?
+
+- intent: hop_tac_quoc_te_35
+  examples: |
+    - Hoạt động PCCC có yếu tố nước ngoài phải tuân thủ nguyên tắc nào về pháp luật theo luật PCCC 2024?
+    - PCCC có yếu tố nước ngoài tại Việt Nam phải theo nguyên tắc pháp luật nào?
+    - Cho hỏi luật PCCC 2024 quy định nguyên tắc pháp luật nào áp dụng cho hoạt động PCCC có yếu tố nước ngoài?
+    - Xin hỏi nguyên tắc điều chỉnh pháp luật đối với CNCH có yếu tố nước ngoài tại Việt Nam là gì?
+    - Theo luật số 55/2024/QH15, hoạt động PCCC có yếu tố nước ngoài phải tuân theo nguyên tắc pháp luật nào?
+    - Nguyên tắc pháp luật áp dụng cho PCCC yếu tố nước ngoài?
+    - Vậy nguyên tắc pháp luật đó có ý nghĩa gì trong thực tiễn PCCC quốc tế?
+    - Còn khi vi phạm nguyên tắc pháp luật đó trong PCCC có yếu tố nước ngoài thì xử lý thế nào?
+    - Thế thì các nguyên tắc pháp luật điều chỉnh PCCC có yếu tố nước ngoài tại Việt Nam là gì?
+    - hoat dong pccc co yeu to nuoc ngoai phai tuan thu nguyen tac phap luat nao theo luat 2024
+    - pccc co yeu to nuoc ngoai tai viet nam phai theo nguyen tac phap luat nao
+    - luat pccc 2024 quy dinh nguyen tac phap luat nao ap dung cho pccc co yeu to nuoc ngoai
+    - nguyen tac dieu chinh phap luat doi voi cnch co yeu to nuoc ngoai tai viet nam la gi
+    - Luật PCCC và CNCH năm 2024 quy định hoạt động PCCC có yếu tố nước ngoài phải tuân thủ nguyên tắc pháp luật nào?
+    - Pháp luật quy định nguyên tắc điều chỉnh đối với hoạt động PCCC có yếu tố nước ngoài tại Việt Nam là gì?
+    - Tôi muốn biết nguyên tắc pháp luật áp dụng cho PCCC có yếu tố nước ngoài tại Việt Nam là gì?
+    - Nguyên tắc pháp luật nào điều chỉnh PCCC yếu tố nước ngoài?
+    - Nguyên tắc pháp luật áp dụng PCCC có yếu tố nước ngoài theo luật 55/2024/QH15?
+    - nguyen tac phap luat ap dung cho hoat dong pccc co yeu to nuoc ngoai tai viet nam la gi
+    - Theo luật PCCC và CNCH 2024, nguyên tắc pháp luật nào điều chỉnh PCCC có yếu tố nước ngoài?
+    - Hoạt động PCCC có yếu tố nước ngòai phải tuân thủ nguyên tắc pháp luật nào theo luật PCCC 2024?
+
+- intent: hop_tac_quoc_te_36
+  examples: |
+    - Khi Việt Nam và nước ngoài chưa có điều ước quốc tế về PCCC thì áp dụng nguyên tắc nào?
+    - Trường hợp chưa có điều ước quốc tế về PCCC thì hoạt động PCCC giữa Việt Nam và nước ngoài áp dụng gì?
+    - Cho hỏi luật PCCC 2024 quy định nguyên tắc nào áp dụng khi chưa có điều ước quốc tế về PCCC?
+    - Xin hỏi khi chưa có hiệp ước quốc tế về CNCH thì Việt Nam áp dụng nguyên tắc gì?
+    - Theo luật số 55/2024/QH15, khi chưa có điều ước quốc tế về PCCC thì áp dụng nguyên tắc nào?
+    - Chưa có điều ước PCCC quốc tế thì áp dụng nguyên tắc gì?
+    - Vậy nguyên tắc có đi có lại có được áp dụng khi chưa có điều ước PCCC quốc tế không?
+    - Còn khi không có điều ước quốc tế về CNCH thì Việt Nam có áp dụng tập quán quốc tế không?
+    - Thế thì nguyên tắc áp dụng khi thiếu điều ước quốc tế về PCCC theo luật 2024 là gì?
+    - khi viet nam va nuoc ngoai chua co dieu uoc quoc te ve pccc thi ap dung nguyen tac nao
+    - truong hop chua co dieu uoc quoc te ve pccc thi ap dung gi theo luat 2024
+    - luat pccc 2024 quy dinh nguyen tac nao ap dung khi chua co dieu uoc quoc te ve pccc
+    - khi chua co hiep uoc quoc te ve cnch thi viet nam ap dung nguyen tac gi
+    - Luật PCCC và CNCH năm 2024 quy định nguyên tắc nào áp dụng khi Việt Nam và nước ngoài chưa có điều ước quốc tế về PCCC?
+    - Pháp luật quy định nguyên tắc nào điều chỉnh PCCC quốc tế khi chưa có điều ước quốc tế?
+    - Tôi muốn biết khi không có điều ước quốc tế về PCCC thì Việt Nam áp dụng nguyên tắc gì?
+    - Chưa có điều ước PCCC quốc tế áp dụng nguyên tắc nào?
+    - Khi chưa có điều ước quốc tế về PCCC áp dụng nguyên tắc nào theo luật 55/2024/QH15?
+    - nguyen tac ap dung khi chua co dieu uoc quoc te ve pccc giua viet nam va nuoc ngoai la gi
+    - Theo luật PCCC và CNCH 2024, khi chưa có điều ước quốc tế về PCCC thì áp dụng nguyên tắc nào?
+    - Khi Việt Nam và nước ngoài chưa có điều ước quốc tế về PCCC thì áp dụng nguyên tắc nào?
+
+- intent: hop_tac_quoc_te_37
+  examples: |
+    - Hoạt động PCCC quốc tế có được trái pháp luật Việt Nam không?
+    - PCCC quốc tế có được vi phạm quy định pháp luật của Việt Nam không?
+    - Cho hỏi luật PCCC 2024 có quy định hoạt động PCCC quốc tế không được trái pháp luật Việt Nam không?
+    - Xin hỏi hoạt động CNCH quốc tế có bị cấm nếu trái pháp luật Việt Nam không?
+    - Theo luật số 55/2024/QH15, hoạt động PCCC có yếu tố nước ngoài có được phép trái luật Việt Nam không?
+    - PCCC quốc tế có được vi phạm luật Việt Nam không?
+    - Vậy hậu quả khi hoạt động PCCC quốc tế trái pháp luật Việt Nam là gì?
+    - Còn trường hợp nào hoạt động CNCH quốc tế được ngoại lệ so với pháp luật Việt Nam không?
+    - Thế thì hoạt động PCCC quốc tế có được phép vi phạm quy định pháp luật Việt Nam không?
+    - hoat dong pccc quoc te co duoc trai phap luat viet nam khong
+    - pccc quoc te co duoc vi pham quy dinh phap luat cua viet nam khong
+    - luat pccc 2024 co quy dinh hoat dong pccc quoc te khong duoc trai phap luat viet nam khong
+    - hoat dong cnch quoc te co bi cam neu trai phap luat viet nam khong
+    - Luật PCCC và CNCH năm 2024 có quy định hoạt động PCCC quốc tế không được trái pháp luật Việt Nam không?
+    - Pháp luật có quy định hoạt động PCCC quốc tế không được vi phạm quy định pháp luật Việt Nam không?
+    - Tôi muốn biết hoạt động PCCC quốc tế có bị cấm nếu trái pháp luật Việt Nam không?
+    - PCCC quốc tế có được trái luật Việt Nam không?
+    - Hoạt động PCCC quốc tế có được trái pháp luật Việt Nam theo luật 55/2024/QH15?
+    - hoat dong pccc quoc te co duoc phep vi pham quy dinh phap luat viet nam khong
+    - Theo luật PCCC và CNCH 2024, hoạt động PCCC quốc tế có được trái pháp luật Việt Nam không?
+    - Hoạt động PCCC quốc tế có được trai pháp luật Việt Nam không theo luật PCCC và CNCH 2024?
+
+- intent: hop_tac_quoc_te_38
+  examples: |
+    - Khi có điều ước quốc tế thì hoạt động PCCC được thực hiện theo gì?
+    - Có điều ước quốc tế về PCCC rồi thì hoạt động PCCC thực hiện theo điều ước hay luật Việt Nam?
+    - Cho hỏi luật PCCC 2024 quy định khi có điều ước quốc tế thì hoạt động PCCC thực hiện theo gì?
+    - Xin hỏi khi đã có hiệp ước quốc tế về CNCH thì áp dụng quy định nào?
+    - Theo luật số 55/2024/QH15, khi có điều ước quốc tế về PCCC thì hoạt động PCCC theo gì?
+    - Có điều ước PCCC quốc tế thì theo gì?
+    - Vậy khi điều ước quốc tế về PCCC khác luật Việt Nam thì ưu tiên áp dụng cái nào?
+    - Còn điều ước quốc tế về CNCH có được ưu tiên hơn pháp luật Việt Nam không?
+    - Thế thì khi đã ký kết điều ước quốc tế về PCCC thì hoạt động PCCC thực hiện theo đó không?
+    - khi co dieu uoc quoc te ve pccc thi hoat dong pccc duoc thuc hien theo gi
+    - co dieu uoc quoc te ve pccc roi thi thuc hien theo dieu uoc hay luat viet nam
+    - luat pccc 2024 quy dinh khi co dieu uoc quoc te thi hoat dong pccc thuc hien theo gi
+    - khi da co hiep uoc quoc te ve cnch thi ap dung quy dinh nao
+    - Luật PCCC và CNCH năm 2024 quy định khi có điều ước quốc tế về PCCC thì hoạt động PCCC được thực hiện theo gì?
+    - Pháp luật quy định khi có điều ước quốc tế về PCCC thì hoạt động PCCC và CNCH thực hiện theo gì?
+    - Tôi muốn biết khi đã có điều ước quốc tế về PCCC thì thực hiện theo điều ước hay luật trong nước?
+    - Có điều ước PCCC quốc tế thì ưu tiên điều ước không?
+    - Khi có điều ước quốc tế về PCCC thì hoạt động PCCC theo gì theo luật 55/2024/QH15?
+    - khi co dieu uoc quoc te ve pccc thi hoat dong pccc va cnch duoc thuc hien theo gi
+    - Theo luật PCCC và CNCH 2024, khi có điều ước quốc tế về PCCC thì hoạt động PCCC thực hiện theo gì?
+    - Khi có điều ước quốc tế về PCCC thì hoạt đông PCCC được thực hiện theo gì?
+
+- intent: hop_tac_quoc_te_39
+  examples: |
+    - Hoạt động CNCH quốc tế có phải tuân thủ Hiến pháp Việt Nam không?
+    - CNCH có yếu tố nước ngoài tại Việt Nam có bắt buộc tuân thủ Hiến pháp không?
+    - Cho hỏi luật PCCC 2024 có quy định hoạt động CNCH quốc tế phải tuân thủ Hiến pháp Việt Nam không?
+    - Xin hỏi hoạt động PCCC quốc tế có phải đảm bảo không vi phạm Hiến pháp Việt Nam không?
+    - Theo luật số 55/2024/QH15, CNCH quốc tế tại Việt Nam có phải tuân thủ Hiến pháp không?
+    - CNCH quốc tế có phải theo Hiến pháp Việt Nam không?
+    - Vậy khi hoạt động CNCH quốc tế vi phạm Hiến pháp Việt Nam thì xử lý thế nào?
+    - Còn ngoài Hiến pháp thì CNCH quốc tế phải tuân thủ văn bản pháp luật nào khác không?
+    - Thế thì yêu cầu tuân thủ Hiến pháp trong PCCC quốc tế được hiểu như thế nào?
+    - hoat dong cnch quoc te co phai tuan thu hien phap viet nam khong
+    - cnch co yeu to nuoc ngoai tai viet nam co bat buoc tuan thu hien phap khong
+    - luat pccc 2024 co quy dinh hoat dong cnch quoc te phai tuan thu hien phap viet nam khong
+    - hoat dong pccc quoc te co phai dam bao khong vi pham hien phap viet nam khong
+    - Luật PCCC và CNCH năm 2024 quy định hoạt động CNCH quốc tế có phải tuân thủ Hiến pháp Việt Nam không?
+    - Pháp luật có quy định hoạt động PCCC quốc tế phải tuân thủ Hiến pháp Việt Nam không?
+    - Tôi muốn biết hoạt động CNCH quốc tế tại Việt Nam có bắt buộc tuân thủ Hiến pháp không?
+    - CNCH quốc tế tại Việt Nam có phải theo Hiến pháp không?
+    - Hoạt động CNCH quốc tế có phải tuân thủ Hiến pháp Việt Nam theo luật 55/2024/QH15?
+    - hoat dong cnch quoc te tai viet nam co phai tuan thu hien phap viet nam theo luat 2024 khong
+    - Theo luật PCCC và CNCH 2024, hoạt động CNCH quốc tế tại Việt Nam có phải tuân thủ Hiến pháp không?
+    - Hoạt động CNCH quốc tế có phải tuân thủ Hiến pháp Việt Nam không theo luật PCCC và CNCH 2024?
+
+- intent: hop_tac_quoc_te_40
+  examples: |
+    - Nguyên tắc có đi có lại được áp dụng trong trường hợp nào theo luật PCCC và CNCH 2024?
+    - Khi nào thì nguyên tắc có đi có lại được áp dụng trong hợp tác PCCC quốc tế?
+    - Cho hỏi luật PCCC 2024 quy định nguyên tắc có đi có lại áp dụng trong trường hợp nào?
+    - Xin hỏi điều kiện để áp dụng nguyên tắc có đi có lại trong hợp tác CNCH quốc tế là gì?
+    - Theo luật số 55/2024/QH15, nguyên tắc có đi có lại được áp dụng khi nào trong PCCC quốc tế?
+    - Nguyên tắc có đi có lại trong PCCC quốc tế áp dụng khi nào?
+    - Vậy nguyên tắc có đi có lại trong PCCC quốc tế có ý nghĩa gì trong thực tiễn?
+    - Còn khi nào thì không được áp dụng nguyên tắc có đi có lại trong hợp tác CNCH?
+    - Thế thì điều kiện để nguyên tắc có đi có lại được áp dụng trong PCCC quốc tế là gì?
+    - nguyen tac co di co lai duoc ap dung trong truong hop nao theo luat pccc va cnch 2024
+    - khi nao thi nguyen tac co di co lai duoc ap dung trong hop tac pccc quoc te
+    - luat pccc 2024 quy dinh nguyen tac co di co lai ap dung trong truong hop nao
+    - dieu kien de ap dung nguyen tac co di co lai trong hop tac cnch quoc te la gi
+    - Luật PCCC và CNCH năm 2024 quy định nguyên tắc có đi có lại được áp dụng trong trường hợp nào?
+    - Pháp luật quy định nguyên tắc có đi có lại trong hợp tác PCCC quốc tế áp dụng khi nào?
+    - Tôi muốn biết nguyên tắc có đi có lại trong hợp tác PCCC và CNCH quốc tế áp dụng trong trường hợp nào?
+    - Nguyên tắc có đi có lại trong PCCC quốc tế?
+    - Nguyên tắc có đi có lại trong PCCC quốc tế áp dụng khi nào theo luật 55/2024/QH15?
+    - nguyen tac co di co lai trong hop tac pccc quoc te duoc ap dung trong truong hop nao
+    - Theo luật PCCC và CNCH 2024, nguyên tắc có đi có lại được áp dụng trong trường hợp nào?
+    - Nguyên tắc có đi có lại được áp dụng trong trường hợp nào theo luật PCCC và CNCH 2024?
+
+- intent: hop_tac_quoc_te_41
+  examples: |
+    - Hoạt động PCCC quốc tế có phải phù hợp tập quán quốc tế không?
+    - PCCC quốc tế có cần tuân thủ tập quán quốc tế không?
+    - Cho hỏi luật PCCC 2024 có quy định hoạt động PCCC quốc tế phải phù hợp tập quán quốc tế không?
+    - Xin hỏi tập quán quốc tế có được áp dụng trong hợp tác CNCH quốc tế không?
+    - Theo luật số 55/2024/QH15, hoạt động PCCC quốc tế có phải đảm bảo phù hợp tập quán quốc tế không?
+    - PCCC quốc tế có phải theo tập quán quốc tế không?
+    - Vậy tập quán quốc tế đóng vai trò gì trong điều chỉnh PCCC quốc tế?
+    - Còn khi tập quán quốc tế mâu thuẫn với pháp luật Việt Nam thì ưu tiên cái nào trong PCCC?
+    - Thế thì yêu cầu phù hợp tập quán quốc tế trong PCCC được hiểu như thế nào?
+    - hoat dong pccc quoc te co phai phu hop tap quan quoc te khong
+    - pccc quoc te co can tuan thu tap quan quoc te khong
+    - luat pccc 2024 co quy dinh hoat dong pccc quoc te phai phu hop tap quan quoc te khong
+    - tap quan quoc te co duoc ap dung trong hop tac cnch quoc te khong
+    - Luật PCCC và CNCH năm 2024 có quy định hoạt động PCCC quốc tế phải phù hợp với tập quán quốc tế không?
+    - Pháp luật có quy định hoạt động PCCC quốc tế cần đảm bảo phù hợp tập quán quốc tế không?
+    - Tôi muốn biết tập quán quốc tế có được áp dụng trong điều chỉnh PCCC quốc tế không?
+    - PCCC quốc tế có theo tập quán quốc tế không?
+    - Hoạt động PCCC quốc tế có phải phù hợp tập quán quốc tế theo luật 55/2024/QH15?
+    - hoat dong pccc quoc te co phai phu hop voi tap quan quoc te theo luat 2024 khong
+    - Theo luật PCCC và CNCH 2024, hoạt động PCCC quốc tế có phải phù hợp tập quán quốc tế không?
+    - Hoạt động PCCC quốc tế có phải phù hợp tập quán quốc tế không theo luật PCCC và CNCH 2024?
+
+- intent: hop_tac_quoc_te_42
+  examples: |
+    - Phương tiện giao thông thủy của tổ chức quốc tế, cá nhân nước ngoài khi hoạt động đường thủy nội địa Việt Nam phải tuân thủ quy định PCCC gì?
+    - Tàu thuyền của tổ chức quốc tế hoạt động trên đường thủy Việt Nam phải theo quy định PCCC nào?
+    - Cho hỏi luật PCCC 2024 quy định phương tiện thủy nước ngoài đi trên đường thủy Việt Nam phải tuân thủ PCCC gì?
+    - Xin hỏi phương tiện giao thông thủy nước ngoài hoạt động nội địa Việt Nam phải chấp hành quy định PCCC nào?
+    - Theo pháp luật, tàu nước ngoài hoạt động trên đường thủy nội địa Việt Nam phải tuân thủ PCCC gì?
+    - Tàu nước ngoài trên đường thủy Việt Nam theo quy định PCCC nào?
+    - Vậy phương tiện thủy nước ngoài vi phạm PCCC trên đường thủy Việt Nam thì xử lý thế nào?
+    - Còn tiêu chuẩn PCCC nào bắt buộc áp dụng cho tàu thuyền nước ngoài trên sông hồ Việt Nam?
+    - Thế thì quy định PCCC nào phương tiện thủy của tổ chức quốc tế phải tuân thủ khi đi trên đường thủy nội địa?
+    - phuong tien giao thong thuy cua to chuc quoc te ca nhan nuoc ngoai khi hoat dong duong thuy noi dia viet nam phai tuan thu quy dinh pccc gi
+    - tau thuyen cua to chuc quoc te hoat dong tren duong thuy viet nam phai theo quy dinh pccc nao
+    - luat pccc 2024 quy dinh phuong tien thuy nuoc ngoai di tren duong thuy viet nam phai tuan thu pccc gi
+    - phuong tien giao thong thuy nuoc ngoai hoat dong noi dia viet nam phai chap hanh quy dinh pccc nao
+    - Luật PCCC và CNCH 2024 quy định phương tiện giao thông thủy của tổ chức quốc tế, cá nhân nước ngoài hoạt động đường thủy nội địa Việt Nam phải tuân thủ quy định PCCC nào?
+    - Pháp luật quy định phương tiện thủy nước ngoài khi hoạt động trên đường thủy nội địa Việt Nam phải chấp hành quy định PCCC gì?
+    - Tôi muốn biết tàu thuyền của tổ chức quốc tế hoạt động trên đường thủy Việt Nam cần tuân thủ PCCC gì?
+    - Quy định PCCC cho tàu nước ngoài trên đường thủy Việt Nam?
+    - Phương tiện thủy nước ngoài trên đường thủy nội địa tuân thủ PCCC nào theo luật 55/2024/QH15?
+    - tau thuyen nuoc ngoai hoat dong tren duong thuy noi dia viet nam phai tuan thu quy dinh pccc nao
+    - Phương tiện giao thông thủy của tổ chức quốc tế khi hoạt động đường thủy nội địa Việt Nam phải tuân thủ PCCC gì?
+    - Phương tiện giao thông thủy của tổ chức quốc tế, cá nhân nước ngoài khi hoạt đông đường thủy nội địa Việt Nam phải tuân thủ PCCC gì?
+
+- intent: hop_tac_quoc_te_43
+  examples: |
+    - Phương tiện thủy của tổ chức quốc tế, cá nhân nước ngoài không đảm bảo PCCC có được lưu thông trên đường thủy nội địa Việt Nam không?
+    - Tàu thuyền nước ngoài không đủ tiêu chuẩn PCCC có được phép đi trên sông hồ Việt Nam không?
+    - Cho hỏi phương tiện thủy nước ngoài vi phạm quy định PCCC có bị cấm lưu thông đường thủy Việt Nam không?
+    - Xin hỏi tàu nước ngoài không đảm bảo PCCC có bị từ chối lưu thông trên đường thủy nội địa không?
+    - Theo luật PCCC 2024, phương tiện thủy nước ngoài không đạt yêu cầu PCCC có bị cấm đường thủy không?
+    - Tàu nước ngoài không đủ PCCC có bị cấm đường thủy Việt Nam không?
+    - Vậy phương tiện thủy nước ngoài vi phạm PCCC bị cấm đường thủy thì có được khiếu nại không?
+    - Còn điều kiện PCCC tối thiểu để tàu nước ngoài được lưu thông đường thủy nội địa Việt Nam là gì?
+    - Thế thì hậu quả khi tàu thuyền tổ chức quốc tế không đảm bảo PCCC khi đi trên đường thủy Việt Nam?
+    - phuong tien thuy cua to chuc quoc te ca nhan nuoc ngoai khong dam bao pccc co duoc luu thong tren duong thuy noi dia viet nam khong
+    - tau thuyen nuoc ngoai khong du tieu chuan pccc co duoc phep di tren duong thuy viet nam khong
+    - phuong tien thuy nuoc ngoai vi pham quy dinh pccc co bi cam luu thong duong thuy viet nam khong
+    - tau nuoc ngoai khong dam bao pccc co bi tu choi luu thong tren duong thuy noi dia khong
+    - Luật PCCC và CNCH 2024 quy định phương tiện thủy của tổ chức quốc tế không đảm bảo PCCC có được lưu thông trên đường thủy nội địa Việt Nam không?
+    - Pháp luật có quy định cấm phương tiện thủy nước ngoài không đủ tiêu chuẩn PCCC lưu thông đường thủy nội địa không?
+    - Tôi muốn biết tàu thuyền nước ngoài không đảm bảo PCCC có bị cấm đường thủy Việt Nam không?
+    - Tàu nước ngoài không đủ PCCC có bị cấm không?
+    - Phương tiện thủy nước ngoài không đủ PCCC có bị cấm đường thủy theo luật 55/2024/QH15?
+    - phuong tien thuy nuoc ngoai khong dam bao quy dinh pccc co bi cam luu thong duong thuy noi dia viet nam khong
+    - Phương tiện thủy nước ngoài không đảm bảo PCCC có được phép lưu thông trên đường thủy nội địa Việt Nam không?
+    - Phương tiện thủy nước ngoài không đảm bảo PCCC có được phép lư thông trên đường thủy nội địa Việt Nam không?
+
+- intent: hop_tac_quoc_te_44
+  examples: |
+    - Phương tiện giao thông thủy của tổ chức quốc tế, cá nhân nước ngoài có được tham gia hoạt động đường thủy nội địa Việt Nam không?
+    - Tàu thuyền của tổ chức quốc tế và cá nhân nước ngoài có được phép đi trên đường thủy nội địa Việt Nam không?
+    - Cho hỏi pháp luật có cho phép phương tiện thủy nước ngoài tham gia đường thủy nội địa Việt Nam không?
+    - Xin hỏi luật PCCC 2024 có quy định về việc tàu thuyền nước ngoài hoạt động trên đường thủy nội địa không?
+    - Theo quy định, phương tiện thủy của tổ chức quốc tế có được phép hoạt động đường thủy nội địa Việt Nam không?
+    - Tàu nước ngoài có được phép đi đường thủy nội địa Việt Nam không?
+    - Vậy điều kiện để phương tiện thủy nước ngoài được tham gia đường thủy nội địa Việt Nam là gì?
+    - Còn phương tiện thủy của cá nhân nước ngoài có điều kiện gì khi hoạt động đường thủy Việt Nam?
+    - Thế thì tổ chức quốc tế có được cho tàu thuyền hoạt động trên sông hồ Việt Nam không?
+    - phuong tien giao thong thuy cua to chuc quoc te ca nhan nuoc ngoai co duoc tham gia hoat dong duong thuy noi dia viet nam khong
+    - tau thuyen nuoc ngoai co duoc phep di tren duong thuy noi dia viet nam khong
+    - phap luat co cho phep phuong tien thuy nuoc ngoai tham gia duong thuy noi dia viet nam khong
+    - luat pccc 2024 co quy dinh ve viec tau thuyen nuoc ngoai hoat dong duong thuy noi dia khong
+    - Luật PCCC và CNCH 2024 có quy định phương tiện thủy của tổ chức quốc tế được tham gia đường thủy nội địa Việt Nam không?
+    - Pháp luật có cho phép tàu thuyền của cá nhân, tổ chức nước ngoài hoạt động trên đường thủy nội địa Việt Nam không?
+    - Tôi muốn biết phương tiện thủy nước ngoài có được phép tham gia hoạt động đường thủy nội địa Việt Nam không?
+    - Tàu thuyền nước ngoài có được đi đường thủy nội địa Việt Nam không?
+    - Phương tiện thủy nước ngoài có được tham gia đường thủy nội địa theo luật 55/2024/QH15?
+    - tau thuyen cua to chuc quoc te co duoc phep hoat dong tren duong thuy noi dia viet nam khong
+    - Phương tiện giao thông thủy của tổ chức quốc tế và cá nhân nước ngoài có được hoạt động đường thủy nội địa Việt Nam không?
+    - Phương tiện giao thông thủy của tổ chức quốc tế, cá nhân nước ngoài có được tham gia hoạt đông đường thủy nội địa không?
+
+- intent: hop_tac_quoc_te_45
+  examples: |
+    - Khi xảy ra cháy, chỉ huy chữa cháy có được đề nghị cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế bố trí lực lượng hỗ trợ chữa cháy không?
+    - Chỉ huy chữa cháy có quyền đề nghị cơ quan ngoại giao hỗ trợ lực lượng khi có cháy không?
+    - Cho hỏi luật PCCC 2024 có cho phép chỉ huy chữa cháy đề nghị tổ chức quốc tế hỗ trợ chữa cháy không?
+    - Xin hỏi khi có cháy thì chỉ huy được đề nghị cơ quan lãnh sự bố trí người và phương tiện hỗ trợ không?
+    - Theo pháp luật, chỉ huy chữa cháy có thể đề nghị cơ quan đại diện ngoại giao hỗ trợ chữa cháy không?
+    - Chỉ huy chữa cháy có đề nghị cơ quan ngoại giao hỗ trợ được không?
+    - Vậy thủ tục để chỉ huy chữa cháy đề nghị cơ quan lãnh sự hỗ trợ lực lượng là gì?
+    - Còn cơ quan đại diện ngoại giao có bắt buộc đáp ứng khi được chỉ huy chữa cháy đề nghị hỗ trợ không?
+    - Thế thì chỉ huy chữa cháy có thể đề nghị tổ chức quốc tế tại Việt Nam bố trí phương tiện hỗ trợ không?
+    - khi xay ra chay chi huy chua chay co duoc de nghi co quan ngoai giao lanh su ho tro luc luong khong
+    - chi huy chua chay co quyen de nghi co quan ngoai giao bo tri nguoi phuong tien ho tro khong
+    - luat pccc 2024 co cho phep chi huy chua chay de nghi to chuc quoc te ho tro chua chay khong
+    - khi co chay chi huy co duoc de nghi co quan lanh su bo tri luc luong giup do khong
+    - Luật PCCC và CNCH 2024 có quy định chỉ huy chữa cháy được đề nghị cơ quan đại diện ngoại giao, lãnh sự bố trí lực lượng hỗ trợ chữa cháy không?
+    - Pháp luật có cho phép chỉ huy chữa cháy đề nghị tổ chức quốc tế hỗ trợ lực lượng khi có cháy không?
+    - Tôi muốn biết chỉ huy chữa cháy có được đề nghị cơ quan ngoại giao hỗ trợ phương tiện chữa cháy không?
+    - Chỉ huy chữa cháy có đề nghị cơ quan ngoại giao hỗ trợ không?
+    - Chỉ huy chữa cháy có được đề nghị cơ quan ngoại giao hỗ trợ khi có cháy theo luật 55/2024/QH15?
+    - chi huy chua chay co duoc de nghi co quan dai dien ngoai giao lanh su to chuc quoc te ho tro chua chay khong
+    - Chỉ huy chữa cháy có được đề nghị cơ quan đại diện ngoại giao hỗ trợ lực lượng chữa cháy không?
+    - Khi xảy ra cháy chỉ huy có được đề nghị cơ quan đại diện ngoại giao bố trí lực lương hỗ trợ chữa cháy không?
+
+- intent: hop_tac_quoc_te_46
+  examples: |
+    - Trong trường hợp nào chỉ huy chữa cháy được đề nghị cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế hỗ trợ lực lượng và phương tiện?
+    - Điều kiện nào để chỉ huy chữa cháy được phép đề nghị cơ quan ngoại giao hỗ trợ chữa cháy?
+    - Cho hỏi trường hợp nào chỉ huy được quyền đề nghị cơ quan lãnh sự bố trí người và phương tiện hỗ trợ?
+    - Xin hỏi luật PCCC 2024 quy định khi nào chỉ huy chữa cháy được đề nghị tổ chức quốc tế hỗ trợ?
+    - Theo pháp luật, chỉ huy chữa cháy được đề nghị cơ quan ngoại giao hỗ trợ trong những tình huống nào?
+    - Khi nào chỉ huy PCCC được đề nghị cơ quan ngoại giao hỗ trợ?
+    - Vậy ngoài những trường hợp quy định thì chỉ huy có được đề nghị cơ quan lãnh sự hỗ trợ không?
+    - Còn điều kiện cụ thể nào để chỉ huy chữa cháy đề nghị tổ chức quốc tế bố trí lực lượng?
+    - Thế thì những tình huống nào cho phép chỉ huy chữa cháy yêu cầu sự hỗ trợ từ cơ quan ngoại giao?
+    - trong truong hop nao chi huy chua chay duoc de nghi co quan ngoai giao lanh su to chuc quoc te ho tro
+    - dieu kien nao de chi huy chua chay duoc phep de nghi co quan ngoai giao ho tro luc luong
+    - luat pccc 2024 quy dinh khi nao chi huy chua chay duoc de nghi to chuc quoc te ho tro
+    - nhung tinh huong nao chi huy chua chay co quyen yeu cau co quan lanh su ho tro
+    - Luật PCCC và CNCH 2024 quy định những trường hợp nào chỉ huy chữa cháy được đề nghị cơ quan ngoại giao hỗ trợ lực lượng và phương tiện?
+    - Pháp luật quy định điều kiện nào để chỉ huy chữa cháy được đề nghị cơ quan lãnh sự hỗ trợ?
+    - Tôi muốn biết chỉ huy chữa cháy được đề nghị cơ quan đại diện ngoại giao hỗ trợ trong trường hợp nào?
+    - Khi nào chỉ huy được đề nghị cơ quan ngoại giao hỗ trợ?
+    - Trường hợp nào chỉ huy được đề nghị cơ quan ngoại giao hỗ trợ theo luật 55/2024/QH15?
+    - truong hop nao chi huy chua chay duoc quyen de nghi co quan dai dien ngoai giao ho tro luc luong phuong tien
+    - Chỉ huy chữa cháy được đề nghị cơ quan đại diện ngoại giao hỗ trợ trong những trường hợp nào?
+    - Trong trường hợp nào chỉ huy chữa cháy được đề nghị cơ quan đại diện ngọai giao hỗ trợ lực lượng?
+
+- intent: hop_tac_quoc_te_47
+  examples: |
+    - Theo nghị định 105/2025/NĐ-CP, Bộ Ngoại giao có trách nhiệm gì trong công tác PCCC và CNCH đối với trụ sở cơ quan ngoại giao và nhà thành viên?
+    - NĐ 105/2025/NĐ-CP quy định trách nhiệm của Bộ Ngoại giao về PCCC tại cơ quan đại diện ngoại giao như thế nào?
+    - Cho hỏi nghị định 105/2025 quy định Bộ Ngoại giao có nhiệm vụ gì về PCCC tại trụ sở lãnh sự quán?
+    - Xin hỏi NĐ 105/2025/NĐ-CP quy định Bộ Ngoại giao chịu trách nhiệm gì trong CNCH tại cơ quan ngoại giao?
+    - Theo NĐ 105/2025/NĐ-CP, trách nhiệm PCCC của Bộ Ngoại giao đối với trụ sở cơ quan đại diện là gì?
+    - Bộ Ngoại giao có trách nhiệm PCCC gì theo NĐ 105/2025?
+    - Vậy ngoài PCCC thì NĐ 105/2025 còn quy định trách nhiệm nào khác của Bộ Ngoại giao không?
+    - Còn Bộ Ngoại giao có phải phối hợp với cơ quan nào trong PCCC tại cơ quan ngoại giao không?
+    - Thế thì theo NĐ 105/2025/NĐ-CP Bộ Ngoại giao có trách nhiệm gì về CNCH tại nhà thành viên cơ quan lãnh sự?
+    - theo nghi dinh 105/2025/nd-cp bo ngoai giao co trach nhiem gi trong pccc va cnch tai co quan ngoai giao
+    - nd 105/2025 quy dinh trach nhiem cua bo ngoai giao ve pccc tai tru so co quan dai dien ngoai giao
+    - nghi dinh 105/2025 quy dinh bo ngoai giao co nhiem vu gi ve pccc tai lanh su quan
+    - nd 105/2025/nd-cp quy dinh bo ngoai giao chiu trach nhiem gi trong cnch tai co quan ngoai giao
+    - Nghị định 105/2025/NĐ-CP quy định trách nhiệm của Bộ Ngoại giao trong công tác PCCC và CNCH tại trụ sở cơ quan ngoại giao như thế nào?
+    - Pháp luật quy định Bộ Ngoại giao có trách nhiệm gì về PCCC tại cơ quan đại diện ngoại giao theo NĐ 105/2025?
+    - Tôi muốn biết NĐ 105/2025/NĐ-CP quy định Bộ Ngoại giao có trách nhiệm PCCC gì với cơ quan ngoại giao?
+    - Trách nhiệm Bộ Ngoại giao về PCCC theo NĐ 105/2025?
+    - Theo NĐ 105/2025/NĐ-CP, Bộ Ngoại giao có trách nhiệm PCCC gì tại cơ quan đại diện lãnh sự?
+    - theo nghi dinh 105/2025/nd-cp bo ngoai giao co nhung trach nhiem gi trong pccc cnch tai co quan dai dien ngoai giao
+    - Theo nghị định 105/2025/NĐ-CP, Bộ Ngoại giao có trách nhiệm gì về PCCC và CNCH tại cơ quan ngoại giao?
+    - Theo nghị định 105/2025/NĐ-CP Bộ Ngoại giao có trách nhiệm gì trong công tác PCCC tại trụ sở cơ quan đại diện ngọai giao?
+
+- intent: hop_tac_quoc_te_48
+  examples: |
+    - Trường hợp nào phương tiện giao thông thủy của tổ chức quốc tế, cá nhân nước ngoài không được tham gia đường thủy nội địa Việt Nam?
+    - Khi nào tàu thuyền nước ngoài bị cấm hoạt động trên đường thủy nội địa Việt Nam?
+    - Cho hỏi điều kiện nào khiến phương tiện thủy nước ngoài không được đi trên đường thủy nội địa Việt Nam?
+    - Xin hỏi luật PCCC 2024 quy định trường hợp nào cấm tàu thuyền của tổ chức quốc tế đường thủy nội địa?
+    - Theo pháp luật, điều kiện nào dẫn đến việc phương tiện thủy nước ngoài bị cấm đường thủy nội địa?
+    - Tàu nước ngoài bị cấm đường thủy nội địa Việt Nam khi nào?
+    - Vậy ngoài vi phạm PCCC thì có lý do nào khác khiến tàu nước ngoài bị cấm đường thủy không?
+    - Còn hậu quả pháp lý khi phương tiện thủy nước ngoài vi phạm điều kiện đường thủy nội địa là gì?
+    - Thế thì những vi phạm nào của tàu thuyền nước ngoài dẫn đến bị cấm đường thủy nội địa Việt Nam?
+    - truong hop nao phuong tien giao thong thuy cua to chuc quoc te ca nhan nuoc ngoai bi cam duong thuy noi dia viet nam
+    - khi nao tau thuyen nuoc ngoai bi cam hoat dong tren duong thuy noi dia viet nam
+    - dieu kien nao khien phuong tien thuy nuoc ngoai khong duoc di tren duong thuy noi dia viet nam
+    - luat pccc 2024 quy dinh truong hop nao cam tau thuyen nuoc ngoai hoat dong duong thuy noi dia
+    - Luật PCCC và CNCH 2024 quy định trường hợp nào phương tiện thủy của tổ chức quốc tế không được tham gia đường thủy nội địa Việt Nam?
+    - Pháp luật quy định những trường hợp nào tàu thuyền nước ngoài bị cấm đường thủy nội địa Việt Nam?
+    - Tôi muốn biết khi nào phương tiện thủy nước ngoài không được hoạt động trên đường thủy nội địa Việt Nam?
+    - Tàu nước ngoài bị cấm đường thủy nội địa khi nào?
+    - Trường hợp nào phương tiện thủy nước ngoài bị cấm đường thủy nội địa theo luật 55/2024/QH15?
+    - truong hop nao phuong tien thuy cua to chuc quoc te bi cam tham gia duong thuy noi dia viet nam
+    - Trường hợp nào phương tiện thủy của tổ chức quốc tế và cá nhân nước ngoài không được tham gia đường thủy nội địa Việt Nam?
+    - Trường hợp nào phương tiện thủy của tổ chức quốc tế, cá nhân nước ngoài không được tham gia hoạt đông đường thủy nội địa Việt Nam?
+
+- intent: hop_tac_quoc_te_49
+  examples: |
+    - Trường hợp nào lực lượng chữa cháy Việt Nam được chữa cháy tại trụ sở cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà thành viên?
+    - Khi nào cảnh sát PCCC Việt Nam được phép vào chữa cháy tại đại sứ quán, lãnh sự quán?
+    - Cho hỏi luật PCCC 2024 quy định điều kiện nào để lực lượng chữa cháy được vào khu vực cơ quan ngoại giao?
+    - Xin hỏi những tình huống nào cảnh sát PCCC Việt Nam có quyền chữa cháy tại trụ sở tổ chức quốc tế?
+    - Theo pháp luật, trường hợp nào lực lượng PCCC được phép chữa cháy tại khu vực cơ quan ngoại giao?
+    - Khi nào PCCC được vào đại sứ quán chữa cháy?
+    - Vậy ngoài điều kiện quy định thì còn trường hợp nào khác lực lượng chữa cháy được vào cơ quan ngoại giao không?
+    - Còn điều kiện cụ thể để cảnh sát PCCC được vào chữa cháy tại nhà thành viên cơ quan lãnh sự là gì?
+    - Thế thì lực lượng PCCC Việt Nam cần đáp ứng điều kiện gì để được chữa cháy tại tổ chức quốc tế?
+    - truong hop nao luc luong chua chay viet nam duoc phep chua chay tai co quan dai dien ngoai giao lanh su to chuc quoc te
+    - khi nao canh sat pccc viet nam duoc phep vao chua chay tai dai su quan lanh su quan
+    - luat pccc 2024 quy dinh dieu kien nao de luc luong chua chay duoc vao khu vuc co quan ngoai giao
+    - nhung tinh huong nao canh sat pccc viet nam co quyen chua chay tai tru so to chuc quoc te
+    - Luật PCCC và CNCH 2024 quy định trường hợp nào lực lượng chữa cháy Việt Nam được chữa cháy tại trụ sở cơ quan đại diện ngoại giao?
+    - Pháp luật quy định điều kiện nào để cảnh sát PCCC Việt Nam được chữa cháy tại cơ quan lãnh sự nước ngoài?
+    - Tôi muốn biết lực lượng PCCC Việt Nam được phép chữa cháy tại cơ quan đại diện ngoại giao trong trường hợp nào?
+    - Khi nào PCCC được chữa cháy ở đại sứ quán?
+    - Trường hợp nào lực lượng chữa cháy Việt Nam được vào cơ quan ngoại giao theo luật 55/2024/QH15?
+    - truong hop nao luc luong pccc viet nam duoc chua chay tai tru so co quan dai dien ngoai giao va nha thanh vien
+    - Trong trường hợp nào lực lượng chữa cháy Việt Nam được phép chữa cháy tại cơ quan đại diện ngoại giao?
+    - Trường hợp nào lực lượng Chữa cháy Việt Nam được phép vào chữa cháy tại trụ sở cơ quan đại diện ngọai giao?
+
+- intent: hop_tac_quoc_te_50
+  examples: |
+    - Theo luật PCCC và CNCH 2024, chỉ huy chữa cháy có được đề nghị cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam hỗ trợ lực lượng và phương tiện không và quy định tại điều bao nhiêu?
+    - Luật PCCC và CNCH 2024 quy định chỉ huy chữa cháy được đề nghị cơ quan ngoại giao hỗ trợ tại điều nào?
+    - Cho hỏi quyền đề nghị cơ quan lãnh sự hỗ trợ chữa cháy của chỉ huy được quy định ở điều mấy luật PCCC 2024?
+    - Xin hỏi điều khoản nào của luật PCCC 2024 quy định chỉ huy chữa cháy được đề nghị tổ chức quốc tế hỗ trợ?
+    - Theo luật số 55/2024/QH15, chỉ huy chữa cháy có được đề nghị cơ quan ngoại giao hỗ trợ và quy định tại điều nào?
+    - Điều mấy luật PCCC 2024 quy định quyền đề nghị hỗ trợ từ cơ quan ngoại giao của chỉ huy chữa cháy?
+    - Vậy ngoài điều khoản đó thì có điều nào khác liên quan đến hỗ trợ từ cơ quan ngoại giao khi chữa cháy không?
+    - Còn nội dung cụ thể của điều khoản quy định quyền đề nghị hỗ trợ từ cơ quan lãnh sự là gì?
+    - Thế thì điều khoản về quyền đề nghị hỗ trợ chữa cháy từ tổ chức quốc tế nằm ở phần nào luật PCCC 2024?
+    - theo luat pccc va cnch 2024 chi huy chua chay co duoc de nghi co quan ngoai giao lanh su ho tro khong va dieu bao nhieu
+    - luat pccc 2024 quy dinh chi huy chua chay duoc de nghi co quan ngoai giao ho tro tai dieu nao
+    - dieu khoan nao luat pccc 2024 quy dinh chi huy chua chay duoc de nghi to chuc quoc te ho tro
+    - dieu may luat pccc 2024 quy dinh quyen de nghi ho tro tu co quan ngoai giao cua chi huy chua chay
+    - Luật PCCC và CNCH 2024 có quy định chỉ huy chữa cháy được đề nghị cơ quan đại diện ngoại giao hỗ trợ và điều khoản đó nằm ở điều bao nhiêu?
+    - Pháp luật PCCC 2024 quy định quyền đề nghị hỗ trợ từ cơ quan lãnh sự của chỉ huy chữa cháy ở điều nào?
+    - Tôi muốn biết chỉ huy chữa cháy có được đề nghị tổ chức quốc tế hỗ trợ và điều đó nằm ở điều nào luật PCCC 2024?
+    - Điều nào luật PCCC 2024 quy định chỉ huy đề nghị ngoại giao hỗ trợ?
+    - Chỉ huy chữa cháy có được đề nghị cơ quan ngoại giao hỗ trợ và quy định tại điều nào theo luật 55/2024/QH15?
+    - theo luat pccc va cnch 2024 dieu nao quy dinh chi huy chua chay duoc de nghi co quan dai dien ngoai giao ho tro luc luong phuong tien
+    - Theo luật PCCC và CNCH 2024, chỉ huy chữa cháy có được đề nghị cơ quan ngoại giao hỗ trợ không và quy định ở điều nào?
+    - Theo luật PCCC và CNCH 2024 chỉ huy chữa cháy có được đề nghị cơ quan đại diện ngọai giao hỗ trợ không và điều bao nhiêu?

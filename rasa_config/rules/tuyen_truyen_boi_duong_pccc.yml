@@ -1,0 +1,303 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời Người đứng đầu cơ sở có trách nhiệm trong việc tuyên truyền, huấn luyện không
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_1
+  - action: utter_tuyen_truyen_boi_duong_pccc_1
+
+- rule: Trả lời Chủ phương tiện giao thông có trách nhiệm trong việc tuyên truyền, huấn luyện không
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_2
+  - action: utter_tuyen_truyen_boi_duong_pccc_2
+
+- rule: Trả lời Chủ hộ gia đình trực tiếp sử dụng nhà ởcó trách nhiệm trong việc tuyên truyền, huấn luyện không
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_3
+  - action: utter_tuyen_truyen_boi_duong_pccc_3
+
+- rule: Trả lời Trách nhiệm về tuyên truyền đối với trường hợp thuê, mượn, ở nhờ nhà
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_4
+  - action: utter_tuyen_truyen_boi_duong_pccc_4
+
+- rule: Trả lời về Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_5
+  - action: utter_tuyen_truyen_boi_duong_pccc_5
+
+- rule: Trả lời về Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của cơ quan quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_6
+  - action: utter_tuyen_truyen_boi_duong_pccc_6
+
+- rule: Trả lời về Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của Cơ quan thông tin, truyền thông
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_7
+  - action: utter_tuyen_truyen_boi_duong_pccc_7
+
+- rule: Trả lời về Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của Bộ Giao thông vận tải
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_8
+  - action: utter_tuyen_truyen_boi_duong_pccc_8
+
+- rule: Trả lời về Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của Bộ Giáo dục và Đào tạo
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_9
+  - action: utter_tuyen_truyen_boi_duong_pccc_9
+
+- rule: Trả lời về Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của Ủy ban nhân dân các cấp
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_10
+  - action: utter_tuyen_truyen_boi_duong_pccc_10
+
+- rule: Trả lời về Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của các Bộ và cơ quan ngang Bộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_11
+  - action: utter_tuyen_truyen_boi_duong_pccc_11
+
+- rule: Trả lời về Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của cơ quan, tổ chức, cơ sở giáo dục
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_12
+  - action: utter_tuyen_truyen_boi_duong_pccc_12
+
+- rule: Trả lời về Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của lực lượng vũ trang nhân dân
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_13
+  - action: utter_tuyen_truyen_boi_duong_pccc_13
+
+- rule: Trả lời về Công tác tuyên truyền của đơn vị bán lẻ điện
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_14
+  - action: utter_tuyen_truyen_boi_duong_pccc_14
+
+- rule: Trả lời về Trách nhiệm tuyên truyền của lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_15
+  - action: utter_tuyen_truyen_boi_duong_pccc_15
+
+- rule: Trả lời về Trách nhiệm tuyên truyền của lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_16
+  - action: utter_tuyen_truyen_boi_duong_pccc_16
+
+- rule: Trả lời về Trách nhiệm tuyên truyền của lực lượng dân phòng
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_17
+  - action: utter_tuyen_truyen_boi_duong_pccc_17
+
+- rule: Trả lời về Trách nhiệm tuyên truyền của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_18
+  - action: utter_tuyen_truyen_boi_duong_pccc_18
+
+- rule: Trả lời về Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_19
+  - action: utter_tuyen_truyen_boi_duong_pccc_19
+
+- rule: Trả lời về Nội dung huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_20
+  - action: utter_tuyen_truyen_boi_duong_pccc_20
+
+- rule: Trả lời về Chế độ, chính sách đối với thành viên đội dân phòng khi tham gia huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_21
+  - action: utter_tuyen_truyen_boi_duong_pccc_21
+
+- rule: Trả lời về Chế độ, chính sách đối với thành viên đội dân phòng khi tham gia bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_22
+  - action: utter_tuyen_truyen_boi_duong_pccc_22
+
+- rule: Trả lời về Chế độ, chính sách đối với  thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở khi tham gia huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_23
+  - action: utter_tuyen_truyen_boi_duong_pccc_23
+
+- rule: Trả lời về Chế độ, chính sách đối với  thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở khi tham gia bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_24
+  - action: utter_tuyen_truyen_boi_duong_pccc_24
+
+- rule: Trả lời về Chế độ, chính sách đối với thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành khi tham gia huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_25
+  - action: utter_tuyen_truyen_boi_duong_pccc_25
+
+- rule: Trả lời về Chế độ, chính sách đối với thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành khi tham gia bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_26
+  - action: utter_tuyen_truyen_boi_duong_pccc_26
+
+- rule: Trả lời về Chế độ, chính sách đối với người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở khi tham gia huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_27
+  - action: utter_tuyen_truyen_boi_duong_pccc_27
+
+- rule: Trả lời về Chế độ, chính sách đối với người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở khi tham gia bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_28
+  - action: utter_tuyen_truyen_boi_duong_pccc_28
+
+- rule: Trả lời về Chế độ, chính sách đối với người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở khi tham gia huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_29
+  - action: utter_tuyen_truyen_boi_duong_pccc_29
+
+- rule: Trả lời về Chế độ, chính sách đối với người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở khi tham gia bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_30
+  - action: utter_tuyen_truyen_boi_duong_pccc_30
+
+- rule: Trả lời về Đơn vị nào có trách nhiệm chi trả tiền bồi dưỡng cho thành viên đội dân phòng khi tham gia huấn luyện, bồi dưỡng nghiệp vụ về PCCC và CNCH
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_31
+  - action: utter_tuyen_truyen_boi_duong_pccc_31
+
+- rule: Trả lời về Đơn vị nào có trách nhiệm chi trả tiền bồi dưỡng cho thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở khi tham gia huấn luyện, bồi dưỡng nghiệp vụ về PCCC và CNCH
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_32
+  - action: utter_tuyen_truyen_boi_duong_pccc_32
+
+- rule: Trả lời về Đơn vị nào có trách nhiệm chi trả tiền bồi dưỡng cho thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành khi tham gia huấn luyện, bồi dưỡng nghiệp vụ về PCCC và CNCH
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_33
+  - action: utter_tuyen_truyen_boi_duong_pccc_33
+
+- rule: Trả lời về Đơn vị nào có trách nhiệm chi trả tiền bồi dưỡng cho người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở khi tham gia huấn luyện, bồi dưỡng nghiệp vụ về PCCC và CNCH
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_34
+  - action: utter_tuyen_truyen_boi_duong_pccc_34
+
+- rule: Trả lời về Đơn vị nào có trách nhiệm chi trả tiền bồi dưỡng cho người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở khi tham gia huấn luyện, bồi dưỡng nghiệp vụ về PCCC và CNCH
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_35
+  - action: utter_tuyen_truyen_boi_duong_pccc_35
+
+- rule: Trả lời về Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được thực hiện định kỳ mấy năm một lần
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_36
+  - action: utter_tuyen_truyen_boi_duong_pccc_36
+
+- rule: Trả lời về Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được thực hiện định kỳ mấy năm một lần
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_37
+  - action: utter_tuyen_truyen_boi_duong_pccc_37
+
+- rule: Trả lời Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Chủ tịch Ủy ban nhân dân cấp xã là 08 tiếng đúng không
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_38
+  - action: utter_tuyen_truyen_boi_duong_pccc_38
+
+- rule: Trả lời Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Phó Chủ tịch Ủy ban nhân dân cấp xã là 08 tiếng đúng không
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_39
+  - action: utter_tuyen_truyen_boi_duong_pccc_39
+
+- rule: Trả lời Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Chủ tịch Ủy ban nhân dân cấp xã tối thiểu là mấy tiếng
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_40
+  - action: utter_tuyen_truyen_boi_duong_pccc_40
+
+- rule: Trả lời về Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Trưởng thôn, Tổ trưởng tổ dân phố
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_41
+  - action: utter_tuyen_truyen_boi_duong_pccc_41
+
+- rule: Trả lời về Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ chothành viên Đội dân phòng
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_42
+  - action: utter_tuyen_truyen_boi_duong_pccc_42
+
+- rule: Trả lời về Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ chongười đứng đầu cơ sở
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_43
+  - action: utter_tuyen_truyen_boi_duong_pccc_43
+
+- rule: Trả lời về Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ chongười được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_44
+  - action: utter_tuyen_truyen_boi_duong_pccc_44
+
+- rule: Trả lời về Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ chongười làm việc trong môi trường nguy hiểm cháy, nổ hoặc thường xuyên tiếp xúc với chất, hàng hóa nguy hiểm về cháy, nổ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_45
+  - action: utter_tuyen_truyen_boi_duong_pccc_45
+
+- rule: Trả lời về Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Trưởng thôn, Tổ trưởng tổ dân phố
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_46
+  - action: utter_tuyen_truyen_boi_duong_pccc_46
+
+- rule: Trả lời về Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho thành viên Đội dân phòng
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_47
+  - action: utter_tuyen_truyen_boi_duong_pccc_47
+
+- rule: Trả lời về Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người đứng đầu cơ sở
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_48
+  - action: utter_tuyen_truyen_boi_duong_pccc_48
+
+- rule: Trả lời về Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_49
+  - action: utter_tuyen_truyen_boi_duong_pccc_49
+
+- rule: Trả lời về Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người làm việc trong môi trường nguy hiểm cháy, nổ hoặc thường xuyên tiếp xúc với chất, hàng hóa nguy hiểm về cháy, nổ
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_50
+  - action: utter_tuyen_truyen_boi_duong_pccc_50
+
+- rule: Trả lời về Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Chủ tịch, Phó Chủ tịch Ủy ban nhân dân cấp xã
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_51
+  - action: utter_tuyen_truyen_boi_duong_pccc_51
+
+- rule: Trả lời về Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Chủ tịch, Phó Chủ tịch Ủy ban nhân dân cấp xã
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_52
+  - action: utter_tuyen_truyen_boi_duong_pccc_52
+
+- rule: Trả lời về Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_53
+  - action: utter_tuyen_truyen_boi_duong_pccc_53
+
+- rule: Trả lời về Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_54
+  - action: utter_tuyen_truyen_boi_duong_pccc_54
+
+- rule: Trả lời về Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_55
+  - action: utter_tuyen_truyen_boi_duong_pccc_55
+
+- rule: Trả lời về Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_56
+  - action: utter_tuyen_truyen_boi_duong_pccc_56
+
+- rule: Trả lời về Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_57
+  - action: utter_tuyen_truyen_boi_duong_pccc_57
+
+- rule: Trả lời về Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_58
+  - action: utter_tuyen_truyen_boi_duong_pccc_58
+
+- rule: Trả lời về Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người đã đăng ký tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ tình nguyện
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_59
+  - action: utter_tuyen_truyen_boi_duong_pccc_59
+
+- rule: Trả lời về Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người đã đăng ký tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ tình nguyện
+  steps:
+  - intent: tuyen_truyen_boi_duong_pccc_60
+  - action: utter_tuyen_truyen_boi_duong_pccc_60
+

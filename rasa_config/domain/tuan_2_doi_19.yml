@@ -1,0 +1,325 @@
+version: '3.1'
+
+intents:
+- tuan_2_doi_19_1
+- tuan_2_doi_19_2
+- tuan_2_doi_19_3
+- tuan_2_doi_19_4
+- tuan_2_doi_19_5
+- tuan_2_doi_19_6
+- tuan_2_doi_19_7
+- tuan_2_doi_19_8
+- tuan_2_doi_19_9
+- tuan_2_doi_19_10
+- tuan_2_doi_19_11
+- tuan_2_doi_19_12
+- tuan_2_doi_19_13
+- tuan_2_doi_19_14
+- tuan_2_doi_19_15
+- tuan_2_doi_19_16
+- tuan_2_doi_19_17
+- tuan_2_doi_19_18
+- tuan_2_doi_19_19
+- tuan_2_doi_19_20
+- tuan_2_doi_19_21
+- tuan_2_doi_19_22
+- tuan_2_doi_19_23
+- tuan_2_doi_19_24
+- tuan_2_doi_19_25
+- tuan_2_doi_19_26
+- tuan_2_doi_19_27
+- tuan_2_doi_19_28
+- tuan_2_doi_19_29
+- tuan_2_doi_19_30
+- tuan_2_doi_19_31
+- tuan_2_doi_19_32
+- tuan_2_doi_19_33
+- tuan_2_doi_19_34
+- tuan_2_doi_19_35
+- tuan_2_doi_19_36
+- tuan_2_doi_19_37
+- tuan_2_doi_19_38
+- tuan_2_doi_19_39
+- tuan_2_doi_19_40
+- tuan_2_doi_19_41
+- tuan_2_doi_19_42
+- tuan_2_doi_19_43
+- tuan_2_doi_19_44
+- tuan_2_doi_19_45
+- tuan_2_doi_19_46
+- tuan_2_doi_19_47
+- tuan_2_doi_19_48
+- tuan_2_doi_19_49
+- tuan_2_doi_19_50
+- tuan_2_doi_19_51
+- tuan_2_doi_19_52
+- tuan_2_doi_19_53
+- tuan_2_doi_19_54
+- tuan_2_doi_19_55
+- tuan_2_doi_19_56
+- tuan_2_doi_19_57
+- tuan_2_doi_19_58
+- tuan_2_doi_19_59
+- tuan_2_doi_19_60
+- tuan_2_doi_19_61
+- tuan_2_doi_19_62
+- tuan_2_doi_19_63
+- tuan_2_doi_19_64
+- tuan_2_doi_19_65
+- tuan_2_doi_19_66
+- tuan_2_doi_19_67
+- tuan_2_doi_19_68
+- tuan_2_doi_19_69
+- tuan_2_doi_19_70
+- tuan_2_doi_19_71
+- tuan_2_doi_19_72
+- tuan_2_doi_19_73
+- tuan_2_doi_19_74
+- tuan_2_doi_19_75
+- tuan_2_doi_19_76
+- tuan_2_doi_19_77
+- tuan_2_doi_19_78
+- tuan_2_doi_19_79
+- tuan_2_doi_19_80
+
+responses:
+  utter_tuan_2_doi_19_1:
+  - text: |
+      Theo quy định tại Điều 37 Luật PCCC và CNCH 2024, tại khu vực đông dân cư, cần thiết lập vành đai bảo vệ rộng hơn, huy động lực lượng dân phòng, công an xã để kiểm soát người ra vào, tránh gây mất trật tự và xáo trộn hiện trường.
+  utter_tuan_2_doi_19_2:
+  - text: |
+      Theo quy định tại Điều 38 Luật PCCC và CNCH 2024, ưu tiên hàng đầu là cứu người còn sống. Lực lượng bảo vệ hiện trường phải phối hợp với lực lượng cứu nạn, cứu hộ tiến hành cứu người, đồng thời ghi nhận, đánh dấu vị trí phát hiện nạn nhân phục vụ công tác điều tra sau này.
+  utter_tuan_2_doi_19_3:
+  - text: |
+      Theo quy định tại Thông tư 109/2025/TT-BCA, đối với công trình di tích, ngoài việc tuân thủ quy định chung, cần phối hợp với cơ quan quản lý văn hóa để bảo vệ, gìn giữ các giá trị lịch sử, văn hóa, hạn chế tối đa việc làm hư hại thêm các cấu kiện, hiện vật có giá trị.
+  utter_tuan_2_doi_19_4:
+  - text: |
+      Theo quy định tại Điều 37 Luật PCCC và CNCH 2024, lực lượng quân đội có trách nhiệm tổ chức bảo vệ hiện trường vụ cháy trong khu vực do mình quản lý, phối hợp với lực lượng Cảnh sát PCCC và CNCH khi cần thiết.
+  utter_tuan_2_doi_19_5:
+  - text: |
+      Theo quy định tại Thông tư 109/2025/TT-BCA, việc sử dụng chó nghiệp vụ trong khám nghiệm hiện trường phải được người chỉ huy cho phép, bảo đảm không làm hủy hoại, xáo trộn dấu vết và phải có sự giám sát của cán bộ nghiệp vụ.
+  utter_tuan_2_doi_19_6:
+  - text: |
+      Theo quy định tại Điều 20 Thông tư 109/2025/TT-BCA, đối với cơ sở có nguy hiểm về cháy nổ, việc bảo vệ hiện trường phải đặc biệt chú trọng đến an toàn, xác định và khoanh vùng các khu vực còn nguy hiểm, chỉ cho phép người có trang bị bảo hộ thích hợp tiếp cận.
+  utter_tuan_2_doi_19_7:
+  - text: |
+      Theo quy định tại Khoản 1 Điều 37 Luật PCCC và CNCH 2024, việc bảo vệ hiện trường bao gồm cả khu vực bị ảnh hưởng, do đó lực lượng chức năng có trách nhiệm bảo vệ toàn bộ khu vực liên quan đến vụ cháy.
+  utter_tuan_2_doi_19_8:
+  - text: |
+      Theo quy định tại Khoản 2 Điều 37 Luật PCCC và CNCH 2024, người chỉ huy chữa cháy, người có thẩm quyền khám nghiệm hiện trường hoặc thủ trưởng cơ quan điều tra có quyền quyết định phong tỏa hiện trường vụ cháy.
+  utter_tuan_2_doi_19_9:
+  - text: |
+      Theo quy định tại Khoản 2 Điều 37 Luật PCCC và CNCH 2024 và các văn bản chuyên ngành, việc bảo vệ hiện trường cháy rừng phải tính đến yếu tố diện rộng, phối hợp với lực lượng kiểm lâm, bảo vệ rừng, ưu tiên xác định điểm xuất phát cháy.
+  utter_tuan_2_doi_19_10:
+  - text: |
+      Theo quy định tại Điểm c Khoản 2 Điều 38 Luật PCCC và CNCH 2024, UBND cấp xã phối hợp với các cơ quan liên quan tổ chức hỗ trợ tạm cư, ổn định chỗ ở cho người dân bị mất nhà ở do cháy.
+  utter_tuan_2_doi_19_11:
+  - text: |
+      Theo quy định tại Điều 17 Nghị định 105/2025/NĐ-CP, UBND cấp xã có trách nhiệm chỉ đạo, huy động lực lượng hỗ trợ; trường hợp vượt quá khả năng, báo cáo UBND cấp trên để có biện pháp xử lý phù hợp, có thể huy động các lực lượng chuyên trách về môi trường.
+  utter_tuan_2_doi_19_12:
+  - text: |
+      Theo quy định tại Khoản 6 Điều 18 Thông tư 109/2025/TT-BCA, cán bộ điều tra thụ lý chính phải báo cáo kết quả khám nghiệm hiện trường vụ cháy theo Mẫu số 07 cho cấp có thẩm quyền.
+  utter_tuan_2_doi_19_13:
+  - text: |
+      Theo quy định tại Điều 13 Thông tư 109/2025/TT-BCA, căn cứ kết quả xác định, đơn vị chủ trì chuyển giao hồ sơ, tài liệu ban đầu cho cơ quan, đơn vị thụ lý xác minh, giải quyết vụ cháy, việc chuyển giao phải lập biên bản theo Mẫu số 02.
+  utter_tuan_2_doi_19_14:
+  - text: |
+      Theo Điểm a Khoản 2 Điều 18 Thông tư 109/2025/TT-BCA, để định vị vị trí dấu vết, đồ vật, tài liệu liên quan đến vụ cháy.
+  utter_tuan_2_doi_19_15:
+  - text: |
+      Theo Điểm d Khoản 2 Điều 18 Thông tư 109/2025/TT-BCA, cần thu mẫu so sánh (nếu có).
+  utter_tuan_2_doi_19_16:
+  - text: |
+      Theo Khoản 5 Điều 18 Thông tư 109/2025/TT-BCA, người chủ trì khám nghiệm quyết định.
+  utter_tuan_2_doi_19_17:
+  - text: |
+      Theo Khoản 2 Điều 21 Thông tư 109/2025/TT-BCA, để xác định năng lực hành vi, mối quan hệ với cơ sở bị cháy, các tình tiết được chứng kiến.
+  utter_tuan_2_doi_19_18:
+  - text: |
+      Theo Khoản 3 Điều 23 Thông tư 109/2025/TT-BCA, việc ra Quyết định tạm đình chỉ thực hiện theo quy định của pháp luật về tố tụng hình sự.
+  utter_tuan_2_doi_19_19:
+  - text: |
+      Theo Điểm b Khoản 1 Điều 23 Thông tư 109/2025/TT-BCA, phải lập Biên bản giao nhận hồ sơ và Biên bản giao nhận đồ vật, tài liệu, vật chứng (nếu có).
+  utter_tuan_2_doi_19_20:
+  - text: |
+      Theo Khoản 4 Điều 23 Thông tư 109/2025/TT-BCA, phối hợp với Cơ quan CSĐT báo cáo Thủ trưởng Cơ quan CSĐT cấp tỉnh quyết định phân công cơ quan tiếp tục giải quyết.
+  utter_tuan_2_doi_19_21:
+  - text: |
+      Theo quy định tại Điều 37 Luật PCCC và CNCH 2024, lực lượng bảo vệ hiện trường có quyền bắt giữ, lập biên bản và bàn giao người có hành vi lấy cắp tài sản cho cơ quan công an nơi gần nhất để xử lý theo quy định.
+  utter_tuan_2_doi_19_22:
+  - text: |
+      Theo quy định tại Khoản 2 Điều 37 Luật PCCC và CNCH 2024, việc bàn giao hiện trường phải lập biên bản, có chữ ký của các bên bàn giao và nhận, ghi rõ tình trạng hiện trường, những thay đổi (nếu có) và thời gian bàn giao.
+  utter_tuan_2_doi_19_23:
+  - text: |
+      Theo quy định tại Điều 37 Luật PCCC và CNCH 2024, lực lượng Cảnh sát PCCC và CNCH phối hợp với Cảnh sát đường thủy, Cảnh sát biển, Biên phòng tổ chức bảo vệ hiện trường tùy theo khu vực xảy ra cháy.
+  utter_tuan_2_doi_19_24:
+  - text: |
+      Theo quy định tại Khoản 2 Điều 37 Luật PCCC và CNCH 2024, việc trưng cầu giám định pháp y được thực hiện khi có người chết, bị thương nặng hoặc có dấu hiệu tội phạm, do cơ quan điều tra quyết định.
+  utter_tuan_2_doi_19_25:
+  - text: |
+      Theo quy định tại Nghị định 67/2023/NĐ-CP về bảo hiểm cháy, nổ bắt buộc, cơ quan bảo hiểm có quyền cử đại diện tham gia giám định thiệt hại tại hiện trường sau khi được cơ quan chức năng cho phép, không được làm ảnh hưởng đến công tác điều tra.
+  utter_tuan_2_doi_19_26:
+  - text: |
+      Theo quy định tại Điều 36 Luật PCCC và CNCH 2024, trong thực tập phương án chữa cháy cần lồng ghép nội dung bảo vệ hiện trường, phối hợp giữa lực lượng chữa cháy và lực lượng bảo vệ hiện trường.
+  utter_tuan_2_doi_19_27:
+  - text: |
+      Theo quy định tại Khoản 2 Điều 37 Luật PCCC và CNCH 2024, đối với vụ cháy do sét đánh, cần bảo vệ nguyên trạng khu vực bị sét đánh, thu thập dấu vết, mời chuyên gia khí tượng thủy văn tham gia khám nghiệm để xác định chính xác nguyên nhân.
+  utter_tuan_2_doi_19_28:
+  - text: |
+      Theo quy định tại Khoản 2 Điều 37 Luật PCCC và CNCH 2024, người chứng kiến có quyền chứng kiến toàn bộ quá trình khám nghiệm, có quyền yêu cầu ghi chép, bổ sung những tình tiết mà mình cho là cần thiết và có nghĩa vụ ký vào biên bản khám nghiệm.
+  utter_tuan_2_doi_19_29:
+  - text: |
+      Theo quy định tại Điều 51 Luật PCCC và CNCH 2024, Nhà nước khuyến khích và có chính sách ưu đãi về tín dụng, thuế, đất đai cho các cơ sở khắc phục hậu quả, khôi phục sản xuất sau cháy.
+  utter_tuan_2_doi_19_30:
+  - text: |
+      Theo quy định tại Khoản 2 Điều 50 Luật PCCC và CNCH 2024, trong trường hợp cấp bách được sử dụng dự phòng ngân sách nhà nước để phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ, bao gồm khắc phục hậu quả.
+  utter_tuan_2_doi_19_31:
+  - text: |
+      Theo quy định tại Khoản 2 Điều 38 Luật PCCC và CNCH 2024, cơ quan Cảnh sát PCCC và CNCH có trách nhiệm kiểm tra, đánh giá lại các điều kiện an toàn PCCC trước khi cho phép cơ sở hoạt động trở lại sau vụ cháy.
+  utter_tuan_2_doi_19_32:
+  - text: |
+      Theo quy định tại Điều 37 Luật PCCC và CNCH 2024 và pháp luật về tương trợ tư pháp, việc bảo vệ hiện trường vụ cháy có yếu tố nước ngoài tuân thủ pháp luật Việt Nam, đồng thời bảo đảm các điều ước quốc tế mà Việt Nam là thành viên.
+  utter_tuan_2_doi_19_33:
+  - text: |
+      Theo quy định tại Điều 14 Nghị định 106/2025/NĐ-CP, hành vi không thông báo kịp thời vụ cháy khi có điều kiện thông báo có thể bị xử phạt vi phạm hành chính từ 3.000.000 đồng đến 5.000.000 đồng; nếu gây hậu quả nghiêm trọng có thể bị xem xét trách nhiệm hình sự.
+  utter_tuan_2_doi_19_34:
+  - text: |
+      Theo quy định tại Điều 14 Nghị định 106/2025/NĐ-CP, hành vi không chấp hành yêu cầu của người bảo vệ hiện trường có thể bị xử phạt vi phạm hành chính từ 2.000.000 đồng đến 4.000.000 đồng.
+  utter_tuan_2_doi_19_35:
+  - text: |
+      Theo Khoản 1 Điều 27 Nghị định 106/2025/NĐ-CP, bị phạt cảnh cáo hoặc phạt tiền từ 500.000 đồng đến 1.000.000 đồng.
+  utter_tuan_2_doi_19_36:
+  - text: |
+      Theo Điểm a Khoản 2 Điều 27 Nghị định 106/2025/NĐ-CP, bị phạt tiền từ 3.000.000 đồng đến 5.000.000 đồng.
+  utter_tuan_2_doi_19_37:
+  - text: |
+      Theo Điểm b Khoản 4 Điều 27 Nghị định 106/2025/NĐ-CP, bị phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng.
+  utter_tuan_2_doi_19_38:
+  - text: |
+      Theo Điểm a Khoản 5 Điều 27 Nghị định 106/2025/NĐ-CP, bị phạt tiền từ 15.000.000 đồng đến 25.000.000 đồng.
+  utter_tuan_2_doi_19_39:
+  - text: |
+      Theo Khoản 6 Điều 27 Nghị định 106/2025/NĐ-CP, bị phạt tiền từ 30.000.000 đồng đến 40.000.000 đồng và buộc duy trì đường giao thông.
+  utter_tuan_2_doi_19_40:
+  - text: |
+      Theo Khoản 4 Điều 28 Nghị định 106/2025/NĐ-CP, bị phạt tiền từ 5.000.000 đồng đến 10.000.000 đồng.
+  utter_tuan_2_doi_19_41:
+  - text: |
+      Theo Khoản 5 Điều 28 Nghị định 106/2025/NĐ-CP, bị phạt tiền từ 10.000.000 đồng đến 15.000.000 đồng.
+  utter_tuan_2_doi_19_42:
+  - text: |
+      Theo Điểm a Khoản 6 Điều 28 Nghị định 106/2025/NĐ-CP, bị phạt tiền từ 20.000.000 đồng đến 30.000.000 đồng.
+  utter_tuan_2_doi_19_43:
+  - text: |
+      Theo quy định tại Điểm c Khoản 2 Điều 38 Luật PCCC và CNCH 2024, UBND cấp xã phối hợp với các cơ quan liên quan tổ chức hỗ trợ tạm cư, ổn định chỗ ở cho người dân bị mất nhà ở do cháy.
+  utter_tuan_2_doi_19_44:
+  - text: |
+      Theo quy định tại Điều 17 Nghị định 105/2025/NĐ-CP, UBND cấp xã có trách nhiệm chỉ đạo, huy động lực lượng hỗ trợ; trường hợp vượt quá khả năng, báo cáo UBND cấp trên để có biện pháp xử lý phù hợp, có thể huy động các lực lượng chuyên trách về môi trường.
+  utter_tuan_2_doi_19_45:
+  - text: |
+      Không. Theo quy định tại Điều 29 Luật PCCC và CNCH 2024, các hoạt động khắc phục hậu quả có thể được tiến hành song song với điều tra, nhưng phải bảo đảm không làm ảnh hưởng đến chứng cứ, dấu vết quan trọng.
+  utter_tuan_2_doi_19_46:
+  - text: |
+      Phải dừng ngay việc khắc phục, bảo vệ dấu vết và thông báo cho cơ quan điều tra, lực lượng khám nghiệm hiện trường để xử lý.
+  utter_tuan_2_doi_19_47:
+  - text: |
+      Theo quy định tại Khoản 2 Điều 18 Thông tư 109/2025/TT-BCA, người chủ trì khám nghiệm hiện trường (Điều tra viên) quyết định việc phát hiện, ghi nhận, thu lượm, bảo quản dấu vết, đồ vật.
+  utter_tuan_2_doi_19_48:
+  - text: |
+      Theo quy định tại Khoản 3 Điều 18 Thông tư 109/2025/TT-BCA, bên ngoài bao gói phải có chữ ký, ghi rõ họ tên của các thành phần tham gia.
+  utter_tuan_2_doi_19_49:
+  - text: |
+      Theo quy định tại Điểm c Khoản 2 Điều 18 Thông tư 109/2025/TT-BCA, có thể sử dụng các phần mềm đồ họa để vẽ sơ đồ hiện trường.
+  utter_tuan_2_doi_19_50:
+  - text: |
+      Theo quy định tại Khoản 2 Điều 37 Luật PCCC và CNCH 2024, có thể có sự tham gia của tổ chuyên gia, đại diện Viện kiểm sát, và các cơ quan liên quan theo quyết định của cấp có thẩm quyền.
+  utter_tuan_2_doi_19_51:
+  - text: |
+      Chỉ cho phép sau khi được người chỉ huy chữa cháy hoặc người khám nghiệm hiện trường đồng ý, và phải có cán bộ đi cùng để đảm bảo không làm xáo trộn hiện trường.
+  utter_tuan_2_doi_19_52:
+  - text: |
+      Theo quy định tại Khoản 3 Điều 37 Luật PCCC và CNCH 2024, chỉ kết thúc khi có quyết định của người có thẩm quyền. Trong một số trường hợp, có thể tiếp tục bảo vệ một phần hiện trường nếu còn cần phục vụ điều tra.
+  utter_tuan_2_doi_19_53:
+  - text: |
+      Theo quy định tại Khoản 4 Điều 18 Thông tư 109/2025/TT-BCA, cần ghi rõ thời gian kết thúc khám nghiệm, ý kiến của các thành phần tham gia, và quyết định của người chủ trì về việc kết thúc hay tiếp tục bảo vệ hiện trường.
+  utter_tuan_2_doi_19_54:
+  - text: |
+      Cần thiết lập vành đai bảo vệ rộng hơn, huy động lực lượng dân phòng, công an xã để kiểm soát người ra vào, tránh gây mất trật tự và xáo trộn hiện trường; ưu tiên bảo vệ các khu vực có dấu vết quan trọng.
+  utter_tuan_2_doi_19_55:
+  - text: |
+      Cần có biện pháp che chắn, bảo quản dấu vết, đồ vật, tài liệu khỏi tác động của thời tiết; ưu tiên ghi nhận, thu thập nhanh các dấu vết dễ bị phá hủy; báo cáo cấp có thẩm quyền để có phương án khám nghiệm phù hợp.
+  utter_tuan_2_doi_19_56:
+  - text: |
+      Theo quy định tại Điều 20 Thông tư 109/2025/TT-BCA, phải khoanh vùng, cách ly khu vực nguy hiểm, báo cáo người chỉ huy và chờ lực lượng chuyên trách xử lý; không được tự ý di chuyển.
+  utter_tuan_2_doi_19_57:
+  - text: |
+      Cần phối hợp với lực lượng kỹ thuật, xây dựng để đánh giá mức độ an toàn; chỉ cho phép lực lượng có trang bị bảo hộ thích hợp tiếp cận; thiết lập khu vực an toàn cho người và phương tiện.
+  utter_tuan_2_doi_19_58:
+  - text: |
+      Cần phối hợp với cơ quan quản lý giao thông để không gây ùn tắc, cản trở giao thông; có thể di chuyển phương tiện sau khi đã đánh dấu, ghi nhận hiện trường nếu cần thiết.
+  utter_tuan_2_doi_19_59:
+  - text: |
+      Theo quy định tại Khoản 4 Điều 23 Thông tư 109/2025/TT-BCA, cần phối hợp với Cơ quan điều tra, báo cáo Thủ trưởng Cơ quan Cảnh sát điều tra cấp tỉnh quyết định phân công cơ quan thụ lý; tăng cường lực lượng bảo vệ, hạn chế tối đa người tiếp cận.
+  utter_tuan_2_doi_19_60:
+  - text: |
+      Thông qua quan sát mức độ cháy, hướng cháy lan, dấu vết cháy trên các cấu kiện, vật liệu; kết hợp lời khai của nhân chứng, dữ liệu từ hệ thống báo cháy, camera giám sát; có thể sử dụng các phương pháp khoa học như phân tích mẫu vật, giám định.
+  utter_tuan_2_doi_19_61:
+  - text: |
+      Cần phân tích từng điểm xuất phát, xác định khả năng cháy lan, loại trừ các yếu tố ngẫu nhiên; nếu các điểm xuất phát độc lập, có thể có dấu hiệu của hành vi cố ý gây cháy.
+  utter_tuan_2_doi_19_62:
+  - text: |
+      Bảo vệ hiện trường giúp bảo toàn dấu vết, chứng cứ để xác định nguyên nhân cháy, từ đó xác định trách nhiệm của các bên liên quan, làm căn cứ để giải quyết bồi thường thiệt hại.
+  utter_tuan_2_doi_19_63:
+  - text: |
+      Cơ quan pháp y tiến hành khám nghiệm tử thi, xác định nguyên nhân chết, thời gian chết, dấu vết trên cơ thể nạn nhân; kết quả được sử dụng để xác định nguyên nhân vụ cháy và trách nhiệm hình sự (nếu có).
+  utter_tuan_2_doi_19_64:
+  - text: |
+      Người đứng đầu cơ sở, chủ hộ gia đình nơi xảy ra cháy có trách nhiệm lập báo cáo gửi UBND cấp xã, cơ quan Công an, cơ quan chuyên môn về xây dựng trực tiếp quản lý.
+  utter_tuan_2_doi_19_65:
+  - text: |
+      Không. Việc khắc phục hậu quả phải được thực hiện ngay để ổn định đời sống, sản xuất; việc xác định trách nhiệm và bồi thường được giải quyết sau.
+  utter_tuan_2_doi_19_66:
+  - text: |
+      Có. Mọi vụ cháy đều phải được bảo vệ hiện trường để phục vụ xác minh, đánh giá thiệt hại; tuy nhiên, đối với vụ cháy xác minh theo thủ tục hành chính, thời gian bảo vệ hiện trường có thể rút ngắn.
+  utter_tuan_2_doi_19_67:
+  - text: |
+      Chỉ cho phép sau khi được người chỉ huy chữa cháy hoặc người khám nghiệm hiện trường đồng ý, có cán bộ giám sát để đảm bảo không làm xáo trộn dấu vết quan trọng.
+  utter_tuan_2_doi_19_68:
+  - text: |
+      Có thể được phép nếu có sự đồng ý của người chủ trì khám nghiệm và đảm bảo an toàn, không làm ảnh hưởng đến hiện trường; kết quả ghi nhận phải được lưu trữ như một phần của tài liệu khám nghiệm.
+  utter_tuan_2_doi_19_69:
+  - text: |
+      Tang vật, dấu vết được đóng gói, niêm phong, ghi nhãn, lưu giữ tại kho bảo quản của cơ quan điều tra hoặc cơ quan CS PCCC theo quy định.
+  utter_tuan_2_doi_19_70:
+  - text: |
+      Theo quy định tại Điểm b Khoản 1 Điều 9 Thông tư 109/2025/TT-BCA, Cơ quan Cảnh sát điều tra tham gia, phối hợp xác minh, giải quyết vụ cháy; lực lượng CS PCCC có trách nhiệm chống cháy lan bên ngoài.
+  utter_tuan_2_doi_19_71:
+  - text: |
+      Theo quy định tại Điều 13 Luật PCCC và CNCH 2024, việc hợp tác quốc tế được thực hiện trên cơ sở điều ước quốc tế, bao gồm trao đổi thông tin, học tập kinh nghiệm, hỗ trợ chữa cháy, đào tạo, nghiên cứu.
+  utter_tuan_2_doi_19_72:
+  - text: |
+      Phải có biện pháp cách ly, dập tắt triệt để các điểm cháy âm ỉ, di chuyển chất cháy nguy hiểm; phối hợp với chủ cơ sở lân cận để giám sát, cảnh báo.
+  utter_tuan_2_doi_19_73:
+  - text: |
+      Chủ đầu tư, cơ quan quản lý hệ thống cấp nước có trách nhiệm sửa chữa, khôi phục; trong thời gian chưa khắc phục, phải có giải pháp thay thế bảo đảm nguồn nước chữa cháy.
+  utter_tuan_2_doi_19_74:
+  - text: |
+      Cơ quan quản lý trụ sở chủ trì, phối hợp với UBND địa phương tổ chức khắc phục, sửa chữa; có thể sử dụng ngân sách nhà nước theo quy định.
+  utter_tuan_2_doi_19_75:
+  - text: |
+      Theo quy định tại Khoản 5 Điều 18 Thông tư 109/2025/TT-BCA, họp rút kinh nghiệm là một phần của quy trình khám nghiệm, nhằm đánh giá ưu điểm, hạn chế và đề xuất giải pháp nâng cao hiệu quả.
+  utter_tuan_2_doi_19_76:
+  - text: |
+      Dựa trên tính toàn vẹn của dấu vết, chứng cứ; khả năng phục vụ điều tra, xác định nguyên nhân cháy; thời gian, nhân lực, phương tiện huy động; sự phối hợp giữa các lực lượng.
+  utter_tuan_2_doi_19_77:
+  - text: |
+      Đánh dấu vị trí nạn nhân, đánh số thứ tự, ghi nhận tư thế, hướng nằm, khoảng cách đến các vật chuẩn, mô tả trong biên bản và thể hiện trên sơ đồ.
+  utter_tuan_2_doi_19_78:
+  - text: |
+      Đóng gói riêng biệt, sử dụng bao bì kín, tránh nhiệt độ cao, tránh tiếp xúc với không khí, ghi nhãn rõ ràng, bảo quản trong điều kiện phù hợp để phục vụ giám định.
+  utter_tuan_2_doi_19_79:
+  - text: |
+      Cần đặc biệt chú ý các dấu vết như nhiều điểm xuất phát cháy, dấu vết của chất cháy bất thường, dấu vết phá khóa, đột nhập; phối hợp chặt chẽ với cơ quan điều tra ngay từ đầu.
+  utter_tuan_2_doi_19_80:
+  - text: |
+      Công tác bảo vệ hiện trường và cứu nạn, cứu hộ được thực hiện đồng thời; ưu tiên cứu người, nhưng phải ghi nhận, đánh dấu vị trí nạn nhân, không làm xáo trộn dấu vết quan trọng; sau khi kết thúc cứu nạn mới tiến hành khám nghiệm toàn diện.

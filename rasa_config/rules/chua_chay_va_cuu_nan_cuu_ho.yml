@@ -1,0 +1,178 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời Huy động lực lượng, người, phương tiện, tài sản tham gia chữa cháy được quy định như thế nào?
+Tham gia chữa cháy thủ tục huy động lực lượng, phương tiện, tài sản được quy định thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_1
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_1
+
+- rule: Trả lời Thủ tục huy động lực lượng, người, phương tiện, tài sản để tham gia chữa cháy, cứu nạn, cứu hộ được quy định thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_2
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_2
+
+- rule: Trả lời Huy động lực lượng, người, phương tiện, tài sản của quân đội tham gia chữa cháy; tổ chức chữa cháy tại công trình lưỡng dụng thuộc phạm vi quản lý của Bộ Quốc phòng được quy định như thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_3
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_3
+
+- rule: Trả lời Nội dung quy định về nguồn nước chữa cháy như thế nào?
+Nguồn nước chữa cháy được quy định như thế nào, tại văn bản nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_4
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_4
+
+- rule: Trả lời Thế nào là người chỉ huy chữa cháy?
+Người chỉ huy chữa cháy là gì
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_5
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_5
+
+- rule: Trả lời Nội dung quy địn về quyền của người chỉ huy chữa cháy
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_6
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_6
+
+- rule: Trả lời Kết thúc vụ cháy, công tác khắc phục hậu quả vụ cháy ra sao?
+Khắc phục hậu quả vụ cháy như thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_7
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_7
+
+- rule: Trả lời Kết thúc vụ cháy, công tác Bảo vệ hiện trường, điều tra vụ cháy triển khai như thế nào?
+Nội dung Công tác Bảo vệ hiện trường, điều tra vụ cháy được quy định tại văn bản nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_8
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_8
+
+- rule: Trả lời Công tác Chữa cháy trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này được quy định như thế nào?
+Khi xảy ra cháy tại trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này, công tác chữa cháy như thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_9
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_9
+
+- rule: Trả lời Tình huống cứu nạn, cứu hộ được quy định tại đâu?
+Nội dung các tình huống cứu nạn cứu hộ
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_10
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_10
+
+- rule: Trả lời Trách nhiệm cứu nạn, cứu hộ của đơn vị nào?
+Nội dung cứu nạn, cứu hộ được quy định tại văn bản nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_11
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_11
+
+- rule: Trả lời Thế nào là người chỉ huy cứu nạn cứu hộ?
+Người chỉ huy cứu nạn cứu hộ là gì
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_12
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_12
+
+- rule: Trả lời Các quyền của người chỉ huy cứu hộ, cứu nạn được quy định tại văn bản nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_13
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_13
+
+- rule: Trả lời Huy động lực lượng, người, phương tiện, tài sản tham gia CNCH được quy định như thế nào?
+Tham gia CNCH thủ tục huy động lực lượng, phương tiện, tài sản được quy định thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_14
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_14
+
+- rule: Trả lời Thẩm quyền huy động lực lượng, người, phương tiện, tài sản tham gia cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_15
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_15
+
+- rule: Trả lời Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_16
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_16
+
+- rule: Trả lời Thành lập, quản lý lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở, lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành và lực lượng dân phòng được quy định như thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_17
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_17
+
+- rule: Trả lời Nhiệm vụ của lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở, lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành và lực lượng dân phòng được quy định như thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_18
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_18
+
+- rule: Trả lời Nội dung về phòng cháy, chữa cháy, cứa nạn cứu hộ tình nguyện
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_19
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_19
+
+- rule: Trả lời Nội dung về xây dựng, bố trí lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ được quy định tại văn bản nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_20
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_20
+
+- rule: Trả lời Nhiệm vụ của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ là gì
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_21
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_21
+
+- rule: Trả lời Trang bị phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ cho lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_22
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_22
+
+- rule: Trả lời Quản lý, sử dụng, bảo quản, bảo dưỡng phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định tại văn bản nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_23
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_23
+
+- rule: Trả lời Nội dung về sản xuất, lắp ráp, nhập khẩu, lưu thông phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ và vật liệu, cấu kiện ngăn cháy, chống cháy
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_24
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_24
+
+- rule: Trả lời Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ bao gồm những ai
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_25
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_25
+
+- rule: Trả lời Nội dung huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ bao gồm những gì
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_26
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_26
+
+- rule: Trả lời Chế độ, chính sách đối với người được huy động, người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_27
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_27
+
+- rule: Trả lời Trang phục, phù hiệu, cấp hiệu và chế độ, chính sách đối với lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_28
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_28
+
+- rule: Trả lời Có bắt buộc tham gia bảo hiểm cháy nổ hay không
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_29
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_29
+
+- rule: Trả lời Nguồn tài chính bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_30
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_30
+
+- rule: Trả lời Ngân sách nhà nước bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_31
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_31
+
+- rule: Trả lời Nội dung khuyến khích đầu tư cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ là gì
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_32
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_32
+
+- rule: Trả lời Hoạt động khoa học và công nghệ, hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy là gì
+  steps:
+  - intent: chua_chay_va_cuu_nan_cuu_ho_33
+  - action: utter_chua_chay_va_cuu_nan_cuu_ho_33
+

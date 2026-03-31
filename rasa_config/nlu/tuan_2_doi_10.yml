@@ -1,0 +1,962 @@
+version: "3.1"
+
+nlu:
+- intent: tuan_2_doi_10_1
+  examples: |
+    - Hầm đường ô tô, hầm đường sắt, hầm đường sắt đô thị có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Hầm đường bộ có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Cho hỏi hầm đường sắt đô thị có bắt buộc mua bảo hiểm cháy nổ không?
+    - Xin hỏi theo quy định hầm đường ô tô có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Hầm đường sắt của tôi có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Hầm đường bộ có phải mua bảo hiểm cháy nổ không?
+    - Hầm tàu điện ngầm có bắt buộc mua bảo hiểm cháy nổ không?
+    - Vậy hầm đường ô tô, hầm đường sắt có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Còn hầm đường sắt đô thị thì có phải mua bảo hiểm cháy nổ bắt buộc như hầm đường bộ không?
+    - Thế thì hầm đường bộ quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - ham duong o to ham duong sat co phai mua bao hiem chay no bat buoc khong
+    - ham duong bo co thuoc dien mua bao hiem chay no bat buoc khong
+    - ham duong sat do thi co bat buoc mua bao hiem chay no khong
+    - quy dinh ham duong o to phai mua bao hiem chay no bat buoc
+    - ham duong sat co phai mua bao hiem chay no bat buoc khong
+    - Tôi không biết hầm đường sắt có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Lỡ hầm đường ô tô không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, hầm đường ô tô, hầm đường sắt có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Pháp luật có quy định hầm đường sắt đô thị phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Hầm đường ô tô, hầm đường sắt có phải mua bảo hiểm chái nổ bắt buộc không?
+    - Hầm đường ô tô, hầm đường sắt đô thị có phải mua bảo hiểm cháy nổ bắc buộc không?
+
+- intent: tuan_2_doi_10_2
+  examples: |
+    - Cơ sở sửa chữa, bảo dưỡng phương tiện giao thông cơ giới đường bộ quy mô như nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Gara sửa chữa xe ô tô quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi cơ sở bảo dưỡng xe cơ giới đường bộ quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi xưởng sửa chữa phương tiện giao thông đường bộ phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở sửa chữa xe ô tô của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Gara ô tô quy mô nào phải mua bảo hiểm cháy nổ?
+    - Xưởng sửa xe cơ giới bao nhiêu m2 phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy cơ sở sửa chữa phương tiện giao thông cơ giới đường bộ quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn gara ô tô nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì cơ sở bảo dưỡng xe đường bộ quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - co so sua chua bao duong phuong tien giao thong co gioi duong bo quy mo nao phai mua bao hiem chay no bat buoc
+    - gara sua chua xe o to quy mo nao phai mua bao hiem chay no bat buoc
+    - xuong sua xe co gioi co phai mua bao hiem chay no bat buoc khong
+    - quy mo co so bao duong xe duong bo thuoc dien mua bao hiem chay no bat buoc
+    - co so sua chua xe may tang co phai mua bao hiem chay no bat buoc khong
+    - Tôi không biết cơ sở sửa chữa phương tiện giao thông cơ giới đường bộ quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ gara sửa xe ô tô không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, cơ sở sửa chữa bảo dưỡng phương tiện giao thông đường bộ quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định cơ sở sửa chữa xe cơ giới đường bộ quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở sửa chữa, bảo dưỡng phương tiện giao thông cơ giới đường bộ quy mô như nào phải mua bảo hiểm chái nổ bắt buộc?
+    - Cơ sở sửa chữa bảo dưỡng xe cơ giới đường bộ quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_2_doi_10_3
+  examples: |
+    - Cơ sở sửa chữa phương tiện thủy nội địa, tàu biển quy mô như nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Xưởng sửa chữa tàu thuyền quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi cơ sở sửa chữa phương tiện thủy nội địa quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi cơ sở sửa chữa tàu biển phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Xưởng sửa chữa tàu biển của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở sửa tàu thủy quy mô nào phải mua bảo hiểm cháy nổ?
+    - Xưởng đóng tàu sửa tàu bao nhiêu m2 phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy cơ sở sửa chữa phương tiện thủy nội địa và tàu biển quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn xưởng sửa tàu nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì cơ sở sửa chữa phương tiện thủy quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - co so sua chua phuong tien thuy noi dia tau bien quy mo nao phai mua bao hiem chay no bat buoc
+    - xuong sua chua tau thuyen quy mo nao phai mua bao hiem chay no bat buoc
+    - co so sua tau bien co phai mua bao hiem chay no bat buoc khong
+    - quy mo co so sua chua phuong tien thuy thuoc dien mua bao hiem chay no bat buoc
+    - xuong sua tau noi dia may m2 phai mua bao hiem chay no bat buoc
+    - Tôi không biết cơ sở sửa chữa phương tiện thủy nội địa quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ xưởng sửa tàu biển không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, cơ sở sửa chữa phương tiện thủy nội địa và tàu biển quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định cơ sở sửa chữa tàu biển quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở sửa chữa phương tiện thủy nội địa, tàu biển quy mô như nào phải mua bảo hiểm chái nổ bắt buộc?
+    - Cơ sở sửa chữa phương tiện thủy nội địa và tàu biển quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_2_doi_10_4
+  examples: |
+    - Cơ sở hạt nhân có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà máy điện hạt nhân có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Cho hỏi cơ sở hạt nhân có bắt buộc mua bảo hiểm cháy nổ không?
+    - Xin hỏi theo quy định cơ sở hạt nhân có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở hạt nhân của tôi có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà máy điện hạt nhân có phải mua bảo hiểm cháy nổ không?
+    - Cơ sở năng lượng hạt nhân có bắt buộc mua bảo hiểm cháy nổ không?
+    - Vậy cơ sở hạt nhân có thuộc diện mua bảo hiểm cháy nổ bắt buộc theo quy định không?
+    - Còn cơ sở hạt nhân nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì cơ sở hạt nhân quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - co so hat nhan co phai mua bao hiem chay no bat buoc khong
+    - nha may dien hat nhan co thuoc dien mua bao hiem chay no bat buoc khong
+    - co so hat nhan co bat buoc mua bao hiem chay no khong
+    - quy dinh co so hat nhan phai mua bao hiem chay no bat buoc
+    - co so nang luong hat nhan co phai mua bao hiem chay no bat buoc khong
+    - Tôi không biết cơ sở hạt nhân có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Lỡ cơ sở hạt nhân không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, cơ sở hạt nhân có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Pháp luật có quy định cơ sở hạt nhân phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở hạt nhân có phải mua bảo hiểm chái nổ bắt buộc không?
+    - Cơ sở hạt nhân có phải mua bảo hiểm cháy nổ bắc buộc không?
+
+- intent: tuan_2_doi_10_5
+  examples: |
+    - Cơ sở trợ giúp xã hội quy mô như nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Trung tâm bảo trợ xã hội quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi cơ sở trợ giúp xã hội quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi cơ sở trợ giúp xã hội phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở bảo trợ xã hội của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Trung tâm bảo trợ xã hội quy mô nào phải mua bảo hiểm cháy nổ?
+    - Cơ sở trợ giúp xã hội bao nhiêu người thì phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy cơ sở trợ giúp xã hội quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn trung tâm bảo trợ xã hội nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì cơ sở trợ giúp xã hội quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - co so tro giup xa hoi quy mo the nao phai mua bao hiem chay no bat buoc
+    - trung tam bao tro xa hoi quy mo nao phai mua bao hiem chay no bat buoc
+    - co so tro giup xa hoi co phai mua bao hiem chay no bat buoc khong
+    - quy mo co so tro giup xa hoi thuoc dien mua bao hiem chay no bat buoc
+    - co so bao tro xa hoi may nguoi phai mua bao hiem chay no bat buoc
+    - Tôi không biết cơ sở trợ giúp xã hội quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ cơ sở trợ giúp xã hội không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, cơ sở trợ giúp xã hội quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định cơ sở trợ giúp xã hội quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở trợ giúp xã hội quy mô như nào phải mua bảo hiểm chái nổ bắt buộc?
+    - Cơ sở trợ giúp xã hội quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_2_doi_10_6
+  examples: |
+    - Nhà ở kết hợp sản xuất, kinh doanh quy mô như nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà vừa ở vừa kinh doanh quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi nhà ở kết hợp sản xuất kinh doanh quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi nhà ở kết hợp sản xuất kinh doanh phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà tôi vừa ở vừa kinh doanh quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà kết hợp kinh doanh mấy tầng phải mua bảo hiểm cháy nổ?
+    - Nhà ở kết hợp sản xuất bao nhiêu m2 phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy nhà ở kết hợp sản xuất kinh doanh quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn nhà ở kết hợp kinh doanh nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì nhà ở kết hợp sản xuất kinh doanh quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - nha o ket hop san xuat kinh doanh quy mo the nao phai mua bao hiem chay no bat buoc
+    - nha vua o vua kinh doanh quy mo nao phai mua bao hiem chay no bat buoc
+    - nha o ket hop kinh doanh co phai mua bao hiem chay no bat buoc khong
+    - quy mo nha o ket hop san xuat kinh doanh thuoc dien mua bao hiem chay no bat buoc
+    - nha o ket hop kinh doanh may tang phai mua bao hiem chay no bat buoc
+    - Tôi không biết nhà ở kết hợp sản xuất kinh doanh quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ nhà ở kết hợp kinh doanh không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, nhà ở kết hợp sản xuất kinh doanh quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định nhà ở kết hợp sản xuất kinh doanh quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà ở kết hợp sản xuất, kinh doanh quy mô như nào phải mua bảo hiểm chái nổ bắt buộc?
+    - Nhà ở kết hợp sản xuất kinh doanh quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_2_doi_10_7
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trụ sở cơ quan nhà nước, doanh nghiệp là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc hàng năm cho trụ sở làm việc cơ quan nhà nước là bao nhiêu?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trụ sở cơ quan nhà nước và doanh nghiệp là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trụ sở làm việc nhà nước là bao nhiêu?
+    - Trụ sở cơ quan của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ trụ sở cơ quan nhà nước là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho văn phòng cơ quan?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trụ sở doanh nghiệp và cơ quan nhà nước là bao nhiêu mỗi năm?
+    - Còn trụ sở tổ chức chính trị xã hội thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc là bao nhiêu?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho nhà làm việc của doanh nghiệp tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu nam doi voi tru so co quan nha nuoc la bao nhieu
+    - phi bao hiem chay no bat buoc tru so doanh nghiep hang nam la bao nhieu
+    - muc phi bao hiem chay no tru so lam viec nha nuoc toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho van phong co quan la bao nhieu
+    - phi bao hiem chay no tru so to chuc chinh tri xa hoi la bao nhieu phan tram
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm cho trụ sở cơ quan nhà nước là bao nhiêu?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho trụ sở làm việc thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với trụ sở cơ quan nhà nước là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trụ sở doanh nghiệp là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho trụ sở cơ quan nhà nước là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với trụ sở làm việc cơ quan nhà nước, doanh nghiệp là bao nhiêu phan nghin?
+
+- intent: tuan_2_doi_10_8
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà chung cư, nhà ở tập thể là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc hàng năm cho chung cư và nhà tập thể là bao nhiêu?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà chung cư là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà ở tập thể là bao nhiêu?
+    - Chung cư của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho chung cư là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho nhà tập thể?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà chung cư và nhà ở tập thể là bao nhiêu mỗi năm?
+    - Còn nhà ở tập thể cũ thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác chung cư mới không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho chung cư tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho nha chung cu la bao nhieu
+    - phi bao hiem chay no chung cu nha tap the hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc nha o tap the toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho chung cu la bao nhieu phan tram
+    - phi bao hiem chay no nha chung cu toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà chung cư là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho chung cư thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với nhà chung cư và nhà ở tập thể là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà chung cư là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho nhà chung cư, nhà ở tập thể là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà chung cư là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_9
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà đa năng hoặc hỗn hợp trừ nhà ở kết hợp sản xuất kinh doanh là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho nhà đa năng và nhà hỗn hợp là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà hỗn hợp không bao gồm nhà ở kết hợp kinh doanh là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với nhà đa năng là bao nhiêu?
+    - Tòa nhà hỗn hợp của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ nhà hỗn hợp là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho tòa nhà đa năng?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà đa năng hoặc hỗn hợp là bao nhiêu mỗi năm?
+    - Còn nhà hỗn hợp có phần ở kết hợp kinh doanh thì áp dụng tỷ lệ phí nào?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho nhà hỗn hợp tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho nha da nang hoac hon hop la bao nhieu
+    - phi bao hiem chay no nha hon hop nha da nang hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc nha da nang toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho toa nha hon hop la bao nhieu phan tram
+    - phi bao hiem chay no nha hon hop toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà hỗn hợp là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho nhà đa năng thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với nhà đa năng hoặc hỗn hợp là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà hỗn hợp là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho nhà đa năng hoặc hỗn hợp là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà hỗn hợp là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_10
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà chung cư, nhà ở tập thể, nhà đa năng hoặc hỗn hợp trừ nhà ở kết hợp sản xuất kinh doanh là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho chung cư, nhà tập thể và nhà hỗn hợp là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng chung cho nhà chung cư, nhà tập thể và nhà hỗn hợp là bao nhiêu?
+    - Xin hỏi nhà chung cư, nhà ở tập thể và nhà đa năng hỗn hợp đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Chung cư và nhà hỗn hợp của tôi áp dụng tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu nào?
+    - Phí bảo hiểm cháy nổ bắt buộc cho nhà chung cư và nhà hỗn hợp là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ cho nhà tập thể và nhà đa năng là bao nhiêu?
+    - Vậy nhà chung cư, nhà tập thể và nhà đa năng hỗn hợp áp dụng tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Còn nhà hỗn hợp có thêm phần ở tập thể thì tỷ lệ phí bảo hiểm cháy nổ là bao nhiêu?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà chung cư và nhà hỗn hợp là bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho nha chung cu nha tap the nha hon hop la bao nhieu
+    - phi bao hiem chay no bat buoc chung cu nha tap the nha da nang hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc nha chung cu nha hon hop toi thieu la bao nhieu
+    - ty le phi bao hiem chay no cho chung cu nha tap the va nha hon hop la bao nhieu phan tram
+    - phi bao hiem chay no nha chung cu nha tap the nha da nang toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho nhà chung cư, nhà tập thể và nhà hỗn hợp là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ cho nhà chung cư và nhà hỗn hợp thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm cho nhà chung cư, nhà tập thể và nhà đa năng hỗn hợp là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà chung cư và nhà hỗn hợp là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho nhà chung cư, nhà ở tập thể và nhà hỗn hợp là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho chung cư và nhà hỗn hợp là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_11
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà trẻ, trường mẫu giáo, trường mầm non là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho nhà trẻ và trường mầm non là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà trẻ và trường mẫu giáo là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trường mầm non là bao nhiêu?
+    - Trường mầm non của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho trường mầm non là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho nhà trẻ mẫu giáo?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà trẻ và trường mầm non là bao nhiêu mỗi năm?
+    - Còn trường mẫu giáo tư thục thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác công lập không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho trường mầm non tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho nha tre truong mam non la bao nhieu
+    - phi bao hiem chay no bat buoc nha tre truong mau giao hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc truong mam non toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho nha tre mau giao la bao nhieu phan tram
+    - phi bao hiem chay no truong mam non toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà trẻ và trường mầm non là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho trường mầm non thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với nhà trẻ và trường mầm non là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà trẻ mẫu giáo là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho nhà trẻ và trường mầm non là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho trường mầm non là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_12
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trường tiểu học, trung học cơ sở, trung học phổ thông, đại học, cao đẳng và cơ sở giáo dục khác là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho trường tiểu học và trường đại học là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trường phổ thông và đại học là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trường trung học chuyên nghiệp và dạy nghề là bao nhiêu?
+    - Trường đại học của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho trường đại học, cao đẳng là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho trường THPT và đại học?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trường tiểu học đến đại học và cơ sở giáo dục khác là bao nhiêu mỗi năm?
+    - Còn trường dạy nghề thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác trường đại học không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho trường phổ thông tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho truong tieu hoc trung hoc dai hoc la bao nhieu
+    - phi bao hiem chay no bat buoc truong pho thong truong dai hoc hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc co so giao duc toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho truong day nghe truong cao dang la bao nhieu phan tram
+    - phi bao hiem chay no truong dai hoc cao dang toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trường tiểu học và đại học là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho trường phổ thông thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với trường phổ thông và đại học là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trường đại học và cao đẳng là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho trường phổ thông và đại học là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho trường tiểu học và đại học là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_13
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cơ sở nghiên cứu vũ trụ, trung tâm cơ sở dữ liệu chuyên ngành và cơ sở nghiên cứu chuyên ngành khác là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho cơ sở nghiên cứu vũ trụ và trung tâm dữ liệu là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trung tâm cơ sở dữ liệu chuyên ngành là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cơ sở nghiên cứu chuyên ngành là bao nhiêu?
+    - Trung tâm nghiên cứu vũ trụ của tôi phải đóng phí bảo hiểm cháy nổ tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho trung tâm dữ liệu chuyên ngành là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho cơ sở nghiên cứu chuyên ngành?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở nghiên cứu vũ trụ và trung tâm dữ liệu là bao nhiêu mỗi năm?
+    - Còn trung tâm dữ liệu chuyên ngành thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác cơ sở nghiên cứu không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho cơ sở nghiên cứu chuyên ngành tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho co so nghien cuu vu tru trung tam du lieu la bao nhieu
+    - phi bao hiem chay no bat buoc co so nghien cuu chuyen nganh hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc trung tam du lieu chuyen nganh toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho co so nghien cuu vu tru la bao nhieu phan tram
+    - phi bao hiem chay no trung tam du lieu chuyen nganh toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở nghiên cứu vũ trụ và trung tâm dữ liệu là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ cho trung tâm dữ liệu chuyên ngành thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với cơ sở nghiên cứu vũ trụ và trung tâm dữ liệu chuyên ngành là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở nghiên cứu chuyên ngành là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho cơ sở nghiên cứu vũ trụ và trung tâm dữ liệu là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho trung tâm dữ liệu chuyên ngành là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_14
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với bệnh viện là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho bệnh viện là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho bệnh viện là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với bệnh viện là bao nhiêu?
+    - Bệnh viện của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho bệnh viện là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho cơ sở y tế bệnh viện?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho bệnh viện là bao nhiêu mỗi năm?
+    - Còn bệnh viện tư nhân thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác bệnh viện công không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho bệnh viện tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho benh vien la bao nhieu
+    - phi bao hiem chay no bat buoc benh vien hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc benh vien toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho co so y te benh vien la bao nhieu phan tram
+    - phi bao hiem chay no benh vien toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho bệnh viện là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho bệnh viện thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với bệnh viện là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho bệnh viện là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho bệnh viện là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho bệnh viện là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_15
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với phòng khám là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho phòng khám tư nhân là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho phòng khám là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với phòng khám y tế là bao nhiêu?
+    - Phòng khám của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho phòng khám là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho phòng khám ngoài giờ?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho phòng khám là bao nhiêu mỗi năm?
+    - Còn phòng khám chuyên khoa thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác phòng khám đa khoa không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho phòng khám tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho phong kham la bao nhieu
+    - phi bao hiem chay no bat buoc phong kham tu nhan hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc phong kham toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho phong kham y te la bao nhieu phan tram
+    - phi bao hiem chay no phong kham toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho phòng khám là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho phòng khám thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với phòng khám là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho phòng khám là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho phòng khám là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho phòng khám là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_16
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cơ sở trợ giúp xã hội là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho trung tâm bảo trợ xã hội là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho cơ sở trợ giúp xã hội là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trung tâm bảo trợ xã hội là bao nhiêu?
+    - Cơ sở bảo trợ xã hội của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho cơ sở trợ giúp xã hội là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho trung tâm bảo trợ xã hội?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở trợ giúp xã hội là bao nhiêu mỗi năm?
+    - Còn nhà dưỡng lão thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc áp dụng như cơ sở trợ giúp xã hội không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho cơ sở trợ giúp xã hội tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho co so tro giup xa hoi la bao nhieu
+    - phi bao hiem chay no bat buoc trung tam bao tro xa hoi hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc co so tro giup xa hoi toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho co so bao tro xa hoi la bao nhieu phan tram
+    - phi bao hiem chay no co so tro giup xa hoi toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở trợ giúp xã hội là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho trung tâm bảo trợ xã hội thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với cơ sở trợ giúp xã hội là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở bảo trợ xã hội là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho cơ sở trợ giúp xã hội là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở trợ giúp xã hội là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_17
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cơ sở kinh doanh dịch vụ karaoke, vũ trường là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho quán karaoke và vũ trường là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở karaoke và vũ trường là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với quán karaoke là bao nhiêu?
+    - Quán karaoke của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho vũ trường karaoke là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho quán karaoke?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở karaoke và vũ trường là bao nhiêu mỗi năm?
+    - Còn cơ sở karaoke nhỏ thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có giống vũ trường không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho karaoke và vũ trường tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho co so karaoke vu truong la bao nhieu
+    - phi bao hiem chay no bat buoc quan karaoke vu truong hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc co so karaoke toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho quan karaoke la bao nhieu phan tram
+    - phi bao hiem chay no karaoke vu truong toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho quán karaoke và vũ trường là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho quán karaoke thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với cơ sở karaoke và vũ trường là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho quán karaoke là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho cơ sở karaoke và vũ trường là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho quán karaoke vũ trường là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_18
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cơ sở kinh doanh dịch vụ vui chơi giải trí là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho khu vui chơi giải trí là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở kinh doanh vui chơi giải trí là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trung tâm vui chơi giải trí là bao nhiêu?
+    - Khu vui chơi của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho cơ sở vui chơi giải trí là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho trung tâm vui chơi?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở kinh doanh vui chơi giải trí là bao nhiêu mỗi năm?
+    - Còn công viên vui chơi ngoài trời thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho cơ sở vui chơi giải trí tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho co so vui choi giai tri la bao nhieu
+    - phi bao hiem chay no bat buoc khu vui choi giai tri hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc co so kinh doanh vui choi toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho trung tam vui choi la bao nhieu phan tram
+    - phi bao hiem chay no co so vui choi giai tri toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở vui chơi giải trí là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho khu vui chơi thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với cơ sở kinh doanh vui chơi giải trí là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở vui chơi giải trí là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho cơ sở kinh doanh vui chơi giải trí là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho khu vui chơi giải trí là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_19
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với thủy cung là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho thủy cung là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho thủy cung là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với thủy cung là bao nhiêu?
+    - Thủy cung của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho thủy cung là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho thủy cung?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho thủy cung là bao nhiêu mỗi năm?
+    - Còn bảo tàng sinh vật biển thì tỷ lệ phí bảo hiểm cháy nổ có áp dụng như thủy cung không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho thủy cung tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho thuy cung la bao nhieu
+    - phi bao hiem chay no bat buoc thuy cung hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc thuy cung toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho thuy cung la bao nhieu phan tram
+    - phi bao hiem chay no thuy cung toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho thủy cung là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho thủy cung thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với thủy cung là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho thủy cung là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho thủy cung là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho thủy cung là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_20
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà hát là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho nhà hát là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho nhà hát là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà hát biểu diễn nghệ thuật là bao nhiêu?
+    - Nhà hát của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho nhà hát là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho nhà hát nghệ thuật?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà hát là bao nhiêu mỗi năm?
+    - Còn nhà hát nhỏ thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác nhà hát lớn không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho nhà hát tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho nha hat la bao nhieu
+    - phi bao hiem chay no bat buoc nha hat hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc nha hat toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho nha hat bieu dien la bao nhieu phan tram
+    - phi bao hiem chay no nha hat toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà hát là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho nhà hát thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với nhà hát là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà hát là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho nhà hát là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà hát là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_21
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với rạp chiếu phim là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho rạp chiếu phim là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho rạp chiếu phim là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với rạp phim là bao nhiêu?
+    - Rạp chiếu phim của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho rạp chiếu phim là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho rạp phim?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho rạp chiếu phim là bao nhiêu mỗi năm?
+    - Còn cụm rạp chiếu phim lớn thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác rạp nhỏ không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho rạp chiếu phim tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho rap chieu phim la bao nhieu
+    - phi bao hiem chay no bat buoc rap phim hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc rap chieu phim toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho rap phim la bao nhieu phan tram
+    - phi bao hiem chay no rap chieu phim toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho rạp chiếu phim là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho rạp phim thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với rạp chiếu phim là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho rạp chiếu phim là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho rạp chiếu phim là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho rạp chiếu phim là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_22
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với rạp xiếc là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho rạp xiếc là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho rạp xiếc là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với rạp xiếc biểu diễn là bao nhiêu?
+    - Rạp xiếc của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho rạp xiếc là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho rạp xiếc?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho rạp xiếc là bao nhiêu mỗi năm?
+    - Còn rạp xiếc lưu động thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác rạp xiếc cố định không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho rạp xiếc tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho rap xiec la bao nhieu
+    - phi bao hiem chay no bat buoc rap xiec hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc rap xiec toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho rap xiec bieu dien la bao nhieu phan tram
+    - phi bao hiem chay no rap xiec toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho rạp xiếc là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho rạp xiếc thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với rạp xiếc là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho rạp xiếc là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho rạp xiếc là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho rạp xiếc là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_23
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với sân vận động là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho sân vận động là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho sân vận động là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với sân vận động bóng đá là bao nhiêu?
+    - Sân vận động của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho sân vận động là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho sân vận động bóng đá?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho sân vận động là bao nhiêu mỗi năm?
+    - Còn sân vận động đa năng thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác sân bóng đá không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho sân vận động tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho san van dong la bao nhieu
+    - phi bao hiem chay no bat buoc san van dong hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc san van dong toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho san van dong bong da la bao nhieu phan tram
+    - phi bao hiem chay no san van dong toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho sân vận động là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho sân vận động thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với sân vận động là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho sân vận động là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho sân vận động là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho sân vận động là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_24
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà thi đấu, nhà tập luyện thể thao, bể bơi và sân thi đấu có khán đài là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho nhà thi đấu thể thao và bể bơi là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà tập luyện thể thao và sân thi đấu có khán đài là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với bể bơi và nhà thi đấu thể thao là bao nhiêu?
+    - Nhà thi đấu thể thao của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho nhà thi đấu thể thao và bể bơi là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho nhà tập luyện thể thao?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà thi đấu, bể bơi và sân thi đấu có khán đài là bao nhiêu mỗi năm?
+    - Còn sân thi đấu thể thao có khán đài thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác nhà thi đấu trong nhà không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho nhà tập luyện thể thao tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho nha thi dau nha tap luyen the thao be boi la bao nhieu
+    - phi bao hiem chay no bat buoc nha thi dau the thao be boi hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc nha tap luyen the thao toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho nha thi dau va san thi dau co khan dai la bao nhieu phan tram
+    - phi bao hiem chay no nha thi dau be boi toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà thi đấu và bể bơi là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho nhà thi đấu thể thao thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với nhà thi đấu và bể bơi là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà thi đấu thể thao là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho nhà thi đấu và bể bơi là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà tập luyện thể thao và bể bơi là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_25
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trường đua, trường bắn là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho trường đua và trường bắn là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho trường đua và trường bắn là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trường đua ngựa và trường bắn là bao nhiêu?
+    - Trường đua của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho trường đua và trường bắn là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho trường bắn súng?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trường đua và trường bắn là bao nhiêu mỗi năm?
+    - Còn trường bắn quân sự thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác trường đua không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho trường đua và trường bắn tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho truong dua truong ban la bao nhieu
+    - phi bao hiem chay no bat buoc truong dua truong ban hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc truong dua toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho truong ban sung la bao nhieu phan tram
+    - phi bao hiem chay no truong dua truong ban toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trường đua và trường bắn là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho trường đua thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với trường đua và trường bắn là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trường đua là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho trường đua và trường bắn là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho trường đua và trường bắn là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_26
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với chợ là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho chợ là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho chợ là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với chợ truyền thống là bao nhiêu?
+    - Chợ của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho chợ là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho chợ truyền thống?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho chợ là bao nhiêu mỗi năm?
+    - Còn chợ hạng 1 và hạng 2 thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác nhau không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho chợ tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho cho la bao nhieu
+    - phi bao hiem chay no bat buoc cho truyen thong hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc cho toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho cho hang 1 hang 2 la bao nhieu phan tram
+    - phi bao hiem chay no cho toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho chợ là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho chợ thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với chợ là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho chợ là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho chợ là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho chợ là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_27
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với siêu thị là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho siêu thị là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho siêu thị là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với siêu thị bán lẻ là bao nhiêu?
+    - Siêu thị của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho siêu thị là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho siêu thị bán lẻ?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho siêu thị là bao nhiêu mỗi năm?
+    - Còn siêu thị nhỏ thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác siêu thị lớn không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho siêu thị tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho sieu thi la bao nhieu
+    - phi bao hiem chay no bat buoc sieu thi hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc sieu thi toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho sieu thi ban le la bao nhieu phan tram
+    - phi bao hiem chay no sieu thi toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho siêu thị là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho siêu thị thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với siêu thị là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho siêu thị là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho siêu thị là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho siêu thị là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_28
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trung tâm thương mại là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho trung tâm thương mại là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho trung tâm thương mại là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trung tâm thương mại là bao nhiêu?
+    - Trung tâm thương mại của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho trung tâm thương mại là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho TTTM?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trung tâm thương mại là bao nhiêu mỗi năm?
+    - Còn trung tâm thương mại kết hợp văn phòng thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc là bao nhiêu?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho trung tâm thương mại tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho trung tam thuong mai la bao nhieu
+    - phi bao hiem chay no bat buoc trung tam thuong mai hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc trung tam thuong mai toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho TTTM la bao nhieu phan tram
+    - phi bao hiem chay no trung tam thuong mai toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trung tâm thương mại là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho trung tâm thương mại thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với trung tâm thương mại là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho trung tâm thương mại là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho trung tâm thương mại là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho trung tâm thương mại là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_29
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cơ sở kinh doanh dịch vụ ăn uống là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho nhà hàng và quán ăn là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho cơ sở kinh doanh ăn uống là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà hàng và quán ăn là bao nhiêu?
+    - Quán ăn của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho cơ sở kinh doanh ăn uống là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho nhà hàng quán ăn?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở kinh doanh dịch vụ ăn uống là bao nhiêu mỗi năm?
+    - Còn quán cà phê thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có áp dụng như nhà hàng không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho cơ sở ăn uống tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho co so kinh doanh an uong la bao nhieu
+    - phi bao hiem chay no bat buoc nha hang quan an hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc co so kinh doanh an uong toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho nha hang la bao nhieu phan tram
+    - phi bao hiem chay no co so an uong toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở kinh doanh ăn uống là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho nhà hàng thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với cơ sở kinh doanh ăn uống là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà hàng quán ăn là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho cơ sở kinh doanh dịch vụ ăn uống là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà hàng quán ăn là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_30
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cơ sở kinh doanh hàng hóa dễ cháy là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho cơ sở bán hàng dễ cháy là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho cơ sở kinh doanh hàng dễ cháy là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cửa hàng bán hàng dễ cháy là bao nhiêu?
+    - Cơ sở kinh doanh hàng dễ cháy của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho cơ sở bán hàng dễ cháy là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho cửa hàng hàng dễ cháy?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở kinh doanh hàng hóa dễ cháy là bao nhiêu mỗi năm?
+    - Còn cơ sở bán hàng dễ cháy kết hợp hàng khó cháy thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc là bao nhiêu?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho cơ sở kinh doanh hàng dễ cháy tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho co so kinh doanh hang de chay la bao nhieu
+    - phi bao hiem chay no bat buoc co so ban hang de chay hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc co so hang de chay toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho cua hang hang de chay la bao nhieu phan tram
+    - phi bao hiem chay no co so kinh doanh hang de chay toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở bán hàng dễ cháy là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho cơ sở hàng dễ cháy thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với cơ sở kinh doanh hàng hóa dễ cháy là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở bán hàng dễ cháy là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho cơ sở kinh doanh hàng hóa dễ cháy là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở bán hàng dễ cháy là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_31
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cơ sở kinh doanh hàng hóa khó cháy hoặc hàng hóa không cháy đựng trong bao bì dễ cháy là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho cơ sở bán hàng khó cháy hoặc hàng không cháy trong bao bì dễ cháy là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở kinh doanh hàng khó cháy và hàng không cháy trong bao bì dễ cháy là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cơ sở bán hàng khó cháy trong bao bì dễ cháy là bao nhiêu?
+    - Cơ sở kinh doanh hàng khó cháy và hàng không cháy trong bao bì dễ cháy của tôi phải đóng phí bảo hiểm cháy nổ tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho cơ sở bán hàng khó cháy là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho hàng khó cháy trong bao bì dễ cháy?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở bán hàng khó cháy hoặc không cháy trong bao bì dễ cháy là bao nhiêu mỗi năm?
+    - Còn cơ sở bán hàng không cháy mà đóng gói bao bì dễ cháy thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc là bao nhiêu?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho cơ sở hàng khó cháy tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho co so kinh doanh hang kho chay hoac hang bao bi de chay la bao nhieu
+    - phi bao hiem chay no bat buoc co so ban hang kho chay hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc co so hang kho chay toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho hang khong chay trong bao bi de chay la bao nhieu phan tram
+    - phi bao hiem chay no co so hang kho chay bao bi de chay toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở bán hàng khó cháy hoặc hàng không cháy đóng trong bao bì dễ cháy là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho cơ sở hàng khó cháy thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với cơ sở kinh doanh hàng khó cháy trong bao bì dễ cháy là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở bán hàng khó cháy là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho cơ sở kinh doanh hàng khó cháy hoặc hàng không cháy trong bao bì dễ cháy là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở hàng khó cháy trong bao bì dễ cháy là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_32
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cơ sở kinh doanh khí đốt là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho cơ sở kinh doanh khí đốt là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho cơ sở kinh doanh khí đốt là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với đại lý bán khí đốt là bao nhiêu?
+    - Cơ sở kinh doanh khí đốt của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho cửa hàng bán khí đốt là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho cơ sở bán khí gas?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở kinh doanh khí đốt là bao nhiêu mỗi năm?
+    - Còn đại lý phân phối khí đốt thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác cơ sở sản xuất khí đốt không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho cơ sở kinh doanh khí đốt tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho co so kinh doanh khi dot la bao nhieu
+    - phi bao hiem chay no bat buoc co so ban khi dot hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc co so kinh doanh khi dot toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho dai ly khi dot la bao nhieu phan tram
+    - phi bao hiem chay no co so ban khi gas toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở kinh doanh khí đốt là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho cơ sở bán khí đốt thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với cơ sở kinh doanh khí đốt là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở bán khí đốt là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho cơ sở kinh doanh khí đốt là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở kinh doanh khí đốt là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_33
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cửa hàng xăng dầu là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho cửa hàng xăng dầu là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho trạm xăng là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cây xăng là bao nhiêu?
+    - Cửa hàng xăng dầu của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho cây xăng là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho trạm xăng dầu?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cửa hàng xăng dầu là bao nhiêu mỗi năm?
+    - Còn trạm xăng mini thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác trạm xăng lớn không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho cửa hàng xăng dầu tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho cua hang xang dau la bao nhieu
+    - phi bao hiem chay no bat buoc cua hang xang dau hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc tram xang toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho cay xang la bao nhieu phan tram
+    - phi bao hiem chay no cua hang xang dau toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cửa hàng xăng dầu là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho cửa hàng xăng dầu thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với cửa hàng xăng dầu là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cây xăng là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho cửa hàng xăng dầu là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho cửa hàng xăng dầu là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_34
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với khách sạn, nhà khách, nhà nghỉ và cơ sở dịch vụ lưu trú là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho khách sạn và nhà nghỉ là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho khách sạn và nhà khách là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cơ sở nghỉ dưỡng và lưu trú là bao nhiêu?
+    - Khách sạn của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho khách sạn và nhà nghỉ là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho cơ sở lưu trú?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho khách sạn và cơ sở dịch vụ lưu trú là bao nhiêu mỗi năm?
+    - Còn nhà nghỉ nhỏ thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác khách sạn lớn không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho cơ sở nghỉ dưỡng tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho khach san nha nghi co so luu tru la bao nhieu
+    - phi bao hiem chay no bat buoc khach san nha nghi hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc co so luu tru toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho nha khach co so nghi duong la bao nhieu phan tram
+    - phi bao hiem chay no khach san nha nghi toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho khách sạn và cơ sở lưu trú là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho khách sạn thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với khách sạn và cơ sở lưu trú là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho khách sạn và nhà nghỉ là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho khách sạn và nhà nghỉ là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở lưu trú là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_35
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với bưu điện và bưu cục là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho bưu điện là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho bưu điện và bưu cục là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với bưu điện và bưu cục là bao nhiêu?
+    - Bưu điện của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho bưu điện và bưu cục là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho bưu cục?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho bưu điện và bưu cục là bao nhiêu mỗi năm?
+    - Còn bưu cục nhỏ thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác bưu điện lớn không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho bưu điện tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho buu dien buu cuc la bao nhieu
+    - phi bao hiem chay no bat buoc buu dien hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc buu cuc toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho buu dien la bao nhieu phan tram
+    - phi bao hiem chay no buu dien buu cuc toi thieu bao nhieu phan nghin mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho bưu điện và bưu cục là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho bưu điện thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với bưu điện và bưu cục là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho bưu điện là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho bưu điện và bưu cục là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho bưu điện và bưu cục là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_36
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với cơ sở cung cấp dịch vụ bưu chính viễn thông là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho cơ sở dịch vụ viễn thông là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu áp dụng cho cơ sở cung cấp dịch vụ bưu chính viễn thông là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trung tâm viễn thông là bao nhiêu?
+    - Cơ sở dịch vụ bưu chính viễn thông của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho cơ sở viễn thông là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho trung tâm dịch vụ viễn thông?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở cung cấp dịch vụ bưu chính viễn thông là bao nhiêu mỗi năm?
+    - Còn cơ sở viễn thông kết hợp bưu chính thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc là bao nhiêu?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho cơ sở dịch vụ viễn thông tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho co so dich vu buu chinh vien thong la bao nhieu
+    - phi bao hiem chay no bat buoc co so dich vu vien thong hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc co so buu chinh vien thong toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho trung tam vien thong la bao nhieu phan tram
+    - phi bao hiem chay no co so dich vu buu chinh vien thong toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở dịch vụ bưu chính viễn thông là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho cơ sở viễn thông thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với cơ sở cung cấp dịch vụ bưu chính viễn thông là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở bưu chính viễn thông là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho cơ sở dịch vụ bưu chính viễn thông là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho cơ sở viễn thông là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_37
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà máy lọc dầu, nhà máy hóa dầu, nhà máy chế biến khí và nhà máy sản xuất nhiên liệu sinh học là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho nhà máy lọc dầu và hóa dầu là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy lọc dầu và nhà máy chế biến khí là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà máy hóa dầu và sản xuất nhiên liệu sinh học là bao nhiêu?
+    - Nhà máy lọc dầu của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho nhà máy lọc hóa dầu là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho nhà máy chế biến khí?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy lọc dầu và hóa dầu là bao nhiêu mỗi năm?
+    - Còn nhà máy sản xuất nhiên liệu sinh học thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác nhà máy lọc dầu không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho nhà máy lọc dầu tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho nha may loc dau hoa dau che bien khi la bao nhieu
+    - phi bao hiem chay no bat buoc nha may loc dau hoa dau hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc nha may loc hoa dau toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho nha may che bien khi la bao nhieu phan tram
+    - phi bao hiem chay no nha may loc dau hoa dau toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy lọc dầu và hóa dầu là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho nhà máy lọc dầu thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với nhà máy lọc dầu và hóa dầu là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy lọc dầu là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho nhà máy lọc dầu và hóa dầu là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy lọc dầu và chế biến khí là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_38
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với kho chứa dầu mỏ, kho chứa khí hóa lỏng, trạm chiết nạp khí hóa lỏng và trạm phân phối khí đốt là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho kho chứa dầu mỏ và khí hóa lỏng là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho kho dầu mỏ và trạm chiết nạp khí hóa lỏng là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với trạm phân phối khí đốt là bao nhiêu?
+    - Kho chứa dầu mỏ của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho kho chứa dầu mỏ và khí hóa lỏng là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho trạm chiết nạp khí hóa lỏng?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho kho dầu mỏ và trạm phân phối khí đốt là bao nhiêu mỗi năm?
+    - Còn kho chứa sản phẩm dầu mỏ thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác kho chứa dầu thô không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho kho dầu mỏ và khí hóa lỏng tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho kho dau mo khi hoa long tram phan phoi khi dot la bao nhieu
+    - phi bao hiem chay no bat buoc kho dau mo khi hoa long hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc kho chua dau mo toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho tram chiet nap khi hoa long la bao nhieu phan tram
+    - phi bao hiem chay no kho dau mo khi hoa long toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho kho dầu mỏ và trạm phân phối khí đốt là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho kho chứa dầu mỏ thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với kho dầu mỏ và khí hóa lỏng là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho kho chứa dầu mỏ là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho kho dầu mỏ và trạm chiết nạp khí hóa lỏng là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho kho chứa dầu mỏ và khí hóa lỏng là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_39
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà máy nhiệt điện, điện rác và nhà máy điện mặt trời trên bờ là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho nhà máy nhiệt điện và điện mặt trời là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy nhiệt điện và điện rác là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà máy điện mặt trời trên bờ là bao nhiêu?
+    - Nhà máy nhiệt điện của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho nhà máy nhiệt điện và điện mặt trời là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho nhà máy điện rác?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy nhiệt điện và điện mặt trời trên bờ là bao nhiêu mỗi năm?
+    - Còn nhà máy điện rác thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác nhà máy nhiệt điện không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho nhà máy nhiệt điện tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho nha may nhiet dien dien rac dien mat troi la bao nhieu
+    - phi bao hiem chay no bat buoc nha may nhiet dien dien mat troi hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc nha may nhiet dien toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho nha may dien rac la bao nhieu phan tram
+    - phi bao hiem chay no nha may nhiet dien dien mat troi toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy nhiệt điện và điện mặt trời là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho nhà máy nhiệt điện thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với nhà máy nhiệt điện và điện mặt trời là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy nhiệt điện là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho nhà máy nhiệt điện và điện mặt trời trên bờ là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy nhiệt điện và điện rác là bao nhiêu mỗi năm?
+
+- intent: tuan_2_doi_10_40
+  examples: |
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà máy thủy điện, thủy điện tích năng, điện địa nhiệt, điện thủy triều, điện sinh khối, điện khí biogas, điện đồng phát và nhà máy điện khác là bao nhiêu?
+    - Phí bảo hiểm cháy nổ bắt buộc cho nhà máy thủy điện và điện địa nhiệt là bao nhiêu mỗi năm?
+    - Cho hỏi tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy thủy điện tích năng và điện sinh khối là bao nhiêu?
+    - Xin hỏi mức phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm đối với nhà máy điện biogas và điện thủy triều là bao nhiêu?
+    - Nhà máy thủy điện của tôi phải đóng phí bảo hiểm cháy nổ bắt buộc tối thiểu bao nhiêu mỗi năm?
+    - Phí bảo hiểm cháy nổ cho nhà máy thủy điện tích năng là bao nhiêu?
+    - Tỷ lệ phí bảo hiểm cháy nổ bắt buộc cho nhà máy điện sinh khối và biogas?
+    - Vậy tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy thủy điện và điện địa nhiệt là bao nhiêu mỗi năm?
+    - Còn nhà máy điện đồng phát thì tỷ lệ phí bảo hiểm cháy nổ bắt buộc có khác nhà máy thủy điện không?
+    - Thế thì phí bảo hiểm cháy nổ bắt buộc cho nhà máy thủy điện tối thiểu bao nhiêu phần nghìn mỗi năm?
+    - ty le phi bao hiem chay no bat buoc toi thieu cho nha may thuy dien dien dia nhiet dien thuy trieu la bao nhieu
+    - phi bao hiem chay no bat buoc nha may thuy dien tich nang dien sinh khoi hang nam la bao nhieu
+    - muc phi bao hiem chay no bat buoc nha may thuy dien toi thieu la bao nhieu
+    - ty le phi bao hiem chay no bat buoc cho nha may dien biogas dien dong phat la bao nhieu phan tram
+    - phi bao hiem chay no nha may thuy dien dien dia nhiet toi thieu bao nhieu mot nam
+    - Tôi không biết tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy thủy điện và điện địa nhiệt là bao nhiêu mỗi năm?
+    - Lỡ đóng phí bảo hiểm cháy nổ bắt buộc cho nhà máy thủy điện thấp hơn mức tối thiểu thì có vi phạm không?
+    - Theo quy định, tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu mỗi năm với nhà máy thủy điện và các loại điện tái tạo khác là bao nhiêu?
+    - Pháp luật quy định mức phí bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy thủy điện tích năng là bao nhiêu phần nghìn mỗi năm?
+    - Tỷ lệ phí bảo hiểm chái nổ bắt buộc tối thiểu cho nhà máy thủy điện và điện sinh khối là bao nhiêu?
+    - Tỷ lệ phếp bảo hiểm cháy nổ bắt buộc tối thiểu cho nhà máy thủy điện tích năng và điện địa nhiệt là bao nhiêu mỗi năm?

@@ -1,0 +1,403 @@
+version: "3.1"
+
+nlu:
+- intent: trach_nhiem_pccc_bo_ubnd_1
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Công an?
+
+- intent: trach_nhiem_pccc_bo_ubnd_2
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Quốc Phòng?
+
+- intent: trach_nhiem_pccc_bo_ubnd_3
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Ngoại giao?
+
+- intent: trach_nhiem_pccc_bo_ubnd_4
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Nội vụ?
+
+- intent: trach_nhiem_pccc_bo_ubnd_5
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Nội vụ?
+
+- intent: trach_nhiem_pccc_bo_ubnd_6
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Tư pháp?
+
+- intent: trach_nhiem_pccc_bo_ubnd_7
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Tài chính?
+
+- intent: trach_nhiem_pccc_bo_ubnd_8
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Công thương?
+
+- intent: trach_nhiem_pccc_bo_ubnd_9
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Nông nghiệp và Môi trường?
+
+- intent: trach_nhiem_pccc_bo_ubnd_10
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Xây dựng?
+
+- intent: trach_nhiem_pccc_bo_ubnd_11
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Văn hoá, Thể thao và du lịch?
+
+- intent: trach_nhiem_pccc_bo_ubnd_12
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Khoa học và Công nghệ?
+
+- intent: trach_nhiem_pccc_bo_ubnd_13
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Y tế?
+
+- intent: trach_nhiem_pccc_bo_ubnd_14
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Dân tộc và Tôn giáo?
+
+- intent: trach_nhiem_pccc_bo_ubnd_15
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Ngân hàng nhà nước Việt Nam?
+
+- intent: trach_nhiem_pccc_bo_ubnd_16
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Thanh tra chính phủ?
+
+- intent: trach_nhiem_pccc_bo_ubnd_17
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Văn phòng Chính phủ?
+
+- intent: trach_nhiem_pccc_bo_ubnd_18
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Văn phòng Chính phủ?
+
+- intent: trach_nhiem_pccc_bo_ubnd_19
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ Của Bộ giao thông vận tải.
+
+- intent: trach_nhiem_pccc_bo_ubnd_20
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ Của Bộ Giáo dục và Đào tạo.
+
+- intent: trach_nhiem_pccc_bo_ubnd_21
+  examples: |
+    - Đơn vị nào là cơ quan đầu mối giúp Chính phủ thống nhất thực hiện quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: trach_nhiem_pccc_bo_ubnd_22
+  examples: |
+    - Chỉ Bộ Công an được thực hiện tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ. Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_23
+  examples: |
+    - Chỉ Bộ Khoa học và Công nghệ được thực hiện tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ. Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_24
+  examples: |
+    - Bộ xây dựng có trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ không?
+
+- intent: trach_nhiem_pccc_bo_ubnd_25
+  examples: |
+    - Bộ Nội vụ lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy và bảo đảm điều kiện thực hiện trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học phù hợp với từng cấp học, ngành học. Điều này có thực hiện sai quy định không?
+
+- intent: trach_nhiem_pccc_bo_ubnd_26
+  examples: |
+    - Bộ Giao thông vận tải (nay là Bộ Xây dựng) có được tích hợp, lồng ghép kiến thức, pháp luật và kỹ năng phòng cháy, chữa cháy, cứu nạn, cứu hộ vào nội dung đào tạo lái xe?
+
+- intent: trach_nhiem_pccc_bo_ubnd_27
+  examples: |
+    - Bộ Nội vụ không được thực hiện tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ. Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_28
+  examples: |
+    - Chỉ Bộ Nội vụ được thực hiện tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ. Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_29
+  examples: |
+    - Bộ Giáo dục và đào tạo được thực hiện tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ. Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_30
+  examples: |
+    - Bộ Lao động - Thương binh và Xã hội (nay là Bộ Nội vụ) được thực hiện tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ. Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_31
+  examples: |
+    - Bộ, cơ quan ngang Bộ, Ủy ban nhân dân các cấp, trong phạm vi nhiệm vụ, quyền hạn của mình, có trách nhiệm tổ chức tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ, có hình thức tuyên truyền, phổ biến, giáo dục phù hợp với các đối tượng thuộc phạm vi quản lý. Điều này được quy định tại đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_32
+  examples: |
+    - Bộ Xây dựng không được tích hợp, lồng ghép kiến thức, pháp luật và kỹ năng phòng cháy, chữa cháy, cứu nạn, cứu hộ vào nội dung đào tạo lái xe. Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_33
+  examples: |
+    - Đơn vị nào có trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật, hướng dẫn kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng thuộc phạm vi quản lý
+
+- intent: trach_nhiem_pccc_bo_ubnd_34
+  examples: |
+    - Chỉ Lực lượng vũ trang nhân dân có trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật, hướng dẫn kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng thuộc phạm vi quản lý.  Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_35
+  examples: |
+    - Chỉ cơ sở giáo dục có trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật, hướng dẫn kỹ năng về phòng cháy, chữa cháy, cứu nạn, cứu hộ cho đối tượng thuộc phạm vi quản lý.  Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_36
+  examples: |
+    - Bộ Giao thông vận tải (nay là Bộ Xây dựng) chủ trì, không cần phối hợp với Bộ Công an tích hợp, lồng ghép kiến thức, pháp luật và kỹ năng phòng cháy, chữa cháy, cứu nạn, cứu hộ vào nội dung đào tạo lái xe. Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_37
+  examples: |
+    - Bộ Giáo dục và Đào tạo, Bộ Lao động - Thương binh và Xã hội, chủ trì, xây dựng, tích hợp, lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy và bảo đảm điều kiện thực hiện trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học phù hợp với từng cấp học, ngành học. Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_38
+  examples: |
+    - Bộ Lao động - Thương binh và Xã hội (nay là Bộ Nội vụ), chủ trì, xây dựng, tích hợp, lồng ghép kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ vào chương trình giảng dạy và bảo đảm điều kiện thực hiện trong cơ sở giáo dục mầm non, cơ sở giáo dục phổ thông, cơ sở giáo dục nghề nghiệp, cơ sở giáo dục đại học phù hợp với từng cấp học, ngành học. Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_39
+  examples: |
+    - Bộ Xây dựng không có trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ. Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_40
+  examples: |
+    - Bộ Quốc phòng không có trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ. Điều này đúng hay sai, căn cứ vào đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_41
+  examples: |
+    - Trách nhiệm của Chủ tịch UBND cấp xã khi có cháy là gì?
+
+- intent: trach_nhiem_pccc_bo_ubnd_42
+  examples: |
+    - Khi có cháy tại địa phương giáp ranh, UBND lân cận phải làm gì?
+
+- intent: trach_nhiem_pccc_bo_ubnd_43
+  examples: |
+    - Lực lượng Công an nhân dân có trách nhiệm gì tại khu vực cháy?
+
+- intent: trach_nhiem_pccc_bo_ubnd_44
+  examples: |
+    - Ai có thẩm quyền quy định về trực sẵn sàng chữa cháy trong Công an nhân dân?
+
+- intent: trach_nhiem_pccc_bo_ubnd_45
+  examples: |
+    - Trách nhiệm của Bộ Quốc phòng đối với các công trình quân sự là gì?
+
+- intent: trach_nhiem_pccc_bo_ubnd_46
+  examples: |
+    - Sự phối hợp giữa Bộ Quốc phòng và Bộ Công an được quy định như thế nào?
+
+- intent: trach_nhiem_pccc_bo_ubnd_47
+  examples: |
+    - Các cơ quan y tế, điện lực phải làm gì khi nhận yêu cầu tham gia chữa cháy?
+
+- intent: trach_nhiem_pccc_bo_ubnd_48
+  examples: |
+    - Cơ quan cấp nước và môi trường có trách nhiệm hỗ trợ chữa cháy thế nào?
+
+- intent: trach_nhiem_pccc_bo_ubnd_49
+  examples: |
+    - Lực lượng PCCC & CNCH phải làm gì khi nhận tin báo cháy?
+
+- intent: trach_nhiem_pccc_bo_ubnd_50
+  examples: |
+    - Trưởng thôn, Tổ trưởng tổ dân phố có trách nhiệm gì trong chữa cháy?
+
+- intent: trach_nhiem_pccc_bo_ubnd_51
+  examples: |
+    - Người đứng đầu cơ quan, tổ chức có trách nhiệm gì khi xảy ra cháy?
+
+- intent: trach_nhiem_pccc_bo_ubnd_52
+  examples: |
+    - Ai có trách nhiệm tổ chức bảo vệ hiện trường và an ninh khu vực cháy?
+
+- intent: trach_nhiem_pccc_bo_ubnd_53
+  examples: |
+    - Cơ quan giao thông có trách nhiệm gì khi có yêu cầu hỗ trợ chữa cháy?
+
+- intent: trach_nhiem_pccc_bo_ubnd_54
+  examples: |
+    - Việc huy động tài sản của cá nhân để chữa cháy do ai thực hiện?
+
+- intent: trach_nhiem_pccc_bo_ubnd_55
+  examples: |
+    - Lực lượng nào phải đảm bảo giao thông cho xe chữa cháy đi nhanh nhất?
+
+- intent: trach_nhiem_pccc_bo_ubnd_56
+  examples: |
+    - Thẩm quyền huy động lực lượng hỗ trợ của địa phương giáp ranh thuộc về ai?
+
+- intent: trach_nhiem_pccc_bo_ubnd_57
+  examples: |
+    - Công trình lưỡng dụng do Bộ nào chịu trách nhiệm phối hợp chữa cháy?
+
+- intent: trach_nhiem_pccc_bo_ubnd_58
+  examples: |
+    - Trách nhiệm tổ chức chữa cháy của UBND cấp tỉnh quy định ở đâu?
+
+- intent: trach_nhiem_pccc_bo_ubnd_59
+  examples: |
+    - Khi nhận được mệnh lệnh huy động, lực lượng PCCC phải làm gì?
+
+- intent: trach_nhiem_pccc_bo_ubnd_60
+  examples: |
+    - Trách nhiệm của các cơ quan ngang Bộ trong chữa cháy được thực hiện khi nào?
+
+- intent: trach_nhiem_pccc_bo_ubnd_61
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Công an?
+
+- intent: trach_nhiem_pccc_bo_ubnd_62
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của UBND các cấp
+
+- intent: trach_nhiem_pccc_bo_ubnd_63
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Quốc Phòng
+
+- intent: trach_nhiem_pccc_bo_ubnd_64
+  examples: |
+    - Trách nhiệm của UBND cấp xã khi báo cháy, bảo tình huống cứu nạn cứu hộ
+
+- intent: trach_nhiem_pccc_bo_ubnd_65
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Lao động
+
+- intent: trach_nhiem_pccc_bo_ubnd_66
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Giao thông vận tải
+
+- intent: trach_nhiem_pccc_bo_ubnd_67
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Tài chính?
+
+- intent: trach_nhiem_pccc_bo_ubnd_68
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Uỷ ban dân tộc
+
+- intent: trach_nhiem_pccc_bo_ubnd_69
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Nông nghiệp và Môi trường?
+
+- intent: trach_nhiem_pccc_bo_ubnd_70
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ Của Bộ xây dựng
+
+- intent: trach_nhiem_pccc_bo_ubnd_71
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ Của Bộ Văn há, thể thao và du lịch
+
+- intent: trach_nhiem_pccc_bo_ubnd_72
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ thông tin và truyền Thông
+
+- intent: trach_nhiem_pccc_bo_ubnd_73
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ Của Bộ y tế
+
+- intent: trach_nhiem_pccc_bo_ubnd_74
+  examples: |
+    - Trách nhiệm quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ của Bộ Nội Vụ
+
+- intent: trach_nhiem_pccc_bo_ubnd_75
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ Của Bộ Tư pháp
+
+- intent: trach_nhiem_pccc_bo_ubnd_76
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ Của Bộ Ngoại Giao
+
+- intent: trach_nhiem_pccc_bo_ubnd_77
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ Của UBND các cấp
+
+- intent: trach_nhiem_pccc_bo_ubnd_78
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ Của Bộ GD&ĐT
+
+- intent: trach_nhiem_pccc_bo_ubnd_79
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ Của cơ quan thông tin truyền thông
+
+- intent: trach_nhiem_pccc_bo_ubnd_80
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ Của  Bộ GTVT
+
+- intent: trach_nhiem_pccc_bo_ubnd_81
+  examples: |
+    - Trách nhiệm kiểm tra an toàn PCCC của UBND cấp xã được quy định như nào?
+
+- intent: trach_nhiem_pccc_bo_ubnd_82
+  examples: |
+    - Sở xây dựng định kỳ hoặc đột xuất được kiểm tra những cơ sở nào?  gồm những nội dung gì?
+
+- intent: trach_nhiem_pccc_bo_ubnd_83
+  examples: |
+    - Ngân sách nhà nước bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định như thế nào?
+
+- intent: trach_nhiem_pccc_bo_ubnd_84
+  examples: |
+    - Nội dung chi ngân sách nhà nước của các bộ, cơ quan trung ương cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ bao gồm:
+
+- intent: trach_nhiem_pccc_bo_ubnd_85
+  examples: |
+    - Nội dung chi của ngân sách địa phương cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ bao gồm:
+
+- intent: trach_nhiem_pccc_bo_ubnd_86
+  examples: |
+    - Nội dung quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: trach_nhiem_pccc_bo_ubnd_87
+  examples: |
+    - Trách nhiệm của Bộ Công an trong quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: trach_nhiem_pccc_bo_ubnd_88
+  examples: |
+    - Trách nhiệm của các bộ, cơ quan ngang bộ, cơ quan thuộc Chính phủ quy định như thế nào?
+
+- intent: trach_nhiem_pccc_bo_ubnd_89
+  examples: |
+    - Trách nhiệm của Ủy ban nhân dân các cấp NTN?
+
+- intent: trach_nhiem_pccc_bo_ubnd_90
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ được quy định như thế nào ?
+
+- intent: trach_nhiem_pccc_bo_ubnd_91
+  examples: |
+    - Chế độ, chính sách đối với người được huy động, người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ chưa tham gia bảo hiểm xã hội bị chết như thể nào? Cấp nào là người giải quyết chế độ, gồm những thành phần hồ sơ như thế nào?
+
+- intent: trach_nhiem_pccc_bo_ubnd_92
+  examples: |
+    - trách nhiệm trang bị phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ cho lực lượng dân phòng của UBND cấp xã được quy định như thế nào?
+
+- intent: trach_nhiem_pccc_bo_ubnd_93
+  examples: |
+    - Việc xây dựng, bố trí lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ được quy định như thế nào?
+
+- intent: trach_nhiem_pccc_bo_ubnd_94
+  examples: |
+    - Trách nhiệm tổ chức Huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định như thế nào
+
+- intent: trach_nhiem_pccc_bo_ubnd_95
+  examples: |
+    - Quản lý, khai thác, vận hành hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy  được thực hiện như thế nào?
+
+- intent: trach_nhiem_pccc_bo_ubnd_96
+  examples: |
+    - Trách nhiệm, lộ trình trang bị, kết nối thiết bị truyền tin báo cháy với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy??
+
+- intent: trach_nhiem_pccc_bo_ubnd_97
+  examples: |
+    - Trách nhiệm của cơ quan chuyên môn về xây dựng Thẩm định thiết kế về phòng cháy và chữa cháy, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy
+
+- intent: trach_nhiem_pccc_bo_ubnd_98
+  examples: |
+    - Nội dung thẩm định thiết kế về phòng cháy và chữa cháy của cơ quan Công an thực hiện theo thực hiện như thế nào?
+
+- intent: trach_nhiem_pccc_bo_ubnd_99
+  examples: |
+    - Trách nhiệm phối hợp trong thẩm định thiết kế về phòng cháy và chữa cháy, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy
+
+- intent: trach_nhiem_pccc_bo_ubnd_100
+  examples: |
+    - trường hợp cá nhân, tổ chức đề nghị kiểm tra an toàn PCCC để làm căn cứ thực hiện kinh doanh thì thực hiện như thế nào?
+

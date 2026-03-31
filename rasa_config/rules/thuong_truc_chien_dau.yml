@@ -1,0 +1,190 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời Trực tiếp nhận và xử lý thông tin báo cháy, báo tình huống cứu nạn, cứu hộ quy định như thế nào?
+Nội dung trực tiếp nhận và xử lý thông tin báo cháy, báo tình huống cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_1
+  - action: utter_thuong_truc_chien_dau_1
+
+- rule: Trả lời Cán bộ, chiến sĩ trực tại Trung tâm Thông tin chỉ huy Công an cấp tỉnh khi tiếp nhận thông tin báo cháy, báo tình huống cứu nạn, cứu hộ phải thực hiện những gì
+  steps:
+  - intent: thuong_truc_chien_dau_2
+  - action: utter_thuong_truc_chien_dau_2
+
+- rule: Trả lời Cán bộ, chiến sĩ trực tại Phòng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ  khi tiếp nhận thông tin báo cháy, báo tình huống cứu nạn, cứu hộ phải thực hiện những gì
+  steps:
+  - intent: thuong_truc_chien_dau_3
+  - action: utter_thuong_truc_chien_dau_3
+
+- rule: Trả lời Cán bộ, chiến sĩ trực tại Đội Chữa cháy và cứu nạn, cứu hộ khu vực, Đội Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ trên sông khi tiếp nhận thông tin báo cháy, báo tình huống cứu nạn, cứu hộ phải thực hiện những gì
+  steps:
+  - intent: thuong_truc_chien_dau_4
+  - action: utter_thuong_truc_chien_dau_4
+
+- rule: Trả lời Trực sẵn sàng chữa cháy, cứu nạn, cứu hộ quy định như thế nào?
+Nội dung về trực sẵn sàng chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_5
+  - action: utter_thuong_truc_chien_dau_5
+
+- rule: Trả lời Trách nhiệm của người trực chỉ huy chữa cháy, cứu nạn, cứu hộ là gì
+  steps:
+  - intent: thuong_truc_chien_dau_6
+  - action: utter_thuong_truc_chien_dau_6
+
+- rule: Trả lời Trách nhiệm của cán bộ, chiến sĩ trực sẵn sàng chữa cháy, cứu nạn, cứu hộ là gì
+  steps:
+  - intent: thuong_truc_chien_dau_7
+  - action: utter_thuong_truc_chien_dau_7
+
+- rule: Trả lời Nguyên tắc trực sẵn sàng chữa cháy, cứu hộ, cứu nạn là gì
+  steps:
+  - intent: thuong_truc_chien_dau_8
+  - action: utter_thuong_truc_chien_dau_8
+
+- rule: Trả lời Tổ chức các hoạt động trong ca trực sẵn sàng chữa cháy, cứu nạn, cứu hộ được quy định như thế nào?
+Nội dung về tổ chức các hoạt động trong ca trực sẵn sàng chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_9
+  - action: utter_thuong_truc_chien_dau_9
+
+- rule: Trả lời Huy động lực lượng, phương tiện đi chữa cháy, cứu nạn, cứu hộ được quy định như thế nào?
+Nội dung về huy động lực lượng, phương tiện đi chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_10
+  - action: utter_thuong_truc_chien_dau_10
+
+- rule: Trả lời Trinh sát đám cháy, tai nạn, sự cố  được quy định như thế nào?
+Nội dung về Trinh sát đám cháy, tai nạn, sự cố
+  steps:
+  - intent: thuong_truc_chien_dau_11
+  - action: utter_thuong_truc_chien_dau_11
+
+- rule: Trả lời Triển khai chữa cháy, cứu nạn, cứu hộ được quy định như thế nào?
+Nội dung về triển khai chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_12
+  - action: utter_thuong_truc_chien_dau_12
+
+- rule: Trả lời Kết thúc chữa cháy, cứu nạn, cứu hộ cần triển khai các hoạt động gì?
+Nội dung triển khai sau khi kết thúc chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_13
+  - action: utter_thuong_truc_chien_dau_13
+
+- rule: Trả lời Tổ chức rút kinh nghiệm vụ cháy, tai nạn, sự cố quy định như thế nào?
+Nội dung quy định về tổ chức rút kinh nghiệm vụ cháy, tai nạn, sự cố
+  steps:
+  - intent: thuong_truc_chien_dau_14
+  - action: utter_thuong_truc_chien_dau_14
+
+- rule: Trả lời Bảo đảm cơ sở vật chất, phương tiện phục vụ trực tiếp nhận và xử lý thông tin, trực sẵn sàng chữa cháy, cứu nạn, cứu hộ được quy định như thế nào?
+Nội dung quy định về đảo đảm cơ sở vật chất, phương tiện phục vụ trực tiếp nhận và xử lý thông tin, trực sẵn sàng chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_15
+  - action: utter_thuong_truc_chien_dau_15
+
+- rule: Trả lời Bảo đảm điều kiện phục vụ tổ chức chữa cháy, cứu nạn, cứu hộ được quy định như thế nào?
+Nội dung về bảo đảm điều kiện phục vụ tổ chức chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_16
+  - action: utter_thuong_truc_chien_dau_16
+
+- rule: Trả lời Kiểm tra trực sẵn sàng chữa cháy, cứu nạn, cứu hộ được quy định như thế nào?
+Nội dung quy định về kiểm tra trực sẵn sàng chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_17
+  - action: utter_thuong_truc_chien_dau_17
+
+- rule: Trả lời Xây dựng lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ trong Công an nhân dân được quy định như thế nào?
+Nội dung quy định về xây dựng lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ trong Công an nhân dân
+  steps:
+  - intent: thuong_truc_chien_dau_18
+  - action: utter_thuong_truc_chien_dau_18
+
+- rule: Trả lời Đối tượng bồi dưỡng nghiệp vụ công tác thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy được quy định như thế nào
+  steps:
+  - intent: thuong_truc_chien_dau_19
+  - action: utter_thuong_truc_chien_dau_19
+
+- rule: Trả lời Đối tượng bồi dưỡng nghiệp vụ công tác kiểm tra về phòng cháy, chữa cháy được quy định như thế nào
+  steps:
+  - intent: thuong_truc_chien_dau_20
+  - action: utter_thuong_truc_chien_dau_20
+
+- rule: Trả lời Đối tượng huấn luyện nghiệp vụ chữa cháy, cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: thuong_truc_chien_dau_21
+  - action: utter_thuong_truc_chien_dau_21
+
+- rule: Trả lời về Quy định về các trường hợp được miễn, hoãn bồi dưỡng nghiệp vụ công tác thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy, kiểm tra về phòng cháy, chữa cháy, huấn luyện nghiệp vụ chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_22
+  - action: utter_thuong_truc_chien_dau_22
+
+- rule: Trả lời Nội dung bồi dưỡng nghiệp vụ công tác thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy là gì
+  steps:
+  - intent: thuong_truc_chien_dau_23
+  - action: utter_thuong_truc_chien_dau_23
+
+- rule: Trả lời Nội dung bồi dưỡng nghiệp vụ công tác kiểm tra về phòng cháy, chữa cháy là gì
+  steps:
+  - intent: thuong_truc_chien_dau_24
+  - action: utter_thuong_truc_chien_dau_24
+
+- rule: Trả lời Nội dung huấn luyện nghiệp vụ chữa cháy, cứu nạn, cứu hộ là gì
+  steps:
+  - intent: thuong_truc_chien_dau_25
+  - action: utter_thuong_truc_chien_dau_25
+
+- rule: Trả lời Thời gian bồi dưỡng nghiệp vụ công tác thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy, kiểm tra về phòng cháy, chữa cháy được quy định như thế nào
+  steps:
+  - intent: thuong_truc_chien_dau_26
+  - action: utter_thuong_truc_chien_dau_26
+
+- rule: Trả lời Thời gian huấn luyện nghiệp vụ chữa cháy, cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: thuong_truc_chien_dau_27
+  - action: utter_thuong_truc_chien_dau_27
+
+- rule: Trả lời Thẩm quyền bồi dưỡng nghiệp vụ công tác thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy, kiểm tra về phòng cháy, chữa cháy, huấn luyện nghiệp vụ chữa cháy, cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: thuong_truc_chien_dau_28
+  - action: utter_thuong_truc_chien_dau_28
+
+- rule: Trả lời Nội dung về kiểm tra nghiệp vụ công tác thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy
+  steps:
+  - intent: thuong_truc_chien_dau_29
+  - action: utter_thuong_truc_chien_dau_29
+
+- rule: Trả lời Nội dung về kiểm tra nghiệp vụ công tác kiểm tra về phòng cháy, chữa cháy
+  steps:
+  - intent: thuong_truc_chien_dau_30
+  - action: utter_thuong_truc_chien_dau_30
+
+- rule: Trả lời Nội dung về kiểm tra, đánh giá kết quả huấn luyện nghiệp vụ chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_31
+  - action: utter_thuong_truc_chien_dau_31
+
+- rule: Trả lời Kinh phí tổ chức bồi dưỡng nghiệp vụ công tác thẩm định thiết kế, kiểm tra công tác nghiệm thu về phòng cháy và chữa cháy, kiểm tra về phòng cháy, chữa cháy, huấn luyện nghiệp vụ chữa cháy, cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: thuong_truc_chien_dau_32
+  - action: utter_thuong_truc_chien_dau_32
+
+- rule: Trả lời về Nguyên tắc áp dụng chế độ bồi dưỡng khi thực hiện huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_33
+  - action: utter_thuong_truc_chien_dau_33
+
+- rule: Trả lời về Đối tượng được hưởng chế độ bồi dưỡng khi thực hiện huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_34
+  - action: utter_thuong_truc_chien_dau_34
+
+- rule: Trả lời về Thời gian tính hưởng chế độ bồi dưỡng khi thực hiện huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_chien_dau_35
+  - action: utter_thuong_truc_chien_dau_35
+

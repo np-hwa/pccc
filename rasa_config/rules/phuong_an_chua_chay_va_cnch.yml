@@ -1,0 +1,198 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời Phương án chữa cháy, cứu nạn, cứu hộ của cơ sở do người đứng đầu cơ sở tổ chức xây dựng và phê duyệt theo Mẫu số PC06 kèm theo Nghị định 105/2025/NĐ-CP của Chính phủ bảo đảm những nội dung gì
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_1
+  - action: utter_phuong_an_chua_chay_va_cnch_1
+
+- rule: Trả lời Phương án chữa cháy, cứu nạn, cứu hộ của phương tiện giao thông do chủ phương tiện giao thông tổ chức xây dựng và phê duyệt theo Mẫu số PC07 kèm theo nghị định 105/2025/NĐ-CP bảo đảm những nội dung gì
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_2
+  - action: utter_phuong_an_chua_chay_va_cnch_2
+
+- rule: Trả lời Phương án chữa cháy, cứu nạn, cứu hộ của cơ sở, phương tiện giao thông được tổ chức thực tập định kỳ, đột xuấ như thế nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_3
+  - action: utter_phuong_an_chua_chay_va_cnch_3
+
+- rule: Trả lời Phương án chữa cháy, cứu nạn, cứu hộ của cơ sở theo Mẫu số PC06 kèm theo Nghị định 105/2025/NĐ-CP của Chính phủ do ai phê duyệt
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_4
+  - action: utter_phuong_an_chua_chay_va_cnch_4
+
+- rule: Trả lời Phương án chữa cháy, cứu nạn, cứu hộ của phương tiện giao thông theo Mẫu số PC07 kèm theo nghị định 105/2025/NĐ-CP do ai phê duyệt
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_5
+  - action: utter_phuong_an_chua_chay_va_cnch_5
+
+- rule: Trả lời Phương án chữa cháy, cứu nạn, cứu hộ của cơ sở do người đứng đầu cơ sở tổ chức xây dựng và phê duyệt theo Mẫu số PC06 kèm theo Nghị định 105/2025/NĐ-CPphải bao gồm những thông tin gì về cơ sở
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_6
+  - action: utter_phuong_an_chua_chay_va_cnch_6
+
+- rule: Trả lời Nội dung về tính chất nguy hiểm cháy, nổ trong phương án của cơ sở do người đứng đầu cơ sở tổ chức xây dựng và phê duyệt theo Mẫu số PC06 kèm theo Nghị định 105/2025/NĐ-CP cần thể hiện những gì
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_7
+  - action: utter_phuong_an_chua_chay_va_cnch_7
+
+- rule: Trả lời Phương án chữa cháy, cứu nan, cứu hộ của cơ sở do người đứng đầu cơ sở tổ chức xây dựng và phê duyệt theo Mẫu số PC06 kèm theo Nghị định 105/2025/NĐ-CP phải xây dựng các tình huống giả định và tổ chức xử lý như thế nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_8
+  - action: utter_phuong_an_chua_chay_va_cnch_8
+
+- rule: Trả lời Trong phương án chữa cháy, cứu nạn, cứu hộ của cơ sở do người đứng đầu cơ sở tổ chức xây dựng và phê duyệt theo Mẫu số PC06 kèm theo Nghị định 105/2025/NĐ-CP những lưu ý an toàn đối với chất, hàng hóa nguy hiểm được quy định như thế nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_9
+  - action: utter_phuong_an_chua_chay_va_cnch_9
+
+- rule: Trả lời Khi nào phải cập nhật, bổ sung phương án chữa cháy, cứu nạn, cứu hộ của cơ sở do người đứng đầu cơ sở tổ chức xây dựng và phê duyệt theo Mẫu số PC06 kèm theo Nghị định 105/2025/NĐ-CP
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_10
+  - action: utter_phuong_an_chua_chay_va_cnch_10
+
+- rule: Trả lời Giả định tình huống cháy, tai nạn, sự cố được quy định tại đâu
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_11
+  - action: utter_phuong_an_chua_chay_va_cnch_11
+
+- rule: Trả lời Phương án chữa cháy, cứu nạn, cứu hộ, phương án cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_12
+  - action: utter_phuong_an_chua_chay_va_cnch_12
+
+- rule: Trả lời Những vấn đề cần lưu ý để bảo đảm an toàn cho người, phương tiện khi tổ chức chữa cháy, cứu nạn, cứu hộ đối với chất, hàng hoá nguy hiểm về cháy, nổ được bảo quản, sử dụng trong cơ sở gồm những gì
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_13
+  - action: utter_phuong_an_chua_chay_va_cnch_13
+
+- rule: Trả lời Đánh giá tính chất, đặc điểm có liên quan đến cháy, tai nạn, sự cố của công trình, hạng mục công trình theo công năng sử dụng để sản xuất, kinh doanh quy định như thế nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_14
+  - action: utter_phuong_an_chua_chay_va_cnch_14
+
+- rule: Trả lời Đánh giá tính chất, đặc điểm có liên quan đến cháy, tai nạn, sự cố của công trình, hạng mục công trình theo công năng sử dụng để ở quy định như thế nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_15
+  - action: utter_phuong_an_chua_chay_va_cnch_15
+
+- rule: Trả lời về Đối tượng nào phải xây dựng, thực tập phương án PCCC và CNCH tại cơ sở.
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_16
+  - action: utter_phuong_an_chua_chay_va_cnch_16
+
+- rule: Trả lời về Thẩm quyền phê duyệt phương án PCCC và CNCH.
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_17
+  - action: utter_phuong_an_chua_chay_va_cnch_17
+
+- rule: Trả lời về Nội dung phương án PCCC và CNCH được thực hiện như thế nào.
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_18
+  - action: utter_phuong_an_chua_chay_va_cnch_18
+
+- rule: Trả lời về Thời gian thực tập phương án PCCC và CNCH được quy định như thế nào.
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_19
+  - action: utter_phuong_an_chua_chay_va_cnch_19
+
+- rule: Trả lời Tình huống cứu nạn, cứu hộ được quy định tại đâu
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_20
+  - action: utter_phuong_an_chua_chay_va_cnch_20
+
+- rule: Trả lời Nội dung cứu nạn, cứu hộ được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_21
+  - action: utter_phuong_an_chua_chay_va_cnch_21
+
+- rule: Trả lời Thẩm quyền huy động lực lượng, người, phương tiện, tài sản tham gia cứu nạn, cứu hộ được quy định tại đâu 
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_22
+  - action: utter_phuong_an_chua_chay_va_cnch_22
+
+- rule: Trả lời Nhiệm vụ của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ được quy định tại đâu 
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_23
+  - action: utter_phuong_an_chua_chay_va_cnch_23
+
+- rule: Trả lời Quản lý, sử dụng, bảo quản, bảo dưỡng phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_24
+  - action: utter_phuong_an_chua_chay_va_cnch_24
+
+- rule: Trả lời Chế độ, chính sách đối với người được huy động, người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ được quy định tại đâu
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_25
+  - action: utter_phuong_an_chua_chay_va_cnch_25
+
+- rule: Trả lời Nhiệm vụ của tổ trinh sát đám cháy được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_26
+  - action: utter_phuong_an_chua_chay_va_cnch_26
+
+- rule: Trả lời Nhiệm vụ của tổ trinh sát tai nạn cứu cố được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_27
+  - action: utter_phuong_an_chua_chay_va_cnch_27
+
+- rule: Trả lời Thẩm quyền huy động lực lượng, người, phương tiện, tài sản tham gia chữa cháy được quy định tại văn bản nào 
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_28
+  - action: utter_phuong_an_chua_chay_va_cnch_28
+
+- rule: Trả lời Chữa cháy trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_29
+  - action: utter_phuong_an_chua_chay_va_cnch_29
+
+- rule: Trả lời Nội dung thông tin báo cháy, báo tình huống cứu nạn, cứu hộ cần tiếp nhận được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_30
+  - action: utter_phuong_an_chua_chay_va_cnch_30
+
+- rule: Trả lời Trách nhiệm của lực lượng Công an nhân dân khi tham gia cứu nạn, cứu hộ được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_31
+  - action: utter_phuong_an_chua_chay_va_cnch_31
+
+- rule: Trả lời Trách nhiệm của cơ quan y tế, điện lực, cấp nước, môi trường đô thị, giao thông và cơ quan, tổ chức, đoàn thể có liên quan đến nhiệm vụ cứu nạn cứu hộ được quy định tại văn bản nào 
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_32
+  - action: utter_phuong_an_chua_chay_va_cnch_32
+
+- rule: Trả lời Chức trách, quyền hạn của người chỉ huy cứu nạn, cứu hộ khi tham gia cứu nạn, cứu hộ được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_33
+  - action: utter_phuong_an_chua_chay_va_cnch_33
+
+- rule: Trả lời Thời gian cán bộ, chiến sĩ lên phương tiện và nổ máy sẵn sàng xuất kể từ khi có lệnh báo động được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_34
+  - action: utter_phuong_an_chua_chay_va_cnch_34
+
+- rule: Trả lời Việc bàn giao ca trực chữa cháy,cứu nạn,cứu hộ được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_35
+  - action: utter_phuong_an_chua_chay_va_cnch_35
+
+- rule: Trả lời Trách nhiệm của Công an cấp xã nơi xảy ra cháy, tai nạn, sự số được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_36
+  - action: utter_phuong_an_chua_chay_va_cnch_36
+
+- rule: Trả lời Trách nhiệm của cán bộ, chiến sĩ được phân công làm nhiệm vụ liên lạc khi tham gia chữa cháy, cứu nạn, cứu hộ được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_37
+  - action: utter_phuong_an_chua_chay_va_cnch_37
+
+- rule: Trả lời Quy trình bảo quản, bảo dưỡng phương tiện chữa cháy, cứu nạn, cứu hộ cơ giới trong quá trình sử dụng được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_38
+  - action: utter_phuong_an_chua_chay_va_cnch_38
+
+- rule: Trả lời Quy trình bảo quản, bảo dưỡng phương tiện chữa cháy, cứu nạn, cứu hộ cơ giới sau mỗi sử dụng được quy định tại văn bản nào
+  steps:
+  - intent: phuong_an_chua_chay_va_cnch_39
+  - action: utter_phuong_an_chua_chay_va_cnch_39
+

@@ -1,0 +1,173 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời Phòng cháy, chữa cháy, cứu nạn, cứu hộ là trách nhiệm của ai
+  steps:
+  - intent: trach_nhiem_pccc_1
+  - action: utter_trach_nhiem_pccc_1
+
+- rule: Trả lời về Những ai có thể tham gia vào Đội PCCC và CNCH cơ sở
+  steps:
+  - intent: trach_nhiem_pccc_2
+  - action: utter_trach_nhiem_pccc_2
+
+- rule: Trả lời Người đứng đầu cơ sở có trách nhiệm gì trong công tác tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ
+  steps:
+  - intent: trach_nhiem_pccc_3
+  - action: utter_trach_nhiem_pccc_3
+
+- rule: Trả lời về Người đứng đầu cơ sở có trách nhiệm gì trong công tác thành lập, duy trì hoạt động lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở
+  steps:
+  - intent: trach_nhiem_pccc_4
+  - action: utter_trach_nhiem_pccc_4
+
+- rule: Trả lời về Người đứng đầu cơ sở có trách nhiệm ban hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ không
+  steps:
+  - intent: trach_nhiem_pccc_5
+  - action: utter_trach_nhiem_pccc_5
+
+- rule: Trả lời về Người đứng đầu cơ sở có trách nhiệm tổ chức thực hiện, kiểm tra, đôn đốc, giám sát cơ quan, tổ chức, cá nhân thuộc phạm vi quản lý về việc thực hiện quy định, nội quy, biện pháp, yêu cầu và duy trì điều kiện an toàn về phòng cháy, chữa cháy, cứu nạn, cứu hộ đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_6
+  - action: utter_trach_nhiem_pccc_6
+
+- rule: Trả lời về Người đứng đầu cơ sở có trách nhiệm như thế nào trong xây dựng, tổ chức thực tập phương án chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: trach_nhiem_pccc_7
+  - action: utter_trach_nhiem_pccc_7
+
+- rule: Trả lời về Người đứng đầu cơ sở có trách nhiệm quyết định hoặc đề xuất người có thẩm quyền quyết định trang bị, duy trì tính năng sử dụng của phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_8
+  - action: utter_trach_nhiem_pccc_8
+
+- rule: Trả lời về Người đứng đầu cơ sở có trách nhiệm  tổ chức chữa cháy, cứu nạn, cứu hộ đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_9
+  - action: utter_trach_nhiem_pccc_9
+
+- rule: Trả lời về Người đứng đầu cơ sở có trách nhiệm khắc phục hậu quả do cháy, tai nạn, sự cố gây ra đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_10
+  - action: utter_trach_nhiem_pccc_10
+
+- rule: Trả lời về Ai có trách nhiệm lập, quản lý hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ thuộc phạm vi quản lý
+  steps:
+  - intent: trach_nhiem_pccc_11
+  - action: utter_trach_nhiem_pccc_11
+
+- rule: Trả lời về Ai có trách nhiệm khai báo, cập nhật dữ liệu về phòng cháy, chữa cháy
+  steps:
+  - intent: trach_nhiem_pccc_12
+  - action: utter_trach_nhiem_pccc_12
+
+- rule: Trả lời về Chủ phương tiện giao thông có trách nhiệm gì trong tổ chức tuyên truyền, phổ biến kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ; tổ chức huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho các đối tượng thuộc phạm vi quản lý;
+  steps:
+  - intent: trach_nhiem_pccc_13
+  - action: utter_trach_nhiem_pccc_13
+
+- rule: Trả lời về Chủ phương tiện giao thông có trách nhiệm ban hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_14
+  - action: utter_trach_nhiem_pccc_14
+
+- rule: Trả lời về Chủ phương tiện giao thông có trách nhiệm tổ chức thực hiện, kiểm tra, đôn đốc, giám sát cá nhân thuộc phạm vi quản lý về việc thực hiện quy định, nội quy, biện pháp, yêu cầu và duy trì điều kiện an toàn về phòng cháy, chữa cháy, cứu nạn, cứu hộ đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_15
+  - action: utter_trach_nhiem_pccc_15
+
+- rule: Trả lời về Chủ phương tiện giao thông có trách nhiệm trang bị, duy trì tính năng sử dụng của phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_16
+  - action: utter_trach_nhiem_pccc_16
+
+- rule: Trả lời về Chủ phương tiện giao thông có trách nhiệm tổ chức chữa cháy, cứu nạn, cứu hộ đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_17
+  - action: utter_trach_nhiem_pccc_17
+
+- rule: Trả lời về Chủ phương tiện giao thông có trách nhiệm khắc phục hậu quả do cháy, tai nạn, sự cố gây ra đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_18
+  - action: utter_trach_nhiem_pccc_18
+
+- rule: Trả lời về Chủ phương tiện giao thông xây dựng phương án chữa cháy, cứu nạn, cứu hộ không
+  steps:
+  - intent: trach_nhiem_pccc_19
+  - action: utter_trach_nhiem_pccc_19
+
+- rule: Trả lời về Chủ phương tiện giao thông tổ chức thực tập phương án chữa cháy, cứu nạn, cứu hộ không
+  steps:
+  - intent: trach_nhiem_pccc_20
+  - action: utter_trach_nhiem_pccc_20
+
+- rule: Trả lời về Cá nhân có trách nhiệm chấp hành quy định, nội quy, biện pháp, yêu cầu về phòng cháy, chữa cháy, cứu nạn, cứu hộ của cơ quan, tổ chức hoặc người có thẩm quyền theo quy định của pháp luật đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_21
+  - action: utter_trach_nhiem_pccc_21
+
+- rule: Trả lời về Cá nhân có trách nhiệm tìm hiểu kiến thức về phòng cháy, chữa cháy, cứu nạn, cứu hộ đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_22
+  - action: utter_trach_nhiem_pccc_22
+
+- rule: Trả lời về Cá nhân có trách nhiệm tìm hiểu kiến thức về phòng cháy, chữa cháy, cứu nạn, cứu hộ và kỹ năng thoát nạn, sử dụng dụng cụ, phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ thông dụng đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_23
+  - action: utter_trach_nhiem_pccc_23
+
+- rule: Trả lời về Cá nhân có trách nhiệm bảo đảm an toàn trong sử dụng nguồn lửa, nguồn nhiệt, thiết bị, dụng cụ sinh lửa, sinh nhiệt, chất dễ cháy, nổ đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_24
+  - action: utter_trach_nhiem_pccc_24
+
+- rule: Trả lời về Cá nhân có trách nhiệm phát hiện, ngăn chặn nguy cơ trực tiếp gây cháy, nổ trong điều kiện, khả  năng cho phép đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_25
+  - action: utter_trach_nhiem_pccc_25
+
+- rule: Trả lời về Cá nhân có trách nhiệm phát hiện, ngăn chặn các hành vi vi phạm quy định an toàn về phòng cháy, chữa cháy, cứu nạn, cứu hộ trong điều kiện, khả  năng cho phép đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_26
+  - action: utter_trach_nhiem_pccc_26
+
+- rule: Trả lời về Cá nhân có trách nhiệm tham gia chữa cháy, cứu nạn, cứu hộ khi được cơ quan, người có thẩm quyền huy động đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_27
+  - action: utter_trach_nhiem_pccc_27
+
+- rule: Trả lời về Cá nhân có trách nhiệm chấp hành yêu cầu, quyết định của người chỉ huy chữa cháy, người chỉ huy cứu nạn, cứu hộ khi tham gia chữa cháy, cứu nạn, cứu hộ đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_28
+  - action: utter_trach_nhiem_pccc_28
+
+- rule: Trả lời về Người cho thuê, cho mượn, cho ở nhờ nhà ở có trách nhiệm như thế nào đối với người thuê, mượn, ở nhờ trong việc thực hiện quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+  steps:
+  - intent: trach_nhiem_pccc_29
+  - action: utter_trach_nhiem_pccc_29
+
+- rule: Trả lời về Chủ hộ gia đình trực tiếp sử dụng nhà ở mà không phải là người đứng đầu cơ sở có trách nhiệm tuyên truyền, đôn đốc, nhắc nhở thành viên khác trong gia đình thực hiện pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_30
+  - action: utter_trach_nhiem_pccc_30
+
+- rule: Trả lời về Chủ hộ gia đình trực tiếp sử dụng nhà ở mà không phải là người đứng đầu cơ sở có trách nhiệm thường xuyên tự kiểm tra, phát hiện và khắc phục kịp thời nguy cơ gây cháy, nổ, tai nạn, sự cố  đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_31
+  - action: utter_trach_nhiem_pccc_31
+
+- rule: Trả lời về Người quyết định đầu tư, chủ đầu tư, chủ sở hữu công trình, chủ phương tiện giao thông, cơ quan, tổ chức, cá nhân trong hoạt động đầu tư xây dựng công trình, sản xuất, lắp ráp, đóng mới, hoán cải phương tiện giao thông có trách nhiệm như thế nào trong hoạt động PCCC và CNCH
+  steps:
+  - intent: trach_nhiem_pccc_32
+  - action: utter_trach_nhiem_pccc_32
+
+- rule: Trả lời về Người thuê, mượn, ở nhờ nhà ở kết hợp sản xuất kinh doanh có trách nhiệm chấp hành quy định về biển cấm, biển báo, biển chỉ dẫn theo quy định đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_33
+  - action: utter_trach_nhiem_pccc_33
+
+- rule: Trả lời về Cá nhân không có trách nhiệm tìm hiểu kiến thức về phòng cháy, chữa cháy, cứu nạn, cứu hộ và kỹ năng thoát nạn, sử dụng dụng cụ, phương tiện phòng cháy, chữa cháy, cứu nạn, cứu hộ thông dụng đúng hay sai
+  steps:
+  - intent: trach_nhiem_pccc_34
+  - action: utter_trach_nhiem_pccc_34
+

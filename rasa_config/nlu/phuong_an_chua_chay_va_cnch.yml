@@ -1,0 +1,971 @@
+version: "3.1"
+
+nlu:
+- intent: phuong_an_chua_chay_va_cnch_1
+  examples: |
+    - Phương án chữa cháy, CNCH của cơ sở theo mẫu PC06 cần có những nội dung gì?
+    - Theo NĐ 105/2025, phương án PCCC của cơ sở phải đảm bảo những gì?
+    - Xin hỏi nội dung bắt buộc trong phương án chữa cháy của cơ sở là gì?
+    - Người đứng đầu cơ sở xây dựng phương án PCCC cần gồm các nội dung nào?
+    - Cho hỏi phương án CNCH của cơ sở phải thể hiện những thông tin gì?
+    - Nội dung phương án chữa cháy theo mẫu PC06 gồm những gì?
+    - Cơ sở tôi cần xây dựng phương án PCCC thì cần các nội dung nào?
+    - Theo quy định, phương án chữa cháy cơ sở cần đảm bảo yếu tố gì?
+    - Tôi không rõ phương án CNCH của cơ sở cần có gì, giải thích giúp?
+    - Nội dung phương án PCCC cơ sở theo luật quy định ra sao?
+    - noi dung phuong an chua chay co so gom gi
+    - phuong an pccc co so can nhung gi
+    - quy dinh noi dung phuong an cnch
+    - phuong an chua chay theo pc06 la gi
+    - noi dung bat buoc trong phuong an pccc
+    - nội dung phương án?
+    - phương án pccc gồm gì?
+    - Vậy ngoài nội dung chính còn cần bổ sung gì khác không?
+    - Còn trường hợp cơ sở nhỏ thì có cần đủ nội dung không?
+    - Thế thì nếu thiếu nội dung có bị xử lý không?
+    - Phương án chữa cháy cơ sở theo mẫu PC06 có cần đầy đủ nội dung không?
+    - Phuong an chua chay co so can noi dung gi
+
+- intent: phuong_an_chua_chay_va_cnch_2
+  examples: |
+    - Phương án chữa cháy, CNCH của phương tiện giao thông theo PC07 gồm nội dung gì?
+    - Theo NĐ 105/2025, phương án PCCC cho phương tiện cần những gì?
+    - Xin hỏi nội dung phương án chữa cháy của xe, tàu gồm gì?
+    - Chủ phương tiện phải xây dựng phương án CNCH với nội dung nào?
+    - Cho hỏi phương án chữa cháy phương tiện cần có thông tin gì?
+    - Nội dung bắt buộc trong phương án PCCC của phương tiện giao thông?
+    - Xe của tôi cần lập phương án PCCC thì cần những nội dung nào?
+    - Theo luật, phương án CNCH phương tiện phải đảm bảo gì?
+    - Tôi không rõ phương án PCCC cho phương tiện cần có gì?
+    - Phương án chữa cháy phương tiện theo PC07 quy định ra sao?
+    - noi dung phuong an pccc phuong tien gom gi
+    - phuong an chua chay xe can gi
+    - quy dinh noi dung phuong an cnch phuong tien
+    - phuong an pc07 la gi
+    - noi dung bat buoc phuong an pccc phuong tien
+    - phương án xe?
+    - pc07 gồm gì?
+    - Vậy phương tiện nhỏ có cần đủ nội dung không?
+    - Còn nếu phương tiện không lập phương án thì sao?
+    - Thế thì nội dung phương án có cần cập nhật không?
+    - Phương án chữa cháy phương tiện có cần đủ nội dung theo mẫu không?
+    - Phuong an chua chay phuong tien can noi dung gi
+
+- intent: phuong_an_chua_chay_va_cnch_3
+  examples: |
+    - Phương án chữa cháy, CNCH được thực tập định kỳ và đột xuất như thế nào?
+    - Theo quy định, việc thực tập phương án PCCC được tổ chức ra sao?
+    - Xin hỏi tần suất thực tập phương án chữa cháy là bao lâu?
+    - Thực tập phương án CNCH có bắt buộc định kỳ không?
+    - Cho hỏi quy định về diễn tập phương án PCCC của cơ sở?
+    - Việc thực tập phương án chữa cháy được tiến hành như thế nào?
+    - Cơ sở tôi cần thực tập phương án PCCC theo quy định ra sao?
+    - Theo luật, có cần thực tập đột xuất phương án CNCH không?
+    - Tôi không biết thực tập phương án PCCC cần làm thế nào?
+    - Quy định về tổ chức diễn tập phương án chữa cháy, CNCH?
+    - thuc tap phuong an pccc nhu the nao
+    - quy dinh dien tap chua chay co so
+    - tan suat thuc tap phuong an cnch
+    - cach to chuc dien tap pccc
+    - phuong an co can dien tap khong
+    - diễn tập pccc?
+    - thực tập cnch?
+    - Vậy sau khi thực tập có cần báo cáo không?
+    - Còn nếu không thực tập định kỳ thì có vi phạm không?
+    - Thế thì có cần lập kế hoạch trước khi diễn tập không?
+    - Thực tập phương án chữa cháy có cần kiểm dịnh trước không?
+    - Thuc tap phuong an chua chay dinh ky ra sao
+
+- intent: phuong_an_chua_chay_va_cnch_4
+  examples: |
+    - Phương án chữa cháy, CNCH của cơ sở theo PC06 do ai phê duyệt?
+    - Theo quy định, ai là người phê duyệt phương án PCCC cơ sở?
+    - Xin hỏi thẩm quyền phê duyệt phương án chữa cháy của cơ sở là ai?
+    - Người nào có quyền ký duyệt phương án CNCH của cơ sở?
+    - Cho hỏi ai chịu trách nhiệm phê duyệt phương án PCCC?
+    - Phương án chữa cháy cơ sở do người nào phê duyệt theo luật?
+    - Cơ sở tôi lập phương án PCCC thì ai phê duyệt?
+    - Theo NĐ 105, phương án PC06 do ai ký duyệt?
+    - Tôi không rõ ai phê duyệt phương án CNCH của cơ sở?
+    - Thẩm quyền phê duyệt phương án chữa cháy thuộc về ai?
+    - ai phe duyet phuong an pccc co so
+    - tham quyen phe duyet pc06 la ai
+    - phuong an chua chay do ai ky
+    - ai duyet phuong an cnch
+    - quy dinh nguoi phe duyet pccc
+    - ai duyệt?
+    - ai ký?
+    - Vậy nếu người đứng đầu vắng mặt thì ai phê duyệt?
+    - Còn trường hợp ủy quyền thì có hợp lệ không?
+    - Thế thì có cần cơ quan nhà nước duyệt không?
+    - Phương án chữa cháy cơ sở do ai phê duyệt theo quy đinh?
+    - Phuong an pccc co so ai phe duyet
+
+- intent: phuong_an_chua_chay_va_cnch_5
+  examples: |
+    - Phương án chữa cháy, CNCH của phương tiện giao thông theo PC07 do ai phê duyệt?
+    - Theo quy định, ai phê duyệt phương án PCCC phương tiện?
+    - Xin hỏi chủ thể nào có quyền duyệt phương án chữa cháy phương tiện?
+    - Phương án CNCH của xe, tàu do ai ký duyệt?
+    - Cho hỏi ai chịu trách nhiệm phê duyệt phương án PCCC phương tiện?
+    - Chủ phương tiện có phải là người phê duyệt phương án không?
+    - Theo NĐ 105, phương án PC07 do ai phê duyệt?
+    - Tôi không biết ai duyệt phương án CNCH của phương tiện?
+    - Thẩm quyền phê duyệt phương án chữa cháy phương tiện là ai?
+    - Phương án PCCC phương tiện do ai ký theo luật?
+    - ai phe duyet phuong an pccc phuong tien
+    - phuong an pc07 do ai ky
+    - tham quyen phe duyet phuong tien
+    - ai duyet phuong an cnch xe
+    - quy dinh nguoi phe duyet phuong tien
+    - ai duyệt xe?
+    - ai ký pc07?
+    - Vậy nếu phương tiện thuộc doanh nghiệp thì ai phê duyệt?
+    - Còn trường hợp thuê phương tiện thì ai chịu trách nhiệm duyệt?
+    - Thế thì có cần cơ quan chức năng phê duyệt không?
+    - Phương án chữa cháy phương tiện do ai phê duyệt theo quy đinh?
+    - Phuong an pccc phuong tien ai phe duyet
+- intent: phuong_an_chua_chay_va_cnch_6
+  examples: |
+    - Phương án chữa cháy, CNCH theo PC06 phải có thông tin gì về cơ sở?
+    - Theo NĐ 105/2025, phần thông tin cơ sở trong phương án PCCC gồm gì?
+    - Xin hỏi nội dung thông tin cơ sở cần thể hiện trong phương án chữa cháy?
+    - Phương án PCCC của cơ sở cần mô tả những thông tin nào về cơ sở?
+    - Cho hỏi thông tin cơ sở trong phương án CNCH gồm những gì?
+    - Nội dung về đặc điểm cơ sở trong phương án PC06 là gì?
+    - Cơ sở tôi lập phương án thì cần ghi thông tin gì về cơ sở?
+    - Theo quy định, phương án chữa cháy phải thể hiện thông tin cơ sở ra sao?
+    - Tôi không rõ phần thông tin cơ sở trong phương án gồm gì?
+    - Thông tin bắt buộc về cơ sở trong phương án PCCC là gì?
+    - thong tin co so trong phuong an pccc gom gi
+    - phuong an pc06 can ghi gi ve co so
+    - noi dung thong tin co so la gi
+    - quy dinh ghi thong tin co so trong pccc
+    - phuong an chua chay co so can thong tin gi
+    - thông tin cơ sở?
+    - ghi gì về cơ sở?
+    - Vậy nếu thiếu thông tin cơ sở thì có bị sai không?
+    - Còn trường hợp cơ sở thay đổi thì cập nhật thế nào?
+    - Thế thì thông tin này có cần chi tiết không?
+    - Phương án chữa cháy cần thông tin cơ sở có đầy đủ không?
+    - Phuong an pccc co so can thong tin gi
+
+- intent: phuong_an_chua_chay_va_cnch_7
+  examples: |
+    - Nội dung về tính chất nguy hiểm cháy nổ trong phương án PC06 gồm gì?
+    - Theo quy định, phần đánh giá nguy hiểm cháy nổ cần thể hiện gì?
+    - Xin hỏi tính chất nguy hiểm cháy nổ phải mô tả như thế nào?
+    - Phương án PCCC của cơ sở cần nêu rõ nguy cơ cháy nổ ra sao?
+    - Cho hỏi nội dung về mức độ nguy hiểm cháy nổ gồm những gì?
+    - Cơ sở tôi cần thể hiện tính chất nguy hiểm cháy nổ như thế nào?
+    - Theo NĐ 105, phần nguy hiểm cháy nổ phải có nội dung gì?
+    - Tôi không rõ phải mô tả nguy cơ cháy nổ trong phương án ra sao?
+    - Nội dung đánh giá rủi ro cháy nổ trong phương án PCCC là gì?
+    - Phần nguy hiểm cháy nổ trong phương án CNCH cần những gì?
+    - tinh chat nguy hiem chay no can ghi gi
+    - noi dung danh gia chay no trong pccc
+    - phuong an can mo ta nguy co chay no
+    - quy dinh ve nguy hiem chay no
+    - danh gia rui ro chay no la gi
+    - nguy hiểm cháy nổ?
+    - đánh giá cháy nổ?
+    - Vậy nếu nguy cơ cao thì phải ghi chi tiết hơn không?
+    - Còn nếu cơ sở ít nguy hiểm thì có cần mô tả không?
+    - Thế thì phần này có bắt buộc không?
+    - Nội dung nguy hiểm phòng chái nổ cần ghi gì?
+    - Tinh chat nguy hiem chay no trong phuong an la gi
+
+- intent: phuong_an_chua_chay_va_cnch_8
+  examples: |
+    - Phương án chữa cháy phải xây dựng tình huống giả định như thế nào?
+    - Theo quy định, tình huống giả định trong phương án PCCC cần ra sao?
+    - Xin hỏi cách xây dựng và xử lý tình huống cháy giả định?
+    - Phương án CNCH cần đưa ra các kịch bản giả định như thế nào?
+    - Cho hỏi cách tổ chức xử lý tình huống trong phương án PCCC?
+    - Nội dung tình huống giả định trong phương án PC06 gồm gì?
+    - Cơ sở tôi phải xây dựng bao nhiêu tình huống giả định?
+    - Theo luật, cách xử lý tình huống trong phương án ra sao?
+    - Tôi không rõ phải lập tình huống giả định thế nào?
+    - Tình huống cháy nổ trong phương án phải thể hiện gì?
+    - tinh huong gia dinh trong phuong an pccc la gi
+    - cach xay dung tinh huong chua chay
+    - phuong an can lap tinh huong nhu the nao
+    - xu ly tinh huong chay no ra sao
+    - quy dinh ve tinh huong gia dinh
+    - tình huống pccc?
+    - xử lý giả định?
+    - Vậy sau khi xây dựng thì có cần diễn tập không?
+    - Còn nếu tình huống thay đổi thì cập nhật sao?
+    - Thế thì có cần nhiều kịch bản không?
+    - Phương án cứu nan cần xây dựng tình huống thế nào?
+    - Tinh huong gia dinh chua chay can lam gi
+
+- intent: phuong_an_chua_chay_va_cnch_9
+  examples: |
+    - Lưu ý an toàn với chất nguy hiểm trong phương án PCCC là gì?
+    - Theo quy định, phương án phải nêu gì về hàng hóa nguy hiểm?
+    - Xin hỏi nội dung an toàn đối với chất nguy hiểm cần ghi gì?
+    - Phương án CNCH phải lưu ý gì khi có hóa chất nguy hiểm?
+    - Cho hỏi quy định về an toàn hàng hóa nguy hiểm trong phương án?
+    - Cơ sở có chất nguy hiểm cần lưu ý gì trong phương án chữa cháy?
+    - Theo NĐ 105, phần an toàn chất nguy hiểm gồm gì?
+    - Tôi không rõ phải ghi gì về hàng hóa nguy hiểm trong phương án?
+    - Nội dung đảm bảo an toàn với chất dễ cháy nổ là gì?
+    - Phần lưu ý an toàn trong phương án PCCC cần những gì?
+    - luu y an toan chat nguy hiem la gi
+    - phuong an can ghi gi ve hang hoa nguy hiem
+    - quy dinh an toan hoa chat trong pccc
+    - noi dung an toan chat de chay no
+    - can luu y gi voi chat nguy hiem
+    - an toàn hóa chất?
+    - hàng nguy hiểm?
+    - Vậy nếu có nhiều loại hóa chất thì xử lý sao?
+    - Còn nếu không có chất nguy hiểm thì có cần ghi không?
+    - Thế thì phần này có bắt buộc không?
+    - Lưu ý phòng chái nổ với hàng hóa nguy hiểm là gì?
+    - Luu y an toan chat nguy hiem trong pccc la gi
+
+- intent: phuong_an_chua_chay_va_cnch_10
+  examples: |
+    - Khi nào phải cập nhật phương án chữa cháy, CNCH của cơ sở?
+    - Theo quy định, thời điểm cần bổ sung phương án PCCC là khi nào?
+    - Xin hỏi khi nào cần chỉnh sửa phương án chữa cháy?
+    - Phương án PCCC phải cập nhật trong những trường hợp nào?
+    - Cho hỏi khi nào phải bổ sung phương án CNCH của cơ sở?
+    - Cơ sở tôi cần cập nhật phương án khi có thay đổi gì?
+    - Theo NĐ 105, khi nào phải sửa phương án PC06?
+    - Tôi không biết khi nào cần cập nhật phương án PCCC?
+    - Thời điểm bắt buộc cập nhật phương án chữa cháy là gì?
+    - Khi có thay đổi cơ sở thì có phải sửa phương án không?
+    - khi nao cap nhat phuong an pccc
+    - truong hop phai bo sung phuong an
+    - khi nao sua phuong an chua chay
+    - quy dinh cap nhat phuong an
+    - phuong an pccc khi nao phai doi
+    - cập nhật khi nào?
+    - sửa phương án?
+    - Vậy sau khi cập nhật có cần phê duyệt lại không?
+    - Còn nếu không cập nhật thì có vi phạm không?
+    - Thế thì bao lâu phải rà soát lại phương án?
+    - Khi nào phải cập nhật phương án chữa cháy theo quy đinh?
+    - Khi nao can cap nhat phuong an chua chay
+- intent: phuong_an_chua_chay_va_cnch_11
+  examples: |
+    - Giả định tình huống cháy, tai nạn, sự cố được quy định ở đâu?
+    - Theo quy định, tình huống giả định trong PCCC nằm trong văn bản nào?
+    - Xin hỏi căn cứ pháp lý của tình huống giả định cháy nổ là gì?
+    - Tình huống cháy, sự cố trong phương án được quy định tại đâu?
+    - Cho hỏi quy định về xây dựng tình huống giả định nằm ở đâu?
+    - Các tình huống CNCH giả định được quy định trong văn bản nào?
+    - Tôi muốn biết tình huống cháy giả định được nêu ở đâu?
+    - Theo luật, nội dung tình huống giả định thuộc quy định nào?
+    - Tình huống tai nạn, sự cố giả định do văn bản nào quy định?
+    - Căn cứ nào để xây dựng tình huống giả định trong PCCC?
+    - tinh huong gia dinh chay no quy dinh o dau
+    - quy dinh ve tinh huong gia dinh nam o dau
+    - can cu phap ly tinh huong chay no
+    - tinh huong cnch duoc quy dinh o van ban nao
+    - noi quy dinh tinh huong gia dinh
+    - quy định ở đâu?
+    - tình huống ở đâu?
+    - Vậy nếu không theo đúng quy định thì sao?
+    - Còn trường hợp tự xây dựng tình huống thì có hợp lệ không?
+    - Thế thì có cần dẫn nguồn quy định không?
+    - Giả định tình huống phòng chái nổ quy định ở đâu?
+    - Tinh huong gia dinh chua chay duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_12
+  examples: |
+    - Phương án chữa cháy, CNCH được quy định như thế nào?
+    - Theo pháp luật, phương án PCCC và CNCH được quy định ra sao?
+    - Xin hỏi quy định chung về phương án chữa cháy là gì?
+    - Phương án cứu nạn cứu hộ được xây dựng theo quy định nào?
+    - Cho hỏi nội dung quy định về phương án PCCC và CNCH?
+    - Các phương án chữa cháy, cứu hộ được quy định như thế nào?
+    - Tôi muốn biết quy định về lập phương án CNCH?
+    - Theo luật, phương án PCCC phải tuân thủ những gì?
+    - Quy định hiện hành về phương án chữa cháy ra sao?
+    - Phương án CNCH được quy định cụ thể thế nào?
+    - phuong an pccc quy dinh nhu the nao
+    - quy dinh ve phuong an cnch la gi
+    - phuong an chua chay duoc quy dinh ra sao
+    - noi dung quy dinh phuong an pccc
+    - cach lap phuong an cnch theo luat
+    - phương án pccc?
+    - cnch quy định?
+    - Vậy phương án có bắt buộc phải lập không?
+    - Còn nếu không có phương án thì xử lý sao?
+    - Thế thì có cần phê duyệt phương án không?
+    - Phương án chữa cháy cứu nan quy định sao?
+    - Phuong an pccc va cnch duoc quy dinh the nao
+
+- intent: phuong_an_chua_chay_va_cnch_13
+  examples: |
+    - Những lưu ý an toàn khi chữa cháy với chất nguy hiểm là gì?
+    - Theo quy định, cần chú ý gì để đảm bảo an toàn khi có hàng hóa nguy hiểm?
+    - Xin hỏi các biện pháp an toàn khi xử lý cháy có hóa chất?
+    - Khi chữa cháy tại cơ sở có chất nguy hiểm cần lưu ý gì?
+    - Cho hỏi quy định đảm bảo an toàn với hàng hóa dễ cháy nổ?
+    - Cơ sở có hóa chất cần đảm bảo an toàn thế nào khi CNCH?
+    - Theo luật, cần lưu ý gì để bảo vệ người và phương tiện?
+    - Tôi không rõ các yêu cầu an toàn với chất nguy hiểm là gì?
+    - Nội dung đảm bảo an toàn khi có hàng hóa nguy hiểm gồm gì?
+    - Các biện pháp phòng ngừa rủi ro cháy nổ với hóa chất?
+    - luu y an toan voi chat nguy hiem la gi
+    - quy dinh an toan khi chua chay hoa chat
+    - can lam gi de dam bao an toan pccc
+    - bien phap an toan hang hoa de chay no
+    - phong ngua rui ro chay no hoa chat
+    - an toàn hóa chất?
+    - lưu ý pccc?
+    - Vậy nếu không đảm bảo an toàn thì hậu quả gì?
+    - Còn trường hợp nhiều loại hóa chất thì xử lý sao?
+    - Thế thì có cần huấn luyện riêng không?
+    - Lưu ý phòng chái nổ với hóa chất nguy hiểm là gì?
+    - Luu y an toan chat nguy hiem khi chua chay la gi
+
+- intent: phuong_an_chua_chay_va_cnch_14
+  examples: |
+    - Đánh giá đặc điểm cháy nổ của công trình sản xuất kinh doanh như thế nào?
+    - Theo quy định, đánh giá nguy cơ cháy của công trình kinh doanh ra sao?
+    - Xin hỏi cách đánh giá tính chất cháy nổ theo công năng sản xuất?
+    - Công trình sản xuất phải đánh giá đặc điểm cháy nổ thế nào?
+    - Cho hỏi quy định đánh giá nguy cơ cháy tại cơ sở kinh doanh?
+    - Cách xác định đặc điểm cháy nổ của hạng mục sản xuất?
+    - Theo luật, công trình kinh doanh cần đánh giá gì về cháy nổ?
+    - Tôi không rõ cách đánh giá nguy cơ cháy của cơ sở sản xuất?
+    - Nội dung đánh giá đặc điểm cháy nổ công trình là gì?
+    - Đánh giá rủi ro cháy nổ theo công năng sử dụng ra sao?
+    - danh gia chay no cong trinh san xuat nhu the nao
+    - quy dinh danh gia nguy co chay no kinh doanh
+    - cach xac dinh dac diem chay no
+    - cong trinh kinh doanh danh gia gi ve chay no
+    - noi dung danh gia pccc cong trinh
+    - đánh giá sản xuất?
+    - nguy cơ kinh doanh?
+    - Vậy nếu thay đổi công năng thì đánh giá lại không?
+    - Còn nếu công trình nhỏ thì có cần đánh giá không?
+    - Thế thì có tiêu chí cụ thể không?
+    - Đánh giá phòng chái nổ công trình sản xuất ra sao?
+    - Danh gia dac diem chay no cong trinh kinh doanh la gi
+
+- intent: phuong_an_chua_chay_va_cnch_15
+  examples: |
+    - Đánh giá đặc điểm cháy nổ của công trình để ở như thế nào?
+    - Theo quy định, công trình nhà ở cần đánh giá nguy cơ cháy ra sao?
+    - Xin hỏi cách đánh giá tính chất cháy nổ đối với nhà ở?
+    - Nhà ở phải đánh giá đặc điểm liên quan cháy nổ thế nào?
+    - Cho hỏi quy định đánh giá nguy cơ cháy tại công trình để ở?
+    - Cách xác định đặc điểm cháy nổ của nhà ở?
+    - Theo luật, nhà ở cần đánh giá gì về cháy nổ?
+    - Tôi không rõ cách đánh giá nguy cơ cháy của nhà ở?
+    - Nội dung đánh giá đặc điểm cháy nổ nhà ở gồm gì?
+    - Đánh giá rủi ro cháy nổ của công trình để ở ra sao?
+    - danh gia chay no nha o nhu the nao
+    - quy dinh danh gia nguy co chay nha o
+    - cach xac dinh dac diem chay no nha o
+    - nha o can danh gia gi ve chay no
+    - noi dung danh gia pccc nha o
+    - đánh giá nhà ở?
+    - nguy cơ cháy nhà?
+    - Vậy nếu nhà cải tạo thì có cần đánh giá lại không?
+    - Còn trường hợp nhà nhỏ thì có cần đánh giá không?
+    - Thế thì có tiêu chí riêng cho nhà ở không?
+    - Đánh giá phòng chái nổ nhà ở như thế nào?
+    - Danh gia dac diem chay no nha o la gi
+- intent: phuong_an_chua_chay_va_cnch_16
+  examples: |
+    - Đối tượng nào phải xây dựng và thực tập phương án PCCC, CNCH tại cơ sở?
+    - Theo quy định, những cơ sở nào phải lập và diễn tập phương án PCCC?
+    - Xin hỏi ai bắt buộc phải xây dựng phương án chữa cháy tại cơ sở?
+    - Những đơn vị nào phải thực tập phương án CNCH theo luật?
+    - Cho hỏi đối tượng áp dụng việc lập phương án PCCC là ai?
+    - Cơ sở tôi có cần xây dựng và diễn tập phương án không?
+    - Theo NĐ 105, những ai phải lập phương án PCCC và CNCH?
+    - Doanh nghiệp nào bắt buộc phải thực tập phương án chữa cháy?
+    - Tôi không rõ cơ sở nào phải xây dựng phương án PCCC?
+    - Quy định về đối tượng phải lập và thực tập phương án CNCH là gì?
+    - doi tuong phai lap phuong an pccc la ai
+    - co so nao phai dien tap phuong an chua chay
+    - quy dinh doi tuong pccc
+    - ai phai thuc tap phuong an cnch
+    - phuong an pccc ap dung cho ai
+    - đối tượng pccc?
+    - ai phải lập?
+    - Vậy cơ sở nhỏ có bắt buộc không?
+    - Còn trường hợp không thực tập thì có vi phạm không?
+    - Thế thì cá nhân có cần lập phương án không?
+    - Đối tượng phòng chái nổ nào phải lập phương án?
+    - Doi tuong phai xay dung phuong an pccc la gi
+
+- intent: phuong_an_chua_chay_va_cnch_17
+  examples: |
+    - Thẩm quyền phê duyệt phương án PCCC và CNCH là ai?
+    - Theo quy định, ai có quyền duyệt phương án chữa cháy?
+    - Xin hỏi cơ quan hoặc cá nhân nào phê duyệt phương án CNCH?
+    - Phương án PCCC do ai có thẩm quyền phê duyệt?
+    - Cho hỏi người nào chịu trách nhiệm duyệt phương án chữa cháy?
+    - Ai là người ký phê duyệt phương án PCCC theo luật?
+    - Theo NĐ 105, thẩm quyền phê duyệt thuộc về ai?
+    - Tôi không rõ ai được quyền phê duyệt phương án CNCH?
+    - Quy định về thẩm quyền duyệt phương án PCCC ra sao?
+    - Phương án chữa cháy cần ai phê duyệt?
+    - tham quyen phe duyet phuong an pccc la ai
+    - ai duyet phuong an cnch
+    - quy dinh nguoi phe duyet pccc
+    - phuong an chua chay do ai phe duyet
+    - tham quyen phe duyet theo luat
+    - ai duyệt?
+    - ai ký?
+    - Vậy nếu ủy quyền thì có hợp lệ không?
+    - Còn nếu chưa phê duyệt mà thực hiện thì sao?
+    - Thế thì có cần cơ quan nhà nước duyệt không?
+    - Thẩm quyền phê duyệt phương án PCCC có cần đúng quy đinh không?
+    - Tham quyen phe duyet phuong an pccc la gi
+
+- intent: phuong_an_chua_chay_va_cnch_18
+  examples: |
+    - Nội dung phương án PCCC và CNCH được thực hiện như thế nào?
+    - Theo quy định, nội dung phương án chữa cháy phải triển khai ra sao?
+    - Xin hỏi cách thực hiện nội dung phương án PCCC là gì?
+    - Phương án CNCH được tổ chức thực hiện theo trình tự nào?
+    - Cho hỏi nội dung phương án PCCC phải thực hiện như thế nào?
+    - Cơ sở tôi cần triển khai nội dung phương án ra sao?
+    - Theo luật, cách thực hiện phương án CNCH như thế nào?
+    - Tôi không rõ nội dung phương án PCCC được thực hiện thế nào?
+    - Quy định về triển khai nội dung phương án chữa cháy?
+    - Nội dung phương án PCCC phải áp dụng ra sao?
+    - noi dung phuong an pccc thuc hien nhu the nao
+    - cach trien khai phuong an cnch
+    - quy dinh thuc hien phuong an chua chay
+    - phuong an pccc duoc ap dung ra sao
+    - cach thuc hien noi dung phuong an
+    - thực hiện sao?
+    - triển khai thế nào?
+    - Vậy sau khi lập xong thì thực hiện ngay không?
+    - Còn nếu không triển khai thì có vi phạm không?
+    - Thế thì có cần kiểm tra việc thực hiện không?
+    - Nội dung phương án phòng chái nổ thực hiện ra sao?
+    - Noi dung phuong an pccc duoc thuc hien nhu the nao
+
+- intent: phuong_an_chua_chay_va_cnch_19
+  examples: |
+    - Thời gian thực tập phương án PCCC và CNCH được quy định thế nào?
+    - Theo quy định, bao lâu phải thực tập phương án chữa cháy?
+    - Xin hỏi tần suất diễn tập phương án CNCH là bao nhiêu?
+    - Phương án PCCC phải thực tập định kỳ trong thời gian nào?
+    - Cho hỏi thời gian tổ chức diễn tập phương án chữa cháy?
+    - Cơ sở tôi cần thực tập phương án PCCC bao lâu một lần?
+    - Theo luật, thời gian thực tập CNCH quy định ra sao?
+    - Tôi không rõ khi nào phải diễn tập phương án PCCC?
+    - Quy định về chu kỳ thực tập phương án chữa cháy là gì?
+    - Thời gian bắt buộc để thực tập phương án CNCH?
+    - thoi gian thuc tap phuong an pccc la bao lau
+    - tan suat dien tap cnch nhu the nao
+    - bao lau phai dien tap chua chay
+    - quy dinh thoi gian dien tap pccc
+    - chu ky thuc tap phuong an
+    - bao lâu diễn tập?
+    - thời gian pccc?
+    - Vậy nếu không thực tập đúng thời gian thì sao?
+    - Còn trường hợp thực tập đột xuất thì khi nào?
+    - Thế thì có cần ghi nhận kết quả không?
+    - Thời gian thực tập phòng chái nổ quy định sao?
+    - Thoi gian thuc tap phuong an chua chay la gi
+
+- intent: phuong_an_chua_chay_va_cnch_20
+  examples: |
+    - Tình huống cứu nạn, cứu hộ được quy định tại đâu?
+    - Theo quy định, tình huống CNCH nằm trong văn bản nào?
+    - Xin hỏi căn cứ pháp lý của tình huống cứu nạn cứu hộ?
+    - Tình huống CNCH được quy định ở đâu trong pháp luật?
+    - Cho hỏi quy định về tình huống cứu hộ nằm ở đâu?
+    - Các tình huống CNCH được nêu trong văn bản nào?
+    - Tôi muốn biết tình huống cứu nạn được quy định tại đâu?
+    - Theo luật, tình huống CNCH thuộc quy định nào?
+    - Nội dung tình huống cứu hộ được quy định ra sao?
+    - Tình huống cứu nạn cứu hộ theo quy định ở đâu?
+    - tinh huong cnch quy dinh o dau
+    - quy dinh tinh huong cuu ho nam o dau
+    - can cu phap ly tinh huong cnch
+    - tinh huong cuu nan o van ban nao
+    - noi quy dinh tinh huong cuu ho
+    - cnch ở đâu?
+    - tình huống cnch?
+    - Vậy nếu không theo đúng quy định thì sao?
+    - Còn trường hợp tự xây dựng tình huống thì có hợp lệ không?
+    - Thế thì có cần dẫn nguồn quy định không?
+    - Tình huống cứu nan cứu hộ quy định ở đâu?
+    - Tinh huong cuu nan cuu ho duoc quy dinh tai dau
+- intent: phuong_an_chua_chay_va_cnch_21
+  examples: |
+    - Nội dung cứu nạn, cứu hộ được quy định tại văn bản nào?
+    - Theo quy định, nội dung CNCH nằm trong văn bản pháp luật nào?
+    - Xin hỏi căn cứ pháp lý của nội dung cứu nạn cứu hộ là gì?
+    - Nội dung hoạt động CNCH được quy định ở đâu?
+    - Cho hỏi nội dung về cứu nạn cứu hộ thuộc văn bản nào?
+    - Quy định pháp luật nào nêu nội dung CNCH?
+    - Tôi muốn biết nội dung CNCH được quy định trong tài liệu nào?
+    - Theo luật, nội dung cứu nạn cứu hộ được quy định ra sao?
+    - Văn bản nào quy định chi tiết nội dung CNCH?
+    - Nội dung CNCH nằm trong quy định nào của pháp luật?
+    - noi dung cnch duoc quy dinh o dau
+    - van ban quy dinh noi dung cuu nan cuu ho
+    - can cu phap ly cnch la gi
+    - noi dung cuu ho nam o van ban nao
+    - quy dinh noi dung cnch o dau
+    - nội dung cnch?
+    - quy định ở đâu?
+    - Vậy nếu không theo đúng nội dung thì sao?
+    - Còn trường hợp áp dụng sai nội dung thì xử lý thế nào?
+    - Thế thì có cần dẫn rõ văn bản không?
+    - Nội dung cứu nan cứu hộ quy định ở đâu?
+    - Noi dung cuu nan cuu ho duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_22
+  examples: |
+    - Thẩm quyền huy động lực lượng CNCH được quy định tại đâu?
+    - Theo luật, ai có quyền huy động người và phương tiện cứu nạn?
+    - Xin hỏi quy định về huy động lực lượng CNCH nằm ở văn bản nào?
+    - Thẩm quyền điều động tài sản tham gia CNCH được quy định ra sao?
+    - Cho hỏi ai được phép huy động lực lượng cứu hộ?
+    - Văn bản nào quy định quyền huy động người và phương tiện CNCH?
+    - Tôi muốn biết thẩm quyền huy động trong CNCH thuộc về ai?
+    - Theo quy định, việc huy động lực lượng CNCH được quy định ở đâu?
+    - Quyền huy động phương tiện, tài sản CNCH do ai quy định?
+    - Căn cứ pháp lý về huy động CNCH là gì?
+    - tham quyen huy dong cnch o dau
+    - ai duoc phep huy dong luc luong cuu ho
+    - quy dinh huy dong phuong tien cnch
+    - van ban quy dinh huy dong cnch
+    - can cu huy dong luc luong cuu nan
+    - ai huy động?
+    - huy động ở đâu?
+    - Vậy nếu huy động sai thẩm quyền thì sao?
+    - Còn trường hợp khẩn cấp thì ai quyết định huy động?
+    - Thế thì có cần văn bản cho phép không?
+    - Thẩm quyền huy động phòng chái nổ quy định ở đâu?
+    - Tham quyen huy dong luc luong cnch duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_23
+  examples: |
+    - Nhiệm vụ của lực lượng Cảnh sát PCCC và CNCH được quy định tại đâu?
+    - Theo quy định, nhiệm vụ của lực lượng PCCC nằm trong văn bản nào?
+    - Xin hỏi căn cứ pháp lý về nhiệm vụ của Cảnh sát PCCC là gì?
+    - Nhiệm vụ của lực lượng CNCH được quy định ở đâu?
+    - Cho hỏi quy định về chức năng, nhiệm vụ lực lượng PCCC?
+    - Văn bản nào quy định nhiệm vụ của Cảnh sát PCCC và CNCH?
+    - Tôi muốn biết nhiệm vụ lực lượng PCCC theo luật ở đâu?
+    - Theo luật, lực lượng PCCC phải thực hiện nhiệm vụ gì?
+    - Quy định nhiệm vụ của Cảnh sát CNCH nằm ở đâu?
+    - Nhiệm vụ của lực lượng chữa cháy được quy định ra sao?
+    - nhiem vu luc luong pccc o dau
+    - quy dinh nhiem vu canh sat pccc
+    - van ban quy dinh cnch
+    - luc luong pccc co nhiem vu gi
+    - can cu phap ly nhiem vu pccc
+    - nhiệm vụ pccc?
+    - cnch nhiệm vụ?
+    - Vậy nếu không thực hiện đúng nhiệm vụ thì sao?
+    - Còn trường hợp vượt thẩm quyền thì xử lý thế nào?
+    - Thế thì có văn bản hướng dẫn cụ thể không?
+    - Nhiệm vụ lực lượng phòng chái nổ quy định ở đâu?
+    - Nhiem vu luc luong pccc va cnch duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_24
+  examples: |
+    - Quản lý, sử dụng phương tiện PCCC được quy định tại văn bản nào?
+    - Theo quy định, việc bảo quản phương tiện CNCH nằm ở đâu?
+    - Xin hỏi quy định về bảo dưỡng thiết bị PCCC là gì?
+    - Quản lý và sử dụng phương tiện chữa cháy được quy định ra sao?
+    - Cho hỏi văn bản nào quy định bảo quản phương tiện CNCH?
+    - Quy định pháp luật về bảo dưỡng thiết bị PCCC ở đâu?
+    - Tôi muốn biết quản lý phương tiện PCCC theo luật nào?
+    - Theo luật, sử dụng phương tiện CNCH phải tuân theo quy định gì?
+    - Văn bản nào quy định việc bảo dưỡng phương tiện chữa cháy?
+    - Quy định về quản lý thiết bị PCCC nằm ở đâu?
+    - quan ly phuong tien pccc o dau
+    - quy dinh bao duong thiet bi chua chay
+    - van ban ve su dung phuong tien cnch
+    - cach quan ly thiet bi pccc
+    - quy dinh bao quan phuong tien pccc
+    - quản lý pccc?
+    - bảo dưỡng cnch?
+    - Vậy nếu không bảo dưỡng thì có vi phạm không?
+    - Còn trường hợp thiết bị hỏng thì xử lý sao?
+    - Thế thì có cần kiểm tra định kỳ không?
+    - Quản lý phương tiện phòng chái chữa cháy quy định ở đâu?
+    - Quan ly su dung phuong tien pccc duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_25
+  examples: |
+    - Chế độ, chính sách cho người tham gia PCCC được quy định ở đâu?
+    - Theo luật, quyền lợi của người tham gia CNCH nằm trong văn bản nào?
+    - Xin hỏi chính sách đối với người được huy động chữa cháy là gì?
+    - Người tham gia PCCC được hưởng chế độ gì theo quy định?
+    - Cho hỏi văn bản nào quy định chính sách CNCH?
+    - Quy định về quyền lợi người tham gia chữa cháy ở đâu?
+    - Tôi muốn biết chế độ cho người tham gia CNCH theo luật?
+    - Theo quy định, người được huy động có quyền lợi gì?
+    - Chính sách hỗ trợ người tham gia PCCC được quy định ra sao?
+    - Văn bản nào quy định chế độ cho lực lượng CNCH?
+    - che do nguoi tham gia pccc o dau
+    - quyen loi nguoi cuu nan cuu ho la gi
+    - van ban quy dinh chinh sach pccc
+    - nguoi tham gia cnch duoc huong gi
+    - quy dinh che do luc luong pccc
+    - chính sách pccc?
+    - quyền lợi cnch?
+    - Vậy nếu bị thương khi tham gia thì được hỗ trợ không?
+    - Còn trường hợp tự nguyện tham gia thì có chế độ không?
+    - Thế thì có quy định bồi thường không?
+    - Chính sách phòng chái chữa cháy quy định ở đâu?
+    - Che do chinh sach nguoi tham gia pccc duoc quy dinh tai dau
+- intent: phuong_an_chua_chay_va_cnch_26
+  examples: |
+    - Nhiệm vụ của tổ trinh sát đám cháy được quy định tại văn bản nào?
+    - Theo quy định, nhiệm vụ tổ trinh sát cháy nằm trong văn bản nào?
+    - Xin hỏi căn cứ pháp lý về nhiệm vụ tổ trinh sát đám cháy là gì?
+    - Tổ trinh sát cháy có nhiệm vụ gì theo quy định pháp luật?
+    - Cho hỏi văn bản nào quy định nhiệm vụ tổ trinh sát chữa cháy?
+    - Nhiệm vụ của lực lượng trinh sát đám cháy được nêu ở đâu?
+    - Tôi muốn biết tổ trinh sát cháy làm gì theo luật?
+    - Theo luật, tổ trinh sát đám cháy có nhiệm vụ ra sao?
+    - Văn bản nào quy định chi tiết nhiệm vụ tổ trinh sát cháy?
+    - Quy định về nhiệm vụ trinh sát đám cháy ở đâu?
+    - nhiem vu to trinh sat dam chay o dau
+    - quy dinh to trinh sat chua chay la gi
+    - van ban quy dinh nhiem vu trinh sat chay
+    - to trinh sat lam gi khi co chay
+    - can cu phap ly to trinh sat chay
+    - trinh sát cháy?
+    - nhiệm vụ tổ?
+    - Vậy nếu không thực hiện đúng nhiệm vụ thì sao?
+    - Còn trường hợp vượt nhiệm vụ thì xử lý thế nào?
+    - Thế thì có quy định chi tiết không?
+    - Nhiệm vụ tổ trinh sat phòng chái nổ quy định ở đâu?
+    - Nhiem vu to trinh sat dam chay duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_27
+  examples: |
+    - Nhiệm vụ của tổ trinh sát tai nạn, sự cố được quy định tại văn bản nào?
+    - Theo quy định, tổ trinh sát CNCH có nhiệm vụ gì?
+    - Xin hỏi nhiệm vụ tổ trinh sát tai nạn được quy định ở đâu?
+    - Tổ trinh sát sự cố trong CNCH có nhiệm vụ như thế nào?
+    - Cho hỏi văn bản quy định nhiệm vụ tổ trinh sát cứu nạn?
+    - Nhiệm vụ của tổ trinh sát tai nạn, sự cố nằm ở đâu?
+    - Tôi muốn biết tổ trinh sát CNCH làm gì theo luật?
+    - Theo luật, tổ trinh sát sự cố có nhiệm vụ ra sao?
+    - Văn bản nào quy định nhiệm vụ tổ trinh sát CNCH?
+    - Quy định về nhiệm vụ trinh sát tai nạn cứu hộ ở đâu?
+    - nhiem vu to trinh sat cnch o dau
+    - quy dinh to trinh sat tai nan la gi
+    - van ban quy dinh nhiem vu trinh sat su co
+    - to trinh sat cnch lam gi
+    - can cu phap ly trinh sat cnch
+    - trinh sát cnch?
+    - nhiệm vụ sự cố?
+    - Vậy nếu không thực hiện đúng thì sao?
+    - Còn trường hợp sai sót trong trinh sát thì xử lý thế nào?
+    - Thế thì có hướng dẫn cụ thể không?
+    - Nhiệm vụ tổ trinh sat tai nan cứu cố quy định ở đâu?
+    - Nhiem vu to trinh sat su co duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_28
+  examples: |
+    - Thẩm quyền huy động lực lượng chữa cháy được quy định tại văn bản nào?
+    - Theo luật, ai có quyền huy động người và phương tiện chữa cháy?
+    - Xin hỏi quy định về huy động lực lượng chữa cháy ở đâu?
+    - Thẩm quyền điều động tài sản tham gia chữa cháy được quy định ra sao?
+    - Cho hỏi văn bản nào quy định quyền huy động chữa cháy?
+    - Ai có quyền huy động lực lượng tham gia chữa cháy?
+    - Tôi muốn biết thẩm quyền huy động trong chữa cháy là gì?
+    - Theo quy định, việc huy động lực lượng chữa cháy thuộc ai?
+    - Văn bản nào quy định quyền điều động phương tiện chữa cháy?
+    - Căn cứ pháp lý về huy động chữa cháy là gì?
+    - tham quyen huy dong chua chay o dau
+    - ai duoc phep huy dong luc luong chua chay
+    - quy dinh huy dong phuong tien chua chay
+    - van ban quy dinh huy dong chua chay
+    - can cu huy dong luc luong pccc
+    - ai huy động?
+    - chữa cháy ai gọi?
+    - Vậy nếu huy động sai thẩm quyền thì sao?
+    - Còn trường hợp khẩn cấp thì ai quyết định?
+    - Thế thì có cần văn bản không?
+    - Thẩm quyền huy động phòng chái chữa cháy quy định ở đâu?
+    - Tham quyen huy dong chua chay duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_29
+  examples: |
+    - Chữa cháy tại cơ quan ngoại giao được quy định tại văn bản nào?
+    - Theo quy định, chữa cháy tại đại sứ quán áp dụng luật nào?
+    - Xin hỏi quy định về chữa cháy cơ quan lãnh sự là gì?
+    - Việc chữa cháy tại tổ chức quốc tế được quy định ra sao?
+    - Cho hỏi văn bản nào quy định chữa cháy nhà ở ngoại giao?
+    - Chữa cháy tại cơ quan ngoại giao có quy định riêng không?
+    - Tôi muốn biết quy định chữa cháy tại cơ quan quốc tế?
+    - Theo luật, chữa cháy nhà ở của nhân viên ngoại giao ra sao?
+    - Văn bản nào quy định chữa cháy cơ quan đại diện?
+    - Quy định đặc thù về chữa cháy cơ quan ngoại giao là gì?
+    - chua chay co quan ngoai giao o dau
+    - quy dinh chua chay dai su quan
+    - van ban ve chua chay co quan lanh su
+    - chua chay to chuc quoc te quy dinh sao
+    - noi quy dinh chua chay ngoai giao
+    - ngoại giao cháy?
+    - đại sứ quán cháy?
+    - Vậy nếu xảy ra cháy thì xử lý khác gì không?
+    - Còn trường hợp có yếu tố quốc tế thì sao?
+    - Thế thì có cần phối hợp đặc biệt không?
+    - Chữa cháy cơ quan phòng chái ngoại giao quy định ở đâu?
+    - Chua chay co quan ngoai giao duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_30
+  examples: |
+    - Nội dung thông tin báo cháy cần tiếp nhận được quy định tại đâu?
+    - Theo quy định, thông tin báo cháy cần tiếp nhận gồm gì?
+    - Xin hỏi nội dung tin báo CNCH phải tiếp nhận là gì?
+    - Thông tin báo cháy và cứu hộ được quy định ra sao?
+    - Cho hỏi quy định về tiếp nhận thông tin báo cháy?
+    - Nội dung cần có trong tin báo cháy theo luật là gì?
+    - Tôi muốn biết thông tin cần tiếp nhận khi có cháy?
+    - Theo luật, nội dung báo cháy phải gồm những gì?
+    - Văn bản nào quy định thông tin báo cháy CNCH?
+    - Quy định về nội dung tiếp nhận tin báo cháy ở đâu?
+    - noi dung tin bao chay gom gi
+    - quy dinh tiep nhan thong tin cnch
+    - thong tin bao chay can gi
+    - van ban quy dinh tin bao chay
+    - noi dung tiep nhan tin bao
+    - báo cháy gì?
+    - tin cnch?
+    - Vậy nếu thiếu thông tin thì xử lý sao?
+    - Còn trường hợp báo sai thì thế nào?
+    - Thế thì có mẫu tin báo không?
+    - Nội dung báo phòng chái nổ cần gì?
+    - Noi dung thong tin bao chay duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_31
+  examples: |
+    - Trách nhiệm của lực lượng Công an nhân dân khi tham gia CNCH được quy định tại văn bản nào?
+    - Theo quy định, Công an nhân dân có trách nhiệm gì trong cứu nạn cứu hộ?
+    - Xin hỏi căn cứ pháp lý về trách nhiệm của Công an trong CNCH là gì?
+    - Lực lượng Công an tham gia CNCH phải thực hiện nhiệm vụ gì theo luật?
+    - Cho hỏi văn bản nào quy định trách nhiệm của Công an khi cứu hộ?
+    - Trách nhiệm của lực lượng Công an trong CNCH nằm ở đâu?
+    - Tôi muốn biết trách nhiệm Công an nhân dân trong CNCH theo luật?
+    - Theo luật, Công an nhân dân tham gia CNCH có nghĩa vụ gì?
+    - Văn bản nào quy định trách nhiệm của Công an trong cứu nạn?
+    - Quy định về trách nhiệm lực lượng Công an CNCH ở đâu?
+    - trach nhiem cong an cnch o dau
+    - quy dinh cong an tham gia cuu ho
+    - van ban trach nhiem cong an cnch
+    - cong an co nhiem vu gi trong cnch
+    - can cu phap ly cong an cuu nan
+    - trách nhiệm công an?
+    - cnch công an?
+    - Vậy nếu không thực hiện đúng trách nhiệm thì sao?
+    - Còn trường hợp phối hợp sai thì xử lý thế nào?
+    - Thế thì có quy định chi tiết không?
+    - Trách nhiệm công an phòng chái nổ quy định ở đâu?
+    - Trach nhiem cong an nhan dan trong cnch duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_32
+  examples: |
+    - Trách nhiệm của cơ quan y tế, điện lực, cấp nước trong CNCH được quy định tại đâu?
+    - Theo luật, các cơ quan liên quan có trách nhiệm gì khi tham gia CNCH?
+    - Xin hỏi quy định về trách nhiệm các ngành khi cứu nạn cứu hộ?
+    - Cơ quan môi trường, giao thông có trách nhiệm gì trong CNCH?
+    - Cho hỏi văn bản nào quy định trách nhiệm các tổ chức khi CNCH?
+    - Trách nhiệm của các đơn vị phối hợp CNCH được nêu ở đâu?
+    - Tôi muốn biết trách nhiệm của cơ quan liên quan trong CNCH?
+    - Theo quy định, các tổ chức phải làm gì khi tham gia cứu hộ?
+    - Văn bản nào quy định trách nhiệm y tế, điện lực trong CNCH?
+    - Quy định về trách nhiệm các ngành trong CNCH ở đâu?
+    - trach nhiem co quan lien quan cnch o dau
+    - quy dinh y te dien luc cnch
+    - van ban trach nhiem to chuc cuu ho
+    - co quan phoi hop cnch lam gi
+    - can cu phap ly cac nganh cnch
+    - trách nhiệm cơ quan?
+    - phối hợp cnch?
+    - Vậy nếu không phối hợp thì sao?
+    - Còn trường hợp chậm trễ thì xử lý thế nào?
+    - Thế thì có quy định cụ thể không?
+    - Trách nhiệm cơ quan phòng chái chữa cháy quy định ở đâu?
+    - Trach nhiem co quan lien quan trong cnch duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_33
+  examples: |
+    - Chức trách, quyền hạn của người chỉ huy CNCH được quy định tại văn bản nào?
+    - Theo luật, người chỉ huy cứu nạn có quyền gì?
+    - Xin hỏi quy định về quyền hạn người chỉ huy CNCH là gì?
+    - Người chỉ huy CNCH có trách nhiệm và quyền hạn ra sao?
+    - Cho hỏi văn bản nào quy định người chỉ huy cứu hộ?
+    - Quyền hạn của người chỉ huy CNCH được nêu ở đâu?
+    - Tôi muốn biết chức trách người chỉ huy CNCH theo luật?
+    - Theo quy định, người chỉ huy CNCH có nhiệm vụ gì?
+    - Văn bản nào quy định quyền hạn người chỉ huy CNCH?
+    - Quy định về người chỉ huy cứu nạn ở đâu?
+    - quyen han nguoi chi huy cnch o dau
+    - quy dinh nguoi chi huy cuu ho
+    - van ban ve chi huy cnch
+    - nguoi chi huy co quyen gi
+    - can cu phap ly chi huy cnch
+    - chỉ huy cnch?
+    - quyền hạn?
+    - Vậy nếu lạm quyền thì sao?
+    - Còn trường hợp sai chỉ huy thì xử lý thế nào?
+    - Thế thì có giám sát không?
+    - Chỉ huy phòng chái nổ quy định ở đâu?
+    - Chuc trach quyen han nguoi chi huy cnch duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_34
+  examples: |
+    - Thời gian xuất xe chữa cháy được quy định tại văn bản nào?
+    - Theo quy định, sau khi có lệnh báo động bao lâu phải xuất phát?
+    - Xin hỏi thời gian sẵn sàng xuất xe PCCC là bao lâu?
+    - Cán bộ chiến sĩ phải lên xe trong thời gian bao nhiêu?
+    - Cho hỏi quy định về thời gian phản ứng chữa cháy?
+    - Thời gian chuẩn bị phương tiện chữa cháy được nêu ở đâu?
+    - Tôi muốn biết thời gian xuất phát sau báo động theo luật?
+    - Theo luật, lực lượng PCCC phải phản ứng trong bao lâu?
+    - Văn bản nào quy định thời gian xuất xe CNCH?
+    - Quy định về thời gian sẵn sàng chữa cháy ở đâu?
+    - thoi gian xuat xe pccc o dau
+    - quy dinh thoi gian bao dong chua chay
+    - van ban ve xuat xe cnch
+    - luc luong pccc mat bao lau de xuat phat
+    - can cu phap ly thoi gian pccc
+    - xuất xe bao lâu?
+    - phản ứng nhanh?
+    - Vậy nếu chậm trễ thì sao?
+    - Còn trường hợp bất khả kháng thì xử lý thế nào?
+    - Thế thì có quy định cụ thể không?
+    - Thời gian phòng chái nổ xuất xe quy định ở đâu?
+    - Thoi gian can bo chien si xuat xe duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_35
+  examples: |
+    - Việc bàn giao ca trực chữa cháy được quy định tại văn bản nào?
+    - Theo quy định, bàn giao ca trực CNCH thực hiện như thế nào?
+    - Xin hỏi quy định về bàn giao ca trực PCCC là gì?
+    - Ca trực chữa cháy được bàn giao ra sao theo luật?
+    - Cho hỏi văn bản nào quy định bàn giao ca trực CNCH?
+    - Quy trình bàn giao ca trực chữa cháy nằm ở đâu?
+    - Tôi muốn biết cách bàn giao ca trực PCCC theo quy định?
+    - Theo luật, bàn giao ca trực CNCH cần những gì?
+    - Văn bản nào quy định bàn giao ca trực chữa cháy?
+    - Quy định về bàn giao ca trực PCCC ở đâu?
+    - ban giao ca truc pccc o dau
+    - quy dinh ca truc cnch
+    - van ban ve ban giao ca truc
+    - cach ban giao ca truc pccc
+    - can cu phap ly ca truc chua chay
+    - ca trực?
+    - bàn giao?
+    - Vậy nếu bàn giao sai thì sao?
+    - Còn trường hợp thiếu thông tin thì xử lý thế nào?
+    - Thế thì có mẫu biên bản không?
+    - Bàn giao ca trực phòng chái nổ quy định ở đâu?
+    - Ban giao ca truc chua chay cnch duoc quy dinh tai dau
+- intent: phuong_an_chua_chay_va_cnch_36
+  examples: |
+    - Trách nhiệm của Công an cấp xã nơi xảy ra cháy được quy định tại văn bản nào?
+    - Theo quy định, Công an xã có trách nhiệm gì khi xảy ra cháy, tai nạn?
+    - Xin hỏi căn cứ pháp lý về trách nhiệm Công an cấp xã trong CNCH là gì?
+    - Công an cấp xã phải làm gì khi có sự cố cháy nổ?
+    - Cho hỏi văn bản nào quy định trách nhiệm Công an xã khi xảy ra cháy?
+    - Trách nhiệm của Công an cấp xã trong chữa cháy được nêu ở đâu?
+    - Tôi muốn biết nhiệm vụ Công an xã khi xảy ra tai nạn, sự cố?
+    - Theo luật, Công an xã có trách nhiệm gì trong CNCH?
+    - Văn bản nào quy định trách nhiệm Công an cấp xã?
+    - Quy định về Công an xã khi xảy ra cháy ở đâu?
+    - trach nhiem cong an xa chay o dau
+    - quy dinh cong an cap xa cnch
+    - van ban trach nhiem cong an xa
+    - cong an xa lam gi khi co chay
+    - can cu phap ly cong an cap xa
+    - công an xã?
+    - trách nhiệm xã?
+    - Vậy nếu không thực hiện thì sao?
+    - Còn trường hợp phối hợp sai thì xử lý thế nào?
+    - Thế thì có quy định cụ thể không?
+    - Trách nhiệm công an cấp xã phòng chái nổ quy định ở đâu?
+    - Trach nhiem cong an cap xa khi xay ra chay duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_37
+  examples: |
+    - Trách nhiệm của cán bộ làm nhiệm vụ liên lạc khi chữa cháy được quy định tại đâu?
+    - Theo quy định, người làm nhiệm vụ liên lạc CNCH có trách nhiệm gì?
+    - Xin hỏi quy định về cán bộ liên lạc trong chữa cháy?
+    - Cán bộ liên lạc khi CNCH phải thực hiện nhiệm vụ gì?
+    - Cho hỏi văn bản nào quy định nhiệm vụ liên lạc trong CNCH?
+    - Trách nhiệm của người làm liên lạc trong chữa cháy nằm ở đâu?
+    - Tôi muốn biết nhiệm vụ cán bộ liên lạc theo luật?
+    - Theo luật, người làm liên lạc CNCH có trách nhiệm gì?
+    - Văn bản nào quy định cán bộ liên lạc chữa cháy?
+    - Quy định về nhiệm vụ liên lạc CNCH ở đâu?
+    - nhiem vu lien lac cnch o dau
+    - quy dinh can bo lien lac pccc
+    - van ban ve lien lac chua chay
+    - nguoi lien lac lam gi khi co chay
+    - can cu phap ly lien lac cnch
+    - liên lạc?
+    - cán bộ?
+    - Vậy nếu thông tin sai thì sao?
+    - Còn trường hợp gián đoạn liên lạc thì xử lý thế nào?
+    - Thế thì có quy trình không?
+    - Nhiệm vụ liên lạc phòng chái nổ quy định ở đâu?
+    - Trach nhiem can bo lien lac cnch duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_38
+  examples: |
+    - Quy trình bảo quản, bảo dưỡng phương tiện PCCC trong quá trình sử dụng được quy định tại đâu?
+    - Theo quy định, bảo dưỡng phương tiện chữa cháy khi đang sử dụng như thế nào?
+    - Xin hỏi quy trình bảo quản thiết bị CNCH trong sử dụng?
+    - Phương tiện chữa cháy đang dùng phải bảo dưỡng ra sao?
+    - Cho hỏi văn bản nào quy định bảo dưỡng phương tiện PCCC?
+    - Quy trình bảo quản thiết bị CNCH trong sử dụng nằm ở đâu?
+    - Tôi muốn biết cách bảo dưỡng phương tiện PCCC khi sử dụng?
+    - Theo luật, phương tiện CNCH phải bảo dưỡng như thế nào?
+    - Văn bản nào quy định bảo dưỡng phương tiện chữa cháy?
+    - Quy định về bảo quản thiết bị PCCC ở đâu?
+    - bao duong phuong tien pccc khi su dung o dau
+    - quy dinh bao quan thiet bi cnch
+    - van ban ve bao duong pccc
+    - cach bao duong thiet bi chua chay
+    - can cu phap ly bao duong pccc
+    - bảo dưỡng?
+    - thiết bị?
+    - Vậy nếu không bảo dưỡng thì sao?
+    - Còn trường hợp hỏng hóc thì xử lý thế nào?
+    - Thế thì có kiểm tra định kỳ không?
+    - Bảo dưỡng phòng chái chữa cháy quy định ở đâu?
+    - Quy trinh bao quan bao duong pccc trong qua trinh su dung duoc quy dinh tai dau
+
+- intent: phuong_an_chua_chay_va_cnch_39
+  examples: |
+    - Quy trình bảo dưỡng phương tiện PCCC sau khi sử dụng được quy định tại đâu?
+    - Theo quy định, sau mỗi lần chữa cháy cần bảo dưỡng thiết bị thế nào?
+    - Xin hỏi quy trình bảo quản phương tiện CNCH sau sử dụng?
+    - Phương tiện chữa cháy sau khi dùng phải xử lý ra sao?
+    - Cho hỏi văn bản nào quy định bảo dưỡng sau sử dụng?
+    - Quy trình bảo dưỡng thiết bị PCCC sau khi dùng nằm ở đâu?
+    - Tôi muốn biết cách bảo dưỡng phương tiện sau chữa cháy?
+    - Theo luật, thiết bị CNCH sau sử dụng phải làm gì?
+    - Văn bản nào quy định bảo dưỡng phương tiện sau khi dùng?
+    - Quy định về bảo quản thiết bị PCCC sau sử dụng ở đâu?
+    - bao duong pccc sau su dung o dau
+    - quy dinh bao quan thiet bi sau khi dung
+    - van ban ve bao duong sau chua chay
+    - cach xu ly thiet bi sau khi dung
+    - can cu phap ly bao duong sau su dung
+    - sau sử dụng?
+    - bảo quản?
+    - Vậy nếu không kiểm tra lại thì sao?
+    - Còn trường hợp thiết bị hỏng thì xử lý thế nào?
+    - Thế thì có quy định cụ thể không?
+    - Bảo dưỡng phòng chái chữa cháy sau dùng quy định ở đâu?
+    - Quy trinh bao duong pccc sau khi su dung duoc quy dinh tai dau

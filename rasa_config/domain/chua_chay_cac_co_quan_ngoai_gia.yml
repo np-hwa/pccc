@@ -1,0 +1,75 @@
+version: '3.1'
+
+intents:
+- chua_chay_cac_co_quan_ngoai_gia_1
+- chua_chay_cac_co_quan_ngoai_gia_2
+- chua_chay_cac_co_quan_ngoai_gia_3
+- chua_chay_cac_co_quan_ngoai_gia_4
+- chua_chay_cac_co_quan_ngoai_gia_5
+- chua_chay_cac_co_quan_ngoai_gia_6
+- chua_chay_cac_co_quan_ngoai_gia_7
+- chua_chay_cac_co_quan_ngoai_gia_8
+- chua_chay_cac_co_quan_ngoai_gia_9
+- chua_chay_cac_co_quan_ngoai_gia_10
+- chua_chay_cac_co_quan_ngoai_gia_11
+- chua_chay_cac_co_quan_ngoai_gia_12
+
+responses:
+  utter_chua_chay_cac_co_quan_ngoai_gia_1:
+  - text: |
+      Theo khoản 1 Điều 31 Luật PCCC và CNCH 2024 quy định:
+      - Lực lượng Cảnh sát PCCC và CNCH có được chữa cháy và CNCH  tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở các thành viên cơ quan khi được sự cho phép của các cơ quan trên.
+      - Nếu không được sự cho phép của các cơ quan này Lực lượng Cảnh sát PCCC và CNCH không được chữa cháy và CNCH  tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở các thành viên cơ quan này.
+  utter_chua_chay_cac_co_quan_ngoai_gia_2:
+  - text: |
+      Theo khoản 2 Điều 31 Luật PCCC và CNCH 2024 quy định:
+      - Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có trách nhiệm chống cháy lan bên ngoài trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này.
+  utter_chua_chay_cac_co_quan_ngoai_gia_3:
+  - text: |
+      Theo khoản 1 Điều 31 Luật PCCC và CNCH 2024 quy định:
+      Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam khi được phép vào trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này để chữa cháy thì phải tuân theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và quy định của pháp luật Việt Nam.
+  utter_chua_chay_cac_co_quan_ngoai_gia_4:
+  - text: |
+      Theo Điều 31 Luật PCCC và CNCH 2024 quy định:
+      - Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có trách nhiệm chống cháy lan bên ngoài trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này.
+      - Nếu  được sự cho phép của các cơ quan này Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam được vào trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này để chữa cháy nhưng tuân theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và quy định của pháp luật Việt Nam.
+  utter_chua_chay_cac_co_quan_ngoai_gia_5:
+  - text: |
+      Theo Điều 31 Luật PCCC và CNCH 2024 quy định:
+      1. Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam khi được phép vào trụ sở cơ quan  đại diện ngoại giao, lãnh sự, tổ chức quốc tế để chữa cháy thì phải tuân theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và quy định của pháp luật Việt Nam.
+      2. Nếu không được phép vào nhà ở Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có trách nhiệm chống cháy lan bên ngoài các cơ quan  đại diện ngoại giao, lãnh sự, tổ chức quốc tế.
+  utter_chua_chay_cac_co_quan_ngoai_gia_6:
+  - text: |
+      Theo Điều 31 Luật PCCC và CNCH 2024 quy định:
+      1. Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam khi được phép vào trụ sở nhà ở của thành viên các cơ quan  đại diện ngoại giao, lãnh sự, tổ chức quốc tế để chữa cháy thì phải tuân theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và quy định của pháp luật Việt Nam.
+      2.Nếu không được phép vào nhà ở Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có trách nhiệm chống cháy lan bên ngoài nhà ở của thành viên các cơ quan  đại diện ngoại giao, lãnh sự, tổ chức quốc tế.
+  utter_chua_chay_cac_co_quan_ngoai_gia_7:
+  - text: |
+      Theo Điều 31 Luật PCCC và CNCH 2024 quy định:
+      1. Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam khi được phép vào trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này để chữa cháy thì phải tuân theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và quy định của pháp luật Việt Nam.
+      2. Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có trách nhiệm chống cháy lan bên ngoài trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này
+  utter_chua_chay_cac_co_quan_ngoai_gia_8:
+  - text: |
+      Theo Điều 31 Luật PCCC và CNCH 2024 quy định:
+      1. Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam khi được phép vào trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này để chữa cháy thì phải tuân theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và quy định của pháp luật Việt Nam.
+      2. Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có trách nhiệm chống cháy lan bên ngoài trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này
+  utter_chua_chay_cac_co_quan_ngoai_gia_9:
+  - text: |
+      Theo Điều 31 Luật PCCC và CNCH 2024 quy định:
+      1. Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam khi được phép vào trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này để chữa cháy thì phải tuân theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và quy định của pháp luật Việt Nam.
+      2. Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có trách nhiệm chống cháy lan bên ngoài trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này
+  utter_chua_chay_cac_co_quan_ngoai_gia_10:
+  - text: |
+      Theo Điều 31 Luật PCCC và CNCH 2024 quy định:
+      - Khi được cho phép Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam được vào trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này để chữa cháy, phải tuân theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và quy định của pháp luật Việt Nam và có trách nhiệm chống cháy lan bên ngoài
+      - Khi không được cho phép vào bên trong ụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này thì  Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có trách nhiệm chống cháy lan bên ngoài trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này
+  utter_chua_chay_cac_co_quan_ngoai_gia_11:
+  - text: |
+      Theo Điều 31 Luật PCCC và CNCH 2024 quy định:
+      - Khi được cho phép Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam được vào trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này để chữa cháy, phải tuân theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và quy định của pháp luật Việt Nam và có trách nhiệm chống cháy lan bên ngoài
+      - Khi không được cho phép vào bên trong trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này thì  Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có trách nhiệm chống cháy lan bên ngoài trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này
+  utter_chua_chay_cac_co_quan_ngoai_gia_12:
+  - text: |
+      Theo Khoản 6 Điều 41 Nghị định 105/2025/NĐ-CP ngày 15/05/2025 quy định:
+      - Chủ trì, phối hợp với Bộ Công an trong công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ trụ sở cơ quan đại diện ngoại giao, cơ quan lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này; đăng tải thông tin về những tổ chức quốc tế, tổ chức, cá nhân nước ngoài tại Việt Nam được hưởng quyền ưu đãi, miễn trừ huy động để tham gia chữa cháy, cứu nạn, cứu hộ;
+      -Thông báo cho Bộ Công an về trụ sở của cơ quan lãnh sự của những nước ký kết với Việt Nam hiệp định lãnh sự, trụ sở cơ quan đại diện của tổ chức quốc tế thuộc hệ thống Liên hợp quốc, trụ sở cơ quan đại diện của tổ chức quốc tế liên Chính phủ ngoài hệ thống Liên hợp quốc, các đoàn thể của tổ chức quốc tế mà lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam chỉ được phép vào để chữa cháy khi có yêu cầu hoặc có sự đồng ý của người đứng đầu hoặc người được ủy quyền của các cơ quan đó; thông báo cho Bộ Công an về nhà ở của viên chức lãnh sự không phải là công dân Việt Nam hoặc không phải là người thường trú tại Việt Nam mà trong hiệp định lãnh sự giữa Việt Nam và nước cử lãnh sự có quy định lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam chỉ được phép vào để chữa cháy khi có yêu cầu hoặc có sự đồng ý của những người đó.

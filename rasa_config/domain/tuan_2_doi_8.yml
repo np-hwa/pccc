@@ -1,0 +1,449 @@
+version: '3.1'
+
+intents:
+- tuan_2_doi_8_1
+- tuan_2_doi_8_2
+- tuan_2_doi_8_3
+- tuan_2_doi_8_4
+- tuan_2_doi_8_5
+- tuan_2_doi_8_6
+- tuan_2_doi_8_7
+- tuan_2_doi_8_8
+- tuan_2_doi_8_9
+- tuan_2_doi_8_10
+- tuan_2_doi_8_11
+- tuan_2_doi_8_12
+- tuan_2_doi_8_13
+- tuan_2_doi_8_14
+- tuan_2_doi_8_15
+- tuan_2_doi_8_16
+- tuan_2_doi_8_17
+- tuan_2_doi_8_18
+- tuan_2_doi_8_19
+- tuan_2_doi_8_20
+- tuan_2_doi_8_21
+- tuan_2_doi_8_22
+- tuan_2_doi_8_23
+- tuan_2_doi_8_24
+- tuan_2_doi_8_25
+- tuan_2_doi_8_26
+- tuan_2_doi_8_27
+- tuan_2_doi_8_28
+- tuan_2_doi_8_29
+- tuan_2_doi_8_30
+- tuan_2_doi_8_31
+- tuan_2_doi_8_32
+- tuan_2_doi_8_33
+- tuan_2_doi_8_34
+- tuan_2_doi_8_35
+- tuan_2_doi_8_36
+- tuan_2_doi_8_37
+- tuan_2_doi_8_38
+- tuan_2_doi_8_39
+- tuan_2_doi_8_40
+- tuan_2_doi_8_41
+- tuan_2_doi_8_42
+- tuan_2_doi_8_43
+- tuan_2_doi_8_44
+- tuan_2_doi_8_45
+- tuan_2_doi_8_46
+- tuan_2_doi_8_47
+- tuan_2_doi_8_48
+- tuan_2_doi_8_49
+- tuan_2_doi_8_50
+- tuan_2_doi_8_51
+- tuan_2_doi_8_52
+- tuan_2_doi_8_53
+- tuan_2_doi_8_54
+- tuan_2_doi_8_55
+- tuan_2_doi_8_56
+- tuan_2_doi_8_57
+- tuan_2_doi_8_58
+- tuan_2_doi_8_59
+- tuan_2_doi_8_60
+- tuan_2_doi_8_61
+- tuan_2_doi_8_62
+- tuan_2_doi_8_63
+- tuan_2_doi_8_64
+- tuan_2_doi_8_65
+- tuan_2_doi_8_66
+- tuan_2_doi_8_67
+- tuan_2_doi_8_68
+- tuan_2_doi_8_69
+- tuan_2_doi_8_70
+- tuan_2_doi_8_71
+- tuan_2_doi_8_72
+- tuan_2_doi_8_73
+- tuan_2_doi_8_74
+- tuan_2_doi_8_75
+- tuan_2_doi_8_76
+- tuan_2_doi_8_77
+- tuan_2_doi_8_78
+- tuan_2_doi_8_79
+- tuan_2_doi_8_80
+
+responses:
+  utter_tuan_2_doi_8_1:
+  - text: |
+      Căn cứ Điểm a, Khoản 2,  và các điểm c, d, l, m khoản 1 Điều 13 Nghị định 105/2025/NĐ-CP quy định:
+      1. Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định;
+      2. Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy;
+      3. Chấp hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      4. Duy trì các biển cấm, biển báo, biển chỉ dẫn;
+  utter_tuan_2_doi_8_2:
+  - text: |
+      Căn cứ Điểm a, Khoản 2,  và các điểm b, c, d, l, m  khoản 1 Điều 13 Nghị định 105/2025/NĐ-CP quy định:
+      1. Thực hiện trách nhiệm phòng cháy, chữa cháy, cứu nạn, cứu hộ của chủ phương tiện giao thông bao gồm: trách nhiệm trong việc thực hiện quy định tại các điểm a, b, d, đ và điểm e khoản 4 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ; tổ chức thực hiện, kiểm tra, đôn đốc, giám sát cơ quan, tổ chức, cá nhân thuộc phạm vi quản lý về việc thực hiện quy định, nội quy, biện pháp, yêu cầu về phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      2. Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định;
+      3. Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định;
+      4. Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy;
+      đ) Lắp đặt
+      5. Chấp hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      6. Duy trì các biển cấm, biển báo, biển chỉ dẫn;
+  utter_tuan_2_doi_8_3:
+  - text: |
+      Căn cứ điểm b, Khoản 2, Điều 13, Nghị định 105/2025/NĐ-CP quy định: cơ quan chuyên môn về xây dựng tổ chức kiểm tra định kỳ 01 năm một lần đối với cơ sở trên
+  utter_tuan_2_doi_8_4:
+  - text: |
+      Căn cứ điểm b, Khoản 2, Điều 13, Nghị định 105/2025/NĐ-CP quy định: cơ quan chuyên môn về xây dựng tổ chức kiểm tra định kỳ 02 năm một lần đối với cơ sở trên
+  utter_tuan_2_doi_8_5:
+  - text: |
+      Căn cứ điểm b, Khoản 2, Điều 13, Nghị định 105/2025/NĐ-CP quy định: cơ quan chuyên môn về xây dựng tổ chức kiểm tra đột xuất với cơ sở trên
+  utter_tuan_2_doi_8_6:
+  - text: |
+      Căn cứ điểm b, Khoản 2, Điều 13, Nghị định 105/2025/NĐ-CP quy định: cơ quan chuyên môn về xây dựng tổ chức kiểm tra đột xuất với cơ sở trên
+  utter_tuan_2_doi_8_7:
+  - text: |
+      Căn cứ điểm b, Khoản 2, Điều 13, Nghị định 105/2025/NĐ-CP quy định: cơ quan chuyên môn về xây dựng tổ chức kiểm tra đột xuất với cơ sở trên
+  utter_tuan_2_doi_8_8:
+  - text: |
+      Căn cứ điểm b, Khoản 2, Điều 13, và điểm g, h Khoản 1 Nghị định 105/2025/NĐ-CP quy định:
+      1. Duy trì khoảng cách phòng cháy, chữa cháy, đường, bãi đỗ, khoảng trống phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      2. Duy trì giải pháp thoát nạn, ngăn cháy, chống cháy lan, chống khói;
+  utter_tuan_2_doi_8_9:
+  - text: |
+      Căn cứ điểm b, Khoản 2, Điều 13, và điểm g, h Khoản 1 Nghị định 105/2025/NĐ-CP quy định:
+      1. Duy trì khoảng cách phòng cháy, chữa cháy, đường, bãi đỗ, khoảng trống phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      2. Duy trì giải pháp thoát nạn, ngăn cháy, chống cháy lan, chống khói;
+  utter_tuan_2_doi_8_10:
+  - text: |
+      Được quy định tại điểm c, Khoản 2, Điều 13 Nghị định 105/2025/NĐ-CP
+  utter_tuan_2_doi_8_11:
+  - text: |
+      Căn cứ điểm c, Khoản 2, Điều 13 Nghị định 105/2025/NĐ-CP quy định: UBND cấp xã kiểm tra định kỳ 03 năm một lần đối với các cơ sở nêu trên
+  utter_tuan_2_doi_8_12:
+  - text: |
+      Căn cứ điểm c, Khoản 2, Điều 13 Nghị định 105/2025/NĐ-CP quy định: UBND cấp xã không có thẩm quyền kiểm tra đối với các cơ sở nêu trên
+  utter_tuan_2_doi_8_13:
+  - text: |
+      Căn cứ điểm c, Khoản 2, Điều 13 Nghị định 105/2025/NĐ-CP quy định: UBND cấp xã sẽ kiểm tra đột xuất đối với cơ sở trên
+  utter_tuan_2_doi_8_14:
+  - text: |
+      Căn cứ điểm c, Khoản 2, Điều 13 Nghị định 105/2025/NĐ-CP quy định: UBND cấp xã sẽ kiểm tra đột xuất đối với cơ sở trên
+  utter_tuan_2_doi_8_15:
+  - text: |
+      Căn cứ điểm c, Khoản 2, Điều 13 Nghị định 105/2025/NĐ-CP quy định: UBND cấp xã sẽ kiểm tra đột xuất
+  utter_tuan_2_doi_8_16:
+  - text: |
+      Căn cứ điểm c, Khoản 2, Điều 13 Nghị định 105/2025/NĐ-CP quy định: UBND cấp xã không có thẩm quyền kiểm tra đột xuất đối với các cơ sở nêu trên
+  utter_tuan_2_doi_8_17:
+  - text: |
+      Căn cứ điểm c, Khoản 2 và các điểm a, c, d, đ, g, h, n, Khoản 1 Điều 13 Nghị định 105/2025/NĐ-CP quy định:
+      1. Thực hiện trách nhiệm phòng cháy, chữa cháy, cứu nạn, cứu hộ của người đứng đầu cơ sở bao gồm: trách nhiệm trong việc thực hiện quy định tại các điểm a, b, c, đ, e, g và điểm h khoản 3 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ; tổ chức thực hiện, kiểm tra, đôn đốc, giám sát cơ quan, tổ chức, cá nhân thuộc phạm vi quản lý về việc thực hiện quy định, nội quy, biện pháp, yêu cầu về phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      2. Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định;
+      3. Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy;
+      4. Lắp đặt, duy trì hoạt động của thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy; khai báo, cập nhật dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định;
+      5. Duy trì khoảng cách phòng cháy, chữa cháy, đường, bãi đỗ, khoảng trống phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      6. Duy trì giải pháp thoát nạn, ngăn cháy, chống cháy lan, chống khói;
+      7. Thực hiện trách nhiệm phòng cháy, chữa cháy, cứu nạn, cứu hộ của  chủ hộ gia đình trực tiếp sử dụng nhà ở, người thuê, mượn, ở nhờ nhà ở theo quy định tại khoản 6 và khoản 8 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+  utter_tuan_2_doi_8_18:
+  - text: |
+      Căn cứ điểm c, Khoản 2 và các điểm a, c, d, đ, g, h, n, Khoản 1 Điều 13 Nghị định 105/2025/NĐ-CP quy định:
+      1. Thực hiện trách nhiệm phòng cháy, chữa cháy, cứu nạn, cứu hộ của người đứng đầu cơ sở bao gồm: trách nhiệm trong việc thực hiện quy định tại các điểm a, b, c, đ, e, g và điểm h khoản 3 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ; tổ chức thực hiện, kiểm tra, đôn đốc, giám sát cơ quan, tổ chức, cá nhân thuộc phạm vi quản lý về việc thực hiện quy định, nội quy, biện pháp, yêu cầu về phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      2. Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định;
+      3. Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy;
+      4. Lắp đặt, duy trì hoạt động của thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy; khai báo, cập nhật dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định;
+      5. Duy trì khoảng cách phòng cháy, chữa cháy, đường, bãi đỗ, khoảng trống phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      6. Duy trì giải pháp thoát nạn, ngăn cháy, chống cháy lan, chống khói;
+      7. Thực hiện trách nhiệm phòng cháy, chữa cháy, cứu nạn, cứu hộ của  chủ hộ gia đình trực tiếp sử dụng nhà ở, người thuê, mượn, ở nhờ nhà ở theo quy định tại khoản 6 và khoản 8 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ;
+  utter_tuan_2_doi_8_19:
+  - text: |
+      Được quy định tại điểm d, Khoản 2, Điều 13 Nghị định 105/2025/NĐ-CP
+  utter_tuan_2_doi_8_20:
+  - text: |
+      Căn cứ điểm d, Khoản 2, Điều 13 Nghị định 105/2025/NĐ-CP quy định: phương tiện nêu trên thuộc thẩm quyền của cơ quan đăng kiểm
+  utter_tuan_2_doi_8_21:
+  - text: |
+      Theo điểm a,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan công an theo phân cấp tổ chức kiểm tra: Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy.
+  utter_tuan_2_doi_8_22:
+  - text: |
+      Theo điểm a,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan công an theo phân cấp tổ chức kiểm tra: Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy.
+  utter_tuan_2_doi_8_23:
+  - text: |
+      Theo điểm a,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan công an theo phân cấp tổ chức kiểm tra: Lắp đặt, duy trì hoạt động của thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy; khai báo, cập nhật dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định.
+  utter_tuan_2_doi_8_24:
+  - text: |
+      Theo điểm a,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan công an theo phân cấp tổ chức kiểm tra: Duy trì các biển cấm, biển báo, biển chỉ dẫn.
+  utter_tuan_2_doi_8_25:
+  - text: |
+      Theo điểm a,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan công an theo phân cấp tổ chức kiểm tra: Chấp hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_tuan_2_doi_8_26:
+  - text: |
+      Theo điểm a,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan công an theo phân cấp tổ chức kiểm tra đối với  công trình xây dựng trong quá trình thi công thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế về phòng cháy và chữa cháy: Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy.
+  utter_tuan_2_doi_8_27:
+  - text: |
+      Theo điểm a,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan công an theo phân cấp tổ chức kiểm tra đối với  công trình xây dựng trong quá trình thi công thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế về phòng cháy và chữa cháy: Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định.
+  utter_tuan_2_doi_8_28:
+  - text: |
+      Theo điểm a,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan công an theo phân cấp tổ chức kiểm tra đối với  phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch có sức chở từ 50 người trở lên quy định tại mục 16 Phụ lục III về nội dung: Duy trì các biển cấm, biển báo, biển chỉ dẫn.
+  utter_tuan_2_doi_8_29:
+  - text: |
+      Theo điểm a,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan công an theo phân cấp tổ chức kiểm tra đối với  phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch có sức chở từ 50 người trở lên quy định tại mục 16 Phụ lục III về nội dung: Chấp hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_tuan_2_doi_8_30:
+  - text: |
+      Theo điểm a,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan công an theo phân cấp tổ chức kiểm tra đối với  phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch có sức chở từ 50 người trở lên quy định tại mục 16 Phụ lục III về nội dung: Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy.
+  utter_tuan_2_doi_8_31:
+  - text: |
+      Theo điểm a,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan công an theo phân cấp tổ chức kiểm tra đối với  phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch có sức chở từ 50 người trở lên quy định tại mục 16 Phụ lục III về nội dung: Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định.
+  utter_tuan_2_doi_8_32:
+  - text: |
+      Theo điểm b,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan chuyên môn về xây dựng thuộc UBND cấp tỉnh tổ chức kiểm tra: Duy trì khoảng cách phòng cháy, chữa cháy, đường, bãi đỗ, khoảng trống phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_tuan_2_doi_8_33:
+  - text: |
+      Theo điểm b,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Cơ quan chuyên môn về xây dựng thuộc UBND cấp tỉnh tổ chức kiểm tra: Duy trì giải pháp thoát nạn, ngăn cháy, chống cháy lan, chống khói.
+  utter_tuan_2_doi_8_34:
+  - text: |
+      Theo điểm c,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      UBND xã tổ chức kiểm tra: Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định.
+  utter_tuan_2_doi_8_35:
+  - text: |
+      Theo điểm c,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      UBND xã tổ chức kiểm tra: Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy.
+  utter_tuan_2_doi_8_36:
+  - text: |
+      Theo điểm c,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      UBND xã tổ chức kiểm tra: Lắp đặt, duy trì hoạt động của thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy; khai báo, cập nhật dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định.
+  utter_tuan_2_doi_8_37:
+  - text: |
+      Theo điểm c,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      UBND xã tổ chức kiểm tra: Duy trì khoảng cách phòng cháy, chữa cháy, đường, bãi đỗ, khoảng trống phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_tuan_2_doi_8_38:
+  - text: |
+      Theo điểm c,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      UBND xã tổ chức kiểm tra: Duy trì giải pháp thoát nạn, ngăn cháy, chống cháy lan, chống khói.
+  utter_tuan_2_doi_8_39:
+  - text: |
+      Theo điểm c,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      UBND xã tổ chức kiểm tra: Thực hiện trách nhiệm phòng cháy, chữa cháy, cứu nạn, cứu hộ của chủ hộ gia đình trực tiếp sử dụng nhà ở, người thuê, mượn, ở nhờ nhà ở theo quy định tại khoản 6 và khoản 8 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+  utter_tuan_2_doi_8_40:
+  - text: |
+      Theo điểm e,  Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: 
+      Chủ phương tiện giao thông tự tổ chức kiểm tra: Duy trì các biển cấm, biển báo, biển chỉ dẫnđối với phương tiện giao thông thuộc phạm vi quản lý.
+  utter_tuan_2_doi_8_41:
+  - text: |
+      Theo Điểm b, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: Ủy ban nhân dân cấp tỉnh phân công cơ quan chuyên môn về xây dựng tổ chức kiểm tra:
+      
+      Kiểm tra định kỳ 01 năm một lần đối với cơ sở thuộc nhóm 1 quy định tại Phụ lục II kèm theo Nghị định này, 02 năm một lần đối với cơ sở thuộc nhóm 2 quy định tại Phụ lục II kèm theo Nghị định này.
+      
+      Kiểm tra đột xuất khi có dấu hiệu vi phạm pháp luật, có đơn khiếu nại, tố cáo về vi phạm pháp luật liên quan đến phòng cháy, chữa cháy và cứu nạn, cứu hộ theo quy định hoặc khi có yêu cầu phối hợp để phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này.
+      
+      Nội dung kiểm tra định kỳ, đột xuất theo quy định tại điểm g và điểm h khoản 1 Điều này;
+  utter_tuan_2_doi_8_42:
+  - text: |
+      Theo Điểm c, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: Ủy ban nhân dân cấp xã tổ chức kiểm tra:
+      
+      Kiểm tra định kỳ 03 năm một lần đối với cơ sở thuộc Phụ lục I, trừ cơ sở có nguy hiểm về cháy, nổ quy định tại Phụ lục II kèm theo Nghị định này.
+      
+      Kiểm tra đột xuất khi có dấu hiệu vi phạm pháp luật, có đơn khiếu nại, tố cáo về vi phạm pháp luật liên quan đến phòng cháy, chữa cháy và cứu nạn, cứu hộ theo quy định hoặc theo yêu cầu phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền đối với: nhà ở, nhà ở kết hợp sản xuất, kinh doanh; cơ sở thuộc Phụ lục I, trừ cơ sở có nguy hiểm về cháy, nổ quy định tại Phụ lục II kèm theo Nghị định này.
+      
+      Nội dung kiểm tra định kỳ, đột xuất theo quy định tại các điểm a, c, d, đ, g, h và điểm n khoản 1 Điều này;
+  utter_tuan_2_doi_8_43:
+  - text: |
+      Theo Điểm a, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: Cơ quan Công an theo phân cấp tổ chức kiểm tra  định kỳ 01 năm một lần đối với các cơ sở thuộc nhóm 1 quy định tại Phụ lục II kèm theo Nghị định này.
+  utter_tuan_2_doi_8_44:
+  - text: |
+      Theo Điểm a, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: Cơ quan Công an theo phân cấp tổ chức kiểm tra  định kỳ 02 năm một lần đối với các cơ sở thuộc nhóm 2 quy định tại Phụ lục II kèm theo Nghị định này.
+  utter_tuan_2_doi_8_45:
+  - text: |
+      Theo Điểm b, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định:
+      - Kiểm tra định kỳ 01 năm một lần đối với cơ sở thuộc nhóm 1 quy định tại Phụ lục II Nghị định số 105/2025/NĐ-CP này, 02 năm một lần đối với cơ sở thuộc nhóm 2 quy định tại Phụ lục II Nghị định số 105/2025/NĐ-CP.
+      - Kiểm tra đột xuất khi có dấu hiệu vi phạm pháp luật, có đơn khiếu nại, tố cáo về vi phạm pháp luật liên quan đến phòng cháy, chữa cháy và cứu nạn, cứu hộ theo quy định hoặc khi có yêu cầu phối hợp để phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền đối với cơ sở thuộc Phụ lục II Nghị định số 105/2025/NĐ-CP.
+  utter_tuan_2_doi_8_46:
+  - text: |
+      Theo Điểm đ, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: Người đứng đầu cơ sở tự tổ chức kiểm tra thường xuyên, định kỳ đối với cơ sở thuộc phạm vi quản lý.
+  utter_tuan_2_doi_8_47:
+  - text: |
+      Theo Điểm e, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: Chủ phương tiện giao thông tự tổ chức kiểm tra thường xuyên đối với phương tiện giao thông thuộc phạm vi quản lý. Nội dung kiểm tra theo quy định tại các điểm c, d, i, k, l và điểm m khoản 1 Điều này;
+  utter_tuan_2_doi_8_48:
+  - text: |
+      Theo Khoản 2 Điều 14, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: Người đứng đầu cơ sở hoặc người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở kiểm tra định kỳ: 06 tháng một lần đối với cơ sở thuộc Phụ lục II.
+  utter_tuan_2_doi_8_49:
+  - text: |
+      Theo Khoản 2 Điều 14, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: Người đứng đầu cơ sở hoặc người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở kiểm tra định kỳ: 01 năm một lần đối với các cơ sở còn lại thuộc Phụ lục I.
+  utter_tuan_2_doi_8_50:
+  - text: |
+      Theo Điểm b, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: Cơ quan chuyên môn về xây dựng tổ chức kiểm tra đột xuất trong trường hợp: Kiểm tra đột xuất khi có dấu hiệu vi phạm pháp luật, có đơn khiếu nại, tố cáo về vi phạm pháp luật liên quan đến phòng cháy, chữa cháy và cứu nạn, cứu hộ theo quy định hoặc khi có yêu cầu phối hợp để phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này.
+  utter_tuan_2_doi_8_51:
+  - text: |
+      Theo Điểm a, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: Cơ quan Công an theo phân cấp tổ chức kiểm tra đột xuất khi có dấu hiệu vi phạm pháp luật, có đơn khiếu nại, tố cáo về vi phạm pháp luật liên quan đến phòng cháy, chữa cháy theo quy định hoặc theo yêu cầu phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền đối với: cơ sở quy định tại Phụ lục II kèm theo Nghị định 105/2025/NĐ-CP; phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch quy định tại điểm a tiểu mục 16.1 thuộc mục 16 Phụ lục III kèm theo Nghị định 105/2025/NĐ-CP.
+  utter_tuan_2_doi_8_52:
+  - text: |
+      Theo Điểm a, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định Cơ quan Công an kiểm tra 4 nội dung
+  utter_tuan_2_doi_8_53:
+  - text: |
+      Theo Điểm c, Khoản 2, Điều 13, Nghị định 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định nội dung kiểm tra định kỳ, đột xuất của UBND cấp xã là các điểm a, c, d, đ, g, h và điểm n khoản 1 Điều 13, Nghị định 105/2025/ND-CP.
+  utter_tuan_2_doi_8_54:
+  - text: |
+      Theo Điều 13, Nghị định 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ
+  utter_tuan_2_doi_8_55:
+  - text: |
+      Theo Điều 14, Nghị định 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ
+  utter_tuan_2_doi_8_56:
+  - text: |
+      Theo Điểm c, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: Kiểm tra định kỳ 03 năm một lần đối với cơ sở thuộc Phụ lục I, trừ cơ sở có nguy hiểm về cháy, nổ quy định tại Phụ lục II kèm theo Nghị định này.
+  utter_tuan_2_doi_8_57:
+  - text: |
+      Theo Điểm c, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: kiểm tra đột xuất khi có dấu hiệu vi phạm pháp luật, có đơn khiếu nại, tố cáo về vi phạm pháp luật liên quan đến phòng cháy, chữa cháy và cứu nạn, cứu hộ theo quy định hoặc theo yêu cầu phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền đối với: nhà ở, nhà ở kết hợp sản xuất, kinh doanh; cơ sở thuộc Phụ lục I, trừ cơ sở có nguy hiểm về cháy, nổ quy định tại Phụ lục II kèm theo Nghị định này.
+  utter_tuan_2_doi_8_58:
+  - text: |
+      Theo Điểm b, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định:Ủy ban nhân dân cấp tỉnh phân công cơ quan chuyên môn về xây dựng tổ chức kiểm tra định kỳ 01 năm một lần đối với cơ sở thuộc nhóm 1 quy định tại Phụ lục II kèm theo Nghị định này, 02 năm một lần đối với cơ sở thuộc nhóm 2 quy định tại Phụ lục II kèm theo Nghị định này.
+  utter_tuan_2_doi_8_59:
+  - text: |
+      Theo Điểm c, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: UBND cấp xã tổ chức kiểm tra đột xuất khi có dấu hiệu vi phạm pháp luật, có đơn khiếu nại, tố cáo về vi phạm pháp luật liên quan đến phòng cháy, chữa cháy và cứu nạn, cứu hộ theo quy định hoặc theo yêu cầu phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền đối với: nhà ở, nhà ở kết hợp sản xuất, kinh doanh; cơ sở thuộc Phụ lục I, trừ cơ sở có nguy hiểm về cháy, nổ quy định tại Phụ lục II kèm theo Nghị định 105/2025/NĐ-CP.
+  utter_tuan_2_doi_8_60:
+  - text: |
+      Theo Điểm c, Khoản 2 Điều 13, Nghị định số 105/2025/NĐ-CP ngày 15/5/2025 của Chính phủ quy định: Nội dung kiểm tra định kỳ, đột xuất theo quy định tại các điểm a, c, d, đ, g, h và điểm n khoản 1 Điều 13 theo Nghị định 105/2025/NĐ-CP.
+  utter_tuan_2_doi_8_61:
+  - text: |
+      Có. Theo khoản 1, điều 14, Nghị định 105/2025/NĐ-CP "Người đứng đầu cơ sở, chủ phương tiện giao thông, chủ đầu tư, chủ sở hữu công trình, chủ hộ gia đình, người thuê, mượn, ở nhờ nhà ở quyết định thời gian, phạm vi và hình thức ghi nhận kết quả tự kiểm tra thường xuyên đối với cơ sở, phương tiện giao thông, công trình xây dựng trong quá trình thi công, nhà ở, nhà ở kết hợp sản xuất, kinh doanh thuộc phạm vi quản lý "
+  utter_tuan_2_doi_8_62:
+  - text: |
+      Không quá 01 tháng 01 lần.Theo khoản 1, điều 14, Nghị định 105/2025/NĐ-CP "Người đứng đầu cơ sở, chủ phương tiện giao thông, chủ đầu tư, chủ sở hữu công trình, chủ hộ gia đình, người thuê, mượn, ở nhờ nhà ở quyết định thời gian, phạm vi và hình thức ghi nhận kết quả tự kiểm tra thường xuyên đối với cơ sở, phương tiện giao thông, công trình xây dựng trong quá trình thi công, nhà ở, nhà ở kết hợp sản xuất, kinh doanh thuộc phạm vi quản lý nhưng không  quá 01 lần tháng một lần"
+  utter_tuan_2_doi_8_63:
+  - text: |
+      Có. Theo khoản 2, điều 14, Nghị định 105/2025/NĐ-CP "Người đứng đầu cơ sở hoặc người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở kiểm tra định kỳ: 06 tháng một lần đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này, 01 năm một lần đối với các cơ sở còn lại thuộc Phụ lục I kèm theo Nghị định này, kết thúc kiểm tra lập biên bản theo Mẫu số PC02 kèm theo Nghị định này"
+  utter_tuan_2_doi_8_64:
+  - text: |
+      Đúng. Theo Theo khoản 2, điều 14, Nghị định 105/2025/NĐ-CP "Người đứng đầu cơ sở hoặc người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở kiểm tra định kỳ: 06 tháng một lần đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này, 01 năm một lần đối với các cơ sở còn lại thuộc Phụ lục I kèm theo Nghị định này, kết thúc kiểm tra lập biên bản theo Mẫu số PC02 kèm theo Nghị định này"
+  utter_tuan_2_doi_8_65:
+  - text: |
+      Tại điểm đ, khoản 3, điều 14 Nghị định 105/2025/NĐ-CP " Lắp đặt, duy trì hoạt động của thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy; khai báo, cập nhật dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định"
+  utter_tuan_2_doi_8_66:
+  - text: |
+      Nội dung kiểm tra đối với cơ sở thuộc Phụ lục II Nghị định 105/2025/NĐ-CP được quy định tại các  điểm a,c,d và điểm đ khoản 1 Điều 13 Nghị định 105/2025/ND-CP cụ thể  là:
+      - Thực hiện trách nhiệm phòng cháy, chữa cháy, cứu nạn, cứu hộ của người đứng đầu cơ sở bao gồm: trách nhiệm trong việc thực hiện quy định tại các điểm a, b, c, đ, e, g và điểm h khoản 3 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ; tổ chức thực hiện, kiểm tra, đôn đốc, giám sát cơ quan, tổ chức, cá nhân thuộc phạm vi quản lý về việc thực hiện quy định, nội quy, biện pháp, yêu cầu về phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      - Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định;
+      - Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy;
+      - Lắp đặt, duy trì hoạt động của thiết bị truyền tin báo cháy kết nối với hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy; khai báo, cập nhật dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ theo quy định;
+  utter_tuan_2_doi_8_67:
+  - text: |
+      Nội dung kiểm tra đối với công trình trong quá trình thi công thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế về PCCC được quy định tại các điểm c,d,l và điểm m Khoản 1 Điều 13 Nghị định 105/2025/NĐ-CP cụ thể là:
+      - Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định;
+      - Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy;
+      - Chấp hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      - Duy trì các biển cấm, biển báo, biển chỉ dẫn;
+  utter_tuan_2_doi_8_68:
+  - text: |
+      Nội dung kiểm tra đối với phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch có sức chở người từ 50 người đổ lên được quy định tại các điểm b,c,d,l và điểm m tại Khoản 1  Điều 13 Nghị định 105/2025/NĐ-CP, cụ thể là:
+      - Thực hiện trách nhiệm phòng cháy, chữa cháy, cứu nạn, cứu hộ của chủ phương tiện giao thông bao gồm: trách nhiệm trong việc thực hiện quy định tại các điểm a, b, d, đ và điểm e khoản 4 Điều 8 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ; tổ chức thực hiện, kiểm tra, đôn đốc, giám sát cơ quan, tổ chức, cá nhân thuộc phạm vi quản lý về việc thực hiện quy định, nội quy, biện pháp, yêu cầu về phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      c) Trang bị phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy, nguồn nước chữa cháy theo quy định;
+      - Duy trì hoạt động các phương tiện, hệ thống phòng cháy, chữa cháy, cứu nạn, cứu hộ, hệ thống điện phục vụ phòng cháy và chữa cháy; nguồn nước chữa cháy;
+      - Chấp hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      - Duy trì các biển cấm, biển báo, biển chỉ dẫn;
+  utter_tuan_2_doi_8_69:
+  - text: |
+      Theo điểm b Khoản 1 Điều 13 Nghị định 105/2025/NĐ-CP "Kiểm tra định kỳ 01 năm một lần đối với cơ sở thuộc nhóm 1 quy định tại Phụ lục II kèm theo Nghị định này, 02 năm một lần đối với cơ sở thuộc nhóm 2 quy định tại Phụ lục II kèm theo Nghị định này.
+      Kiểm tra đột xuất khi có dấu hiệu vi phạm pháp luật, có đơn khiếu nại, tố cáo về vi phạm pháp luật liên quan đến phòng cháy, chữa cháy và cứu nạn, cứu hộ theo quy định hoặc khi có yêu cầu phối hợp để phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này" thì cơ quan chuyên môn về xây dựng có 2 hình thức kiểm tra là định kỳ và đột xuất
+  utter_tuan_2_doi_8_70:
+  - text: |
+      Cơ quan chuyên môn về xây dựng có những hình thức tổ chức kiểm tra đối với đối tượng cơ sở được quy định tại Phụ lục II đi kèm Nghị định này. Cụ thể theo điểm b Khoản 1 Điều 13 Nghị định 105/2025/NĐ-CP "Kiểm tra định kỳ 01 năm một lần đối với cơ sở thuộc nhóm 1 quy định tại Phụ lục II kèm theo Nghị định này, 02 năm một lần đối với cơ sở thuộc nhóm 2 quy định tại Phụ lục II kèm theo Nghị định này"
+  utter_tuan_2_doi_8_71:
+  - text: |
+      Cơ quan chuyên môn về xây dựng  kiểm tra định kỳ 01 năm một lần đối với đối tượng cơ sở thuộc nhóm 1 quy định tại Phụ lục II đi kèm Nghị định này. Cụ thể theo điểm b Khoản 1 Điều 13 Nghị định 105/2025/NĐ-CP "Kiểm tra định kỳ 01 năm một lần đối với cơ sở thuộc nhóm 1 quy định tại Phụ lục II kèm theo Nghị định này, 02 năm một lần đối với cơ sở thuộc nhóm 2 quy định tại Phụ lục II kèm theo Nghị định này"
+  utter_tuan_2_doi_8_72:
+  - text: |
+      Cơ quan chuyên môn về xây dựng  kiểm tra định kỳ 02 năm một lần  đối với cơ sở thuộc nhóm 2 quy định tại Phụ lục II đi kèm Nghị định này. Cụ thể theo điểm b Khoản 1 Điều 13 Nghị định 105/2025/NĐ-CP "Kiểm tra định kỳ 01 năm một lần đối với cơ sở thuộc nhóm 1 quy định tại Phụ lục II kèm theo Nghị định này, 02 năm một lần đối với cơ sở thuộc nhóm 2 quy định tại Phụ lục II kèm theo Nghị định này"
+  utter_tuan_2_doi_8_73:
+  - text: |
+      Quy trình kiểm tra định kỳ đối với cớ sở có nguy hiểm cháy, nổ:
+      - Tổ chức rà soát, lập danh sách các cơ sở thuộc diện kiểm tra
+      - Xây dựng, ban hành kế hoạch kiểm tra trước ngày 15 tháng 12 hằng năm
+      - Gửi thông báo cho cơ quan chuyên môn về xây dựng
+      - Ban hành quyết định thành lập đoàn kiểm tra, văn bẩn thông báo về thời gian, nội dụng, thành phần tham gia kiểm tra
+      - Gửi văn bản thông báo cho đối tượng được kiểm tra và thành viên đoàn kiểm tra trước 03 ngày lam việc.
+      - Tở chức kiểm tra
+      - Kết thúc kiểm tra, lập 01 biên bản kiểm tra theo Mẫu số PC03 Phụ lục VIII theo Nghị định số 105/2025/NĐ-CP
+  utter_tuan_2_doi_8_74:
+  - text: |
+      Quy trình kiểm tra định kỳ đối với phương tiện thủy nội địa vận tải hành khách,tàuthủy lưu trú du lịch có sức chở người từ 50 người trở lên  là:
+      - Tổ chức rà soát, lập danh sách các cơ sở thuộc diện kiểm tra
+      - Xây dựng, ban hành kế hoạch kiểm tra trước ngày 15 tháng 12 hằng năm
+      - Gửi thông báo cho cơ quan chuyên môn về xây dựng
+      - Ban hành quyết định thành lập đoàn kiểm tra, văn bẩn thông báo về thời gian, nội dụng, thành phần tham gia kiểm tra
+      - Gửi văn bản thông báo cho đối tượng được kiểm tra và thành viên đoàn kiểm tra trước 03 ngày lam việc.
+      - Tở chức kiểm tra
+      - Kết thúc kiểm tra, lập 01 biên bản kiểm tra theo Mẫu số PC03 Phụ lục VIII theo Nghị định số 105/2025/NĐ-CP
+  utter_tuan_2_doi_8_75:
+  - text: |
+      Quy trình kiểm tra định kỳ đối với công trình xây dựng trong quá trình thi công thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế về PCCC là:
+      - Tổ chức rà soát các công trình xây dựng trong quá trình thi công thuộc diện phải thẩm duyệt thiết kế, thẩm định thiết kế.
+      - Ban hành quyết định thành lập đoàn kiểm tra hoặc phân công cán bộ thực hiện kiểm tra, văn bản thông báo về thời gian, nội dụng, thành phần kiểm tra
+      - Gửi văn bản thông báo cho đối tượng được kiểm tra
+      - Tổ chức kiểm tra
+      - Kết thúc kiểm tra, lập 01 biên bản kiểm tra theo mẫu PC03 Phụ lục VIII kèm theo Nghị định 105/2025/NND-CP
+  utter_tuan_2_doi_8_76:
+  - text: |
+      Nhiệm vụ sau khi kết thúc kiểm tra định kỳ, đột xuất:
+      - Trưởng đoàn hoặc cán bộ được phân công thực hiện kiểm tra báo cáo lãnh đạo, chỉ huy trực tiếp về kết quả kiểm tra về PCCC bằng văn bản theo Mẫu số 01 Phụ lục II kèm theo Thông tư 37 
+       - Lãnh đạo, chỉ huy trực tiếp quản lý có trách nhiệm xem xét kết quả kiểm tra và chỉ đạo đơn vị, cán bộ thực hiện thủ tục xử phạt VPHC theo quy định, ban hành văn bản kiến nghị đối tượng kiểm tra khắc phục sơ hở, thiếu sót, vi phạm về PCCC, CNCH (nếu có);
+       - Cán bộ được phân công cập nhật, bổ sung tài liệu vào hồ sơ quản lý về PCCC, CNCH đối với cơ sở quy định tại điểm b khoản 3 Điều 4 Nghị định số 105/2025/NĐ-CP.
+  utter_tuan_2_doi_8_77:
+  - text: |
+      Nội dung kiểm tra định kỳ, đột xuất của cơ quan chuyên môn về xây dựng được quy định điểm b Khoản 2 Điều 13 Nghị định 105/2025/ND-CP cụ thể là:
+      - Duy trì khoảng cách phòng cháy, chữa cháy, đường, bãi đỗ, khoảng trống phục vụ hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ;
+      - Duy trì giải pháp thoát nạn, ngăn cháy, chống cháy lan, chống khói;
+  utter_tuan_2_doi_8_78:
+  - text: |
+      Ủy ban nhân dân cấp xã thực hiện kiểm tra định kỳ về phòng cháy, chữa cháy đối với cơ sở trong phạm vi quản lý theo trình tự, thủ tục như sau:
+      - Trước ngày 15 tháng 12 hằng năm, xây dựng kế hoạch kiểm tra của năm kế tiếp đối với cơ sở thuộc phạm vi quản lý; 
+      - Quyết định thành lập Đoàn kiểm tra hoặc phân công cán bộ thực hiện kiểm tra và gửi văn bản thông báo về thời gian, nội dung và thành phần tham gia Đoàn kiểm tra cho đối tượng được kiểm tra trước 03 ngày làm việc; 
+      - Trưởng đoàn hoặc cán bộ được phân công giới thiệu thành phần, nội dung, phương pháp và phân công thành viên trong đoàn thực hiện kiểm tra về phòng cháy, chữa cháy theo thẩm quyền quy định tại điểm c khoản 2 Điều 13 Nghị định này;
+      - Kết thúc kiểm tra phải lập biên bản theo Mẫu số PC03 kèm theo Nghị định này; trường hợp đối tượng kiểm tra không ký biên bản thì ghi rõ lý do vào biên bản kiểm tra.
+  utter_tuan_2_doi_8_79:
+  - text: |
+      Theo khoản 7 Điều 14 Nghị định 105/202/ND-CP thì  "Người đứng đầu cơ sở, chủ hộ gia đình, chủ phương tiện giao thông, chủ đầu tư, chủ sở hữu công trình có trách nhiệm chuẩn bị đầy đủ hồ sơ, tài liệu theo nội dung kiểm tra đã được thông báo hoặc cung cấp hồ sơ, tài liệu phục vụ kiểm tra đột xuất, trực tiếp làm việc hoặc ủy quyền theo quy định của pháp luật cho người thuộc phạm vi quản lý làm việc với cơ quan, người có thẩm quyền kiểm tra"
+  utter_tuan_2_doi_8_80:
+  - text: |
+      Trình tự, thủ tục kiểm tra về phòng cháy, chữa cháy được quy định ở đâu tại Điều 14 Nghị định 105/2025/ND-CP, cụ thể là:
+      1. Người đứng đầu cơ sở, chủ phương tiện giao thông, chủ đầu tư, chủ sở hữu công trình, chủ hộ gia đình, người thuê, mượn, ở nhờ nhà ở quyết định thời gian, phạm vi và hình thức ghi nhận kết quả tự kiểm tra thường xuyên đối với cơ sở, phương tiện giao thông, công trình xây dựng trong quá trình thi công, nhà ở, nhà ở kết hợp sản xuất, kinh doanh thuộc phạm vi quản lý nhưng không quá 01 tháng một lần. 
+      2. Người đứng đầu cơ sở hoặc người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở kiểm tra định kỳ: 06 tháng một lần đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này, 01 năm một lần đối với các cơ sở còn lại thuộc Phụ lục I kèm theo Nghị định này, kết thúc kiểm tra lập biên bản theo Mẫu số PC02 kèm theo Nghị định này. Gửi báo cáo kết quả thực hiện công tác phòng cháy, chữa cháy của cơ sở theo Mẫu số PC04 kèm theo Nghị định này đến Ủy ban nhân dân cấp xã, cơ quan Công an, cơ quan chuyên môn về xây dựng trực tiếp quản lý hoặc cập nhật thông tin, dữ liệu trên hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy trước ngày 15 tháng 6 và trước ngày 15 tháng 12 hằng năm. 
+      3. Cơ quan Công an theo phân cấp tổ chức kiểm tra định kỳ đối với công trình xây dựng thuộc diện phải thẩm duyệt thiết kế hoặc thẩm định thiết kế về phòng cháy và chữa cháy trong quá trình thi công, phương tiện thủy nội địa vận tải hành khách, tàu thủy lưu trú du lịch quy định tại điểm a tiểu mục 16.1 thuộc mục 16 Phụ lục III kèm theo Nghị định này thuộc phạm vi quản lý; chủ trì, phối hợp với cơ quan chuyên môn về xây dựng thực hiện kiểm tra định kỳ về phòng cháy, chữa cháy đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này thuộc phạm vi quản lý theo trình tự, thủ tục như sau:
+      a) Trước ngày 15 tháng 12 hằng năm, cơ quan Công an theo phân cấp xây dựng kế hoạch kiểm tra định kỳ của năm kế tiếp đối với cơ sở, công trình, phương tiện thuộc phạm vi quản lý. Thông báo cho cơ quan chuyên môn về xây dựng để lấy ý kiến về thời gian, nội dung, phương pháp, thành phần tham gia Đoàn kiểm tra định kỳ đối với cơ sở thuộc Phụ lục II kèm theo Nghị định này; 
+      b) Cơ quan chủ trì thành lập Đoàn kiểm tra hoặc phân công cán bộ thực hiện kiểm tra và gửi văn bản thông báo về thời gian, nội dung và thành phần tham gia kiểm tra cho đối tượng được kiểm tra trước 03 ngày làm việc; 
+      c) Trưởng đoàn hoặc cán bộ được phân công giới thiệu thành phần, nội dung, phương pháp và phân công thành viên trong đoàn thực hiện kiểm tra về phòng cháy, chữa cháy theo thẩm quyền tương ứng quy định tại điểm a và điểm b khoản 2 Điều 13 Nghị định này;
+      d) Kết thúc kiểm tra phải lập biên bản theo Mẫu số PC03 kèm theo Nghị định này; trường hợp đối tượng kiểm tra không ký biên bản thì ghi rõ lý do vào biên bản kiểm tra.
+      4. Ủy ban nhân dân cấp xã thực hiện kiểm tra định kỳ về phòng cháy, chữa cháy đối với cơ sở trong phạm vi quản lý theo trình tự, thủ tục như sau:
+      a) Trước ngày 15 tháng 12 hằng năm, xây dựng kế hoạch kiểm tra của năm kế tiếp đối với cơ sở thuộc phạm vi quản lý; 
+      b) Quyết định thành lập Đoàn kiểm tra hoặc phân công cán bộ thực hiện kiểm tra và gửi văn bản thông báo về thời gian, nội dung và thành phần tham gia Đoàn kiểm tra cho đối tượng được kiểm tra trước 03 ngày làm việc; 
+      c) Trưởng đoàn hoặc cán bộ được phân công giới thiệu thành phần, nội dung, phương pháp và phân công thành viên trong đoàn thực hiện kiểm tra về phòng cháy, chữa cháy theo thẩm quyền quy định tại điểm c khoản 2 Điều 13 Nghị định này;
+      d) Kết thúc kiểm tra phải lập biên bản theo Mẫu số PC03 kèm theo Nghị định này; trường hợp đối tượng kiểm tra không ký biên bản thì ghi rõ lý do vào biên bản kiểm tra.
+      5. Trường hợp kiểm tra đột xuất về phòng cháy, chữa cháy, Ủy ban nhân dân cấp xã, cơ quan Công an, cơ quan chuyên môn về xây dựng theo thẩm quyền quy định tại các điểm a, b và điểm c khoản 2 Điều 13 Nghị định này thực hiện việc kiểm tra theo trình tự, thủ tục như sau:
+      a) Cơ quan có thẩm quyền kiểm tra quyết định thành lập Đoàn kiểm tra hoặc phân công cán bộ thực hiện kiểm tra đột xuất; trường hợp cán bộ được phân công thực hiện kiểm tra phải có giấy giới thiệu của cơ quan có thẩm quyền kiểm tra;
+      b) Khi thực hiện kiểm tra, Trưởng đoàn kiểm tra hoặc cán bộ được phân công giới thiệu thành phần, thông báo rõ lý do, thời gian, nội dung, hình thức kiểm tra cho đối tượng được kiểm tra hoặc người đại diện của đối tượng được kiểm tra; 
+      c) Đoàn kiểm tra hoặc cán bộ được phân công kiểm tra thực hiện kiểm tra việc chấp hành quy định của pháp luật về phòng cháy, chữa cháy đối với nội dung có dấu hiệu vi phạm, đơn khiếu nại, tố cáo hoặc theo yêu cầu phục vụ bảo đảm an ninh, trật tự của cơ quan có thẩm quyền;
+      d) Kết thúc kiểm tra phải lập biên bản theo Mẫu số PC03 kèm theo Nghị định này, trường hợp đối tượng được kiểm tra không ký biên bản thì ghi rõ lý do vào biên bản kiểm tra.
+      6. Cơ quan đăng kiểm kiểm tra về phòng cháy, chữa cháy theo trình tự, thủ tục của pháp luật chuyên ngành về kiểm tra chất lượng an toàn kỹ thuật và bảo vệ môi trường phương tiện giao thông đường sắt, đăng kiểm phương tiện thủy nội địa, đăng kiểm tàu biển, kiểm định an toàn kỹ thuật và bảo vệ môi trường phương tiện giao thông cơ giới đường bộ.
+      7. Người đứng đầu cơ sở, chủ hộ gia đình, chủ phương tiện giao thông, chủ đầu tư, chủ sở hữu công trình có trách nhiệm chuẩn bị đầy đủ hồ sơ, tài liệu theo nội dung kiểm tra đã được thông báo hoặc cung cấp hồ sơ, tài liệu phục vụ kiểm tra đột xuất, trực tiếp làm việc hoặc ủy quyền theo quy định của pháp luật cho người thuộc phạm vi quản lý làm việc với cơ quan, người có thẩm quyền kiểm tra.

@@ -1,0 +1,128 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời Hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ của cơ sở gồm các tài liệu nào
+  steps:
+  - intent: ho_so_ve_pccc_1
+  - action: utter_ho_so_ve_pccc_1
+
+- rule: Trả lời Người đứng đầu cơ sở lập, quản lý, cập nhật hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ của cơ sở gồm các tài liệu nào
+  steps:
+  - intent: ho_so_ve_pccc_2
+  - action: utter_ho_so_ve_pccc_2
+
+- rule: Trả lời Cơ quan chuyên môn về xây dựng lập hồ sơ quản lý về phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với cơ sở thuộc phạm vi quản lý gồm các tài liệu nào
+  steps:
+  - intent: ho_so_ve_pccc_3
+  - action: utter_ho_so_ve_pccc_3
+
+- rule: Trả lời Cơ quan Công an lập hồ sơ quản lý về phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với cơ sở thuộc phạm vi quản lý gồm các tài liệu nào
+  steps:
+  - intent: ho_so_ve_pccc_4
+  - action: utter_ho_so_ve_pccc_4
+
+- rule: Trả lời Ủy ban nhân dân cấp xã lập hồ sơ quản lý về phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với cơ sở thuộc phạm vi quản lý gồm các tài liệu nào
+  steps:
+  - intent: ho_so_ve_pccc_5
+  - action: utter_ho_so_ve_pccc_5
+
+- rule: Trả lời Không đủ tài liệu trong hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ thì bị xử lý như thế nào 
+  steps:
+  - intent: ho_so_ve_pccc_6
+  - action: utter_ho_so_ve_pccc_6
+
+- rule: Trả lời không lập hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ thì bị xử lý như thế nào 
+  steps:
+  - intent: ho_so_ve_pccc_7
+  - action: utter_ho_so_ve_pccc_7
+
+- rule: Trả lời Không xuất trình được hồ sơ PCCC khi được kiểm tra bị xử lý như thế nào
+  steps:
+  - intent: ho_so_ve_pccc_8
+  - action: utter_ho_so_ve_pccc_8
+
+- rule: Trả lời Không xây dựng phương án chữa cháy của cơ sở thì bị xử lý như thế nào
+  steps:
+  - intent: ho_so_ve_pccc_9
+  - action: utter_ho_so_ve_pccc_9
+
+- rule: Trả lời Không phê duyệt phương án chữa cháy hoặc phê duyệt không đúng thẩm quyền thì bị xử lý như thế nào
+  steps:
+  - intent: ho_so_ve_pccc_10
+  - action: utter_ho_so_ve_pccc_10
+
+- rule: Trả lời Chế độ, chính sách đối với người được huy động, người tham gia phòng cháy, chữa cháy, cứu nạn, cứu hộ là gì
+  steps:
+  - intent: ho_so_ve_pccc_11
+  - action: utter_ho_so_ve_pccc_11
+
+- rule: Trả lời Khi xảy ra cháy, nổ ai là người có trách nhiệm chỉ huy chữa cháy
+  steps:
+  - intent: ho_so_ve_pccc_12
+  - action: utter_ho_so_ve_pccc_12
+
+- rule: Trả lời Người chỉ huy chữa cháy có quyền gì
+  steps:
+  - intent: ho_so_ve_pccc_13
+  - action: utter_ho_so_ve_pccc_13
+
+- rule: Trả lời Khắc phục hậu quả vụ cháy gồm các hoạt động nào 
+  steps:
+  - intent: ho_so_ve_pccc_14
+  - action: utter_ho_so_ve_pccc_14
+
+- rule: Trả lời Nguồn tài chính bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ bao gồm những nguồn nào
+  steps:
+  - intent: ho_so_ve_pccc_15
+  - action: utter_ho_so_ve_pccc_15
+
+- rule: Trả lời Nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với cơ sở gồm các nội dung nào
+  steps:
+  - intent: ho_so_ve_pccc_16
+  - action: utter_ho_so_ve_pccc_16
+
+- rule: Trả lời Nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ đối với phương tiện giao thông gồm các nội dung nào
+  steps:
+  - intent: ho_so_ve_pccc_17
+  - action: utter_ho_so_ve_pccc_17
+
+- rule: Trả lời Ai ban hành hoặc tham mưu người có thẩm quyền ban hành nội quy phòng cháy, chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: ho_so_ve_pccc_18
+  - action: utter_ho_so_ve_pccc_18
+
+- rule: Trả lời Ai là người xây dựng hương án chữa cháy, cứu nạn, cứu hộ của cơ sở
+  steps:
+  - intent: ho_so_ve_pccc_19
+  - action: utter_ho_so_ve_pccc_19
+
+- rule: Trả lời Phương án chữa cháy và cứu nạn cứu hộ của cơ sở gồm những nội dung nào
+  steps:
+  - intent: ho_so_ve_pccc_20
+  - action: utter_ho_so_ve_pccc_20
+
+- rule: Trả lời về Hồ sơ PCCC&CNCH cơ sở được lưu trong bao lâu, quy định tại đâu
+  steps:
+  - intent: ho_so_ve_pccc_21
+  - action: utter_ho_so_ve_pccc_21
+
+- rule: Trả lời về Phương án CC&CNCH của cơ sở được xây dựng theo mẫu nào, quy định tại đâu
+  steps:
+  - intent: ho_so_ve_pccc_22
+  - action: utter_ho_so_ve_pccc_22
+
+- rule: Trả lời về Báo cáo kết quả thực hiện công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ của cơ sở được thực hiện theo mẫu nào
+  steps:
+  - intent: ho_so_ve_pccc_23
+  - action: utter_ho_so_ve_pccc_23
+
+- rule: Trả lời về Biên bản tự kiểm tra về phòng cháy, chữa cháy  của cơ sở được thực hiện theo mẫu nào
+  steps:
+  - intent: ho_so_ve_pccc_24
+  - action: utter_ho_so_ve_pccc_24
+
+- rule: Trả lời về Phiếu thông tin  của cơ sở được thực hiện theo mẫu nào
+  steps:
+  - intent: ho_so_ve_pccc_25
+  - action: utter_ho_so_ve_pccc_25
+

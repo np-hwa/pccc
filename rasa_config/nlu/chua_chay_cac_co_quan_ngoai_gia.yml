@@ -1,0 +1,302 @@
+version: "3.1"
+
+nlu:
+- intent: chua_chay_cac_co_quan_ngoai_gia_1
+  examples: |
+    - Lực lượng Cảnh sát PCCC và CNCH của Việt Nam có được phép chữa cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở các thành viên không?
+    - Cảnh sát PCCC Việt Nam có quyền vào chữa cháy tại đại sứ quán, lãnh sự quán không?
+    - Cho hỏi lực lượng chữa cháy Việt Nam có được phép can thiệp khi cháy xảy ra tại tổ chức quốc tế không?
+    - Xin hỏi cảnh sát PCCC có được vào chữa cháy trong khuôn viên cơ quan ngoại giao không?
+    - Pháp luật có cho phép lực lượng PCCC Việt Nam chữa cháy tại nhà thành viên cơ quan đại diện ngoại giao không?
+    - Cảnh sát chữa cháy có được vào đại sứ quán dập lửa không?
+    - Vậy lực lượng PCCC có được phép hoạt động trong khu vực lãnh sự quán không?
+    - Còn trường hợp cháy tại nhà riêng của thành viên ngoại giao thì cảnh sát PCCC có được vào không?
+    - Thế thì cơ quan PCCC Việt Nam có thẩm quyền chữa cháy ở tổ chức quốc tế không?
+    - luc luong canh sat pccc viet nam co duoc phep chua chay tai co quan dai dien ngoai giao khong
+    - canh sat chua chay co duoc vao lanh su quan de dap lua khong
+    - co quan pccc co quyen can thiep khi chay tai to chuc quoc te khong
+    - luc luong chua chay co duoc vao nha thanh vien ngoai giao khong
+    - Lực lượng Cảnh sát PCCC có thẩm quyền chữa cháy tại đại sứ quán không theo luật PCCC và CNCH 2024?
+    - Theo quy định, cảnh sát PCCC Việt Nam có được phép chữa cháy tại cơ quan lãnh sự nước ngoài không?
+    - Lực lượng CNCH có được phép vào khu vực cơ quan ngoại giao để chữa cháy không?
+    - Cảnh sát pccc có quyền dập lửa ở đại sứ quán không?
+    - Lực lượng Cảnh sát PCCC và CNCH có được chữa cháy tại cơ quan đại diện ngọai giao không?
+    - Thẩm quyền chữa cháy của cảnh sát PCCC tại cơ quan ngoại giao được quy định thế nào?
+    - Tôi không rõ cảnh sát PCCC có được phép vào đại sứ quán chữa cháy không, luật quy định sao?
+    - canh sat pccc viet nam co duoc chua chay tai nha o thanh vien co quan ngoai giao khong
+    - Lực lượng Cảnh sát PCCC có được quyền chữa cháy ở cơ quan đại diện ngoaị giao không?
+
+- intent: chua_chay_cac_co_quan_ngoai_gia_2
+  examples: |
+    - Lực lượng Cảnh sát PCCC và CNCH Việt Nam có trách nhiệm gì khi cháy xảy ra tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà ở thành viên?
+    - Khi có cháy ở đại sứ quán thì cảnh sát PCCC Việt Nam phải chịu trách nhiệm gì?
+    - Cho hỏi nghĩa vụ của lực lượng PCCC khi xảy ra cháy tại lãnh sự quán nước ngoài là gì?
+    - Xin hỏi trách nhiệm của cảnh sát chữa cháy Việt Nam khi có hỏa hoạn tại tổ chức quốc tế?
+    - Theo luật PCCC và CNCH, lực lượng cảnh sát chữa cháy có trách nhiệm gì với cơ quan ngoại giao?
+    - Trách nhiệm PCCC tại cơ quan ngoại giao là gì?
+    - Vậy sau khi nhận tin báo cháy tại đại sứ quán thì cảnh sát PCCC phải làm gì tiếp?
+    - Còn trách nhiệm của lực lượng CNCH tại nhà thành viên ngoại giao thì quy định thế nào?
+    - Thế thì nghĩa vụ của cảnh sát PCCC khi cháy ở tổ chức quốc tế là gì?
+    - trach nhiem cua canh sat pccc khi chay tai co quan dai dien ngoai giao la gi
+    - luc luong chua chay co nhiem vu gi khi chay xay ra tai lanh su quan
+    - trach nhiem pccc tai to chuc quoc te duoc quy dinh nhu the nao
+    - canh sat cnch phai lam gi khi co chay tai nha thanh vien ngoai giao
+    - Lực lượng Cảnh sát PCCC và CNCH chịu trách nhiệm gì khi xảy ra cháy tại cơ quan đại diện ngoại giao theo quy định?
+    - Pháp luật quy định trách nhiệm của cảnh sát PCCC như thế nào khi có hỏa hoạn ở lãnh sự quán?
+    - Nhiệm vụ của lực lượng CNCH Việt Nam khi cháy tại cơ quan ngoại giao được quy định ra sao?
+    - Trách nhiệm cảnh sát PCCC tại đại sứ quán?
+    - Tôi không rõ lực lượng PCCC phải chịu trách nhiệm gì khi cháy ở tổ chức quốc tế, luật nói gì?
+    - Lực lượng Cảnh sát PCCC và CNCH có trách nhiệm gì khi xảy ra cháy tại cơ quan đại diẹn ngoại giao?
+    - trach nhiem cua luc luong pccc va cnch khi chay tai co quan ngoai giao duoc quy dinh the nao
+    - Theo quy định, cảnh sát PCCC Việt Nam phải thực hiện trách nhiệm gì khi hỏa hoạn xảy ra tại cơ quan lãnh sự?
+    - Nghĩa vụ và trách nhiệm của lực lượng chữa cháy Việt Nam khi có cháy tại tổ chức quốc tế?
+
+- intent: chua_chay_cac_co_quan_ngoai_gia_3
+  examples: |
+    - Khi chữa cháy và CNCH tại cơ quan ngoại giao, lực lượng Cảnh sát PCCC và CNCH phải tuân thủ quy định gì?
+    - Cảnh sát chữa cháy phải tuân thủ những quy định nào khi vào khu vực cơ quan ngoại giao?
+    - Cho hỏi lực lượng PCCC cần tuân thủ quy tắc gì khi thực hiện nhiệm vụ tại lãnh sự quán?
+    - Xin hỏi khi chữa cháy tại đại sứ quán thì cảnh sát PCCC phải chấp hành quy định gì?
+    - Theo pháp luật, lực lượng CNCH phải tuân theo những nguyên tắc nào khi hoạt động tại cơ quan ngoại giao?
+    - Quy định nào cảnh sát PCCC phải tuân thủ khi vào đại sứ quán?
+    - Vậy những quy tắc bắt buộc với lực lượng chữa cháy khi hoạt động tại tổ chức quốc tế là gì?
+    - Còn nếu vi phạm quy định khi chữa cháy tại cơ quan ngoại giao thì xử lý thế nào?
+    - Thế thì cảnh sát PCCC phải theo nguyên tắc nào khi tiếp cận khu vực lãnh sự quán để chữa cháy?
+    - quy dinh ma canh sat pccc phai tuan thu khi chua chay tai co quan ngoai giao la gi
+    - luc luong cnch can tuan theo nguyen tac gi khi hoat dong tai lanh su quan
+    - khi chua chay tai to chuc quoc te canh sat pccc phai chap hanh quy dinh nao
+    - luc luong pccc phai tuan thu gi khi vao khu vuc dai su quan
+    - Lực lượng Cảnh sát PCCC và CNCH phải tuân thủ quy định nào khi chữa cháy và cứu nạn tại cơ quan đại diện ngoại giao?
+    - Pháp luật quy định những nguyên tắc bắt buộc nào đối với cảnh sát PCCC khi thực hiện nhiệm vụ tại khu vực ngoại giao?
+    - Luật PCCC và CNCH 2024 quy định gì về việc tuân thủ của lực lượng chữa cháy khi hoạt động tại cơ quan lãnh sự?
+    - Quy định tuân thủ của PCCC khi vào đại sứ quán?
+    - Tôi muốn biết cảnh sát PCCC phải tuân thủ quy định gì khi CC và CNCH tại cơ quan ngoại giao?
+    - Lực lượng Cảnh sát PCCC và CNCH phải tuân thủ quy dinh gì khi chữa cháy tại cơ quan đại diện ngọai giao?
+    - quy dinh bat buoc doi voi canh sat pccc khi thuc hien nhiem vu tai dai su quan la gi
+    - Nguyên tắc và quy định nào ràng buộc lực lượng CNCH khi vào khu vực cơ quan ngoại giao để chữa cháy?
+    - Canh sat pccc phải chấp hành quy tắc gì khi chữa cháy tại lảnh sự quán?
+
+- intent: chua_chay_cac_co_quan_ngoai_gia_4
+  examples: |
+    - Khi xảy ra cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà thành viên thì lực lượng Cảnh sát PCCC và CNCH phải làm gì?
+    - Cảnh sát PCCC và CNCH cần thực hiện những bước nào khi có cháy tại đại sứ quán hoặc lãnh sự quán?
+    - Cho hỏi quy trình xử lý của lực lượng PCCC khi nhận tin cháy tại cơ quan ngoại giao là gì?
+    - Xin hỏi lực lượng chữa cháy Việt Nam phải hành động thế nào khi hỏa hoạn xảy ra tại tổ chức quốc tế?
+    - Theo luật PCCC và CNCH, cảnh sát chữa cháy phải thực hiện những gì khi có cháy ở đại sứ quán?
+    - Cảnh sát PCCC phải làm gì khi cháy ở đại sứ quán và lãnh sự quán?
+    - Vậy sau khi tiếp cận hiện trường cháy tại cơ quan ngoại giao thì lực lượng PCCC phải xử lý thế nào?
+    - Còn nếu cháy lan sang khu vực lân cận cơ quan ngoại giao thì cảnh sát PCCC xử lý ra sao?
+    - Thế thì các bước bắt buộc của lực lượng CNCH khi có hỏa hoạn tại nhà thành viên cơ quan lãnh sự là gì?
+    - khi chay tai co quan dai dien ngoai giao canh sat pccc phai lam gi
+    - luc luong chua chay phai xu ly the nao khi co chay tai to chuc quoc te
+    - quy trinh xu ly cua canh sat pccc khi chay xay ra tai lanh su quan
+    - canh sat cnch can thuc hien nhung buoc nao khi chay tai nha thanh vien ngoai giao
+    - Lực lượng Cảnh sát PCCC và CNCH phải thực hiện những nhiệm vụ gì khi xảy ra cháy tại cơ quan đại diện ngoại giao, lãnh sự và tổ chức quốc tế?
+    - Pháp luật quy định cảnh sát PCCC phải làm những gì khi hỏa hoạn xảy ra ở cơ quan ngoại giao?
+    - Lực lượng chữa cháy Việt Nam phải hành động ra sao khi có cháy tại cơ quan lãnh sự hoặc tổ chức quốc tế?
+    - Nhiệm vụ PCCC khi cháy ở đại sứ quán và tổ chức quốc tế?
+    - Tôi cần biết lực lượng Cảnh sát PCCC phải làm gì khi xảy ra cháy tại cơ quan đại diện ngoại giao?
+    - Lực lượng Cảnh sát PCCC và CNCH phải làm gì khi xảy ra cháy tại cơ quan đại diện ngọai giao và tổ chức quốc tế?
+    - luc luong pccc va cnch phai lam gi khi chay xay ra tai co quan ngoai giao va nha thanh vien
+    - Theo quy định, cảnh sát PCCC cần thực hiện những bước xử lý nào khi có hỏa hoạn tại cơ quan lãnh sự nước ngoài?
+    - Quy trình và nhiệm vụ của lực lượng chữa cháy khi tiếp nhận và xử lý cháy tại tổ chức quốc tế?
+
+- intent: chua_chay_cac_co_quan_ngoai_gia_5
+  examples: |
+    - Khi xảy ra cháy tại cơ quan đại diện ngoại giao hoặc lãnh sự, tổ chức quốc tế thì lực lượng Cảnh sát PCCC và CNCH Việt Nam phải làm gì?
+    - Cảnh sát PCCC Việt Nam cần làm gì khi nhận tin có cháy tại đại sứ quán hoặc tổ chức quốc tế?
+    - Cho hỏi khi hỏa hoạn xảy ra tại cơ quan lãnh sự nước ngoài thì lực lượng PCCC xử lý thế nào?
+    - Xin hỏi nhiệm vụ của cảnh sát chữa cháy khi có cháy tại đại sứ quán hoặc tổ chức quốc tế là gì?
+    - Theo quy định, lực lượng CNCH phải hành động ra sao khi có hỏa hoạn ở cơ quan ngoại giao?
+    - Cháy tại đại sứ quán hay tổ chức quốc tế thì PCCC làm gì?
+    - Vậy lực lượng cảnh sát PCCC có những nghĩa vụ gì khi cháy xảy ra ở cơ quan lãnh sự?
+    - Còn nếu hỏa hoạn ở trụ sở tổ chức quốc tế thì cảnh sát PCCC phải báo cáo ai?
+    - Thế thì trình tự xử lý cháy tại cơ quan ngoại giao và tổ chức quốc tế của lực lượng PCCC là gì?
+    - khi chay tai co quan dai dien ngoai giao luc luong pccc phai lam gi
+    - canh sat chua chay xu ly the nao khi chay xay ra tai lanh su quan
+    - nhiem vu cua luc luong cnch khi chay tai to chuc quoc te la gi
+    - quy trinh xu ly hoa hoan tai dai su quan cua canh sat pccc
+    - Lực lượng Cảnh sát PCCC và CNCH phải thực hiện những bước nào khi hỏa hoạn xảy ra tại cơ quan đại diện ngoại giao hoặc lãnh sự?
+    - Pháp luật quy định nhiệm vụ của cảnh sát PCCC khi có cháy tại tổ chức quốc tế như thế nào?
+    - Khi cháy xảy ra ở đại sứ quán thì lực lượng PCCC Việt Nam thực hiện những gì theo luật?
+    - Nhiệm vụ PCCC khi cháy ở cơ quan ngoại giao?
+    - Tôi không rõ cảnh sát PCCC làm gì khi có cháy tại cơ quan đại diện ngoại giao, cho tôi biết với?
+    - Lực lượng Cảnh sát PCCC phải làm gì khi xảy ra cháy tại cơ quan đại diện ngọai giao và tổ chức quốc tế?
+    - canh sat pccc phai lam gi khi co chay tai co quan lanh su nuoc ngoai
+    - Theo luật PCCC và CNCH 2024, lực lượng chữa cháy phải thực hiện gì khi hỏa hoạn ở đại sứ quán?
+    - Quy định về nhiệm vụ của cảnh sát PCCC khi xảy ra cháy tại cơ quan lãnh sự và tổ chức quốc tế?
+
+- intent: chua_chay_cac_co_quan_ngoai_gia_6
+  examples: |
+    - Khi xảy ra cháy tại nhà ở của thành viên cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế thì lực lượng Cảnh sát PCCC và CNCH phải làm gì?
+    - Cảnh sát PCCC cần làm gì khi hỏa hoạn xảy ra tại nhà riêng của thành viên ngoại giao?
+    - Cho hỏi lực lượng chữa cháy xử lý thế nào khi có cháy ở nhà thành viên lãnh sự quán?
+    - Xin hỏi nhiệm vụ của cảnh sát PCCC khi cháy tại nơi ở của thành viên tổ chức quốc tế?
+    - Theo quy định, lực lượng CNCH phải hành động ra sao khi hỏa hoạn ở nhà thành viên cơ quan ngoại giao?
+    - Cháy nhà thành viên ngoại giao thì PCCC làm gì?
+    - Vậy sau khi tiếp nhận tin báo cháy tại nhà thành viên lãnh sự thì lực lượng PCCC xử lý thế nào?
+    - Còn nếu thành viên ngoại giao không cho phép cảnh sát PCCC vào nhà khi cháy thì xử lý ra sao?
+    - Thế thì trình tự của lực lượng chữa cháy khi có hỏa hoạn tại nhà ở thành viên cơ quan ngoại giao là gì?
+    - khi chay tai nha thanh vien ngoai giao canh sat pccc phai lam gi
+    - luc luong chua chay xu ly the nao khi chay o nha thanh vien lanh su quan
+    - nhiem vu pccc khi co hoa hoan tai noi o cua thanh vien to chuc quoc te
+    - canh sat cnch lam gi khi nhan tin chay tai nha thanh vien co quan ngoai giao
+    - Lực lượng Cảnh sát PCCC và CNCH phải thực hiện những nhiệm vụ gì khi hỏa hoạn xảy ra tại nhà ở thành viên cơ quan đại diện ngoại giao hoặc tổ chức quốc tế?
+    - Pháp luật quy định cảnh sát PCCC làm gì khi có cháy tại nhà riêng của thành viên cơ quan lãnh sự nước ngoài?
+    - Khi nhà thành viên ngoại giao bị cháy thì lực lượng PCCC Việt Nam có trách nhiệm gì theo luật?
+    - Nhiệm vụ lực lượng PCCC khi cháy nhà thành viên ngoại giao?
+    - Tôi không biết cảnh sát PCCC phải làm gì khi cháy xảy ra ở nhà thành viên lãnh sự, luật quy định sao?
+    - Lực lượng Cảnh sát PCCC phải làm gì khi xảy ra cháy tại nhà ở của thành viên cơ quan đại diện ngọai giao?
+    - canh sat pccc co trach nhiem gi khi chay tai nha o cua thanh vien to chuc quoc te
+    - Theo luật PCCC và CNCH 2024, lực lượng chữa cháy phải xử lý như thế nào khi cháy ở nhà thành viên cơ quan ngoại giao?
+    - Quy trình và nhiệm vụ của cảnh sát PCCC khi có hỏa hoạn tại nơi ở của thành viên cơ quan lãnh sự?
+
+- intent: chua_chay_cac_co_quan_ngoai_gia_7
+  examples: |
+    - Chữa cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà thành viên được quy định tại điều nào của luật PCCC và CNCH 2024?
+    - Luật PCCC và CNCH 2024 quy định về chữa cháy tại cơ quan ngoại giao ở điều khoản nào?
+    - Cho hỏi điều nào trong luật PCCC và CNCH 2024 nói về chữa cháy tại đại sứ quán, lãnh sự quán?
+    - Xin hỏi quy định về chữa cháy ở tổ chức quốc tế và nhà thành viên nằm ở điều nào của luật PCCC 2024?
+    - Theo luật PCCC và CNCH 2024, điều nào đề cập đến việc chữa cháy tại cơ quan đại diện ngoại giao?
+    - Điều mấy luật PCCC 2024 quy định chữa cháy tại cơ quan ngoại giao?
+    - Vậy ngoài điều đó thì luật PCCC 2024 còn điều khoản nào liên quan đến cơ quan ngoại giao không?
+    - Còn nếu muốn tra cứu chi tiết thì tìm ở điều nào của luật PCCC và CNCH 2024?
+    - Thế thì căn cứ pháp lý về chữa cháy tại đại sứ quán nằm ở điều nào?
+    - dieu nao cua luat pccc va cnch 2024 quy dinh ve chua chay tai co quan ngoai giao
+    - luat pccc 2024 dieu may noi ve chua chay tai lanh su quan va to chuc quoc te
+    - can cu phap ly ve chua chay tai dai su quan duoc quy dinh o dieu nao
+    - dieu khoan nao trong luat pccc 2024 de cap den nha o thanh vien ngoai giao
+    - Luật PCCC và CNCH năm 2024 quy định về chữa cháy tại cơ quan đại diện ngoại giao, lãnh sự và tổ chức quốc tế tại điều khoản nào?
+    - Chữa cháy tại đại sứ quán và lãnh sự quán được điều chỉnh bởi điều nào của luật PCCC và CNCH 2024?
+    - Tôi cần tìm điều khoản trong luật PCCC 2024 quy định về chữa cháy tại tổ chức quốc tế?
+    - Điều nào luật PCCC 2024 về cháy tại ngoại giao?
+    - Luật PCCC và CNCH 2024 có điều nào quy định về chữa cháy tại cơ quan ngoại giao và nhà thành viên không?
+    - Quy định về cứu nạn tại cơ quan đại diện ngoại giao được ghi ở điều nào luật PCCC và CNCH 2024?
+    - dieu nao cua luat pccc va cnch 2024 quy dinh ve chua chay tai nha thanh vien to chuc quoc te
+    - Căn cứ pháp lý điều chỉnh hoạt động chữa cháy tại cơ quan lảnh sự nằm ở điều nào luật PCCC 2024?
+    - Luật PCCC và CNCH 2024 điều chỉnh việc chữa cháy tại cơ quan đại diện ngọai giao ở điều mấy?
+
+- intent: chua_chay_cac_co_quan_ngoai_gia_8
+  examples: |
+    - Chức năng, nhiệm vụ của lực lượng Cảnh sát PCCC và CNCH khi cháy ở cơ quan đại diện ngoại giao được quy định tại điều nào của luật PCCC và CNCH 2024?
+    - Luật PCCC và CNCH 2024 quy định chức năng của cảnh sát chữa cháy tại cơ quan ngoại giao ở điều nào?
+    - Cho hỏi điều nào của luật PCCC 2024 nói về chức năng nhiệm vụ của cảnh sát PCCC khi cháy ở đại sứ quán?
+    - Xin hỏi quy định về nhiệm vụ lực lượng CNCH khi hỏa hoạn tại tổ chức quốc tế nằm ở điều khoản nào?
+    - Theo luật PCCC và CNCH 2024, điều nào đề cập đến chức năng của cảnh sát PCCC khi có cháy ở cơ quan lãnh sự?
+    - Điều mấy luật PCCC 2024 quy định chức năng PCCC tại cơ quan ngoại giao?
+    - Vậy điều khoản về chức năng lực lượng CNCH tại khu vực ngoại giao nằm ở đâu trong luật PCCC 2024?
+    - Còn nhiệm vụ cụ thể của cảnh sát PCCC tại tổ chức quốc tế thì được quy định ở điều nào?
+    - Thế thì căn cứ pháp lý về chức năng PCCC tại nhà thành viên ngoại giao là điều nào luật PCCC 2024?
+    - dieu nao luat pccc 2024 quy dinh chuc nang nhiem vu cua canh sat pccc tai co quan ngoai giao
+    - chuc nang nhiem vu pccc cnch khi chay tai lanh su quan duoc quy dinh o dieu nao
+    - dieu khoan nao cua luat pccc 2024 de cap den nhiem vu cua luc luong chua chay tai to chuc quoc te
+    - luat pccc va cnch 2024 co dieu nao quy dinh chuc nang pccc tai dai su quan khong
+    - Chức năng và nhiệm vụ của lực lượng Cảnh sát PCCC và CNCH khi hỏa hoạn xảy ra tại cơ quan đại diện ngoại giao được quy định tại điều nào của luật PCCC và CNCH 2024?
+    - Điều khoản nào trong luật PCCC và CNCH 2024 quy định về chức năng của cảnh sát chữa cháy tại khu vực cơ quan ngoại giao?
+    - Tôi cần tìm điều trong luật PCCC 2024 quy định chức năng nhiệm vụ PCCC tại tổ chức quốc tế?
+    - Điều mấy luật PCCC 2024 về chức năng CNCH tại đại sứ quán?
+    - Luật PCCC và CNCH 2024 có điều nào quy định rõ nhiệm vụ của lực lượng chữa cháy tại cơ quan ngoại giao không?
+    - Chức năng lực lượng PCCC tại cơ quan đại diện ngoại giao căn cứ vào điều nào của luật PCCC và CNCH 2024?
+    - dieu nao luat pccc 2024 quy dinh ve chuc nang cua luc luong cnch khi co chay tai to chuc quoc te
+    - Căn cứ nào trong luật PCCC và CNCH 2024 quy định chức năng, nhiệm vụ cảnh sát PCCC tại cơ quan lảnh sự?
+    - Lực lượng Cảnh sát PCCC và CNCH có chức năng gì khi cháy ở cơ quan đại diện ngọai giao theo luật PCCC 2024?
+
+- intent: chua_chay_cac_co_quan_ngoai_gia_9
+  examples: |
+    - Khi nhận được tin báo cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà thành viên thì lực lượng Cảnh sát PCCC và CNCH cần làm gì?
+    - Cảnh sát PCCC cần làm những gì ngay khi nhận được tin báo cháy từ cơ quan ngoại giao?
+    - Cho hỏi quy trình xử lý của lực lượng PCCC sau khi nhận tin cháy tại đại sứ quán là gì?
+    - Xin hỏi khi có tin báo cháy từ lãnh sự quán thì cảnh sát chữa cháy phải thực hiện bước nào đầu tiên?
+    - Theo pháp luật, lực lượng CNCH phải hành động ra sao ngay sau khi nhận tin cháy tại tổ chức quốc tế?
+    - Nhận tin cháy ở đại sứ quán thì PCCC phải làm gì?
+    - Vậy sau khi nhận tin báo cháy tại nhà thành viên lãnh sự thì bước tiếp theo của cảnh sát PCCC là gì?
+    - Còn nếu tin báo cháy từ cơ quan ngoại giao không rõ địa chỉ thì xử lý thế nào?
+    - Thế thì ngay khi nhận tin cháy tại tổ chức quốc tế lực lượng PCCC cần thông báo cho ai trước?
+    - khi nhan tin bao chay tai co quan dai dien ngoai giao luc luong pccc can lam gi
+    - quy trinh xu ly cua canh sat pccc sau khi nhan tin chay tu lanh su quan
+    - canh sat cnch phai lam gi dau tien khi nhan duoc tin chay tai to chuc quoc te
+    - buoc xu ly cua luc luong chua chay sau khi nhan tin chay tai nha thanh vien ngoai giao
+    - Lực lượng Cảnh sát PCCC và CNCH cần thực hiện những bước nào khi nhận được tin báo cháy tại cơ quan đại diện ngoại giao hoặc lãnh sự?
+    - Pháp luật quy định cảnh sát PCCC cần làm gì ngay sau khi nhận tin cháy từ cơ quan ngoại giao?
+    - Khi nhận tin báo cháy từ tổ chức quốc tế thì lực lượng PCCC Việt Nam phải xử lý như thế nào?
+    - Quy trình PCCC sau khi nhận tin cháy ở đại sứ quán?
+    - Tôi muốn biết khi nhận tin cháy tại cơ quan lãnh sự thì lực lượng PCCC phải làm gì theo quy định?
+    - Lực lượng Cảnh sát PCCC cần làm gì khi nhận tin báo cháy tại cơ quan đại diện ngọai giao?
+    - khi nhan tin bao chay tu lanh su quan thi canh sat pccc phai xu ly nhu the nao
+    - Theo luật PCCC và CNCH 2024, lực lượng chữa cháy cần làm gì ngay khi nhận tin cháy ở cơ quan ngoại giao?
+    - Quy trình xử lý ban đầu của lực lượng CNCH khi có tin báo cháy tại nhà thành viên cơ quan lãnh sự?
+
+- intent: chua_chay_cac_co_quan_ngoai_gia_10
+  examples: |
+    - Trách nhiệm của lực lượng chữa cháy và CNCH Việt Nam khi xảy ra cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà thành viên là gì?
+    - Lực lượng PCCC và CNCH Việt Nam chịu những trách nhiệm gì khi có cháy ở cơ quan ngoại giao?
+    - Cho hỏi pháp luật quy định trách nhiệm của cảnh sát chữa cháy khi hỏa hoạn xảy ra tại lãnh sự quán như thế nào?
+    - Xin hỏi nghĩa vụ và trách nhiệm của lực lượng CNCH khi cháy ở tổ chức quốc tế là gì?
+    - Theo luật PCCC và CNCH, trách nhiệm của cảnh sát PCCC khi có cháy tại nhà thành viên ngoại giao được quy định thế nào?
+    - Trách nhiệm của PCCC và CNCH khi cháy ở đại sứ quán?
+    - Vậy ngoài trách nhiệm chữa cháy thì lực lượng CNCH còn có nghĩa vụ gì khác tại khu vực ngoại giao không?
+    - Còn trách nhiệm phối hợp với Bộ Ngoại giao khi cháy ở cơ quan lãnh sự thì thuộc về ai?
+    - Thế thì trách nhiệm cụ thể của cảnh sát PCCC khi hỏa hoạn xảy ra tại tổ chức quốc tế là gì?
+    - trach nhiem cua luc luong chua chay viet nam khi chay tai co quan dai dien ngoai giao la gi
+    - nghia vu cua canh sat pccc khi co hoa hoan tai lanh su quan duoc quy dinh the nao
+    - trach nhiem luc luong cnch khi chay tai to chuc quoc te va nha thanh vien ngoai giao
+    - canh sat pccc co trach nhiem gi khi xay ra chay tai co quan ngoai giao
+    - Lực lượng chữa cháy và CNCH Việt Nam phải chịu trách nhiệm gì khi hỏa hoạn xảy ra tại cơ quan đại diện ngoại giao hoặc lãnh sự?
+    - Pháp luật quy định trách nhiệm của lực lượng PCCC như thế nào khi có cháy tại tổ chức quốc tế?
+    - Trách nhiệm của cảnh sát PCCC và CNCH khi cháy xảy ra tại nhà ở thành viên cơ quan ngoại giao theo luật là gì?
+    - Nghĩa vụ lực lượng chữa cháy khi cháy ở cơ quan ngoại giao?
+    - Tôi cần biết trách nhiệm của lực lượng PCCC và CNCH khi có hỏa hoạn tại cơ quan đại diện ngoại giao?
+    - Lực lượng chữa cháy và CNCH chịu trách nhiệm gì khi cháy tại cơ quan đại diện ngọai giao?
+    - trach nhiem cua luc luong pccc va cnch khi co chay tai lanh su quan nuoc ngoai
+    - Theo quy định, nghĩa vụ và trách nhiệm của cảnh sát PCCC Việt Nam khi hỏa hoạn ở tổ chức quốc tế là gì?
+    - Quy định pháp luật về trách nhiệm của lực lượng chữa cháy khi có cháy tại khu vực cơ quan ngoại giao?
+
+- intent: chua_chay_cac_co_quan_ngoai_gia_11
+  examples: |
+    - Trách nhiệm của lực lượng PCCC và CNCH Việt Nam khi hỏa hoạn xảy ra tại cơ quan ngoại giao hoặc nhà thành viên được pháp luật quy định như thế nào?
+    - Cảnh sát chữa cháy Việt Nam có những trách nhiệm gì khi có cháy ở cơ quan đại diện ngoại giao?
+    - Cho hỏi lực lượng CNCH chịu trách nhiệm gì theo luật khi xảy ra cháy tại lãnh sự quán nước ngoài?
+    - Xin hỏi nghĩa vụ của cảnh sát PCCC khi hỏa hoạn tại nhà ở thành viên tổ chức quốc tế là gì?
+    - Theo pháp luật PCCC, trách nhiệm của lực lượng chữa cháy khi cháy tại cơ quan ngoại giao được quy định ra sao?
+    - PCCC và CNCH có trách nhiệm gì khi cháy ở lãnh sự quán?
+    - Vậy trách nhiệm của cảnh sát PCCC khi nhà thành viên cơ quan ngoại giao bị cháy là gì?
+    - Còn trách nhiệm của lực lượng chữa cháy sau khi dập tắt đám cháy tại tổ chức quốc tế là gì?
+    - Thế thì nghĩa vụ bắt buộc của cảnh sát PCCC khi can thiệp vào vụ cháy tại cơ quan lãnh sự là gì?
+    - trach nhiem cua canh sat chua chay viet nam khi co hoa hoan tai co quan ngoai giao
+    - nghia vu cua luc luong pccc khi chay xay ra tai lanh su quan nuoc ngoai
+    - luc luong cnch co trach nhiem gi khi co chay tai nha thanh vien to chuc quoc te
+    - trach nhiem pccc va cnch khi chay tai co quan dai dien ngoai giao va lanh su
+    - Lực lượng PCCC và CNCH phải thực hiện những trách nhiệm nào khi hỏa hoạn xảy ra tại cơ quan đại diện ngoại giao, lãnh sự hoặc tổ chức quốc tế?
+    - Pháp luật Việt Nam quy định trách nhiệm của cảnh sát PCCC khi có cháy tại khu vực cơ quan ngoại giao như thế nào?
+    - Khi cháy xảy ra tại nhà thành viên cơ quan ngoại giao thì lực lượng CNCH chịu trách nhiệm gì?
+    - Trách nhiệm lực lượng PCCC khi cháy ở nhà thành viên ngoại giao?
+    - Tôi muốn hiểu rõ trách nhiệm của lực lượng chữa cháy khi có hỏa hoạn ở cơ quan lãnh sự theo quy định?
+    - Lực lượng PCCC và CNCH chịu trách nhiệm gì khi cháy tại cơ quan đại diện ngọai giao và nhà thành viên?
+    - trach nhiem cua luc luong chua chay cnch khi co chay tai co quan lanh su va to chuc quoc te
+    - Quy định về trách nhiệm của lực lượng PCCC khi xử lý hỏa hoạn tại khu vực cơ quan đại diện ngoại giao?
+    - Nghĩa vụ pháp lý của cảnh sát PCCC và CNCH khi có cháy tại nhà ở thành viên cơ quan lãnh sự nước ngoài?
+
+- intent: chua_chay_cac_co_quan_ngoai_gia_12
+  examples: |
+    - Trách nhiệm của Bộ Ngoại giao khi xảy ra cháy tại cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế và nhà thành viên là gì?
+    - Bộ Ngoại giao phải làm gì khi có hỏa hoạn tại đại sứ quán hoặc lãnh sự quán nước ngoài ở Việt Nam?
+    - Cho hỏi pháp luật quy định trách nhiệm của Bộ Ngoại giao như thế nào khi cháy ở cơ quan ngoại giao?
+    - Xin hỏi nghĩa vụ của Bộ Ngoại giao khi hỏa hoạn xảy ra tại tổ chức quốc tế và nhà thành viên là gì?
+    - Theo luật PCCC và CNCH, Bộ Ngoại giao chịu trách nhiệm gì khi có cháy tại cơ quan đại diện ngoại giao?
+    - Bộ Ngoại giao có trách nhiệm gì khi cháy ở đại sứ quán?
+    - Vậy sau khi xảy ra cháy tại lãnh sự quán thì Bộ Ngoại giao cần phối hợp với ai và làm gì?
+    - Còn vai trò của Bộ Ngoại giao trong việc phối hợp xử lý cháy tại cơ quan ngoại giao là gì?
+    - Thế thì Bộ Ngoại giao có quyền hạn gì khi can thiệp vào vụ cháy ở tổ chức quốc tế?
+    - trach nhiem cua bo ngoai giao khi co chay tai co quan dai dien ngoai giao la gi
+    - bo ngoai giao phai lam gi khi xay ra hoa hoan tai lanh su quan nuoc ngoai o viet nam
+    - nghia vu cua bo ngoai giao khi chay tai to chuc quoc te va nha thanh vien
+    - bo ngoai giao co vai tro gi khi xu ly chay tai co quan ngoai giao
+    - Pháp luật quy định trách nhiệm của Bộ Ngoại giao như thế nào khi hỏa hoạn xảy ra tại cơ quan đại diện ngoại giao hoặc lãnh sự?
+    - Luật PCCC và CNCH 2024 quy định Bộ Ngoại giao phải thực hiện trách nhiệm gì khi có cháy ở tổ chức quốc tế?
+    - Khi cháy tại nhà thành viên cơ quan ngoại giao thì Bộ Ngoại giao chịu trách nhiệm gì theo quy định?
+    - Vai trò và trách nhiệm của Bộ Ngoại giao khi cháy ở lãnh sự quán?
+    - Tôi không rõ Bộ Ngoại giao có trách nhiệm gì khi hỏa hoạn ở cơ quan đại diện ngoại giao, luật nói gì?
+    - Bộ Ngoại giao chịu trách nhiệm gì khi xảy ra cháy tại cơ quan đại diện ngọai giao?
+    - trach nhiem bo ngoai giao khi co hoa hoan tai co quan lanh su nuoc ngoai o viet nam
+    - Theo luật PCCC và CNCH 2024, Bộ Ngoại giao phải thực hiện những nghĩa vụ gì khi cháy ở tổ chức quốc tế?
+    - Quy định về trách nhiệm phối hợp của Bộ Ngọai giao khi xảy ra cháy tại khu vực cơ quan lãnh sự nước ngoài?

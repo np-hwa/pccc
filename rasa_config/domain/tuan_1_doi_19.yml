@@ -1,0 +1,325 @@
+version: '3.1'
+
+intents:
+- tuan_1_doi_19_1
+- tuan_1_doi_19_2
+- tuan_1_doi_19_3
+- tuan_1_doi_19_4
+- tuan_1_doi_19_5
+- tuan_1_doi_19_6
+- tuan_1_doi_19_7
+- tuan_1_doi_19_8
+- tuan_1_doi_19_9
+- tuan_1_doi_19_10
+- tuan_1_doi_19_11
+- tuan_1_doi_19_12
+- tuan_1_doi_19_13
+- tuan_1_doi_19_14
+- tuan_1_doi_19_15
+- tuan_1_doi_19_16
+- tuan_1_doi_19_17
+- tuan_1_doi_19_18
+- tuan_1_doi_19_19
+- tuan_1_doi_19_20
+- tuan_1_doi_19_21
+- tuan_1_doi_19_22
+- tuan_1_doi_19_23
+- tuan_1_doi_19_24
+- tuan_1_doi_19_25
+- tuan_1_doi_19_26
+- tuan_1_doi_19_27
+- tuan_1_doi_19_28
+- tuan_1_doi_19_29
+- tuan_1_doi_19_30
+- tuan_1_doi_19_31
+- tuan_1_doi_19_32
+- tuan_1_doi_19_33
+- tuan_1_doi_19_34
+- tuan_1_doi_19_35
+- tuan_1_doi_19_36
+- tuan_1_doi_19_37
+- tuan_1_doi_19_38
+- tuan_1_doi_19_39
+- tuan_1_doi_19_40
+- tuan_1_doi_19_41
+- tuan_1_doi_19_42
+- tuan_1_doi_19_43
+- tuan_1_doi_19_44
+- tuan_1_doi_19_45
+- tuan_1_doi_19_46
+- tuan_1_doi_19_47
+- tuan_1_doi_19_48
+- tuan_1_doi_19_49
+- tuan_1_doi_19_50
+- tuan_1_doi_19_51
+- tuan_1_doi_19_52
+- tuan_1_doi_19_53
+- tuan_1_doi_19_54
+- tuan_1_doi_19_55
+- tuan_1_doi_19_56
+- tuan_1_doi_19_57
+- tuan_1_doi_19_58
+- tuan_1_doi_19_59
+- tuan_1_doi_19_60
+- tuan_1_doi_19_61
+- tuan_1_doi_19_62
+- tuan_1_doi_19_63
+- tuan_1_doi_19_64
+- tuan_1_doi_19_65
+- tuan_1_doi_19_66
+- tuan_1_doi_19_67
+- tuan_1_doi_19_68
+- tuan_1_doi_19_69
+- tuan_1_doi_19_70
+- tuan_1_doi_19_71
+- tuan_1_doi_19_72
+- tuan_1_doi_19_73
+- tuan_1_doi_19_74
+- tuan_1_doi_19_75
+- tuan_1_doi_19_76
+- tuan_1_doi_19_77
+- tuan_1_doi_19_78
+- tuan_1_doi_19_79
+- tuan_1_doi_19_80
+
+responses:
+  utter_tuan_1_doi_19_1:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 37 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024, lực lượng Cảnh sát PCCC và CNCH có trách nhiệm chính; người phát hiện, chủ cơ sở, lực lượng PCCC cơ sở và chuyên ngành có trách nhiệm tham gia bảo vệ hiện trường; UBND cấp xã nơi xảy ra cháy có trách nhiệm huy động lực lượng bảo vệ hiện trường.
+  utter_tuan_1_doi_19_2:
+  - text: |
+      Theo quy định tại Khoản 3, Điều 37 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024, chỉ được thay đổi hiện trường khi có quyết định của người có thẩm quyền khám nghiệm hiện trường hoặc người có thẩm quyền tiến hành điều tra vụ cháy.
+  utter_tuan_1_doi_19_3:
+  - text: |
+      Theo quy định tại Điều 37 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024, mục đích chính là để phục vụ công tác khám nghiệm hiện trường, điều tra nguyên nhân vụ cháy, đánh giá thiệt hại và xác định trách nhiệm của các tổ chức, cá nhân liên quan.
+  utter_tuan_1_doi_19_4:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 37 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024, người chỉ huy chữa cháy, Thủ trưởng cơ quan Cảnh sát điều tra có thẩm quyền hoặc người được giao nhiệm vụ khám nghiệm hiện trường có quyền quyết định.
+  utter_tuan_1_doi_19_5:
+  - text: |
+      Theo quy định tại Điểm d, Khoản 2, Điều 11 Nghị định 105/2025/NĐ-CP, UBND cấp xã có trách nhiệm huy động lực lượng, phương tiện tại chỗ để tham gia bảo vệ hiện trường, giữ gìn trật tự, an toàn khu vực xảy ra cháy cho đến khi lực lượng Cảnh sát PCCC và CNCH có mặt.
+  utter_tuan_1_doi_19_6:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 37 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024, việc khám nghiệm hiện trường phải được tiến hành khách quan, toàn diện, đầy đủ, kịp thời, chính xác; phải có sự tham gia của người chứng kiến và đại diện chính quyền địa phương.
+  utter_tuan_1_doi_19_7:
+  - text: |
+      Theo quy định tại Khoản 4, Điều 37 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024, cơ quan Cảnh sát điều tra chủ trì, phối hợp với cơ quan chuyên môn về PCCC và CNCH và UBND địa phương để thống kê, đánh giá thiệt hại.
+  utter_tuan_1_doi_19_8:
+  - text: |
+      Theo quy định tại Điều 11 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024, hành vi tự ý xâm nhập, làm thay đổi hiện trường vụ cháy là hành vi bị nghiêm cấm.
+  utter_tuan_1_doi_19_9:
+  - text: |
+      Theo quy định tại Điều 37 và Điều 9 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024, chủ cơ sở có nghĩa vụ phối hợp với cơ quan chức năng bảo vệ hiện trường, cung cấp thông tin, tài liệu liên quan; có quyền yêu cầu được thông báo kết quả điều tra nguyên nhân vụ cháy theo quy định.
+  utter_tuan_1_doi_19_10:
+  - text: |
+      Theo quy định tại Khoản 5, Điều 37 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024 và hướng dẫn tại Thông tư 109/2025/TT-BCA, lực lượng Cảnh sát PCCC và CNCH có nhiệm vụ phối hợp với cơ quan điều tra và chính quyền địa phương tổ chức bảo vệ hiện trường; tham gia khám nghiệm hiện trường; hỗ trợ thống kê thiệt hại; hướng dẫn các biện pháp an toàn PCCC sau cháy.
+  utter_tuan_1_doi_19_11:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 38 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024, công tác khắc phục hậu quả bao gồm: tổ chức cứu chữa nạn nhân; thống kê thiệt hại; hỗ trợ ổn định đời sống, sản xuất; dọn dẹp vệ sinh môi trường; xem xét xử lý trách nhiệm và khôi phục hoạt động bình thường.
+  utter_tuan_1_doi_19_12:
+  - text: |
+      Theo quy định tại Điểm a Khoản 2 Điều 38 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024 và Khoản 3 Điều 16 Nghị định 105/2025/NĐ-CP, lực lượng Cảnh sát PCCC và CNCH có trách nhiệm chính; UBND các cấp và cơ sở y tế có trách nhiệm tiếp nhận, cấp cứu, điều trị.
+  utter_tuan_1_doi_19_13:
+  - text: |
+      Theo quy định tại Điểm b Khoản 2 Điều 38 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024, UBND các cấp nơi xảy ra cháy có trách nhiệm chủ trì, phối hợp với các cơ quan, tổ chức liên quan tổ chức thăm hỏi, hỗ trợ.
+  utter_tuan_1_doi_19_14:
+  - text: |
+      Theo quy định tại Điểm đ Khoản 2 Điều 38 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024 và Điều 17 Nghị định 105/2025/NĐ-CP, chủ cơ sở, chủ hộ gia đình nơi xảy ra cháy có trách nhiệm thực hiện; UBND cấp xã có trách nhiệm chỉ đạo, huy động lực lượng hỗ trợ khi cần thiết.
+  utter_tuan_1_doi_19_15:
+  - text: |
+      Theo quy định tại Điểm e Khoản 2 Điều 38 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024, chủ cơ sở, hộ gia đình chủ động khôi phục; các cơ quan nhà nước có thẩm quyền hướng dẫn, tạo điều kiện về thủ tục để sớm ổn định sản xuất, kinh doanh và đời sống.
+  utter_tuan_1_doi_19_16:
+  - text: |
+      Theo quy định tại Khoản 3 Điều 38 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ 2024, kinh phí hỗ trợ khắc phục hậu quả được bảo đảm từ ngân sách nhà nước, quỹ phòng cháy, chữa cháy và các nguồn tài chính hợp pháp khác theo quy định của pháp luật.
+  utter_tuan_1_doi_19_17:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 3 Thông tư 109/2025/TT-BCA, vụ cháy được xác minh, giải quyết theo thủ tục hành chính khi có đủ các điều kiện: vụ cháy đã được dập tắt; không có người chết hoặc bị thương và qua xác định sơ bộ thiệt hại về tài sản dưới 100.000.000 đồng, không có dấu hiệu tội phạm.
+  utter_tuan_1_doi_19_18:
+  - text: |
+      Theo quy định tại Khoản 3, Điều 4 Thông tư 109/2025/TT-BCA, Trưởng phòng Phòng Cảnh sát PCCC và CNCH hoặc Trưởng Công an cấp xã, Trưởng Đồn Công an có thẩm quyền phân công xác minh, giải quyết vụ cháy theo thủ tục hành chính.
+  utter_tuan_1_doi_19_19:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 4 Thông tư 109/2025/TT-BCA, cán bộ được phân công phải có thời gian thực hiện công tác pháp luật từ 01 năm trở lên và đã được tập huấn nghiệp vụ xác minh, giải quyết vụ cháy.
+  utter_tuan_1_doi_19_20:
+  - text: |
+      Theo quy định tại Khoản 3, Điều 7 Thông tư 109/2025/TT-BCA, trong quá trình xác minh, nếu phát hiện vụ cháy có dấu hiệu tội phạm không thuộc thẩm quyền xử lý hành chính thì chuyển vụ việc đến Cơ quan điều tra theo quy định của pháp luật tố tụng hình sự.
+  utter_tuan_1_doi_19_21:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 10 Thông tư 109/2025/TT-BCA, trong thời hạn 03 ngày kể từ khi có căn cứ xác định, cơ quan đang thụ lý phải chuyển vụ việc đến Cơ quan điều tra trong Quân đội nhân dân có thẩm quyền.
+  utter_tuan_1_doi_19_22:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 10 Thông tư 109/2025/TT-BCA, Cơ quan điều tra của Công an nhân dân có trách nhiệm chủ trì xác minh, giải quyết vụ cháy rừng có dấu hiệu tội phạm thuộc thẩm quyền.
+  utter_tuan_1_doi_19_23:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 11 Thông tư 109/2025/TT-BCA, Phòng Cảnh sát PCCC và CNCH thông báo cho Công an cấp xã hoặc Đồn Công an quản lý địa bàn nơi xảy ra cháy để phối hợp thực hiện nhiệm vụ.
+  utter_tuan_1_doi_19_24:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 11 Thông tư 109/2025/TT-BCA, Đội chữa cháy, cứu nạn, cứu hộ khu vực hoặc Đội Cảnh sát PCCC và CNCH trên sông quản lý địa bàn chủ trì, phối hợp thực hiện các nhiệm vụ này.
+  utter_tuan_1_doi_19_25:
+  - text: |
+      Theo quy định tại Điểm a, Khoản 2, Điều 12 Thông tư 109/2025/TT-BCA, nội dung bao gồm xác định số người chết và số người bị thương.
+  utter_tuan_1_doi_19_26:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 12 Thông tư 109/2025/TT-BCA, thành phần gồm: Chỉ huy Đội chữa cháy khu vực, cán bộ Tổ xác minh; đại diện Công an cấp xã hoặc Điều tra viên; đại diện UBND cấp xã; đại diện cơ sở, chủ tài sản; người chứng kiến.
+  utter_tuan_1_doi_19_27:
+  - text: |
+      Theo quy định tại Khoản 5, Điều 12 Thông tư 109/2025/TT-BCA, phải lập Biên bản theo Mẫu số 01 ban hành kèm theo Thông tư này.
+  utter_tuan_1_doi_19_28:
+  - text: |
+      Căn cứ vào kết quả xác định sơ bộ thiệt hại về người, tài sản và dấu hiệu tội phạm theo quy định tại Khoản 4, Điều 12 Thông tư 109/2025/TT-BCA.
+  utter_tuan_1_doi_19_29:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 13 Thông tư 109/2025/TT-BCA, hồ sơ được chuyển cho: Công an cấp xã, Đồn Công an; Phòng Cảnh sát PCCC và CNCH; hoặc Cơ quan Cảnh sát điều tra, tùy theo thẩm quyền xác minh, giải quyết.
+  utter_tuan_1_doi_19_30:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 13 Thông tư 109/2025/TT-BCA, việc chuyển giao, tiếp nhận phải lập biên bản theo Mẫu số 02 ban hành kèm theo Thông tư.
+  utter_tuan_1_doi_19_31:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 16 Thông tư 109/2025/TT-BCA, thời hạn là 15 ngày làm việc kể từ ngày phân công giải quyết.
+  utter_tuan_1_doi_19_32:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 16 Thông tư 109/2025/TT-BCA, thời hạn xác minh, giải quyết không quá 30 ngày làm việc kể từ ngày phân công giải quyết.
+  utter_tuan_1_doi_19_33:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 16 Thông tư 109/2025/TT-BCA, khi hết thời hạn xác minh mà chưa nhận được kết quả giám định, định giá thì chưa ban hành Thông báo kết quả xác minh.
+  utter_tuan_1_doi_19_34:
+  - text: |
+      Theo quy định tại Điểm b, Khoản 1, Điều 15 Thông tư 109/2025/TT-BCA, thời hạn không quá 02 ngày làm việc kể từ khi kết thúc việc tiếp nhận hồ sơ, tài liệu.
+  utter_tuan_1_doi_19_35:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 18 Thông tư 109/2025/TT-BCA, do Điều tra viên chủ trì, phối hợp với lực lượng Kỹ thuật hình sự và cán bộ thuộc Cục Cảnh sát PCCC và CNCH được phân công.
+  utter_tuan_1_doi_19_36:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 18 Thông tư 109/2025/TT-BCA, phải xây dựng kế hoạch khám nghiệm, quyết định thành phần lực lượng tham gia, phân công nhiệm vụ, chuẩn bị phương tiện, thiết bị kỹ thuật.
+  utter_tuan_1_doi_19_37:
+  - text: |
+      Theo quy định tại Điểm b, Khoản 2, Điều 18 Thông tư 109/2025/TT-BCA, phải chụp ảnh hiện trường chung, từng phần và ảnh chi tiết; ảnh đặc tả dấu vết phải đặt thước tỷ lệ; ảnh phải được lập thành Bản ảnh hiện trường.
+  utter_tuan_1_doi_19_38:
+  - text: |
+      Theo quy định tại Khoản 3, Điều 18 Thông tư 109/2025/TT-BCA, bên ngoài các bao gói phải ghi tên vụ việc, loại dấu vết, vị trí, ngày tháng năm thu và có chữ ký của các thành phần tham gia.
+  utter_tuan_1_doi_19_39:
+  - text: |
+      Theo quy định tại Khoản 4, Điều 18 Thông tư 109/2025/TT-BCA, phải ghi thời gian, địa điểm, thành phần tham gia, tình trạng hiện trường, quá trình khám nghiệm, mô tả chi tiết vị trí, đặc điểm dấu vết, đồ vật, phương tiện phát hiện được.
+  utter_tuan_1_doi_19_40:
+  - text: |
+      Theo quy định tại Khoản 6, Điều 18 Thông tư 109/2025/TT-BCA, cán bộ điều tra thụ lý chính phải báo cáo kết quả khám nghiệm hiện trường vụ cháy theo Mẫu số 07.
+  utter_tuan_1_doi_19_41:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 19 Thông tư 109/2025/TT-BCA, cần thu thập hồ sơ quản lý về PCCC và CNCH của Phòng Cảnh sát PCCC và CNCH, cơ quan chuyên môn về xây dựng, UBND cấp xã và hồ sơ PCCC của cơ sở.
+  utter_tuan_1_doi_19_42:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 21 Thông tư 109/2025/TT-BCA, cần làm rõ thông tin vụ cháy, quá trình chữa cháy, những tình tiết trước, trong và sau khi cháy, và đặc biệt là thống kê, ước tính thiệt hại về người, tài sản.
+  utter_tuan_1_doi_19_43:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 21 Thông tư 109/2025/TT-BCA, khi lấy lời khai người làm chứng dưới 18 tuổi phải thực hiện theo quy định của pháp luật về tố tụng hình sự.
+  utter_tuan_1_doi_19_44:
+  - text: |
+      Theo quy định tại Khoản 3, Điều 21 Thông tư 109/2025/TT-BCA, phải yêu cầu người phiên dịch, người dịch thuật theo quy định của pháp luật về tố tụng hình sự.
+  utter_tuan_1_doi_19_45:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 22 Thông tư 109/2025/TT-BCA, chậm nhất là 07 ngày trước khi hết thời hạn giải quyết hoặc khi kết thúc việc kiểm tra, xác minh vụ cháy.
+  utter_tuan_1_doi_19_46:
+  - text: |
+      Theo quy định tại Điểm a, Khoản 1, Điều 23 Thông tư 109/2025/TT-BCA, ra Quyết định khởi tố vụ án hình sự.
+  utter_tuan_1_doi_19_47:
+  - text: |
+      Theo quy định tại Điểm b, Khoản 1, Điều 23 Thông tư 109/2025/TT-BCA, trong thời hạn 24 giờ kể từ khi ra Quyết định.
+  utter_tuan_1_doi_19_48:
+  - text: |
+      Theo quy định tại Điểm a, Khoản 2, Điều 23 Thông tư 109/2025/TT-BCA, ra Quyết định không khởi tố vụ án hình sự và Thông báo kết quả giải quyết nguồn tin về tội phạm.
+  utter_tuan_1_doi_19_49:
+  - text: |
+      Theo quy định tại Điểm c, Khoản 2, Điều 23 Thông tư 109/2025/TT-BCA, thực hiện hoặc báo cáo người có thẩm quyền xử phạt vi phạm hành chính về lĩnh vực PCCC và CNCH.
+  utter_tuan_1_doi_19_50:
+  - text: |
+      Theo quy định tại Điểm a, Khoản 2, Điều 26 Thông tư 109/2025/TT-BCA, trong thời hạn 10 ngày kể từ khi có kết quả giải quyết.
+  utter_tuan_1_doi_19_51:
+  - text: |
+      Theo quy định tại Điểm a, Khoản 5, Điều 26 Thông tư 109/2025/TT-BCA, là vụ cháy không có thiệt hại về người và thiệt hại tài sản dưới 100 triệu đồng hoặc diện tích rừng, đồng, ruộng bị cháy dưới 0,5 ha.
+  utter_tuan_1_doi_19_52:
+  - text: |
+      Theo quy định tại Điểm b, Khoản 5, Điều 26 Thông tư 109/2025/TT-BCA, là vụ cháy gây thương tích với tổng tỷ lệ tổn thương cơ thể dưới 61%; hoặc thiệt hại tài sản từ 100 triệu đến dưới 3 tỷ đồng; hoặc diện tích rừng cháy từ 0,5 ha đến dưới 05 ha.
+  utter_tuan_1_doi_19_53:
+  - text: |
+      Theo quy định tại Điểm c, Khoản 5, Điều 26 Thông tư 109/2025/TT-BCA, khi làm chết từ 01 đến 02 người; gây thương tích nặng; hoặc thiệt hại tài sản từ 3 tỷ đến dưới 10 tỷ đồng; hoặc diện tích rừng cháy từ 05 ha đến dưới 10 ha.
+  utter_tuan_1_doi_19_54:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 27 Thông tư 109/2025/TT-BCA, bao gồm: Quyết định phân công; Biên bản xác định sơ bộ thiệt hại; Biên bản ghi lời khai; Thông báo kết quả xác minh; Quyết định xử phạt VPHC (nếu có) và các tài liệu khác có liên quan.
+  utter_tuan_1_doi_19_55:
+  - text: |
+      Theo quy định tại Khoản 4, Điều 27 Thông tư 109/2025/TT-BCA, việc cung cấp tài liệu thực hiện theo Mẫu số 12 ban hành kèm theo Thông tư.
+  utter_tuan_1_doi_19_56:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 4 Nghị định 105/2025/NĐ-CP, gồm: Phiếu thông tin cơ sở (PC01), Nội quy PCCC, văn bản thẩm duyệt/thẩm định thiết kế, quyết định thành lập đội PCCC cơ sở, phương án chữa cháy, sổ theo dõi phương tiện, biên bản tự kiểm tra, báo cáo kết quả, và các giấy tờ khác.
+  utter_tuan_1_doi_19_57:
+  - text: |
+      Theo quy định tại Khoản 4, Điều 4 Nghị định 105/2025/NĐ-CP, các tài liệu như biên bản tự kiểm tra, báo cáo kết quả, giấy chứng nhận bảo hiểm, thông báo kết quả xác minh vụ cháy và biên bản vi phạm hành chính phải được lưu trữ tối thiểu 05 năm.
+  utter_tuan_1_doi_19_58:
+  - text: |
+      Theo quy định tại Điểm d, Khoản 5, Điều 26 Thông tư 109/2025/TT-BCA, vụ cháy gây thiệt hại tài sản từ 10 tỷ đồng trở lên được xếp là vụ cháy cấp IV (đặc biệt nghiêm trọng).
+  utter_tuan_1_doi_19_59:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 28 Thông tư 109/2025/TT-BCA, Thông tư này có hiệu lực từ ngày 15 tháng 01 năm 2026 và thay thế Thông tư số 88/2024/TT-BCA.
+  utter_tuan_1_doi_19_60:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 28 Thông tư 109/2025/TT-BCA, các vụ cháy này tiếp tục được thực hiện theo Thông tư 88/2024/TT-BCA cho đến khi kết thúc xác minh, giải quyết.
+  utter_tuan_1_doi_19_61:
+  - text: |
+      Theo quy định tại Khoản 3, Điều 28 Thông tư 109/2025/TT-BCA, chậm nhất đến ngày 15 tháng 06 năm 2026.
+  utter_tuan_1_doi_19_62:
+  - text: |
+      Theo quy định tại Điểm a, Khoản 1, Điều 29 Thông tư 109/2025/TT-BCA, Cục Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ chủ trì, phối hợp với Văn phòng Cơ quan CSĐT Bộ Công an có trách nhiệm này.
+  utter_tuan_1_doi_19_63:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 29 Thông tư 109/2025/TT-BCA, có trách nhiệm quyết định phân cấp cho Công an cấp xã, Đồn Công an xác minh, giải quyết vụ cháy và tổ chức tập huấn nghiệp vụ hằng năm.
+  utter_tuan_1_doi_19_64:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 4 Nghị định 106/2025/NĐ-CP, mức phạt tối đa đối với cá nhân là 50.000.000 đồng. Đối với tổ chức có cùng hành vi vi phạm, mức phạt tiền gấp 02 lần mức phạt tiền đối với cá nhân.
+  utter_tuan_1_doi_19_65:
+  - text: |
+      Theo quy định tại Khoản 3, Điều 4 Nghị định 106/2025/NĐ-CP, hộ gia đình, hộ kinh doanh bị áp dụng mức phạt tiền đối với cá nhân vi phạm hành chính.
+  utter_tuan_1_doi_19_66:
+  - text: |
+      Theo quy định tại Điểm a, Khoản 1, Điều 14 Thông tư 109/2025/TT-BCA, việc phân công được thực hiện theo Mẫu số 08 và Mẫu số 09 ban hành kèm theo Thông tư.
+  utter_tuan_1_doi_19_67:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 14 và Khoản 4, Điều 15 Thông tư 109/2025/TT-BCA, Trưởng phòng (hoặc Phó phòng được ủy quyền) hoặc Trưởng Công an cấp xã, Trưởng Đồn Công an có thẩm quyền đề nghị cơ quan có thẩm quyền tiến hành giám định, định giá tài sản.
+  utter_tuan_1_doi_19_68:
+  - text: |
+      Theo quy định tại Khoản 1, Điều 20 Thông tư 109/2025/TT-BCA, Cơ quan CS PCCC và CNCH có văn bản đề nghị (Mẫu số 10) gửi Cơ quan CS Điều tra cùng cấp. Cơ quan CS Điều tra có trách nhiệm kiểm tra, nếu đủ điều kiện thì ra Quyết định trưng cầu giám định.
+  utter_tuan_1_doi_19_69:
+  - text: |
+      Theo quy định tại Khoản 5, Điều 20 Thông tư 109/2025/TT-BCA, trong thời hạn 24 giờ kể từ khi ban hành văn bản đề nghị.
+  utter_tuan_1_doi_19_70:
+  - text: |
+      Theo quy định tại Khoản 7, Điều 20 Thông tư 109/2025/TT-BCA, trong thời hạn 24 giờ kể từ khi nhận được Kết luận giám định.
+  utter_tuan_1_doi_19_71:
+  - text: |
+      Theo quy định tại Khoản 3, Điều 24 Thông tư 109/2025/TT-BCA, Điều tra viên thụ lý chính phải xây dựng Kế hoạch kiểm tra, xác minh vụ cháy theo Mẫu số 06.
+  utter_tuan_1_doi_19_72:
+  - text: |
+      Theo quy định tại Điều 25 Thông tư 109/2025/TT-BCA, đối với vụ cháy không có dấu hiệu tội phạm nhưng có dấu hiệu vi phạm hành chính về PCCC và CNCH.
+  utter_tuan_1_doi_19_73:
+  - text: |
+      Theo quy định tại Khoản 3, Điều 26 Thông tư 109/2025/TT-BCA, cơ quan thụ lý hồ sơ có trách nhiệm báo cáo cấp trên trực tiếp để xin ý kiến chỉ đạo.
+  utter_tuan_1_doi_19_74:
+  - text: |
+      Theo quy định tại Điểm a, Khoản 4, Điều 26 Thông tư 109/2025/TT-BCA, thực hiện báo cáo hàng quý theo Mẫu số 14, 15, 16 và báo cáo định kỳ 06 tháng, 01 năm.
+  utter_tuan_1_doi_19_75:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 27 Thông tư 109/2025/TT-BCA, gồm: Quyết định phân công, Kế hoạch xác minh, Biên bản khám nghiệm hiện trường, Biên bản ghi lời khai, Báo cáo kết thúc, Quyết định khởi tố/không khởi tố, Kết luận giám định và các tài liệu liên quan.
+  utter_tuan_1_doi_19_76:
+  - text: |
+      Theo quy định tại Điểm i, Khoản 2, Điều 27 Thông tư 109/2025/TT-BCA, các tài liệu về thỏa thuận bồi thường thiệt hại được lưu trong hồ sơ.
+  utter_tuan_1_doi_19_77:
+  - text: |
+      Theo quy định tại Khoản 3, Điều 27 Thông tư 109/2025/TT-BCA, được lập, đăng ký, quản lý, sử dụng theo quy định về công tác nghiệp vụ và công tác hồ sơ nghiệp vụ Công an nhân dân.
+  utter_tuan_1_doi_19_78:
+  - text: |
+      Theo quy định tại Khoản 2, Điều 8 Thông tư 109/2025/TT-BCA, Cục chủ trì xác minh, giải quyết vụ cháy có dấu hiệu tội phạm thuộc thẩm quyền của Phòng theo phân công của Bộ trưởng
+  utter_tuan_1_doi_19_79:
+  - text: |
+      Theo quy định tại Điểm a, Khoản 1, Điều 9 Thông tư 109/2025/TT-BCA, chủ trì xác minh, giải quyết vụ cháy có dấu hiệu tội phạm thuộc thẩm quyền, trừ các vụ thuộc thẩm quyền của cơ quan khác.
+  utter_tuan_1_doi_19_80:
+  - text: |
+      Theo quy định tại Khoản 3, Điều 9 Thông tư 109/2025/TT-BCA, có trách nhiệm tham gia khám nghiệm hiện trường và tiến hành giám định khi có trưng cầu.

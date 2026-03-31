@@ -1,0 +1,966 @@
+version: "3.1"
+
+nlu:
+- intent: tuan_1_doi_10_1
+  examples: |
+    - Hồ sơ về phòng cháy, chữa cháy, cứu nạn, cứu hộ cần lưu tài liệu nào về bảo hiểm cháy nổ?
+    - Trong hồ sơ PCCC và CNCH phải lưu những giấy tờ gì liên quan đến bảo hiểm cháy nổ?
+    - Cho hỏi hồ sơ quản lý PCCC cần có tài liệu bảo hiểm cháy nổ không?
+    - Xin hỏi khi lập hồ sơ PCCC thì phần bảo hiểm cháy nổ cần lưu những gì?
+    - Cơ sở tôi cần lưu loại tài liệu bảo hiểm cháy nổ nào trong hồ sơ PCCC?
+    - Hồ sơ PCCC cần giấy tờ bảo hiểm cháy nổ gì?
+    - Tài liệu bảo hiểm cháy nổ nào phải có trong hồ sơ PCCC?
+    - Vậy hồ sơ PCCC cần bao gồm những loại giấy tờ bảo hiểm cháy nổ nào?
+    - Còn phần bảo hiểm cháy nổ thì hồ sơ PCCC phải lưu tài liệu gì?
+    - Thế thì tài liệu về bảo hiểm cháy nổ có bắt buộc trong hồ sơ PCCC không?
+    - ho so pccc can luu tai lieu bao hiem chay no nao
+    - trong ho so phong chay chua chay can co tai lieu bao hiem chay no gi
+    - tai lieu bao hiem chay no can luu trong ho so pccc
+    - ho so cuu nan cuu ho can co giay to bao hiem chay no khong
+    - can luu loai tai lieu bao hiem chay no nao trong ho so pccc
+    - Tôi không biết hồ sơ PCCC có cần lưu giấy tờ bảo hiểm cháy nổ không?
+    - Lỡ hồ sơ PCCC thiếu tài liệu bảo hiểm cháy nổ thì có bị xử phạt không?
+    - Đơn vị tôi đang lập hồ sơ PCCC, cần lưu tài liệu bảo hiểm cháy nổ nào?
+    - Theo quy định, hồ sơ PCCC và CNCH phải lưu những tài liệu gì về bảo hiểm cháy nổ?
+    - Hồ sơ quản lý PCCC cần có những giấy tờ bảo hiểm cháy, nổ nào theo luật?
+    - Hồ sơ về phòng cháy chữa cháy cần lưu tài liệu bảo hỉem cháy nổ gì?
+    - Cần lưu tài liệu gì về bảo hiểm chái nổ trong hồ sơ PCCC?
+
+- intent: tuan_1_doi_10_2
+  examples: |
+    - Căn cứ tại đâu để biết cơ sở thuộc diện phải mua bảo hiểm cháy nổ bắt buộc?
+    - Dựa vào đâu để xác định cơ sở có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cho hỏi căn cứ pháp lý nào để xác định cơ sở thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi theo quy định nào thì biết cơ sở phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở tôi muốn biết dựa vào văn bản nào để xác định có thuộc diện mua bảo hiểm cháy nổ không?
+    - Căn cứ pháp lý xác định cơ sở phải mua bảo hiểm cháy nổ bắt buộc?
+    - Văn bản nào quy định cơ sở phải mua bảo hiểm cháy nổ bắt buộc?
+    - Vậy căn cứ vào đâu để biết mình có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Còn nếu không biết cơ sở mình có thuộc diện mua bảo hiểm bắt buộc không thì căn cứ vào đâu?
+    - Thế thì tra vào văn bản nào để biết cơ sở thuộc diện bảo hiểm cháy nổ bắt buộc?
+    - can cu vao dau de biet co so phai mua bao hiem chay no bat buoc
+    - dua vao dau xac dinh co so thuoc dien mua bao hiem chay no bat buoc
+    - van ban nao quy dinh co so phai mua bao hiem chay no bat buoc
+    - can cu phap ly nao de xac dinh co so phai mua bao hiem chay no
+    - biet o dau co so co phai mua bao hiem chay no bat buoc khong
+    - Tôi không biết căn cứ vào đâu để xem cơ sở có phải mua bảo hiểm cháy nổ không?
+    - Lỡ không biết cơ sở có thuộc diện bắt buộc mua bảo hiểm cháy nổ thì tìm ở đâu?
+    - Theo pháp luật, dựa vào văn bản nào để xác định cơ sở phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định ở đâu về danh sách cơ sở phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Đơn vị tôi muốn tra cứu xem có thuộc diện mua bảo hiểm cháy nổ bắt buộc không, căn cứ vào đâu?
+    - Căn cứ tại đâu để biết cơ sở thuộc diện phải mua bỏa hiểm cháy nổ bắt buộc?
+    - Dựa vào đâu để biết cơ sở có phải mua bảo hiểm chái nổ bắt buộc không?
+
+- intent: tuan_1_doi_10_3
+  examples: |
+    - Mức trích nộp từ doanh nghiệp bảo hiểm triển khai bảo hiểm cháy, nổ bắt buộc trong năm tài chính là bao nhiêu?
+    - Doanh nghiệp bảo hiểm phải trích bao nhiêu phần trăm từ bảo hiểm cháy nổ bắt buộc trong năm tài chính?
+    - Cho hỏi mức trích nộp của doanh nghiệp bảo hiểm khi triển khai bảo hiểm cháy nổ bắt buộc là bao nhiêu?
+    - Xin hỏi theo quy định thì doanh nghiệp bảo hiểm phải nộp bao nhiêu từ doanh thu bảo hiểm cháy nổ bắt buộc?
+    - Tỷ lệ trích nộp của doanh nghiệp bảo hiểm cho bảo hiểm cháy nổ bắt buộc là bao nhiêu?
+    - Trích nộp bảo hiểm cháy nổ bắt buộc bao nhiêu phần trăm?
+    - Mức nộp của doanh nghiệp bảo hiểm từ bảo hiểm cháy nổ bắt buộc?
+    - Vậy doanh nghiệp bảo hiểm phải trích nộp bao nhiêu từ bảo hiểm cháy nổ bắt buộc trong một năm?
+    - Còn mức trích nộp từ bảo hiểm cháy nổ bắt buộc có thay đổi theo từng năm không?
+    - Thế thì tỷ lệ trích nộp cho hoạt động PCCC từ bảo hiểm cháy nổ là bao nhiêu?
+    - muc trich nop tu doanh nghiep bao hiem chay no bat buoc trong nam tai chinh
+    - doanh nghiep bao hiem phai trich nop bao nhieu tu bao hiem chay no bat buoc
+    - ty le trich nop bao hiem chay no bat buoc la bao nhieu
+    - muc nop cua doanh nghiep bao hiem cho bao hiem chay no bat buoc
+    - trich nop bao hiem chay no bat buoc trong nam tai chinh la bao nhieu phan tram
+    - Tôi muốn biết doanh nghiệp bảo hiểm phải trích nộp bao nhiêu phần trăm từ bảo hiểm cháy nổ bắt buộc?
+    - Lỡ doanh nghiệp bảo hiểm không trích nộp đủ từ bảo hiểm cháy nổ bắt buộc thì sao?
+    - Theo quy định, mức trích nộp từ doanh nghiệp bảo hiểm triển khai bảo hiểm cháy nổ bắt buộc là bao nhiêu?
+    - Pháp luật quy định tỷ lệ trích nộp từ bảo hiểm cháy nổ bắt buộc của doanh nghiệp bảo hiểm là bao nhiêu?
+    - Mức trích nộp từ doanh nghiệp bảo hiểm chái nổ bắt buộc trong năm tài chính là bao nhiêu?
+    - Doanh nghiệp bảo hiểm trích nộp bao nhiêu từ bảo hiểm cháy, nổ bắt buộc mỗi năm tài chính?
+
+- intent: tuan_1_doi_10_4
+  examples: |
+    - Nguồn thu từ bảo hiểm cháy, nổ bắt buộc được sử dụng cho hoạt động gì?
+    - Tiền thu từ bảo hiểm cháy nổ bắt buộc được dùng vào mục đích gì?
+    - Cho hỏi nguồn thu bảo hiểm cháy nổ bắt buộc được chi cho những hoạt động nào?
+    - Xin hỏi theo quy định thì tiền từ bảo hiểm cháy nổ bắt buộc được sử dụng như thế nào?
+    - Nguồn thu bảo hiểm cháy nổ bắt buộc được phân bổ cho hoạt động gì theo pháp luật?
+    - Dùng tiền bảo hiểm cháy nổ bắt buộc để làm gì?
+    - Nguồn thu bảo hiểm cháy nổ bắt buộc chi cho hoạt động nào?
+    - Vậy tiền thu từ bảo hiểm cháy nổ bắt buộc được sử dụng vào những việc gì cụ thể?
+    - Còn nguồn thu từ bảo hiểm cháy nổ bắt buộc có được dùng cho PCCC không?
+    - Thế thì tiền từ bảo hiểm cháy nổ bắt buộc ngoài PCCC còn dùng cho hoạt động nào khác?
+    - nguon thu tu bao hiem chay no bat buoc duoc su dung cho hoat dong gi
+    - tien thu bao hiem chay no bat buoc dung vao muc dich gi
+    - tien tu bao hiem chay no bat buoc chi cho hoat dong nao
+    - nguon thu bao hiem chay no bat buoc su dung the nao
+    - muc dich su dung nguon thu bao hiem chay no bat buoc
+    - Tôi muốn biết tiền thu từ bảo hiểm cháy nổ bắt buộc được dùng cho những hoạt động gì?
+    - Lỡ nguồn thu từ bảo hiểm cháy nổ bắt buộc không được sử dụng đúng mục đích thì xử lý thế nào?
+    - Theo quy định, nguồn thu từ bảo hiểm cháy nổ bắt buộc được sử dụng cho hoạt động gì?
+    - Pháp luật có quy định cụ thể tiền bảo hiểm cháy nổ bắt buộc dùng cho mục đích gì không?
+    - Nguồn thu từ bảo hiểm chái nổ bắt buộc được sử dụng cho hoạt động gì?
+    - Tiền thu từ bảo hiểm cháy, nổ bắt buộc có được dùng cho hoạt động CNCH không?
+
+- intent: tuan_1_doi_10_5
+  examples: |
+    - Mức phí bảo hiểm và mức khấu trừ bảo hiểm cháy, nổ bắt buộc quy định tại đâu?
+    - Quy định về mức phí và mức khấu trừ bảo hiểm cháy nổ bắt buộc nằm ở văn bản nào?
+    - Cho hỏi mức phí bảo hiểm cháy nổ bắt buộc và mức khấu trừ được quy định tại đâu?
+    - Xin hỏi tra cứu mức phí và khấu trừ bảo hiểm cháy nổ bắt buộc ở văn bản nào?
+    - Tôi cần biết mức phí bảo hiểm cháy nổ bắt buộc và mức khấu trừ căn cứ vào đâu?
+    - Phí bảo hiểm cháy nổ bắt buộc quy định ở đâu?
+    - Mức khấu trừ bảo hiểm cháy nổ bắt buộc tra ở đâu?
+    - Vậy mức phí và khấu trừ bảo hiểm cháy nổ bắt buộc được quy định ở văn bản nào?
+    - Còn mức khấu trừ bảo hiểm cháy nổ bắt buộc có thay đổi so với quy định cũ không?
+    - Thế thì mức phí bảo hiểm cháy nổ bắt buộc hiện nay được quy định tại đâu?
+    - muc phi bao hiem chay no bat buoc quy dinh tai dau
+    - muc khau tru bao hiem chay no bat buoc o van ban nao
+    - phi bao hiem va khau tru bao hiem chay no bat buoc quy dinh o dau
+    - tra cuu muc phi bao hiem chay no bat buoc o dau
+    - van ban quy dinh muc phi va khau tru bao hiem chay no bat buoc
+    - Tôi không biết mức phí bảo hiểm cháy nổ bắt buộc và mức khấu trừ quy định ở đâu?
+    - Lỡ mua bảo hiểm cháy nổ bắt buộc không đúng mức phí thì có bị phạt không?
+    - Theo quy định, mức phí và mức khấu trừ bảo hiểm cháy nổ bắt buộc được quy định tại đâu?
+    - Pháp luật quy định mức phí bảo hiểm và mức khấu trừ bảo hiểm cháy nổ bắt buộc ở đâu?
+    - Mức phí bảo hiểm và mức khấu trừ bảo hiểm chái nổ bắt buộc quy định tại đâu?
+    - Mức phếp bảo hiểm cháy nổ bắt buộc và mức khấu trừ được quy định tại đâu?
+
+- intent: tuan_1_doi_10_6
+  examples: |
+    - Mua bảo hiểm cháy, nổ bắt buộc không đúng mức phí bảo hiểm cháy, nổ bắt buộc có sao không?
+    - Nếu mua bảo hiểm cháy nổ bắt buộc với mức phí sai quy định thì có bị xử phạt không?
+    - Cho hỏi mua bảo hiểm cháy nổ bắt buộc không đúng mức phí thì bị gì?
+    - Xin hỏi nếu đóng phí bảo hiểm cháy nổ bắt buộc không đúng mức thì có vi phạm không?
+    - Cơ sở tôi mua bảo hiểm cháy nổ bắt buộc không đúng mức phí thì có hậu quả gì không?
+    - Phí bảo hiểm cháy nổ không đúng quy định thì bị phạt gì?
+    - Mua bảo hiểm cháy nổ sai mức phí có bị xử lý không?
+    - Vậy nếu mua bảo hiểm cháy nổ bắt buộc không đúng mức phí thì xử phạt thế nào?
+    - Còn nếu doanh nghiệp bảo hiểm bán không đúng mức phí cháy nổ bắt buộc thì sao?
+    - Thế thì mua bảo hiểm cháy nổ bắt buộc sai mức phí thì hậu quả pháp lý là gì?
+    - mua bao hiem chay no bat buoc khong dung muc phi thi co bi phat khong
+    - dong phi bao hiem chay no bat buoc sai quy dinh thi bi xu ly gi
+    - mua bao hiem chay no sai muc phi co vi pham khong
+    - phi bao hiem chay no bat buoc khong dung muc thi bi gi
+    - xu phat mua bao hiem chay no khong dung muc phi
+    - Tôi không biết mua bảo hiểm cháy nổ bắt buộc không đúng mức phí có vi phạm pháp luật không?
+    - Lỡ mua bảo hiểm cháy nổ bắt buộc không đúng mức phí quy định thì bị xử lý thế nào?
+    - Theo quy định, mua bảo hiểm cháy nổ bắt buộc không đúng mức phí có bị xử phạt không?
+    - Pháp luật có quy định xử phạt khi mua bảo hiểm cháy nổ bắt buộc sai mức phí không?
+    - Mua bảo hiểm chái nổ bắt buộc không đúng mức phí thì có sao không?
+    - Mua bảo hiểm cháy nổ bắt buộc không đúng mức phếp thì bị xử lý thế nào?
+
+- intent: tuan_1_doi_10_7
+  examples: |
+    - Không mua bảo hiểm cháy nổ bắt buộc thì mức phạt là bao nhiêu?
+    - Cơ sở không mua bảo hiểm cháy nổ bắt buộc bị phạt bao nhiêu tiền?
+    - Cho hỏi không mua bảo hiểm cháy nổ bắt buộc thì bị xử phạt như thế nào?
+    - Xin hỏi mức phạt cho hành vi không mua bảo hiểm cháy nổ bắt buộc là bao nhiêu?
+    - Nếu cơ sở tôi không mua bảo hiểm cháy nổ bắt buộc thì bị phạt bao nhiêu?
+    - Không có bảo hiểm cháy nổ bắt buộc thì phạt bao nhiêu?
+    - Phạt bao nhiêu nếu không mua bảo hiểm cháy nổ?
+    - Vậy không mua bảo hiểm cháy nổ bắt buộc thì bị xử phạt bao nhiêu?
+    - Còn nếu cơ sở vi phạm nhiều lần không mua bảo hiểm cháy nổ thì mức phạt có tăng không?
+    - Thế thì hành vi không mua bảo hiểm cháy nổ bắt buộc bị xử phạt ở mức nào?
+    - khong mua bao hiem chay no bat buoc thi bi phat bao nhieu
+    - muc phat khong mua bao hiem chay no bat buoc la bao nhieu
+    - xu phat co so khong co bao hiem chay no bat buoc
+    - khong mua bao hiem chay no thi bi xu ly the nao
+    - phat tien khong mua bao hiem chay no bat buoc
+    - Tôi không biết cơ sở không mua bảo hiểm cháy nổ bắt buộc thì bị phạt bao nhiêu?
+    - Lỡ không mua bảo hiểm cháy nổ bắt buộc thì bị xử phạt như thế nào?
+    - Theo quy định, không mua bảo hiểm cháy nổ bắt buộc thì mức phạt là bao nhiêu?
+    - Pháp luật quy định mức phạt bao nhiêu khi không mua bảo hiểm cháy nổ bắt buộc?
+    - Không mua bảo hiểm chái nổ bắt buộc thì mức phạt là bao nhiêu?
+    - Không mua bảo hiểm cháy nổ bắt buộc thì bị phạt thế lào?
+
+- intent: tuan_1_doi_10_8
+  examples: |
+    - Không mua bảo hiểm cháy, nổ bắt buộc đối với cơ sở có nguy hiểm về cháy, nổ thuộc nhóm 1 thì phạt bao nhiêu?
+    - Cơ sở nguy hiểm cháy nổ nhóm 1 không mua bảo hiểm cháy nổ bắt buộc bị phạt bao nhiêu?
+    - Cho hỏi mức phạt khi cơ sở nhóm 1 không mua bảo hiểm cháy nổ bắt buộc là bao nhiêu?
+    - Xin hỏi cơ sở có nguy hiểm cháy nổ nhóm 1 không có bảo hiểm cháy nổ bắt buộc thì bị xử phạt thế nào?
+    - Nếu cơ sở thuộc nhóm nguy hiểm cháy nổ 1 mà không mua bảo hiểm cháy nổ bắt buộc thì phạt bao nhiêu?
+    - Cơ sở nhóm 1 không mua bảo hiểm cháy nổ bắt buộc thì phạt bao nhiêu?
+    - Phạt bao nhiêu nếu cơ sở nguy hiểm nhóm 1 không có bảo hiểm cháy nổ?
+    - Vậy cơ sở nguy hiểm cháy nổ nhóm 1 không mua bảo hiểm bắt buộc thì bị phạt bao nhiêu?
+    - Còn cơ sở nhóm 1 thiếu bảo hiểm cháy nổ bắt buộc thì ngoài phạt tiền còn bị xử lý gì không?
+    - Thế thì mức phạt cho cơ sở nhóm 1 không mua bảo hiểm cháy nổ bắt buộc là bao nhiêu?
+    - co so nhom 1 khong mua bao hiem chay no bat buoc bi phat bao nhieu
+    - muc phat co so nguy hiem chay no nhom 1 khong co bao hiem bat buoc
+    - khong mua bao hiem chay no bat buoc co so nhom 1 thi xu phat the nao
+    - phat tien co so nguy hiem nhom 1 thieu bao hiem chay no bat buoc
+    - co so co nguy hiem ve chay no nhom 1 khong mua bao hiem bi phat gi
+    - Tôi không biết cơ sở nguy hiểm cháy nổ nhóm 1 không mua bảo hiểm bắt buộc bị phạt bao nhiêu?
+    - Lỡ cơ sở nguy hiểm nhóm 1 không mua bảo hiểm cháy nổ bắt buộc thì hậu quả pháp lý là gì?
+    - Theo quy định, cơ sở có nguy hiểm cháy nổ nhóm 1 không mua bảo hiểm bắt buộc phạt bao nhiêu?
+    - Pháp luật quy định mức phạt bao nhiêu với cơ sở nhóm 1 không có bảo hiểm cháy nổ bắt buộc?
+    - Không mua bảo hiểm chái nổ bắt buộc đối với cơ sở nguy hiểm nhóm 1 thì phạt bao nhiêu?
+    - Cơ sở nguy hiểm cháy nổ nhóm 1 không mua bảo hiểm cháy nổ bắt buộc bị phạt bao nhiêu tiền?
+
+- intent: tuan_1_doi_10_9
+  examples: |
+    - Không nộp tiền được trích cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ từ bảo hiểm cháy, nổ bắt buộc theo quy định thì xử phạt bao nhiêu?
+    - Doanh nghiệp bảo hiểm không nộp tiền trích từ bảo hiểm cháy nổ bắt buộc cho PCCC thì bị phạt bao nhiêu?
+    - Cho hỏi không nộp tiền trích từ bảo hiểm cháy nổ bắt buộc cho hoạt động PCCC và CNCH thì bị xử phạt thế nào?
+    - Xin hỏi mức phạt khi không nộp tiền trích từ bảo hiểm cháy nổ cho hoạt động phòng cháy chữa cháy là bao nhiêu?
+    - Nếu không nộp tiền trích từ bảo hiểm cháy nổ bắt buộc cho PCCC và CNCH thì bị phạt bao nhiêu?
+    - Không nộp tiền trích bảo hiểm cháy nổ cho PCCC thì phạt bao nhiêu?
+    - Phạt bao nhiêu nếu không nộp tiền trích từ bảo hiểm cháy nổ bắt buộc?
+    - Vậy không nộp tiền trích từ bảo hiểm cháy nổ bắt buộc cho hoạt động PCCC thì xử phạt thế nào?
+    - Còn nếu nộp chậm tiền trích từ bảo hiểm cháy nổ bắt buộc thì bị xử lý thế nào?
+    - Thế thì mức phạt khi doanh nghiệp không nộp tiền trích cho PCCC từ bảo hiểm cháy nổ là bao nhiêu?
+    - khong nop tien trich tu bao hiem chay no bat buoc cho pccc thi bi phat bao nhieu
+    - muc phat khong nop tien trich bao hiem chay no bat buoc cho hoat dong pccc
+    - khong nop tien trich cho pccc cnch tu bao hiem chay no thi xu phat the nao
+    - xu phat khong nop tien trich bao hiem chay no cho phong chay chua chay
+    - doanh nghiep bao hiem khong nop tien trich cho pccc bi phat bao nhieu
+    - Tôi không biết không nộp tiền trích từ bảo hiểm cháy nổ bắt buộc cho PCCC thì bị phạt bao nhiêu?
+    - Lỡ quên không nộp tiền trích từ bảo hiểm cháy nổ bắt buộc cho hoạt động PCCC thì xử lý thế nào?
+    - Theo quy định, không nộp tiền trích từ bảo hiểm cháy nổ bắt buộc cho PCCC thì bị phạt bao nhiêu?
+    - Pháp luật quy định mức phạt bao nhiêu khi không nộp tiền trích từ bảo hiểm cháy nổ bắt buộc cho PCCC và CNCH?
+    - Không nộp tiền trích cho hoạt động phòng chái chữa cháy từ bảo hiểm cháy nổ bắt buộc thì xử phạt bao nhiêu?
+    - Không nộp tiền trích từ bảo hiểm cháy nổ bắt buộc cho CNCH theo quy định thì bị phạt thế nào?
+
+- intent: tuan_1_doi_10_10
+  examples: |
+    - Nhà chung cư cao từ 6 tầng có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Chung cư 6 tầng trở lên có bắt buộc mua bảo hiểm cháy nổ không?
+    - Cho hỏi nhà chung cư từ 6 tầng có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Xin hỏi chung cư cao từ 6 tầng thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Tòa nhà chung cư của tôi cao 6 tầng thì có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Chung cư 6 tầng có phải mua bảo hiểm cháy nổ không?
+    - Nhà chung cư cao bao nhiêu tầng phải mua bảo hiểm cháy nổ bắt buộc?
+    - Vậy chung cư từ 6 tầng có bắt buộc phải mua bảo hiểm cháy nổ không?
+    - Còn chung cư dưới 6 tầng thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì nhà chung cư mấy tầng mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - nha chung cu cao tu 6 tang co phai mua bao hiem chay no bat buoc khong
+    - chung cu 6 tang tro len co bat buoc mua bao hiem chay no khong
+    - chung cu may tang phai mua bao hiem chay no bat buoc
+    - nha chung cu thuoc dien mua bao hiem chay no bat buoc o quy mo nao
+    - chung cu 6 tang co thuoc dien mua bao hiem chay no bat buoc khong
+    - Tôi không biết chung cư 6 tầng có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Lỡ chung cư cao 6 tầng không mua bảo hiểm cháy nổ bắt buộc thì có vi phạm không?
+    - Theo quy định, nhà chung cư cao từ 6 tầng có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Pháp luật có quy định nhà chung cư cao từ 6 tầng phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà chung cư cao từ 6 tầng có phải mua bảo hiểm chái nổ bắt buộc không?
+    - Nhà chung cư từ 6 tầng có phải mua bảo hiểm cháy nổ bắc buộc không?
+
+- intent: tuan_1_doi_10_11
+  examples: |
+    - Nhà trẻ 40 cháu có diện tích 400 m2 có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở nhà trẻ 40 trẻ em và diện tích 400 m2 có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Cho hỏi nhà trẻ quy mô 40 cháu, diện tích 400 m2 có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Xin hỏi nhà trẻ 40 cháu với diện tích 400 m2 có bắt buộc mua bảo hiểm cháy nổ không?
+    - Nhà trẻ của tôi có 40 cháu và diện tích 400 m2 thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà trẻ 40 cháu 400 m2 có phải mua bảo hiểm cháy nổ không?
+    - Nhà trẻ quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Vậy nhà trẻ 40 cháu và 400 m2 có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Còn nhà trẻ dưới 40 cháu hoặc diện tích nhỏ hơn 400 m2 thì có phải mua bảo hiểm cháy nổ không?
+    - Thế thì nhà trẻ phải đạt quy mô bao nhiêu thì mới bắt buộc mua bảo hiểm cháy nổ?
+    - nha tre 40 chau dien tich 400 m2 co phai mua bao hiem chay no bat buoc khong
+    - co so nha tre 40 tre em 400 m2 co thuoc dien mua bao hiem chay no bat buoc khong
+    - nha tre quy mo the nao phai mua bao hiem chay no bat buoc
+    - nha tre 40 chau va 400 m2 co bat buoc mua bao hiem chay no khong
+    - quy mo nha tre bat buoc mua bao hiem chay no la bao nhieu
+    - Tôi không biết nhà trẻ 40 cháu với diện tích 400 m2 có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Lỡ nhà trẻ 40 cháu không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, nhà trẻ 40 cháu có diện tích 400 m2 có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Pháp luật có quy định nhà trẻ quy mô 40 cháu, 400 m2 phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà trẻ 40 cháu có diện tích 400 m2 có phải mua bảo hiểm chái nổ bắt buộc không?
+    - Nhà trẻ 40 cháu 400 m2 có phải mua bảo hiểm cháy nổ bắc buộc không?
+
+- intent: tuan_1_doi_10_12
+  examples: |
+    - Bệnh viện có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở y tế bệnh viện có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Cho hỏi bệnh viện có bắt buộc phải mua bảo hiểm cháy nổ không?
+    - Xin hỏi theo quy định bệnh viện có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Bệnh viện của tôi có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Bệnh viện phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở y tế có bắt buộc mua bảo hiểm cháy nổ không?
+    - Vậy bệnh viện có thuộc diện mua bảo hiểm cháy nổ bắt buộc theo quy định không?
+    - Còn phòng khám tư nhân thì có phải mua bảo hiểm cháy nổ bắt buộc như bệnh viện không?
+    - Thế thì bệnh viện quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - benh vien co phai mua bao hiem chay no bat buoc khong
+    - co so y te benh vien co thuoc dien mua bao hiem chay no bat buoc khong
+    - benh vien co bat buoc mua bao hiem chay no khong
+    - quy dinh benh vien phai mua bao hiem chay no bat buoc
+    - benh vien thuoc dien mua bao hiem chay no bat buoc khong
+    - Tôi không biết bệnh viện có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Lỡ bệnh viện không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, bệnh viện có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Pháp luật có quy định bệnh viện phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Bệnh viện có phải mua bảo hiểm chái nổ bắt buộc không?
+    - Bệnh viện có phải mua bảo hiểm cháy nổ bắc buộc không?
+
+- intent: tuan_1_doi_10_13
+  examples: |
+    - Sân vận động quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Sân vận động có bao nhiêu chỗ ngồi thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi sân vận động quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi sân vận động phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Sân vận động của tôi có bao nhiêu chỗ ngồi thì có phải mua bảo hiểm cháy nổ bắt buộc?
+    - Sân vận động mấy chỗ phải mua bảo hiểm cháy nổ?
+    - Quy mô sân vận động phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy sân vận động quy mô bao nhiêu chỗ mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn sân vận động nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì quy định về quy mô sân vận động phải mua bảo hiểm cháy nổ bắt buộc là gì?
+    - san van dong quy mo the nao phai mua bao hiem chay no bat buoc
+    - san van dong bao nhieu cho ngoi phai mua bao hiem chay no bat buoc
+    - quy mo san van dong bat buoc mua bao hiem chay no
+    - san van dong thuoc dien mua bao hiem chay no bat buoc o quy mo nao
+    - san van dong may cho phai mua bao hiem chay no bat buoc
+    - Tôi không biết sân vận động quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ sân vận động không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, sân vận động quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định sân vận động quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Sân vận động quy mô như thế nào phải mua bảo hiểm chái nổ bắt buộc?
+    - Sân vận động quy mô như thế nào phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_14
+  examples: |
+    - Rạp chiếu phim có phải mua bảo hiểm cháy, nổ bắt buộc không?
+    - Cơ sở rạp chiếu phim có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Cho hỏi rạp chiếu phim có bắt buộc mua bảo hiểm cháy nổ không?
+    - Xin hỏi theo quy định rạp chiếu phim có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Rạp chiếu phim của tôi có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Rạp phim có phải mua bảo hiểm cháy nổ không?
+    - Rạp chiếu phim có bắt buộc mua bảo hiểm cháy nổ không?
+    - Vậy rạp chiếu phim có thuộc diện mua bảo hiểm cháy nổ bắt buộc theo quy định không?
+    - Còn rạp chiếu phim quy mô nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì rạp chiếu phim quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - rap chieu phim co phai mua bao hiem chay no bat buoc khong
+    - rap phim co thuoc dien mua bao hiem chay no bat buoc khong
+    - rap chieu phim co bat buoc mua bao hiem chay no khong
+    - quy dinh rap chieu phim phai mua bao hiem chay no bat buoc
+    - rap phim quy mo the nao phai mua bao hiem chay no bat buoc
+    - Tôi không biết rạp chiếu phim có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Lỡ rạp chiếu phim không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, rạp chiếu phim có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Pháp luật có quy định rạp chiếu phim phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Rạp chiếu phim có phải mua bảo hiểm chái nổ bắt buộc không?
+    - Rạp chiếu phim có phải mua bảo hiểm cháy nổ bắc buộc không?
+
+- intent: tuan_1_doi_10_15
+  examples: |
+    - Chợ quy mô như thế nào phải mua bảo hiểm cháy, nổ bắt buộc?
+    - Chợ hạng mấy thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi chợ quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi theo quy định chợ phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Chợ của tôi quy mô như thế nào thì có phải mua bảo hiểm cháy nổ bắt buộc?
+    - Chợ hạng mấy phải mua bảo hiểm cháy nổ?
+    - Quy mô chợ phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy chợ quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn chợ nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì quy định về chợ phải mua bảo hiểm cháy nổ bắt buộc là gì?
+    - cho quy mo the nao phai mua bao hiem chay no bat buoc
+    - cho hang may phai mua bao hiem chay no bat buoc
+    - quy mo cho thuoc dien mua bao hiem chay no bat buoc
+    - cho nao bat buoc phai mua bao hiem chay no
+    - cho hang 1 hang 2 co phai mua bao hiem chay no bat buoc khong
+    - Tôi không biết chợ quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ chợ không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, chợ quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định chợ hạng mấy phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Chợ quy mô như thế nào phải mua bảo hiểm chái nổ bắt buộc?
+    - Chợ quy mô như thế nào phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_16
+  examples: |
+    - Cơ sở kinh doanh dịch vụ ăn uống quy mô như thế nào phải mua bảo hiểm cháy, nổ bắt buộc?
+    - Nhà hàng, quán ăn quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi cơ sở kinh doanh ăn uống phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi dịch vụ ăn uống quy mô như thế nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở ăn uống của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Quán ăn quy mô nào phải mua bảo hiểm cháy nổ?
+    - Dịch vụ ăn uống mấy m2 phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy cơ sở kinh doanh ăn uống quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn quán ăn nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì nhà hàng quy mô như thế nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - co so kinh doanh an uong quy mo the nao phai mua bao hiem chay no bat buoc
+    - nha hang quan an quy mo nao phai mua bao hiem chay no bat buoc
+    - dich vu an uong co phai mua bao hiem chay no bat buoc khong
+    - quy mo co so an uong thuoc dien mua bao hiem chay no bat buoc
+    - nha hang may ban an phai mua bao hiem chay no bat buoc
+    - Tôi không biết cơ sở kinh doanh ăn uống quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ nhà hàng không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, cơ sở kinh doanh dịch vụ ăn uống quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định cơ sở ăn uống quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở kinh doanh dịch vụ ăn uống quy mô như thế nào phải mua bảo hiểm chái nổ bắt buộc?
+    - Cơ sở kinh doanh dịch vụ ăn uống quy mô như thế nào phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_17
+  examples: |
+    - Cơ sở kinh doanh hàng hóa dễ cháy quy mô như thế nào phải mua bảo hiểm cháy, nổ bắt buộc?
+    - Cửa hàng bán hàng dễ cháy quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi cơ sở kinh doanh hàng dễ cháy phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi cơ sở bán hàng dễ cháy quy mô như thế nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở kinh doanh hàng dễ cháy của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Bán hàng dễ cháy quy mô nào phải mua bảo hiểm cháy nổ?
+    - Kinh doanh hàng dễ cháy bao nhiêu m2 phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy cơ sở kinh doanh hàng hóa dễ cháy quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn cơ sở bán hàng dễ cháy nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì hàng hóa dễ cháy kinh doanh quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - co so kinh doanh hang hoa de chay quy mo the nao phai mua bao hiem chay no bat buoc
+    - cua hang ban hang de chay quy mo nao phai mua bao hiem chay no bat buoc
+    - kinh doanh hang de chay co phai mua bao hiem chay no bat buoc khong
+    - quy mo co so ban hang de chay thuoc dien mua bao hiem chay no bat buoc
+    - co so hang de chay may m2 phai mua bao hiem chay no bat buoc
+    - Tôi không biết cơ sở kinh doanh hàng dễ cháy quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ cơ sở kinh doanh hàng dễ cháy không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, cơ sở kinh doanh hàng hóa dễ cháy quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định cơ sở kinh doanh hàng dễ cháy quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở kinh doanh hàng hóa dễ chái quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở kinh doanh hàng hóa dễ cháy quy mô như thế nào phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_18
+  examples: |
+    - Cơ sở kinh doanh hàng hóa khó cháy quy mô như thế nào phải mua bảo hiểm cháy, nổ bắt buộc?
+    - Cửa hàng bán hàng khó cháy quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi cơ sở kinh doanh hàng khó cháy phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi cơ sở bán hàng khó cháy quy mô như thế nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở kinh doanh hàng khó cháy của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Bán hàng khó cháy quy mô nào phải mua bảo hiểm cháy nổ?
+    - Kinh doanh hàng khó cháy bao nhiêu m2 phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy cơ sở kinh doanh hàng hóa khó cháy quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn cơ sở bán hàng khó cháy nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì hàng hóa khó cháy kinh doanh quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - co so kinh doanh hang hoa kho chay quy mo the nao phai mua bao hiem chay no bat buoc
+    - cua hang ban hang kho chay quy mo nao phai mua bao hiem chay no bat buoc
+    - kinh doanh hang kho chay co phai mua bao hiem chay no bat buoc khong
+    - quy mo co so ban hang kho chay thuoc dien mua bao hiem chay no bat buoc
+    - co so hang kho chay may m2 phai mua bao hiem chay no bat buoc
+    - Tôi không biết cơ sở kinh doanh hàng khó cháy quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ cơ sở kinh doanh hàng khó cháy không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, cơ sở kinh doanh hàng hóa khó cháy quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định cơ sở kinh doanh hàng khó cháy quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở kinh doanh hàng hóa khó chái quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở kinh doanh hàng hóa khó cháy quy mô như thế nào phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_19
+  examples: |
+    - Cửa hàng xăng dầu có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Trạm xăng có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Cho hỏi cửa hàng xăng dầu có bắt buộc mua bảo hiểm cháy nổ không?
+    - Xin hỏi theo quy định cửa hàng xăng dầu có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cửa hàng xăng dầu của tôi có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Trạm xăng có phải mua bảo hiểm cháy nổ không?
+    - Cây xăng có bắt buộc mua bảo hiểm cháy nổ không?
+    - Vậy cửa hàng xăng dầu có thuộc diện mua bảo hiểm cháy nổ bắt buộc theo quy định không?
+    - Còn cửa hàng xăng dầu nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì cửa hàng xăng dầu quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - cua hang xang dau co phai mua bao hiem chay no bat buoc khong
+    - tram xang co thuoc dien mua bao hiem chay no bat buoc khong
+    - cay xang co bat buoc mua bao hiem chay no khong
+    - quy dinh cua hang xang dau phai mua bao hiem chay no bat buoc
+    - cua hang xang dau quy mo the nao phai mua bao hiem chay no bat buoc
+    - Tôi không biết cửa hàng xăng dầu có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Lỡ cửa hàng xăng dầu không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, cửa hàng xăng dầu có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Pháp luật có quy định cửa hàng xăng dầu phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cửa hàng xăng dầu có phải mua bảo hiểm chái nổ bắt buộc không?
+    - Cửa hàng xăng dầu có phải mua bảo hiểm cháy nổ bắc buộc không?
+
+- intent: tuan_1_doi_10_20
+  examples: |
+    - Khách sạn mấy tầng thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Khách sạn cao bao nhiêu tầng mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi khách sạn mấy tầng thì thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi theo quy định khách sạn bao nhiêu tầng phải mua bảo hiểm cháy nổ bắt buộc?
+    - Khách sạn của tôi mấy tầng thì có phải mua bảo hiểm cháy nổ bắt buộc?
+    - Khách sạn mấy tầng phải mua bảo hiểm cháy nổ?
+    - Quy mô khách sạn phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy khách sạn mấy tầng mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn khách sạn nhỏ ít tầng thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì khách sạn quy mô như thế nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - khach san may tang phai mua bao hiem chay no bat buoc
+    - khach san bao nhieu tang moi phai mua bao hiem chay no bat buoc
+    - quy mo khach san phai mua bao hiem chay no bat buoc
+    - khach san thuoc dien mua bao hiem chay no bat buoc o quy mo nao
+    - khach san may tang co bat buoc mua bao hiem chay no khong
+    - Tôi không biết khách sạn mấy tầng thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ khách sạn không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, khách sạn mấy tầng phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định khách sạn bao nhiêu tầng phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Khách sạn mấy tầng thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Khách sạn mấy tầng thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_21
+  examples: |
+    - Khi kiểm tra một cơ sở, bước đầu tiên để xác định có bắt buộc mua bảo hiểm cháy, nổ là gì?
+    - Bước đầu tiên kiểm tra cơ sở có phải mua bảo hiểm cháy nổ bắt buộc là làm gì?
+    - Cho hỏi khi kiểm tra cơ sở thì bước đầu tiên xác định có phải mua bảo hiểm cháy nổ bắt buộc là gì?
+    - Xin hỏi quy trình đầu tiên để xác định cơ sở có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Khi kiểm tra cơ sở, tôi cần làm gì đầu tiên để biết có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Kiểm tra cơ sở bước đầu xác định mua bảo hiểm cháy nổ?
+    - Bước đầu tiên xác định cơ sở phải mua bảo hiểm cháy nổ?
+    - Vậy khi kiểm tra cơ sở thì bước đầu tiên để xác định có bắt buộc mua bảo hiểm cháy nổ là gì?
+    - Còn sau bước đầu tiên thì tiếp theo phải làm gì để xác định cơ sở có phải mua bảo hiểm cháy nổ không?
+    - Thế thì quy trình kiểm tra xác định cơ sở bắt buộc mua bảo hiểm cháy nổ gồm những bước nào?
+    - khi kiem tra co so buoc dau tien xac dinh co phai mua bao hiem chay no bat buoc
+    - buoc dau tien kiem tra co so phai mua bao hiem chay no la gi
+    - quy trinh xac dinh co so phai mua bao hiem chay no bat buoc
+    - kiem tra co so bat buoc mua bao hiem chay no can lam gi truoc
+    - buoc dau xac dinh co so thuoc dien mua bao hiem chay no bat buoc
+    - Tôi không biết khi kiểm tra cơ sở thì bước đầu tiên để xác định có bắt buộc mua bảo hiểm cháy nổ là gì?
+    - Lỡ kiểm tra nhầm cơ sở không thuộc diện mua bảo hiểm cháy nổ bắt buộc thì xử lý thế nào?
+    - Theo quy định, khi kiểm tra cơ sở thì bước đầu tiên xác định có bắt buộc mua bảo hiểm cháy nổ là gì?
+    - Pháp luật có hướng dẫn bước đầu tiên kiểm tra cơ sở có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Khi kiểm tra một cơ sở, bước đầu tiên để xác định có bắt buộc mua bảo hiểm chái nổ là gì?
+    - Khi kiểm tra một cơ sở, buóc đầu tiên để xác định có bắt buộc mua bảo hiểm cháy nổ là gì?
+
+- intent: tuan_1_doi_10_22
+  examples: |
+    - Cách xác định một cơ sở thuộc Phụ lục VII trong thực tế như thế nào?
+    - Làm thế nào để xác định cơ sở thuộc Phụ lục VII trong thực tế?
+    - Cho hỏi cách xác định cơ sở thuộc Phụ lục VII để áp dụng bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi trong thực tế xác định cơ sở thuộc Phụ lục VII như thế nào?
+    - Tôi cần biết cách xác định cơ sở có thuộc Phụ lục VII hay không trong thực tế?
+    - Xác định cơ sở thuộc Phụ lục VII như thế nào?
+    - Cách nhận biết cơ sở thuộc Phụ lục VII?
+    - Vậy trong thực tế xác định cơ sở thuộc Phụ lục VII như thế nào?
+    - Còn nếu cơ sở vừa thuộc Phụ lục VII vừa có đặc điểm khác thì xác định thế nào?
+    - Thế thì Phụ lục VII quy định về những loại cơ sở nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - cach xac dinh co so thuoc phu luc vii trong thuc te
+    - lam the nao xac dinh co so thuoc phu luc vii
+    - phu luc vii gom nhung loai co so nao phai mua bao hiem chay no bat buoc
+    - xac dinh co so thuoc phu luc vii de ap dung bao hiem chay no bat buoc
+    - co so thuoc phu luc vii duoc nhan biet the nao trong thuc te
+    - Tôi không biết cách xác định cơ sở thuộc Phụ lục VII trong thực tế như thế nào?
+    - Lỡ xác định nhầm cơ sở không thuộc Phụ lục VII thì có bị xử lý không?
+    - Theo quy định, cách xác định cơ sở thuộc Phụ lục VII trong thực tế như thế nào?
+    - Pháp luật có hướng dẫn cụ thể cách xác định cơ sở thuộc Phụ lục VII không?
+    - Cách xác định một cơ sở thuộc Phụ lục VII trong thực tế như thê nào?
+    - Cách xác định một cơ sở thuộc Phụ lúc VII trong thực tế như thế nào?
+
+- intent: tuan_1_doi_10_23
+  examples: |
+    - Bưu điện mấy tầng thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Bưu điện cao bao nhiêu tầng mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi bưu điện mấy tầng thì thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi theo quy định bưu điện bao nhiêu tầng phải mua bảo hiểm cháy nổ bắt buộc?
+    - Bưu điện của tôi mấy tầng thì có phải mua bảo hiểm cháy nổ bắt buộc?
+    - Bưu điện mấy tầng phải mua bảo hiểm cháy nổ?
+    - Quy mô bưu điện phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy bưu điện mấy tầng mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn bưu điện ít tầng thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì bưu điện quy mô như thế nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - buu dien may tang phai mua bao hiem chay no bat buoc
+    - buu dien bao nhieu tang moi phai mua bao hiem chay no bat buoc
+    - quy mo buu dien phai mua bao hiem chay no bat buoc
+    - buu dien thuoc dien mua bao hiem chay no bat buoc o quy mo nao
+    - buu dien may tang co bat buoc mua bao hiem chay no khong
+    - Tôi không biết bưu điện mấy tầng thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ bưu điện không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, bưu điện mấy tầng phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định bưu điện bao nhiêu tầng phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Bưu điện mấy tầng thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Bưu điện mấy tầng thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_24
+  examples: |
+    - Trụ sở làm việc của cơ quan nhà nước quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ quan nhà nước quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi trụ sở cơ quan nhà nước phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi trụ sở làm việc nhà nước quy mô như thế nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Trụ sở cơ quan tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Trụ sở nhà nước mấy tầng phải mua bảo hiểm cháy nổ?
+    - Cơ quan nhà nước quy mô nào phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy trụ sở cơ quan nhà nước quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn cơ quan nhà nước nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì trụ sở làm việc nhà nước quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - tru so co quan nha nuoc quy mo the nao phai mua bao hiem chay no bat buoc
+    - co quan nha nuoc quy mo nao phai mua bao hiem chay no bat buoc
+    - tru so lam viec nha nuoc co phai mua bao hiem chay no bat buoc khong
+    - quy mo tru so co quan nha nuoc thuoc dien mua bao hiem chay no bat buoc
+    - tru so nha nuoc may tang phai mua bao hiem chay no bat buoc
+    - Tôi không biết trụ sở cơ quan nhà nước quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ cơ quan nhà nước không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, trụ sở cơ quan nhà nước quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định trụ sở làm việc nhà nước quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Trụ sở làm việc của cơ quan nhà nước quy mô như nào thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Trụ sở làm việc của cơ quan nhà nước quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_25
+  examples: |
+    - Nhà hỗn hợp quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Tòa nhà hỗn hợp bao nhiêu tầng phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi nhà hỗn hợp quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi nhà hỗn hợp phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Tòa nhà hỗn hợp của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà hỗn hợp mấy tầng phải mua bảo hiểm cháy nổ?
+    - Quy mô nhà hỗn hợp phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy nhà hỗn hợp quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn nhà hỗn hợp nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì nhà hỗn hợp quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - nha hon hop quy mo the nao phai mua bao hiem chay no bat buoc
+    - toa nha hon hop bao nhieu tang phai mua bao hiem chay no bat buoc
+    - nha hon hop co phai mua bao hiem chay no bat buoc khong
+    - quy mo nha hon hop thuoc dien mua bao hiem chay no bat buoc
+    - nha hon hop may tang phai mua bao hiem chay no bat buoc
+    - Tôi không biết nhà hỗn hợp quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ nhà hỗn hợp không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, nhà hỗn hợp quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định nhà hỗn hợp quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà hỗn hợp quy mô như nào thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Nhà hỗn hợp quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_26
+  examples: |
+    - Nhà máy lọc dầu quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở lọc dầu quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi nhà máy lọc dầu quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi nhà máy lọc dầu phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà máy lọc dầu của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà máy lọc dầu có phải mua bảo hiểm cháy nổ không?
+    - Quy mô nhà máy lọc dầu phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy nhà máy lọc dầu quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn nhà máy lọc dầu nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì nhà máy lọc dầu quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - nha may loc dau quy mo the nao phai mua bao hiem chay no bat buoc
+    - co so loc dau quy mo nao phai mua bao hiem chay no bat buoc
+    - nha may loc dau co phai mua bao hiem chay no bat buoc khong
+    - quy mo nha may loc dau thuoc dien mua bao hiem chay no bat buoc
+    - nha may loc dau co bat buoc mua bao hiem chay no khong
+    - Tôi không biết nhà máy lọc dầu quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ nhà máy lọc dầu không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, nhà máy lọc dầu quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định nhà máy lọc dầu quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà máy lọc dầu quy mô như nào thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Nhà máy lọc dầu quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_27
+  examples: |
+    - Nhà máy điện quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở sản xuất điện quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi nhà máy điện quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi nhà máy điện phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà máy điện của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà máy điện có phải mua bảo hiểm cháy nổ không?
+    - Quy mô nhà máy điện phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy nhà máy điện quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn nhà máy điện nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì nhà máy điện quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - nha may dien quy mo the nao phai mua bao hiem chay no bat buoc
+    - co so san xuat dien quy mo nao phai mua bao hiem chay no bat buoc
+    - nha may dien co phai mua bao hiem chay no bat buoc khong
+    - quy mo nha may dien thuoc dien mua bao hiem chay no bat buoc
+    - nha may dien co bat buoc mua bao hiem chay no khong
+    - Tôi không biết nhà máy điện quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ nhà máy điện không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, nhà máy điện quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định nhà máy điện quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà máy điện quy mô như nào thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Nhà máy điện quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_28
+  examples: |
+    - Trạm biến áp quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Trạm biến áp công suất bao nhiêu phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi trạm biến áp quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi trạm biến áp phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Trạm biến áp của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Trạm biến áp có phải mua bảo hiểm cháy nổ không?
+    - Quy mô trạm biến áp phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy trạm biến áp quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn trạm biến áp nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì trạm biến áp quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - tram bien ap quy mo the nao phai mua bao hiem chay no bat buoc
+    - tram bien ap cong suat bao nhieu phai mua bao hiem chay no bat buoc
+    - tram bien ap co phai mua bao hiem chay no bat buoc khong
+    - quy mo tram bien ap thuoc dien mua bao hiem chay no bat buoc
+    - tram bien ap co bat buoc mua bao hiem chay no khong
+    - Tôi không biết trạm biến áp quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ trạm biến áp không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, trạm biến áp quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định trạm biến áp quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Trạm biến áp quy mô như nào thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Trạm biến áp quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_29
+  examples: |
+    - Cơ sở sản xuất vật liệu nổ quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà máy sản xuất vật liệu nổ quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi cơ sở sản xuất vật liệu nổ quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi cơ sở sản xuất vật liệu nổ phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở sản xuất vật liệu nổ của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Sản xuất vật liệu nổ có phải mua bảo hiểm cháy nổ không?
+    - Quy mô cơ sở sản xuất vật liệu nổ phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy cơ sở sản xuất vật liệu nổ quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn cơ sở sản xuất vật liệu nổ nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì cơ sở sản xuất vật liệu nổ quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - co so san xuat vat lieu no quy mo the nao phai mua bao hiem chay no bat buoc
+    - nha may san xuat vat lieu no quy mo nao phai mua bao hiem chay no bat buoc
+    - co so san xuat vat lieu no co phai mua bao hiem chay no bat buoc khong
+    - quy mo co so san xuat vat lieu no thuoc dien mua bao hiem chay no bat buoc
+    - san xuat vat lieu no co bat buoc mua bao hiem chay no khong
+    - Tôi không biết cơ sở sản xuất vật liệu nổ quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ cơ sở sản xuất vật liệu nổ không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, cơ sở sản xuất vật liệu nổ quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định cơ sở sản xuất vật liệu nổ quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở sản xuất vật liệu nổ quy mô như nào thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Cơ sở sản xuất vật liệu nổ quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_30
+  examples: |
+    - Cơ sở sản xuất công nghiệp quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà máy sản xuất công nghiệp quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi cơ sở sản xuất công nghiệp quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi cơ sở sản xuất công nghiệp phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở sản xuất công nghiệp của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Sản xuất công nghiệp quy mô nào phải mua bảo hiểm cháy nổ?
+    - Quy mô nhà máy công nghiệp phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy cơ sở sản xuất công nghiệp quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn cơ sở sản xuất công nghiệp nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì cơ sở sản xuất công nghiệp quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - co so san xuat cong nghiep quy mo the nao phai mua bao hiem chay no bat buoc
+    - nha may san xuat cong nghiep quy mo nao phai mua bao hiem chay no bat buoc
+    - co so san xuat cong nghiep co phai mua bao hiem chay no bat buoc khong
+    - quy mo co so san xuat cong nghiep thuoc dien mua bao hiem chay no bat buoc
+    - nha may cong nghiep may m2 phai mua bao hiem chay no bat buoc
+    - Tôi không biết cơ sở sản xuất công nghiệp quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ cơ sở sản xuất công nghiệp không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, cơ sở sản xuất công nghiệp quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định cơ sở sản xuất công nghiệp quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở sản xuất công nghiệp quy mô như nào thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Cơ sở sản xuất công nghiệp quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_31
+  examples: |
+    - Kho chứa hàng hóa có hạng nguy hiểm cháy và cháy nổ A quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Kho hàng hạng A quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi kho chứa hàng hạng nguy hiểm A quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi kho hàng nguy hiểm cháy hạng A phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Kho hàng hạng A của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Kho hàng hạng A mấy m2 phải mua bảo hiểm cháy nổ?
+    - Quy mô kho hàng hạng A phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy kho chứa hàng hạng nguy hiểm A quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn kho hàng hạng A nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì kho hàng hạng nguy hiểm cháy A quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - kho chua hang hang nguy hiem chay A quy mo the nao phai mua bao hiem chay no bat buoc
+    - kho hang hang A quy mo nao phai mua bao hiem chay no bat buoc
+    - kho hang nguy hiem hang A co phai mua bao hiem chay no bat buoc khong
+    - quy mo kho hang hang A thuoc dien mua bao hiem chay no bat buoc
+    - kho hang hang A may m2 phai mua bao hiem chay no bat buoc
+    - Tôi không biết kho hàng hạng nguy hiểm cháy A quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ kho hàng hạng A không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, kho chứa hàng hạng nguy hiểm cháy A quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định kho hàng hạng A quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Kho chứa hàng hóa hạng nguy hiểm chái A quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Kho chứa hàng hóa có hạng nguy hiểm cháy A quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_32
+  examples: |
+    - Kho dự trữ quốc gia có phải mua bảo hiểm cháy nổ bắt buộc?
+    - Kho dự trữ quốc gia có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Cho hỏi kho dự trữ quốc gia có bắt buộc mua bảo hiểm cháy nổ không?
+    - Xin hỏi theo quy định kho dự trữ quốc gia có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Kho dự trữ quốc gia của tôi có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Kho dự trữ nhà nước có phải mua bảo hiểm cháy nổ không?
+    - Kho quốc gia có bắt buộc mua bảo hiểm cháy nổ không?
+    - Vậy kho dự trữ quốc gia có thuộc diện mua bảo hiểm cháy nổ bắt buộc theo quy định không?
+    - Còn kho dự trữ quốc gia nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì kho dự trữ quốc gia quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - kho du tru quoc gia co phai mua bao hiem chay no bat buoc khong
+    - kho du tru quoc gia co thuoc dien mua bao hiem chay no bat buoc khong
+    - kho quoc gia co bat buoc mua bao hiem chay no khong
+    - quy dinh kho du tru quoc gia phai mua bao hiem chay no bat buoc
+    - kho du tru nha nuoc co phai mua bao hiem chay no bat buoc khong
+    - Tôi không biết kho dự trữ quốc gia có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Lỡ kho dự trữ quốc gia không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, kho dự trữ quốc gia có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Pháp luật có quy định kho dự trữ quốc gia phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Kho dự trữ quốc gia có phải mua bảo hiểm chái nổ bắt buộc không?
+    - Kho dự trữ quốc gia có phải mua bảo hiểm cháy nổ bắc buộc không?
+
+- intent: tuan_1_doi_10_33
+  examples: |
+    - Kho chứa hàng hóa có hạng nguy hiểm cháy D quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Kho hàng hạng D quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi kho chứa hàng hạng nguy hiểm D quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi kho hàng nguy hiểm cháy hạng D phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Kho hàng hạng D của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Kho hàng hạng D mấy m2 phải mua bảo hiểm cháy nổ?
+    - Quy mô kho hàng hạng D phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy kho chứa hàng hạng nguy hiểm D quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn kho hàng hạng D nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì kho hàng hạng nguy hiểm cháy D quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - kho chua hang hang nguy hiem chay D quy mo the nao phai mua bao hiem chay no bat buoc
+    - kho hang hang D quy mo nao phai mua bao hiem chay no bat buoc
+    - kho hang nguy hiem hang D co phai mua bao hiem chay no bat buoc khong
+    - quy mo kho hang hang D thuoc dien mua bao hiem chay no bat buoc
+    - kho hang hang D may m2 phai mua bao hiem chay no bat buoc
+    - Tôi không biết kho hàng hạng nguy hiểm cháy D quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ kho hàng hạng D không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, kho chứa hàng hạng nguy hiểm cháy D quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định kho hàng hạng D quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Kho chứa hàng hóa hạng nguy hiểm chái D quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Kho chứa hàng hóa có hạng nguy hiểm cháy D quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_34
+  examples: |
+    - Nhà để xe ô tô quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Bãi đỗ xe ô tô quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi nhà để xe ô tô quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi nhà để xe ô tô phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà để xe ô tô của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Bãi xe ô tô mấy chỗ phải mua bảo hiểm cháy nổ?
+    - Quy mô nhà để xe ô tô phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy nhà để xe ô tô quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn nhà để xe ô tô nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì nhà để xe ô tô quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - nha de xe o to quy mo the nao phai mua bao hiem chay no bat buoc
+    - bai do xe o to quy mo nao phai mua bao hiem chay no bat buoc
+    - nha de xe o to co phai mua bao hiem chay no bat buoc khong
+    - quy mo nha de xe o to thuoc dien mua bao hiem chay no bat buoc
+    - bai xe o to may cho phai mua bao hiem chay no bat buoc
+    - Tôi không biết nhà để xe ô tô quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ nhà để xe ô tô không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, nhà để xe ô tô quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định nhà để xe ô tô quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà để xe ô tô quy mô như nào thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Nhà để xe ô tô quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_35
+  examples: |
+    - Nhà máy xử lý chất thải có phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cơ sở xử lý chất thải có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Cho hỏi nhà máy xử lý chất thải có bắt buộc mua bảo hiểm cháy nổ không?
+    - Xin hỏi theo quy định nhà máy xử lý chất thải có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà máy xử lý chất thải của tôi có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cơ sở xử lý rác thải có phải mua bảo hiểm cháy nổ không?
+    - Nhà máy xử lý chất thải có bắt buộc mua bảo hiểm cháy nổ không?
+    - Vậy nhà máy xử lý chất thải có thuộc diện mua bảo hiểm cháy nổ bắt buộc theo quy định không?
+    - Còn cơ sở xử lý chất thải nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì nhà máy xử lý chất thải quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - nha may xu ly chat thai co phai mua bao hiem chay no bat buoc khong
+    - co so xu ly chat thai co thuoc dien mua bao hiem chay no bat buoc khong
+    - nha may xu ly rac thai co bat buoc mua bao hiem chay no khong
+    - quy dinh nha may xu ly chat thai phai mua bao hiem chay no bat buoc
+    - co so xu ly chat thai quy mo the nao phai mua bao hiem chay no bat buoc
+    - Tôi không biết nhà máy xử lý chất thải có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Lỡ nhà máy xử lý chất thải không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, nhà máy xử lý chất thải có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Pháp luật có quy định nhà máy xử lý chất thải phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà máy xử lý chất thải có phải mua bảo hiểm chái nổ bắt buộc không?
+    - Nhà máy xử lý chất thải có phải mua bảo hiểm cháy nổ bắc buộc không?
+
+- intent: tuan_1_doi_10_36
+  examples: |
+    - Nhà ga hành khách có phải mua bảo hiểm cháy nổ bắt buộc?
+    - Ga hành khách có thuộc diện mua bảo hiểm cháy nổ bắt buộc không?
+    - Cho hỏi nhà ga hành khách có bắt buộc mua bảo hiểm cháy nổ không?
+    - Xin hỏi theo quy định nhà ga hành khách có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà ga hành khách của tôi có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Ga tàu hỏa có phải mua bảo hiểm cháy nổ không?
+    - Nhà ga hành khách có bắt buộc mua bảo hiểm cháy nổ không?
+    - Vậy nhà ga hành khách có thuộc diện mua bảo hiểm cháy nổ bắt buộc theo quy định không?
+    - Còn nhà ga hành khách nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì nhà ga hành khách quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - nha ga hanh khach co phai mua bao hiem chay no bat buoc khong
+    - ga hanh khach co thuoc dien mua bao hiem chay no bat buoc khong
+    - ga tau hoa co bat buoc mua bao hiem chay no khong
+    - quy dinh nha ga hanh khach phai mua bao hiem chay no bat buoc
+    - nha ga hanh khach quy mo the nao phai mua bao hiem chay no bat buoc
+    - Tôi không biết nhà ga hành khách có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Lỡ nhà ga hành khách không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, nhà ga hành khách có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Pháp luật có quy định nhà ga hành khách phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà ga hành khách có phải mua bảo hiểm chái nổ bắt buộc không?
+    - Nhà ga hành khách có phải mua bảo hiểm cháy nổ bắc buộc không?
+
+- intent: tuan_1_doi_10_37
+  examples: |
+    - Cảng, bến thủy nội địa quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cảng thủy nội địa quy mô nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi cảng bến thủy nội địa quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi cảng thủy nội địa phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cảng thủy nội địa của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Bến thủy nội địa quy mô nào phải mua bảo hiểm cháy nổ?
+    - Quy mô cảng thủy nội địa phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy cảng bến thủy nội địa quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn bến thủy nội địa nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì cảng thủy nội địa quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - cang ben thuy noi dia quy mo the nao phai mua bao hiem chay no bat buoc
+    - cang thuy noi dia quy mo nao phai mua bao hiem chay no bat buoc
+    - ben thuy noi dia co phai mua bao hiem chay no bat buoc khong
+    - quy mo cang thuy noi dia thuoc dien mua bao hiem chay no bat buoc
+    - cang ben thuy noi dia may m2 phai mua bao hiem chay no bat buoc
+    - Tôi không biết cảng thủy nội địa quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ cảng thủy nội địa không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, cảng bến thủy nội địa quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định cảng thủy nội địa quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cảng bến thủy nội địa quy mô như nào thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Cảng bến thủy nội địa quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_38
+  examples: |
+    - Cảng cá loại mấy thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cảng cá loại nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi cảng cá loại mấy thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi theo quy định cảng cá loại mấy phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cảng cá của tôi loại mấy thì có phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cảng cá mấy loại phải mua bảo hiểm cháy nổ?
+    - Quy mô cảng cá phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy cảng cá loại mấy mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn cảng cá nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì cảng cá loại nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - cang ca loai may phai mua bao hiem chay no bat buoc
+    - cang ca loai nao phai mua bao hiem chay no bat buoc
+    - cang ca co phai mua bao hiem chay no bat buoc khong
+    - quy mo cang ca thuoc dien mua bao hiem chay no bat buoc
+    - cang ca loai may moi bat buoc mua bao hiem chay no
+    - Tôi không biết cảng cá loại mấy thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ cảng cá không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, cảng cá loại mấy phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định cảng cá loại mấy phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Cảng cá loại mấy thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Cảng cá loại mấy thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_39
+  examples: |
+    - Bến xe khách quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Bến xe khách loại mấy phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi bến xe khách quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi bến xe khách phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Bến xe khách của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Bến xe khách mấy loại phải mua bảo hiểm cháy nổ?
+    - Quy mô bến xe khách phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy bến xe khách quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn bến xe khách nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì bến xe khách quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - ben xe khach quy mo the nao phai mua bao hiem chay no bat buoc
+    - ben xe khach loai may phai mua bao hiem chay no bat buoc
+    - ben xe khach co phai mua bao hiem chay no bat buoc khong
+    - quy mo ben xe khach thuoc dien mua bao hiem chay no bat buoc
+    - ben xe khach may m2 phai mua bao hiem chay no bat buoc
+    - Tôi không biết bến xe khách quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ bến xe khách không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, bến xe khách quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định bến xe khách quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Bến xe khách quy mô như nào thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Bến xe khách quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+- intent: tuan_1_doi_10_40
+  examples: |
+    - Nhà ga hành khách quy mô như nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Ga hành khách bao nhiêu m2 phải mua bảo hiểm cháy nổ bắt buộc?
+    - Cho hỏi nhà ga hành khách quy mô nào thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - Xin hỏi nhà ga hành khách phải đạt quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà ga hành khách của tôi quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Nhà ga hành khách mấy m2 phải mua bảo hiểm cháy nổ?
+    - Quy mô nhà ga hành khách phải có bảo hiểm cháy nổ bắt buộc?
+    - Vậy nhà ga hành khách quy mô như thế nào mới phải mua bảo hiểm cháy nổ bắt buộc?
+    - Còn nhà ga hành khách nhỏ thì có phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Thế thì nhà ga hành khách quy mô nào mới thuộc diện mua bảo hiểm cháy nổ bắt buộc?
+    - nha ga hanh khach quy mo the nao phai mua bao hiem chay no bat buoc
+    - ga hanh khach bao nhieu m2 phai mua bao hiem chay no bat buoc
+    - nha ga hanh khach co phai mua bao hiem chay no bat buoc khong
+    - quy mo nha ga hanh khach thuoc dien mua bao hiem chay no bat buoc
+    - nha ga hanh khach may m2 phai mua bao hiem chay no bat buoc
+    - Tôi không biết nhà ga hành khách quy mô như thế nào thì phải mua bảo hiểm cháy nổ bắt buộc?
+    - Lỡ nhà ga hành khách không mua bảo hiểm cháy nổ bắt buộc thì có bị xử phạt không?
+    - Theo quy định, nhà ga hành khách quy mô như thế nào phải mua bảo hiểm cháy nổ bắt buộc?
+    - Pháp luật có quy định nhà ga hành khách quy mô nào phải mua bảo hiểm cháy nổ bắt buộc không?
+    - Nhà ga hành khách quy mô như nào thì phải mua bảo hiểm chái nổ bắt buộc?
+    - Nhà ga hành khách quy mô như nào thì phải mua bảo hiểm cháy nổ bắc buộc?
+
+

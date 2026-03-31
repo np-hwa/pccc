@@ -1,0 +1,203 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời Hầm đường ô tô, hầm đường sắt, hầm đường sắt đô thị có phải mua bảo hiểm cháy nổ bắt buộc không
+  steps:
+  - intent: tuan_2_doi_10_1
+  - action: utter_tuan_2_doi_10_1
+
+- rule: Trả lời Cơ sở sửa chữa, bảo dưỡng phương tiện giao thông cơ giới đường bộ quy mô như nào phải mua bảo hiểm cháy nổ bắt buộc
+  steps:
+  - intent: tuan_2_doi_10_2
+  - action: utter_tuan_2_doi_10_2
+
+- rule: Trả lời Cơ sở sửa chữa phương tiện thủy nội địa, tàu biển quy mô như nào phải mua bảo hiểm cháy nổ bắt buộc
+  steps:
+  - intent: tuan_2_doi_10_3
+  - action: utter_tuan_2_doi_10_3
+
+- rule: Trả lời Cơ sở hạt nhân có phải mua bảo hiểm cháy nổ bắt buộc không
+  steps:
+  - intent: tuan_2_doi_10_4
+  - action: utter_tuan_2_doi_10_4
+
+- rule: Trả lời Cơ sở trợ giúp xã hội quy mô như nào phải mua bảo hiểm cháy nổ bắt buộc
+  steps:
+  - intent: tuan_2_doi_10_5
+  - action: utter_tuan_2_doi_10_5
+
+- rule: Trả lời Nhà ở kết hợp sản xuất, kinh doanh quy mô như nào phải mua bảo hiểm cháy nổ bắt buộc
+  steps:
+  - intent: tuan_2_doi_10_6
+  - action: utter_tuan_2_doi_10_6
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Trụ sở làm việc của cơ quan nhà nước, trụ sở, nhà làm việc của doanh nghiệp, tổ chức chính trị, xã hội là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_7
+  - action: utter_tuan_2_doi_10_7
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Nhà chung cư, nhà ở tập thể là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_8
+  - action: utter_tuan_2_doi_10_8
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Nhà đa năng hoặc hỗn hợp trừ nhà ở kết hợp sản xuất, kinh doanh là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_9
+  - action: utter_tuan_2_doi_10_9
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Nhà chung cư, nhà ở tập thể, nhà đa năng hoặc hỗn hợp trừ nhà ở kết hợp sản xuất, kinh doanh là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_10
+  - action: utter_tuan_2_doi_10_10
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Nhà trẻ, trường mẫu giáo, trường mầm non là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_11
+  - action: utter_tuan_2_doi_10_11
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Trường tiểu học, trường trung học cơ sở, trường trung học phổ thông, trường phổ thông có nhiều cấp học, trường đại học, trường cao đẳng, trường trung học chuyên nghiệp, trường dạy nghề, trường công nhân kỹ thuật; cơ sở giáo dục khác theo quy định của pháp luật về giáo dục  là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_12
+  - action: utter_tuan_2_doi_10_12
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Cơ sở nghiên cứu vũ trụ, trung tâm cơ sở dữ liệu chuyên ngành và cơ sở nghiên cứu chuyên ngành khác là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_13
+  - action: utter_tuan_2_doi_10_13
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Bệnh viện là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_14
+  - action: utter_tuan_2_doi_10_14
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Phòng khám là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_15
+  - action: utter_tuan_2_doi_10_15
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Cơ sở trợ giúp xã hội  là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_16
+  - action: utter_tuan_2_doi_10_16
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Cơ sở kinh doanh dịch vụ karaoke, vũ trường là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_17
+  - action: utter_tuan_2_doi_10_17
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với cơ sở kinh doanh dịch vụ vui chơi, giải trí là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_18
+  - action: utter_tuan_2_doi_10_18
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Thủy cung là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_19
+  - action: utter_tuan_2_doi_10_19
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Nhà hát là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_20
+  - action: utter_tuan_2_doi_10_20
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với rạp chiếu phim là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_21
+  - action: utter_tuan_2_doi_10_21
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với rạp xiếc là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_22
+  - action: utter_tuan_2_doi_10_22
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Sân vận động là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_23
+  - action: utter_tuan_2_doi_10_23
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Nhà thi đấu, nhà tập luyện các môn thể thao, bể bơi, sân thi đấu các môn thể thao có khán đài là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_24
+  - action: utter_tuan_2_doi_10_24
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với trường đua, trường bắn là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_25
+  - action: utter_tuan_2_doi_10_25
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Chợ là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_26
+  - action: utter_tuan_2_doi_10_26
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với siêu thị là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_27
+  - action: utter_tuan_2_doi_10_27
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với trung tâm thương mại là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_28
+  - action: utter_tuan_2_doi_10_28
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Cơ sở kinh doanh dịch vụ ăn uống là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_29
+  - action: utter_tuan_2_doi_10_29
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Cơ sở kinh doanh hàng hóa dễ cháy là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_30
+  - action: utter_tuan_2_doi_10_30
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Cơ sở kinh doanh hàng hóa khó cháy hoặc hàng hóa không cháy đựng trong bao bì dễ cháy là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_31
+  - action: utter_tuan_2_doi_10_31
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Cơ sở kinh doanh khí đốt  là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_32
+  - action: utter_tuan_2_doi_10_32
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Cửa hàng xăng dầu là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_33
+  - action: utter_tuan_2_doi_10_33
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Khách sạn, nhà khách, nhà nghỉ; cơ sở nghỉ dưỡng, cơ sở dịch vụ lưu trú là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_34
+  - action: utter_tuan_2_doi_10_34
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Bưu điện; bưu cục là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_35
+  - action: utter_tuan_2_doi_10_35
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với cơ sở cung cấp dịch vụ bưu chính, viễn thông là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_36
+  - action: utter_tuan_2_doi_10_36
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Nhà máy lọc dầu; nhà máy hóa dầu; nhà máy lọc hóa dầu; nhà máy chế biến khí; nhà máy sản xuất nhiên liệu sinh học là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_37
+  - action: utter_tuan_2_doi_10_37
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Kho chứa dầu mỏ, sản phẩm dầu mỏ; kho chứa khí hóa lỏng; trạm chiết nạp khí hóa lỏng; trạm phân phối khí đốt là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_38
+  - action: utter_tuan_2_doi_10_38
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Nhà máy nhiệt điện, điện rác, nhà máy điện mặt trời trên bờ là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_39
+  - action: utter_tuan_2_doi_10_39
+
+- rule: Trả lời Tỷ lệ phí bảo hiểm cháy nổ bắt buộc tối thiểu/năm đối với Nhà máy thủy điện, thủy điện tích năng; điện địa nhiệt, điện thủy triều, điện sinh khối, điện khí biogas, điện đồng phát và nhà máy điện khác là bao nhiêu
+  steps:
+  - intent: tuan_2_doi_10_40
+  - action: utter_tuan_2_doi_10_40
+

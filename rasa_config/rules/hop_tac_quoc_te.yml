@@ -1,0 +1,253 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời Nhà nước Việt Nam có thực hiện hợp tác quốc tế về PCCC và CNCH không
+  steps:
+  - intent: hop_tac_quoc_te_1
+  - action: utter_hop_tac_quoc_te_1
+
+- rule: Trả lời Nguyên tắc tôn trọng chủ quyền trong hợp tác quốc tế về PCCC và CNCH được quy định như thế nào
+  steps:
+  - intent: hop_tac_quoc_te_2
+  - action: utter_hop_tac_quoc_te_2
+
+- rule: Trả lời Hợp tác quốc tế về PCCC và CNCH tạo điều kiện cho những chủ thể nào
+  steps:
+  - intent: hop_tac_quoc_te_3
+  - action: utter_hop_tac_quoc_te_3
+
+- rule: Trả lời Nội dung phát triển trong hợp tác quốc tế về PCCC và CNCH được quy định ra sao
+  steps:
+  - intent: hop_tac_quoc_te_4
+  - action: utter_hop_tac_quoc_te_4
+
+- rule: Trả lời Những hoạt động nào được ưu tiên trong hợp tác quốc tế về PCCC và CNCH
+  steps:
+  - intent: hop_tac_quoc_te_5
+  - action: utter_hop_tac_quoc_te_5
+
+- rule: Trả lời Hợp tác quốc tế về PCCC và CNCH có bao gồm việc trao đổi thông tin không
+  steps:
+  - intent: hop_tac_quoc_te_6
+  - action: utter_hop_tac_quoc_te_6
+
+- rule: Trả lời Hợp tác quốc tế có bao gồm hỗ trợ chữa cháy và cứu nạn không
+  steps:
+  - intent: hop_tac_quoc_te_7
+  - action: utter_hop_tac_quoc_te_7
+
+- rule: Trả lời Việc đào tạo, huấn luyện và chuyển giao công nghệ trong hợp tác quốc tế được quy định như thế nào
+  steps:
+  - intent: hop_tac_quoc_te_8
+  - action: utter_hop_tac_quoc_te_8
+
+- rule: Trả lời Hợp tác quốc tế có bao gồm xây dựng hạ tầng và trang bị phương tiện không
+  steps:
+  - intent: hop_tac_quoc_te_9
+  - action: utter_hop_tac_quoc_te_9
+
+- rule: Trả lời Cơ quan nào chủ trì thực hiện hợp tác quốc tế về PCCC và CNCH
+  steps:
+  - intent: hop_tac_quoc_te_10
+  - action: utter_hop_tac_quoc_te_10
+
+- rule: Trả lời về Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam có được phép huy động cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế tại Việt Nam khi có tình huống cứu nạn, cứu hộ không
+  steps:
+  - intent: hop_tac_quoc_te_11
+  - action: utter_hop_tac_quoc_te_11
+
+- rule: Trả lời về Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có nhu cầu Huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ thì có được Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam huấn luyện không
+  steps:
+  - intent: hop_tac_quoc_te_12
+  - action: utter_hop_tac_quoc_te_12
+
+- rule: Trả lời về Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có nhu cầu Huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ thì được huấn luyện nội dung gì
+  steps:
+  - intent: hop_tac_quoc_te_13
+  - action: utter_hop_tac_quoc_te_13
+
+- rule: Trả lời về Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có được đóng góp nguồn tài chính bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ không
+  steps:
+  - intent: hop_tac_quoc_te_14
+  - action: utter_hop_tac_quoc_te_14
+
+- rule: Trả lời về Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có được đầu tư, đóng góp, tài trợ cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ không
+  steps:
+  - intent: hop_tac_quoc_te_15
+  - action: utter_hop_tac_quoc_te_15
+
+- rule: Trả lời về Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có được đầu tư, tài trợ, tham gia hoạt động khoa học và công nghệ trong công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ không
+  steps:
+  - intent: hop_tac_quoc_te_16
+  - action: utter_hop_tac_quoc_te_16
+
+- rule: Trả lời về Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam được huy động cứu nạn, cứu hộ thì có được ưu tiên khi đi trên các phương tiện giao thông công cộng không
+  steps:
+  - intent: hop_tac_quoc_te_17
+  - action: utter_hop_tac_quoc_te_17
+
+- rule: Trả lời về Chính phủ quy định chi tiết thủ tục huy động cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế tại Việt Nam tham gia cứu nạn, cứu hộ như thế nào
+  steps:
+  - intent: hop_tac_quoc_te_18
+  - action: utter_hop_tac_quoc_te_18
+
+- rule: Trả lời về Thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có phải Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ không
+  steps:
+  - intent: hop_tac_quoc_te_19
+  - action: utter_hop_tac_quoc_te_19
+
+- rule: Trả lời về Người đứng đầu Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có phải Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ không
+  steps:
+  - intent: hop_tac_quoc_te_20
+  - action: utter_hop_tac_quoc_te_20
+
+- rule: Trả lời về Người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có phải Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ không
+  steps:
+  - intent: hop_tac_quoc_te_21
+  - action: utter_hop_tac_quoc_te_21
+
+- rule: Trả lời về Người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại Cơ quan đại diện ngoại giao, lãnh sự, tổ chức quốc tế tại Việt Nam có phải Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ không
+  steps:
+  - intent: hop_tac_quoc_te_22
+  - action: utter_hop_tac_quoc_te_22
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), người nước ngoài sinh sống tại Việt Nam khi tham gia hoạt động PCCC và CNCH phải tuân thủ pháp luật nào
+  steps:
+  - intent: hop_tac_quoc_te_23
+  - action: utter_hop_tac_quoc_te_23
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), tổ chức nước ngoài hoạt động tại Việt Nam khi thực hiện PCCC phải áp dụng quy định nào
+  steps:
+  - intent: hop_tac_quoc_te_24
+  - action: utter_hop_tac_quoc_te_24
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), doanh nghiệp có vốn đầu tư nước ngoài tại Việt Nam có phải tuân thủ quy định PCCC không
+  steps:
+  - intent: hop_tac_quoc_te_25
+  - action: utter_hop_tac_quoc_te_25
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), cá nhân nước ngoài tham gia cứu nạn tại Việt Nam có phải tuân thủ pháp luật Việt Nam không
+  steps:
+  - intent: hop_tac_quoc_te_26
+  - action: utter_hop_tac_quoc_te_26
+
+- rule: Trả lời  - Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), hoạt động PCCC có yếu tố nước ngoài trên lãnh thổ Việt Nam được điều chỉnh bởi pháp luật nào
+  steps:
+  - intent: hop_tac_quoc_te_27
+  - action: utter_hop_tac_quoc_te_27
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), người nước ngoài có được áp dụng pháp luật nước họ khi chữa cháy tại Việt Nam không
+  steps:
+  - intent: hop_tac_quoc_te_28
+  - action: utter_hop_tac_quoc_te_28
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), tổ chức quốc tế tham gia CNCH tại Việt Nam có phải tuân thủ pháp luật Việt Nam không
+  steps:
+  - intent: hop_tac_quoc_te_29
+  - action: utter_hop_tac_quoc_te_29
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), công dân nước ngoài làm việc tại công trình ở Việt Nam có phải chấp hành quy định PCCC không
+  steps:
+  - intent: hop_tac_quoc_te_30
+  - action: utter_hop_tac_quoc_te_30
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), hoạt động cứu hộ có yếu tố nước ngoài tại Việt Nam áp dụng hệ thống pháp luật nào
+  steps:
+  - intent: hop_tac_quoc_te_31
+  - action: utter_hop_tac_quoc_te_31
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), tổ chức nước ngoài đầu tư xây dựng công trình tại Việt Nam có chịu điều chỉnh của Luật PCCC không
+  steps:
+  - intent: hop_tac_quoc_te_32
+  - action: utter_hop_tac_quoc_te_32
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), cá nhân nước ngoài cư trú tại Việt Nam có trách nhiệm tuân thủ pháp luật PCCC không
+  steps:
+  - intent: hop_tac_quoc_te_33
+  - action: utter_hop_tac_quoc_te_33
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), hoạt động PCCC trên lãnh thổ Việt Nam có áp dụng thống nhất pháp luật không
+  steps:
+  - intent: hop_tac_quoc_te_34
+  - action: utter_hop_tac_quoc_te_34
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), hoạt động PCCC có yếu tố nước ngoài phải tuân thủ nguyên tắc nào về pháp luật
+  steps:
+  - intent: hop_tac_quoc_te_35
+  - action: utter_hop_tac_quoc_te_35
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), khi Việt Nam và nước ngoài chưa có điều ước quốc tế về PCCC thì áp dụng nguyên tắc nào
+  steps:
+  - intent: hop_tac_quoc_te_36
+  - action: utter_hop_tac_quoc_te_36
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), hoạt động PCCC quốc tế có được trái pháp luật Việt Nam không
+  steps:
+  - intent: hop_tac_quoc_te_37
+  - action: utter_hop_tac_quoc_te_37
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), khi có điều ước quốc tế thì hoạt động PCCC được thực hiện theo gì
+  steps:
+  - intent: hop_tac_quoc_te_38
+  - action: utter_hop_tac_quoc_te_38
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), hoạt động CNCH quốc tế có phải tuân thủ Hiến pháp Việt Nam không
+  steps:
+  - intent: hop_tac_quoc_te_39
+  - action: utter_hop_tac_quoc_te_39
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), nguyên tắc “có đi có lại” được áp dụng trong trường hợp nào
+  steps:
+  - intent: hop_tac_quoc_te_40
+  - action: utter_hop_tac_quoc_te_40
+
+- rule: Trả lời Theo Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024 (Luật số 55/2024/QH15, ban hành ngày 29/11/2024, có hiệu lực từ ngày 01/7/2025), hoạt động PCCC quốc tế có phải phù hợp tập quán quốc tế không
+  steps:
+  - intent: hop_tac_quoc_te_41
+  - action: utter_hop_tac_quoc_te_41
+
+- rule: Trả lời về Phương tiện giao thông thủy của tổ chức quốc tế, tổ chức, cá nhân nước ngoài khi tham gia hoạt động đường thủy nội địa Việt Nam phải tuân thủ quy định gì về PCCC
+  steps:
+  - intent: hop_tac_quoc_te_42
+  - action: utter_hop_tac_quoc_te_42
+
+- rule: Trả lời về Phương tiện giao thông thủy của tổ chức quốc tế, tổ chức, cá nhân nước ngoài khi tham gia hoạt động đường thủy nội địa Việt Nam nếu không đảm bảo quy định về PCCC có được phép lư thông trên lãnh thổ Việt Nam không
+  steps:
+  - intent: hop_tac_quoc_te_43
+  - action: utter_hop_tac_quoc_te_43
+
+- rule: Trả lời về Phương tiện giao thông thủy của tổ chức quốc tế, tổ chức, cá nhân nước ngoài có được tham gia hoạt động đường thủy nội địa Việt Nam
+  steps:
+  - intent: hop_tac_quoc_te_44
+  - action: utter_hop_tac_quoc_te_44
+
+- rule: Trả lời về Khi xảy ra cháy chỉ huy chữa cháy có được đề nghị cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế tại Việt Nam bố trí lực lượng, người, phương tiện để hỗ trợ, giúp đỡ chữa cháy không
+  steps:
+  - intent: hop_tac_quoc_te_45
+  - action: utter_hop_tac_quoc_te_45
+
+- rule: Trả lời về Trong trường hợp nào chỉ huy chữa cháy được đề nghị cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế tại Việt Nam bố trí lực lượng, người, phương tiện để hỗ trợ, giúp đỡ.
+  steps:
+  - intent: hop_tac_quoc_te_46
+  - action: utter_hop_tac_quoc_te_46
+
+- rule: Trả lời về Theo quy định của nghị định 105/2025/NĐ-CP Bộ Ngoại giao có trách nhiệm gì trong công tác PCCC và CNCH đối với trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này
+  steps:
+  - intent: hop_tac_quoc_te_47
+  - action: utter_hop_tac_quoc_te_47
+
+- rule: Trả lời về Trường hợp nào phương tiện giao thông thủy của tổ chức quốc tế, tổ chức, cá nhân nước ngoài không được tham gia hoạt động đường thủy nội địa Việt Nam
+  steps:
+  - intent: hop_tac_quoc_te_48
+  - action: utter_hop_tac_quoc_te_48
+
+- rule: Trả lời về Trong trường hợp nào lực lượng  Chữa cháy Việt Nam được chữa cháy tại trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này
+  steps:
+  - intent: hop_tac_quoc_te_49
+  - action: utter_hop_tac_quoc_te_49
+
+- rule: Trả lời về Theo luật PCCC và CNCH năm 2024 chỉ huy chữa cháy có được đề nghị cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế tại Việt Nam bố trí lực lượng, người, phương tiện để hỗ trợ, giúp đỡ chữa cháy không. Quy định tại  Điều bao nhiêu
+  steps:
+  - intent: hop_tac_quoc_te_50
+  - action: utter_hop_tac_quoc_te_50
+

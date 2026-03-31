@@ -1,0 +1,403 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời Trách nhiệm bảo vệ hiện trường vụ cháy thuộc về những ai
+  steps:
+  - intent: tuan_1_doi_19_1
+  - action: utter_tuan_1_doi_19_1
+
+- rule: Trả lời Việc thay đổi hiện trường vụ cháy chỉ được thực hiện khi nào
+  steps:
+  - intent: tuan_1_doi_19_2
+  - action: utter_tuan_1_doi_19_2
+
+- rule: Trả lời Mục đích chính của việc bảo vệ hiện trường vụ cháy là gì
+  steps:
+  - intent: tuan_1_doi_19_3
+  - action: utter_tuan_1_doi_19_3
+
+- rule: Trả lời Ai có quyền quyết định việc khám nghiệm hiện trường vụ cháy
+  steps:
+  - intent: tuan_1_doi_19_4
+  - action: utter_tuan_1_doi_19_4
+
+- rule: Trả lời UBND cấp xã có trách nhiệm gì trong việc bảo vệ hiện trường vụ cháy
+  steps:
+  - intent: tuan_1_doi_19_5
+  - action: utter_tuan_1_doi_19_5
+
+- rule: Trả lời Việc khám nghiệm hiện trường vụ cháy phải được tiến hành như thế nào
+  steps:
+  - intent: tuan_1_doi_19_6
+  - action: utter_tuan_1_doi_19_6
+
+- rule: Trả lời Ai chịu trách nhiệm tổ chức thống kê, đánh giá thiệt hại về người và tài sản sau vụ cháy
+  steps:
+  - intent: tuan_1_doi_19_7
+  - action: utter_tuan_1_doi_19_7
+
+- rule: Trả lời Hành vi tự ý xâm nhập vào hiện trường vụ cháy khi chưa được phép có bị nghiêm cấm không
+  steps:
+  - intent: tuan_1_doi_19_8
+  - action: utter_tuan_1_doi_19_8
+
+- rule: Trả lời Chủ cơ sở nơi xảy ra cháy có quyền và nghĩa vụ gì sau khi đám cháy được dập tắt
+  steps:
+  - intent: tuan_1_doi_19_9
+  - action: utter_tuan_1_doi_19_9
+
+- rule: Trả lời Lực lượng Cảnh sát PCCC và CNCH có nhiệm vụ gì sau khi kết thúc việc chữa cháy
+  steps:
+  - intent: tuan_1_doi_19_10
+  - action: utter_tuan_1_doi_19_10
+
+- rule: Trả lời Công tác khắc phục hậu quả vụ cháy bao gồm những nội dung chính nào
+  steps:
+  - intent: tuan_1_doi_19_11
+  - action: utter_tuan_1_doi_19_11
+
+- rule: Trả lời Trách nhiệm tổ chức cứu chữa người bị nạn trong vụ cháy thuộc về ai
+  steps:
+  - intent: tuan_1_doi_19_12
+  - action: utter_tuan_1_doi_19_12
+
+- rule: Trả lời Ai có trách nhiệm tổ chức thăm hỏi, hỗ trợ gia đình nạn nhân và người bị thiệt hại do cháy gây ra
+  steps:
+  - intent: tuan_1_doi_19_13
+  - action: utter_tuan_1_doi_19_13
+
+- rule: Trả lời Sau vụ cháy, việc dọn dẹp vệ sinh, xử lý môi trường do ai đảm nhiệm
+  steps:
+  - intent: tuan_1_doi_19_14
+  - action: utter_tuan_1_doi_19_14
+
+- rule: Trả lời Việc khôi phục hoạt động sản xuất, kinh doanh, sinh hoạt sau cháy được quy định như thế nào
+  steps:
+  - intent: tuan_1_doi_19_15
+  - action: utter_tuan_1_doi_19_15
+
+- rule: Trả lời Nguồn kinh phí hỗ trợ khắc phục hậu quả vụ cháy được lấy từ đâu
+  steps:
+  - intent: tuan_1_doi_19_16
+  - action: utter_tuan_1_doi_19_16
+
+- rule: Trả lời Vụ cháy được xác minh, giải quyết theo thủ tục hành chính khi nào
+  steps:
+  - intent: tuan_1_doi_19_17
+  - action: utter_tuan_1_doi_19_17
+
+- rule: Trả lời Ai có thẩm quyền phân công xác minh, giải quyết vụ cháy theo thủ tục hành chính
+  steps:
+  - intent: tuan_1_doi_19_18
+  - action: utter_tuan_1_doi_19_18
+
+- rule: Trả lời Cán bộ Cảnh sát PCCC và CNCH được phân công xác minh, giải quyết vụ cháy theo thủ tục hành chính cần đáp ứng yêu cầu gì
+  steps:
+  - intent: tuan_1_doi_19_19
+  - action: utter_tuan_1_doi_19_19
+
+- rule: Trả lời Khi nào vụ cháy được chuyển từ Cơ quan CS PCCC và CNCH sang Cơ quan CS Điều tra
+  steps:
+  - intent: tuan_1_doi_19_20
+  - action: utter_tuan_1_doi_19_20
+
+- rule: Trả lời Trong thời hạn bao lâu, cơ quan điều tra của Công an phải chuyển vụ cháy có dấu hiệu tội phạm thuộc thẩm quyền điều tra của Quân đội
+  steps:
+  - intent: tuan_1_doi_19_21
+  - action: utter_tuan_1_doi_19_21
+
+- rule: Trả lời Ai có trách nhiệm chủ trì xác minh, giải quyết vụ cháy rừng có dấu hiệu tội phạm
+  steps:
+  - intent: tuan_1_doi_19_22
+  - action: utter_tuan_1_doi_19_22
+
+- rule: Trả lời Sau khi nhận tin báo cháy, Phòng Cảnh sát PCCC và CNCH có trách nhiệm thông báo cho những ai
+  steps:
+  - intent: tuan_1_doi_19_23
+  - action: utter_tuan_1_doi_19_23
+
+- rule: Trả lời Đơn vị nào chủ trì thực hiện các nhiệm vụ tại hiện trường như ghi nhận dấu vết, chụp ảnh hiện trường
+  steps:
+  - intent: tuan_1_doi_19_24
+  - action: utter_tuan_1_doi_19_24
+
+- rule: Trả lời Nội dung xác định sơ bộ thiệt hại về người trong vụ cháy bao gồm những gì
+  steps:
+  - intent: tuan_1_doi_19_25
+  - action: utter_tuan_1_doi_19_25
+
+- rule: Trả lời Ai tham gia vào việc xác định sơ bộ thiệt hại về người, tài sản
+  steps:
+  - intent: tuan_1_doi_19_26
+  - action: utter_tuan_1_doi_19_26
+
+- rule: Trả lời Việc xác định sơ bộ thiệt hại về người, tài sản phải được lập thành văn bản gì
+  steps:
+  - intent: tuan_1_doi_19_27
+  - action: utter_tuan_1_doi_19_27
+
+- rule: Trả lời Căn cứ vào đâu để xác định thủ tục (hành chính hay tố tụng hình sự) và đơn vị thụ lý giải quyết vụ cháy
+  steps:
+  - intent: tuan_1_doi_19_28
+  - action: utter_tuan_1_doi_19_28
+
+- rule: Trả lời Sau khi xác định sơ bộ, hồ sơ vụ cháy được chuyển giao cho những cơ quan, đơn vị nào
+  steps:
+  - intent: tuan_1_doi_19_29
+  - action: utter_tuan_1_doi_19_29
+
+- rule: Trả lời Việc chuyển giao và tiếp nhận hồ sơ, tài liệu vụ cháy phải được thực hiện như thế nào
+  steps:
+  - intent: tuan_1_doi_19_30
+  - action: utter_tuan_1_doi_19_30
+
+- rule: Trả lời Thời hạn xác minh, giải quyết vụ cháy theo thủ tục hành chính là bao lâu
+  steps:
+  - intent: tuan_1_doi_19_31
+  - action: utter_tuan_1_doi_19_31
+
+- rule: Trả lời Thời hạn xác minh, giải quyết vụ cháy có thể kéo dài tối đa bao lâu nếu có tình tiết phức tạp
+  steps:
+  - intent: tuan_1_doi_19_32
+  - action: utter_tuan_1_doi_19_32
+
+- rule: Trả lời Đối với vụ cháy có đề nghị giám định, định giá tài sản, thời hạn xác minh được xử lý thế nào khi chưa có kết quả
+  steps:
+  - intent: tuan_1_doi_19_33
+  - action: utter_tuan_1_doi_19_33
+
+- rule: Trả lời Thời hạn để người có thẩm quyền duyệt, ký Quyết định phân công xác minh, giải quyết vụ cháy là bao lâu
+  steps:
+  - intent: tuan_1_doi_19_34
+  - action: utter_tuan_1_doi_19_34
+
+- rule: Trả lời Việc khám nghiệm hiện trường vụ cháy do ai chủ trì
+  steps:
+  - intent: tuan_1_doi_19_35
+  - action: utter_tuan_1_doi_19_35
+
+- rule: Trả lời Trước khi tiến hành khám nghiệm hiện trường, Điều tra viên chủ trì phải làm gì
+  steps:
+  - intent: tuan_1_doi_19_36
+  - action: utter_tuan_1_doi_19_36
+
+- rule: Trả lời Trong quá trình khám nghiệm hiện trường, việc chụp ảnh hiện trường được thực hiện như thế nào
+  steps:
+  - intent: tuan_1_doi_19_37
+  - action: utter_tuan_1_doi_19_37
+
+- rule: Trả lời Khi thu lượm dấu vết tại hiện trường, việc đóng gói, niêm phong mẫu vật phải tuân thủ quy định gì
+  steps:
+  - intent: tuan_1_doi_19_38
+  - action: utter_tuan_1_doi_19_38
+
+- rule: Trả lời Nội dung Biên bản khám nghiệm hiện trường cần phải thể hiện những thông tin cơ bản nào
+  steps:
+  - intent: tuan_1_doi_19_39
+  - action: utter_tuan_1_doi_19_39
+
+- rule: Trả lời Sau khi khám nghiệm hiện trường, ai có trách nhiệm báo cáo kết quả
+  steps:
+  - intent: tuan_1_doi_19_40
+  - action: utter_tuan_1_doi_19_40
+
+- rule: Trả lời Trong quá trình xác minh, cần thu thập những loại tài liệu nào liên quan đến công tác quản lý nhà nước về PCCC
+  steps:
+  - intent: tuan_1_doi_19_41
+  - action: utter_tuan_1_doi_19_41
+
+- rule: Trả lời Đối với đại diện cơ sở bị cháy, nội dung lấy lời khai cần tập trung vào những vấn đề gì
+  steps:
+  - intent: tuan_1_doi_19_42
+  - action: utter_tuan_1_doi_19_42
+
+- rule: Trả lời Khi lấy lời khai của người làm chứng dưới 18 tuổi, cần lưu ý điều gì
+  steps:
+  - intent: tuan_1_doi_19_43
+  - action: utter_tuan_1_doi_19_43
+
+- rule: Trả lời Trường hợp lấy lời khai của người nước ngoài, người câm, người điếc, cần thực hiện thế nào
+  steps:
+  - intent: tuan_1_doi_19_44
+  - action: utter_tuan_1_doi_19_44
+
+- rule: Trả lời Cán bộ điều tra thụ lý chính phải báo cáo kết thúc việc xác minh chậm nhất vào thời điểm nào
+  steps:
+  - intent: tuan_1_doi_19_45
+  - action: utter_tuan_1_doi_19_45
+
+- rule: Trả lời Khi vụ cháy có dấu hiệu tội phạm, Cấp trưởng Cơ quan CS PCCC và CNCH có thẩm quyền ra quyết định gì
+  steps:
+  - intent: tuan_1_doi_19_46
+  - action: utter_tuan_1_doi_19_46
+
+- rule: Trả lời Trong thời hạn bao lâu, Quyết định khởi tố vụ án hình sự phải được gửi đến Viện kiểm sát
+  steps:
+  - intent: tuan_1_doi_19_47
+  - action: utter_tuan_1_doi_19_47
+
+- rule: Trả lời Khi vụ cháy không có dấu hiệu tội phạm, Cơ quan CS PCCC và CNCH sẽ ra văn bản gì
+  steps:
+  - intent: tuan_1_doi_19_48
+  - action: utter_tuan_1_doi_19_48
+
+- rule: Trả lời Đối với vụ cháy không có dấu hiệu tội phạm nhưng có dấu hiệu vi phạm hành chính, cần xử lý thế nào
+  steps:
+  - intent: tuan_1_doi_19_49
+  - action: utter_tuan_1_doi_19_49
+
+- rule: Trả lời Sau khi có kết quả giải quyết, Cơ quan CS PCCC và CNCH phải thông báo cho Cơ quan điều tra trong thời hạn bao lâu
+  steps:
+  - intent: tuan_1_doi_19_50
+  - action: utter_tuan_1_doi_19_50
+
+- rule: Trả lời Vụ cháy cấp I được phân loại dựa trên các tiêu chí nào
+  steps:
+  - intent: tuan_1_doi_19_51
+  - action: utter_tuan_1_doi_19_51
+
+- rule: Trả lời Vụ cháy cấp II là vụ cháy như thế nào
+  steps:
+  - intent: tuan_1_doi_19_52
+  - action: utter_tuan_1_doi_19_52
+
+- rule: Trả lời Vụ cháy cấp III được xác định khi nào
+  steps:
+  - intent: tuan_1_doi_19_53
+  - action: utter_tuan_1_doi_19_53
+
+- rule: Trả lời Hồ sơ xác minh, giải quyết vụ cháy theo thủ tục hành chính cần có những tài liệu gì
+  steps:
+  - intent: tuan_1_doi_19_54
+  - action: utter_tuan_1_doi_19_54
+
+- rule: Trả lời Việc cung cấp hồ sơ, tài liệu cho doanh nghiệp bảo hiểm được thực hiện theo mẫu nào
+  steps:
+  - intent: tuan_1_doi_19_55
+  - action: utter_tuan_1_doi_19_55
+
+- rule: Trả lời Hồ sơ về phòng cháy, chữa cháy của cơ sở gồm những tài liệu bắt buộc nào
+  steps:
+  - intent: tuan_1_doi_19_56
+  - action: utter_tuan_1_doi_19_56
+
+- rule: Trả lời Tài liệu nào trong hồ sơ PCCC của cơ sở phải được lưu trữ tối thiểu 05 năm
+  steps:
+  - intent: tuan_1_doi_19_57
+  - action: utter_tuan_1_doi_19_57
+
+- rule: Trả lời Theo quy định về tiêu chí phân loại vụ cháy, vụ cháy gây thiệt hại về tài sản trị giá 15 tỷ đồng được xếp vào loại nào
+  steps:
+  - intent: tuan_1_doi_19_58
+  - action: utter_tuan_1_doi_19_58
+
+- rule: Trả lời Thông tư 109/2025/TT-BCA có hiệu lực thi hành từ ngày nào và thay thế Thông tư nào
+  steps:
+  - intent: tuan_1_doi_19_59
+  - action: utter_tuan_1_doi_19_59
+
+- rule: Trả lời Đối với vụ cháy đang được xác minh, giải quyết theo Thông tư 88/2024/TT-BCA trước ngày 15/01/2026 thì xử lý thế nào
+  steps:
+  - intent: tuan_1_doi_19_60
+  - action: utter_tuan_1_doi_19_60
+
+- rule: Trả lời Cán bộ thuộc Cơ quan CS PCCC và CNCH được phân công xác minh, giải quyết vụ cháy phải đáp ứng đủ các yêu cầu về trình độ, thời gian công tác chậm nhất vào thời điểm nào
+  steps:
+  - intent: tuan_1_doi_19_61
+  - action: utter_tuan_1_doi_19_61
+
+- rule: Trả lời Ai có trách nhiệm hướng dẫn, theo dõi, kiểm tra việc thực hiện Thông tư 109/2025/TT-BCA
+  steps:
+  - intent: tuan_1_doi_19_62
+  - action: utter_tuan_1_doi_19_62
+
+- rule: Trả lời Giám đốc Công an tỉnh, thành phố có trách nhiệm gì trong việc thực hiện Thông tư 109/2025/TT-BCA
+  steps:
+  - intent: tuan_1_doi_19_63
+  - action: utter_tuan_1_doi_19_63
+
+- rule: Trả lời Mức phạt tiền tối đa trong lĩnh vực PCCC và CNCH đối với cá nhân và tổ chức là bao nhiêu
+  steps:
+  - intent: tuan_1_doi_19_64
+  - action: utter_tuan_1_doi_19_64
+
+- rule: Trả lời Hộ gia đình, hộ kinh doanh vi phạm quy định về PCCC sẽ bị xử phạt theo mức nào
+  steps:
+  - intent: tuan_1_doi_19_65
+  - action: utter_tuan_1_doi_19_65
+
+- rule: Trả lời Quyết định phân công xác minh, giải quyết vụ cháy được thực hiện theo mẫu nào
+  steps:
+  - intent: tuan_1_doi_19_66
+  - action: utter_tuan_1_doi_19_66
+
+- rule: Trả lời Khi xác minh, giải quyết vụ cháy, trong trường hợp cần thiết, ai có thẩm quyền đề nghị giám định, định giá tài sản
+  steps:
+  - intent: tuan_1_doi_19_67
+  - action: utter_tuan_1_doi_19_67
+
+- rule: Trả lời Trình tự, thủ tục để Cơ quan CS PCCC và CNCH đề nghị Cơ quan CS Điều tra trưng cầu giám định được quy định thế nào
+  steps:
+  - intent: tuan_1_doi_19_68
+  - action: utter_tuan_1_doi_19_68
+
+- rule: Trả lời Trong thời hạn bao lâu, Cơ quan CS PCCC và CNCH phải gửi văn bản đề nghị trưng cầu giám định cho Viện kiểm sát
+  steps:
+  - intent: tuan_1_doi_19_69
+  - action: utter_tuan_1_doi_19_69
+
+- rule: Trả lời Sau khi nhận được Kết luận giám định, Cơ quan CS Điều tra phải thông báo cho Cơ quan CS PCCC và CNCH trong thời hạn nào
+  steps:
+  - intent: tuan_1_doi_19_70
+  - action: utter_tuan_1_doi_19_70
+
+- rule: Trả lời Đối tượng nào phải xây dựng Kế hoạch kiểm tra, xác minh vụ cháy
+  steps:
+  - intent: tuan_1_doi_19_71
+  - action: utter_tuan_1_doi_19_71
+
+- rule: Trả lời Khi nào thì Điều tra viên, Cán bộ điều tra của Cơ quan điều tra được thực hiện xử phạt vi phạm hành chính
+  steps:
+  - intent: tuan_1_doi_19_72
+  - action: utter_tuan_1_doi_19_72
+
+- rule: Trả lời Trường hợp có sự không thống nhất về dấu hiệu tội phạm hay vi phạm hành chính giữa cơ quan chuyển giao và cơ quan tiếp nhận hồ sơ thì giải quyết thế nào
+  steps:
+  - intent: tuan_1_doi_19_73
+  - action: utter_tuan_1_doi_19_73
+
+- rule: Trả lời Công an các tỉnh, thành phố thực hiện chế độ thống kê, báo cáo về công tác xác minh, giải quyết vụ cháy theo định kỳ nào
+  steps:
+  - intent: tuan_1_doi_19_74
+  - action: utter_tuan_1_doi_19_74
+
+- rule: Trả lời Hồ sơ xác minh, giải quyết vụ cháy theo trình tự, thủ tục giải quyết tố giác, tin báo về tội phạm gồm những tài liệu gì
+  steps:
+  - intent: tuan_1_doi_19_75
+  - action: utter_tuan_1_doi_19_75
+
+- rule: Trả lời Trong hồ sơ giải quyết vụ cháy, tài liệu nào thể hiện việc thỏa thuận bồi thường thiệt hại
+  steps:
+  - intent: tuan_1_doi_19_76
+  - action: utter_tuan_1_doi_19_76
+
+- rule: Trả lời Việc quản lý, sử dụng hồ sơ xác minh, giải quyết vụ cháy được thực hiện theo quy định nào
+  steps:
+  - intent: tuan_1_doi_19_77
+  - action: utter_tuan_1_doi_19_77
+
+- rule: Trả lời Cục Cảnh sát PCCC và CNCH có trách nhiệm gì trong việc xác minh, giải quyết vụ cháy
+  steps:
+  - intent: tuan_1_doi_19_78
+  - action: utter_tuan_1_doi_19_78
+
+- rule: Trả lời Cơ quan Cảnh sát điều tra Công an cấp tỉnh có trách nhiệm chính trong việc xác minh vụ cháy nào
+  steps:
+  - intent: tuan_1_doi_19_79
+  - action: utter_tuan_1_doi_19_79
+
+- rule: Trả lời Lực lượng Kỹ thuật hình sự có trách nhiệm gì trong việc giải quyết vụ cháy
+  steps:
+  - intent: tuan_1_doi_19_80
+  - action: utter_tuan_1_doi_19_80
+

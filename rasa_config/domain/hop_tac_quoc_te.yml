@@ -1,0 +1,274 @@
+version: '3.1'
+
+intents:
+- hop_tac_quoc_te_1
+- hop_tac_quoc_te_2
+- hop_tac_quoc_te_3
+- hop_tac_quoc_te_4
+- hop_tac_quoc_te_5
+- hop_tac_quoc_te_6
+- hop_tac_quoc_te_7
+- hop_tac_quoc_te_8
+- hop_tac_quoc_te_9
+- hop_tac_quoc_te_10
+- hop_tac_quoc_te_11
+- hop_tac_quoc_te_12
+- hop_tac_quoc_te_13
+- hop_tac_quoc_te_14
+- hop_tac_quoc_te_15
+- hop_tac_quoc_te_16
+- hop_tac_quoc_te_17
+- hop_tac_quoc_te_18
+- hop_tac_quoc_te_19
+- hop_tac_quoc_te_20
+- hop_tac_quoc_te_21
+- hop_tac_quoc_te_22
+- hop_tac_quoc_te_23
+- hop_tac_quoc_te_24
+- hop_tac_quoc_te_25
+- hop_tac_quoc_te_26
+- hop_tac_quoc_te_27
+- hop_tac_quoc_te_28
+- hop_tac_quoc_te_29
+- hop_tac_quoc_te_30
+- hop_tac_quoc_te_31
+- hop_tac_quoc_te_32
+- hop_tac_quoc_te_33
+- hop_tac_quoc_te_34
+- hop_tac_quoc_te_35
+- hop_tac_quoc_te_36
+- hop_tac_quoc_te_37
+- hop_tac_quoc_te_38
+- hop_tac_quoc_te_39
+- hop_tac_quoc_te_40
+- hop_tac_quoc_te_41
+- hop_tac_quoc_te_42
+- hop_tac_quoc_te_43
+- hop_tac_quoc_te_44
+- hop_tac_quoc_te_45
+- hop_tac_quoc_te_46
+- hop_tac_quoc_te_47
+- hop_tac_quoc_te_48
+- hop_tac_quoc_te_49
+- hop_tac_quoc_te_50
+
+responses:
+  utter_hop_tac_quoc_te_1:
+  - text: |
+      Căn cứ Khoản 1 Điều 13 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024, quy định: Nhà nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện hợp tác quốc tế về phòng cháy, chữa cháy và cứu nạn, cứu hộ.
+  utter_hop_tac_quoc_te_2:
+  - text: |
+      Căn cứ Điểm a Khoản 1 Điều 13 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024, quy định: Việc hợp tác quốc tế phải bảo đảm tôn trọng độc lập, chủ quyền, bình đẳng, cùng có lợi; tuân thủ pháp luật Việt Nam và các điều ước quốc tế có liên quan.
+  utter_hop_tac_quoc_te_3:
+  - text: |
+      Căn cứ Điểm b Khoản 1 Điều 13 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024, quy định: Tạo điều kiện cho tổ chức, cá nhân trong nước, người Việt Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài và tổ chức quốc tế tham gia hợp tác.
+  utter_hop_tac_quoc_te_4:
+  - text: |
+      Căn cứ Điểm c Khoản 1 Điều 13 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024, quy định: Mở rộng, phát triển đào tạo, nghiên cứu, ứng dụng khoa học và công nghệ; phối hợp tìm kiếm cứu nạn; đầu tư xây dựng hạ tầng, công trình PCCC và CNCH.
+  utter_hop_tac_quoc_te_5:
+  - text: |
+      Căn cứ Điểm d Khoản 1 Điều 13 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024, quy định: Ưu tiên đào tạo, nghiên cứu, ứng dụng khoa học, chuyển giao công nghệ; chia sẻ kinh nghiệm và phối hợp trong hoạt động PCCC và CNCH.
+  utter_hop_tac_quoc_te_6:
+  - text: |
+      Căn cứ Điểm a Khoản 2 Điều 13 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024, quy định: Nội dung hợp tác bao gồm trao đổi thông tin, học tập và tham khảo kinh nghiệm về PCCC và CNCH.
+  utter_hop_tac_quoc_te_7:
+  - text: |
+      Căn cứ Điểm b Khoản 2 Điều 13 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024, quy định: Bao gồm hoạt động hỗ trợ chữa cháy và tìm kiếm, cứu nạn.
+  utter_hop_tac_quoc_te_8:
+  - text: |
+      Căn cứ Điểm c Khoản 2 Điều 13 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024, quy định: Bao gồm đào tạo, huấn luyện, diễn tập, đầu tư, nghiên cứu, ứng dụng khoa học và chuyển giao công nghệ về PCCC và CNCH.
+  utter_hop_tac_quoc_te_9:
+  - text: |
+      Căn cứ Điểm d và Điểm đ Khoản 2 Điều 13 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024, quy định: Bao gồm xây dựng hạ tầng, công trình và trang bị phương tiện PCCC và CNCH.
+  utter_hop_tac_quoc_te_10:
+  - text: |
+      Căn cứ Khoản 3 Điều 13 Luật Phòng cháy, chữa cháy và cứu nạn, cứu hộ năm 2024, quy định: Bộ Công an chủ trì, phối hợp với các Bộ, ngành liên quan để đàm phán, ký kết và thực hiện hợp tác quốc tế về PCCC và CNCH.
+  utter_hop_tac_quoc_te_11:
+  - text: |
+      Theo khoản 1 Điều 35 Luật PCCC và CNCH 2024 quy định:
+       - Khi có tình huống cứu nạn, cứu hộ thì lực lượng, người, phương tiện, tài sản 
+      của cơ quan, tổ chức, hộ gia đình, cá nhân đều có thể được huy động để tham gia 
+      cứu nạn, cứu hộ; trường hợp cần thiết, người chỉ huy cứu nạn, cứu hộ đề nghị cơ 
+      quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức 
+      quốc tế tại Việt Nam bố trí lực lượng, người, phương tiện để hỗ trợ, giúp đỡ cứu nạn, 
+      cứu hộ.
+  utter_hop_tac_quoc_te_12:
+  - text: |
+      Theo khoản 2 Điều 31 Luật PCCC và CNCH 2024 quy định: Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ bao gồm: 
+      - Người đứng đầu cơ sở; 
+      - Thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở; thành 
+      viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành; thành viên Đội 
+      dân phòng; 
+      - Người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, 
+      cứu hộ tại cơ sở; người được phân công thực hiện kiểm tra về phòng cháy, chữa 
+      cháy tại cơ sở; 
+      - Người làm việc trong môi trường nguy hiểm cháy, nổ hoặc thường xuyên 
+      tiếp xúc với chất, hàng hóa nguy hiểm về cháy, nổ; 
+      - Người đã đăng ký tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu 
+      hộ tình nguyện; 
+      - Đối tượng khác có nhu cầu.
+  utter_hop_tac_quoc_te_13:
+  - text: |
+      Theo khoản 2 Điều 45 Luật PCCC và CNCH 2024 quy định:
+      Nội dung huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, 
+      cứu hộ bao gồm: 
+      a) Quy định của pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ; 
+      b) Kiến thức, kỹ năng về phòng cháy; 
+      c) Kiến thức, kỹ năng về chữa cháy; 
+      d) Kiến thức, kỹ năng thoát nạn, cứu nạn; 
+      đ) Các nội dung khác phù hợp với từng đối tượng quy định tại khoản 1 Điều này.
+  utter_hop_tac_quoc_te_14:
+  - text: |
+      Theo Điều 49 Luật PCCC và CNCH 2024 quy định: 
+      Nguồn tài chính bảo đảm cho hoạt động phòng cháy, chữa cháy, cứu nạn, 
+      cứu hộ bao gồm:
+      - Đóng góp tự nguyện, tài trợ bằng tiền, hiện vật của cơ quan, tổ chức, cá 
+      nhân trong nước, tổ chức, cá nhân nước ngoài;.
+  utter_hop_tac_quoc_te_15:
+  - text: |
+      Theo Điều 51 Luật PCCC và CNCH 2024 quy định:
+      -Nhà nước khuyến khích cơ quan, tổ chức, cá nhân trong nước, người Việt 
+      Nam định cư ở nước ngoài, tổ chức, cá nhân nước ngoài và tổ chức quốc tế đầu tư, 
+      đóng góp, tài trợ cho hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ.
+  utter_hop_tac_quoc_te_16:
+  - text: |
+      Theo Điều 52 Luật PCCC và CNCH 2024 quy định:
+      - Nhà nước khuyến khích cơ quan, tổ chức, cá nhân trong nước, người Việt Nam 
+      định cư ở nước ngoài, tổ chức, cá nhân nước ngoài và tổ chức quốc tế đầu tư, tài 
+      trợ, tham gia hoạt động khoa học và công nghệ trong công tác phòng cháy, chữa 
+      cháy, cứu nạn, cứu hộ.
+  utter_hop_tac_quoc_te_17:
+  - text: |
+      Theo Điều 35 Luật PCCC và CNCH 2024 quy định:
+      - Lực lượng, người được huy động làm nhiệm vụ cứu nạn, cứu hộ được ưu 
+      tiên khi đi trên các phương tiện giao thông công cộng.
+  utter_hop_tac_quoc_te_18:
+  - text: |
+      Theo Điều 35 Luật PCCC và CNCH 2024 quy định:
+      - Người chỉ huy cứu nạn, cứu hộ đề nghị cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức 
+      quốc tế tại Việt Nam bố trí lực lượng, người, phương tiện để hỗ trợ, giúp đỡ cứu nạn, cứu hộ.
+  utter_hop_tac_quoc_te_19:
+  - text: |
+      Theo Điều 45 Luật PCCC và CNCH 2024 quy định:
+       Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, 
+      cứu nạn, cứu hộ bao gồm:  
+      - Thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành; thành viên Đội 
+      dân phòng;viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành; thành viên Đội 
+      dân phòng;
+  utter_hop_tac_quoc_te_20:
+  - text: |
+      Theo Điều 45 Luật PCCC và CNCH 2024 quy định:
+       Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, 
+      cứu nạn, cứu hộ bao gồm:  
+      - Người đứng đầu cơ sở;
+  utter_hop_tac_quoc_te_21:
+  - text: |
+      Theo Điều 45 Luật PCCC và CNCH 2024 quy định:
+       Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, 
+      cứu nạn, cứu hộ bao gồm:  
+      -  Người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, 
+      cứu hộ tại cơ sở; người được phân công thực hiện kiểm tra về phòng cháy, chữa 
+      cháy tại cơ sở;
+  utter_hop_tac_quoc_te_22:
+  - text: |
+      Theo Điều 45 Luật PCCC và CNCH 2024 quy định:
+       Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, 
+      cứu nạn, cứu hộ bao gồm:  
+      -  Người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, 
+      cứu hộ tại cơ sở; người được phân công thực hiện kiểm tra về phòng cháy, chữa 
+      cháy tại cơ sở;
+  utter_hop_tac_quoc_te_23:
+  - text: |
+      (Khoản 1 Điều 3)Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện theo quy định của Luật này và quy định của pháp luật có liên quan
+  utter_hop_tac_quoc_te_24:
+  - text: |
+      (Khoản 1 Điều 3)Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện theo quy định của Luật này và quy định của pháp luật có liên quan
+  utter_hop_tac_quoc_te_25:
+  - text: |
+      (Khoản 1 Điều 3)Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện theo quy định của Luật này và quy định của pháp luật có liên quan
+  utter_hop_tac_quoc_te_26:
+  - text: |
+      (Khoản 1 Điều 3)Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện theo quy định của Luật này và quy định của pháp luật có liên quan
+  utter_hop_tac_quoc_te_27:
+  - text: |
+      (Khoản 1 Điều 3)Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện theo quy định của Luật này và quy định của pháp luật có liên quan
+  utter_hop_tac_quoc_te_28:
+  - text: |
+      Không (Khoản 1 Điều 3)Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện theo quy định của Luật này và quy định của pháp luật có liên quan
+  utter_hop_tac_quoc_te_29:
+  - text: |
+      Có(Khoản 1 Điều 3)Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện theo quy định của Luật này và quy định của pháp luật có liên quan
+  utter_hop_tac_quoc_te_30:
+  - text: |
+      Có(Khoản 1 Điều 3)Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện theo quy định của Luật này và quy định của pháp luật có liên quan
+  utter_hop_tac_quoc_te_31:
+  - text: |
+      Có(Khoản 1 Điều 3)Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện theo quy định của Luật này và quy định của pháp luật có liên quan
+  utter_hop_tac_quoc_te_32:
+  - text: |
+      Có(Khoản 1 Điều 3)Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện theo quy định của Luật này và quy định của pháp luật có liên quan
+  utter_hop_tac_quoc_te_33:
+  - text: |
+      Có(Khoản 1 Điều 3)Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện theo quy định của Luật này và quy định của pháp luật có liên quan
+  utter_hop_tac_quoc_te_34:
+  - text: |
+      Có(Khoản 1 Điều 3)Hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ trên lãnh thổ nước Cộng hòa xã hội chủ nghĩa Việt Nam thực hiện theo quy định của Luật này và quy định của pháp luật có liên quan
+  utter_hop_tac_quoc_te_35:
+  - text: |
+      Tuân thủ Hiến pháp, pháp luật Việt Nam và điều ước quốc tế (Khoản 1 Điều 5)Tuân thủ Hiến pháp, pháp luật Việt Nam và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+  utter_hop_tac_quoc_te_36:
+  - text: |
+      (Khoản 1 Điều 5)Trường hợp giữa Việt Nam và nước ngoài chưa có điều ước quốc tế thì hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ được thực hiện trên nguyên tắc có đi có lại hoặc yêu cầu đối ngoại nhưng không trái pháp luật Việt Nam, phù hợp với pháp luật và tập quán quốc tế.
+  utter_hop_tac_quoc_te_37:
+  - text: |
+      Tuân thủ Hiến pháp, pháp luật Việt Nam và điều ước quốc tế (Khoản 1 Điều 5)Tuân thủ Hiến pháp, pháp luật Việt Nam và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+  utter_hop_tac_quoc_te_38:
+  - text: |
+      Tuân thủ Hiến pháp, pháp luật Việt Nam và điều ước quốc tế (Khoản 1 Điều 5)Tuân thủ Hiến pháp, pháp luật Việt Nam và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+  utter_hop_tac_quoc_te_39:
+  - text: |
+      Tuân thủ Hiến pháp, pháp luật Việt Nam và điều ước quốc tế (Khoản 1 Điều 5)Tuân thủ Hiến pháp, pháp luật Việt Nam và điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên.
+  utter_hop_tac_quoc_te_40:
+  - text: |
+      Khi chưa có điều ước quốc tế (Khoản 1 Điều 5)Trường hợp giữa Việt Nam và nước ngoài chưa có điều ước quốc tế thì hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ được thực hiện trên nguyên tắc có đi có lại hoặc yêu cầu đối ngoại nhưng không trái pháp luật Việt Nam, phù hợp với pháp luật và tập quán quốc tế.
+  utter_hop_tac_quoc_te_41:
+  - text: |
+      Có (Khoản 1 Điều 5)Trường hợp giữa Việt Nam và nước ngoài chưa có điều ước quốc tế thì hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ được thực hiện trên nguyên tắc có đi có lại hoặc yêu cầu đối ngoại nhưng không trái pháp luật Việt Nam, phù hợp với pháp luật và tập quán quốc tế.
+  utter_hop_tac_quoc_te_42:
+  - text: |
+      Theo khoản 4 Điều 22 Luật PCCC quy định
+      - Phương tiện giao thông thủy của tổ chức quốc tế, tổ chức, cá nhân nước ngoài khi tham gia hoạt động đường thủy nội địa Việt Nam phải đáp ứng các điều kiện an toàn về phòng cháy và chữa cháy theo quy định của pháp luật Việt Nam.
+  utter_hop_tac_quoc_te_43:
+  - text: |
+      Không
+      Theo khoản 4 Điều 22 Luật PCCC và CNCH 2024 quy định
+      - Phương tiện giao thông thủy của tổ chức quốc tế, tổ chức, cá nhân nước ngoài khi tham gia hoạt động đường thủy nội địa Việt Nam phải đáp ứng các điều kiện an toàn về phòng cháy và chữa cháy theo quy định của pháp luật Việt Nam. 
+      - Nếu không đáp ứng được ác điều kiện an toàn về phòng cháy và chữa cháy theo quy định của pháp luật Việt Nam, thì không được phép lưu thông
+  utter_hop_tac_quoc_te_44:
+  - text: |
+      Có
+      Nhưng phải tuân theo khoản 4 Điều 22 Luật PCCC và CNCH 2024 quy định: Phương tiện giao thông thủy của tổ chức quốc tế, tổ chức, cá nhân nước ngoài khi tham gia hoạt động đường thủy nội địa Việt Nam phải đáp ứng các điều kiện an toàn về phòng cháy và chữa cháy theo quy định của pháp luật Việt Nam.
+  utter_hop_tac_quoc_te_45:
+  - text: |
+      Có
+      Theo khoản 1 Điều 26 Luật PCCC và CNCH 2024 quy định: Khi có cháy thì lực lượng, người, phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân đều có thể được huy động để tham gia chữa cháy; trường hợp cần thiết, người chỉ huy chữa cháy đề nghị cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế tại Việt Nam bố trí lực lượng, người, phương tiện để hỗ trợ, giúp đỡ chữa cháy.
+  utter_hop_tac_quoc_te_46:
+  - text: |
+      Theo khoản 1 Điều 26 Luật PCCC và CNCH 2024 quy định: Trong trường hợp cần thiết, người chỉ huy chữa cháy có quyền đề nghị cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế tại Việt Nam bố trí lực lượng, người, phương tiện để hỗ trợ, giúp đỡ chữa cháy.
+  utter_hop_tac_quoc_te_47:
+  - text: |
+      Theo khoản 6 điều 41 Nghị định 105/2025/NĐ-CP của Chính phủ quy định Bộ Ngoại giao có trách nhiệm:
+      Chủ trì, phối hợp với Bộ Công an trong công tác phòng cháy, chữa cháy, cứu nạn, cứu hộ trụ sở cơ quan đại diện ngoại giao, cơ quan lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này; đăng tải thông tin về những tổ chức quốc tế, tổ chức, cá nhân nước ngoài tại Việt Nam được hưởng quyền ưu đãi, miễn trừ huy động để tham gia chữa cháy, cứu nạn, cứu hộ.
+      Thông báo cho Bộ Công an về trụ sở của cơ quan lãnh sự của những nước ký kết với Việt Nam hiệp định lãnh sự, trụ sở cơ quan đại diện của tổ chức quốc tế thuộc hệ thống Liên hợp quốc, trụ sở cơ quan đại diện của tổ chức quốc tế liên Chính phủ ngoài hệ thống Liên hợp quốc, các đoàn thể của tổ chức quốc tế mà lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam chỉ được phép vào để chữa cháy khi có yêu cầu hoặc có sự đồng ý của người đứng đầu hoặc người được ủy quyền của các cơ quan đó; thông báo cho Bộ Công an về nhà ở của viên chức lãnh sự không phải là công dân Việt Nam hoặc không phải là người thường trú tại Việt Nam mà trong hiệp định lãnh sự giữa Việt Nam và nước cử lãnh sự có quy định lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam chỉ được phép vào để chữa cháy khi có yêu cầu hoặc có sự đồng ý của những người đó.
+  utter_hop_tac_quoc_te_48:
+  - text: |
+      Theo khoản 4 Điều 22 Luật PCCC và CNCH 2024 quy định: Phương tiện giao thông thủy của tổ chức quốc tế, tổ chức, cá nhân nước ngoài khi tham gia hoạt động đường thủy nội địa Việt Nam phải đáp ứng các điều kiện an toàn về phòng cháy và chữa cháy theo quy định của pháp luật Việt Nam. 
+      Như vậy trong trường hợp Phương tiện giao thông thủy của tổ chức quốc tế, tổ chức, cá nhân nước ngoài không đáp ứng các điều kiện an toàn về phòng cháy và chữa cháy theo quy định của pháp luật Việt Nam thì sẽ không được hoạt động đường thủy nội địa Việt Nam
+  utter_hop_tac_quoc_te_49:
+  - text: |
+      Theo khoản 1 Điều 31 Luật PCCC và CNCH 2024 quy định:
+      Lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ của Việt Nam khi được phép vào trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế và nhà ở của thành viên các cơ quan này để chữa cháy thì phải tuân theo quy định của điều ước quốc tế mà nước Cộng hòa xã hội chủ nghĩa Việt Nam là thành viên và quy định của pháp luật Việt Nam.
+  utter_hop_tac_quoc_te_50:
+  - text: |
+      Có
+      Theo khoản 1 Điều 26 Luật PCCC và CNCH 2024 quy định: Khi có cháy thì lực lượng, người, phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân đều có thể được huy động để tham gia chữa cháy; trường hợp cần thiết, người chỉ huy chữa cháy đề nghị cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện của tổ chức quốc tế tại Việt Nam bố trí lực lượng, người, phương tiện để hỗ trợ, giúp đỡ chữa cháy.

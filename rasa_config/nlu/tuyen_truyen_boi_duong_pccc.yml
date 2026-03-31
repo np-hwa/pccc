@@ -1,0 +1,243 @@
+version: "3.1"
+
+nlu:
+- intent: tuyen_truyen_boi_duong_pccc_1
+  examples: |
+    - Người đứng đầu cơ sở có trách nhiệm trong việc tuyên truyền, huấn luyện không?
+
+- intent: tuyen_truyen_boi_duong_pccc_2
+  examples: |
+    - Chủ phương tiện giao thông có trách nhiệm trong việc tuyên truyền, huấn luyện không?
+
+- intent: tuyen_truyen_boi_duong_pccc_3
+  examples: |
+    - Chủ hộ gia đình trực tiếp sử dụng nhà ởcó trách nhiệm trong việc tuyên truyền, huấn luyện không?
+
+- intent: tuyen_truyen_boi_duong_pccc_4
+  examples: |
+    - Trách nhiệm về tuyên truyền đối với trường hợp thuê, mượn, ở nhờ nhà?
+
+- intent: tuyen_truyen_boi_duong_pccc_5
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_6
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của cơ quan quản lý nhà nước về phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_7
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của Cơ quan thông tin, truyền thông
+
+- intent: tuyen_truyen_boi_duong_pccc_8
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của Bộ Giao thông vận tải
+
+- intent: tuyen_truyen_boi_duong_pccc_9
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của Bộ Giáo dục và Đào tạo
+
+- intent: tuyen_truyen_boi_duong_pccc_10
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của Ủy ban nhân dân các cấp
+
+- intent: tuyen_truyen_boi_duong_pccc_11
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của các Bộ và cơ quan ngang Bộ
+
+- intent: tuyen_truyen_boi_duong_pccc_12
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của cơ quan, tổ chức, cơ sở giáo dục
+
+- intent: tuyen_truyen_boi_duong_pccc_13
+  examples: |
+    - Trách nhiệm tuyên truyền, phổ biến, giáo dục kiến thức, pháp luật về phòng cháy, chữa cháy và cứu nạn, cứu hộ của lực lượng vũ trang nhân dân
+
+- intent: tuyen_truyen_boi_duong_pccc_14
+  examples: |
+    - Công tác tuyên truyền của đơn vị bán lẻ điện
+
+- intent: tuyen_truyen_boi_duong_pccc_15
+  examples: |
+    - Trách nhiệm tuyên truyền của lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở
+
+- intent: tuyen_truyen_boi_duong_pccc_16
+  examples: |
+    - Trách nhiệm tuyên truyền của lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành
+
+- intent: tuyen_truyen_boi_duong_pccc_17
+  examples: |
+    - Trách nhiệm tuyên truyền của lực lượng dân phòng
+
+- intent: tuyen_truyen_boi_duong_pccc_18
+  examples: |
+    - Trách nhiệm tuyên truyền của lực lượng Cảnh sát phòng cháy, chữa cháy và cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_19
+  examples: |
+    - Đối tượng được huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_20
+  examples: |
+    - Nội dung huấn luyện, bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_21
+  examples: |
+    - Chế độ, chính sách đối với thành viên đội dân phòng khi tham gia huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_22
+  examples: |
+    - Chế độ, chính sách đối với thành viên đội dân phòng khi tham gia bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_23
+  examples: |
+    - Chế độ, chính sách đối với  thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở khi tham gia huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_24
+  examples: |
+    - Chế độ, chính sách đối với  thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở khi tham gia bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_25
+  examples: |
+    - Chế độ, chính sách đối với thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành khi tham gia huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_26
+  examples: |
+    - Chế độ, chính sách đối với thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành khi tham gia bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_27
+  examples: |
+    - Chế độ, chính sách đối với người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở khi tham gia huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_28
+  examples: |
+    - Chế độ, chính sách đối với người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở khi tham gia bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_29
+  examples: |
+    - Chế độ, chính sách đối với người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở khi tham gia huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_30
+  examples: |
+    - Chế độ, chính sách đối với người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở khi tham gia bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ
+
+- intent: tuyen_truyen_boi_duong_pccc_31
+  examples: |
+    - Đơn vị nào có trách nhiệm chi trả tiền bồi dưỡng cho thành viên đội dân phòng khi tham gia huấn luyện, bồi dưỡng nghiệp vụ về PCCC và CNCH
+
+- intent: tuyen_truyen_boi_duong_pccc_32
+  examples: |
+    - Đơn vị nào có trách nhiệm chi trả tiền bồi dưỡng cho thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở khi tham gia huấn luyện, bồi dưỡng nghiệp vụ về PCCC và CNCH
+
+- intent: tuyen_truyen_boi_duong_pccc_33
+  examples: |
+    - Đơn vị nào có trách nhiệm chi trả tiền bồi dưỡng cho thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành khi tham gia huấn luyện, bồi dưỡng nghiệp vụ về PCCC và CNCH
+
+- intent: tuyen_truyen_boi_duong_pccc_34
+  examples: |
+    - Đơn vị nào có trách nhiệm chi trả tiền bồi dưỡng cho người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở khi tham gia huấn luyện, bồi dưỡng nghiệp vụ về PCCC và CNCH
+
+- intent: tuyen_truyen_boi_duong_pccc_35
+  examples: |
+    - Đơn vị nào có trách nhiệm chi trả tiền bồi dưỡng cho người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở khi tham gia huấn luyện, bồi dưỡng nghiệp vụ về PCCC và CNCH
+
+- intent: tuyen_truyen_boi_duong_pccc_36
+  examples: |
+    - Huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được thực hiện định kỳ mấy năm một lần
+
+- intent: tuyen_truyen_boi_duong_pccc_37
+  examples: |
+    - Bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ được thực hiện định kỳ mấy năm một lần
+
+- intent: tuyen_truyen_boi_duong_pccc_38
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Chủ tịch Ủy ban nhân dân cấp xã là 08 tiếng đúng không?
+
+- intent: tuyen_truyen_boi_duong_pccc_39
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Phó Chủ tịch Ủy ban nhân dân cấp xã là 08 tiếng đúng không?
+
+- intent: tuyen_truyen_boi_duong_pccc_40
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Chủ tịch Ủy ban nhân dân cấp xã tối thiểu là mấy tiếng?
+
+- intent: tuyen_truyen_boi_duong_pccc_41
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Trưởng thôn, Tổ trưởng tổ dân phố
+
+- intent: tuyen_truyen_boi_duong_pccc_42
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ chothành viên Đội dân phòng
+
+- intent: tuyen_truyen_boi_duong_pccc_43
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ chongười đứng đầu cơ sở
+
+- intent: tuyen_truyen_boi_duong_pccc_44
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ chongười được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở
+
+- intent: tuyen_truyen_boi_duong_pccc_45
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ chongười làm việc trong môi trường nguy hiểm cháy, nổ hoặc thường xuyên tiếp xúc với chất, hàng hóa nguy hiểm về cháy, nổ
+
+- intent: tuyen_truyen_boi_duong_pccc_46
+  examples: |
+    - Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Trưởng thôn, Tổ trưởng tổ dân phố
+
+- intent: tuyen_truyen_boi_duong_pccc_47
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho thành viên Đội dân phòng
+
+- intent: tuyen_truyen_boi_duong_pccc_48
+  examples: |
+    - Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người đứng đầu cơ sở
+
+- intent: tuyen_truyen_boi_duong_pccc_49
+  examples: |
+    - Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người được phân công thực hiện nhiệm vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ tại cơ sở
+
+- intent: tuyen_truyen_boi_duong_pccc_50
+  examples: |
+    - Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người làm việc trong môi trường nguy hiểm cháy, nổ hoặc thường xuyên tiếp xúc với chất, hàng hóa nguy hiểm về cháy, nổ
+
+- intent: tuyen_truyen_boi_duong_pccc_51
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Chủ tịch, Phó Chủ tịch Ủy ban nhân dân cấp xã
+
+- intent: tuyen_truyen_boi_duong_pccc_52
+  examples: |
+    - Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho Chủ tịch, Phó Chủ tịch Ủy ban nhân dân cấp xã
+
+- intent: tuyen_truyen_boi_duong_pccc_53
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở
+
+- intent: tuyen_truyen_boi_duong_pccc_54
+  examples: |
+    - Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ cơ sở
+
+- intent: tuyen_truyen_boi_duong_pccc_55
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở
+
+- intent: tuyen_truyen_boi_duong_pccc_56
+  examples: |
+    - Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người được phân công thực hiện kiểm tra về phòng cháy, chữa cháy tại cơ sở
+
+- intent: tuyen_truyen_boi_duong_pccc_57
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành
+
+- intent: tuyen_truyen_boi_duong_pccc_58
+  examples: |
+    - Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho thành viên Đội phòng cháy, chữa cháy và cứu nạn, cứu hộ chuyên ngành
+
+- intent: tuyen_truyen_boi_duong_pccc_59
+  examples: |
+    - Thời gian huấn luyện nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người đã đăng ký tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ tình nguyện
+
+- intent: tuyen_truyen_boi_duong_pccc_60
+  examples: |
+    - Thời gian bồi dưỡng nghiệp vụ phòng cháy, chữa cháy, cứu nạn, cứu hộ cho người đã đăng ký tham gia hoạt động phòng cháy, chữa cháy, cứu nạn, cứu hộ tình nguyện
+

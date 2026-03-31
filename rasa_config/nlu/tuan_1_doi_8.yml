@@ -1,0 +1,1901 @@
+version: "3.1"
+
+nlu:
+- intent: tuan_1_doi_8_1
+  examples: |
+    - Khi nào cơ quan Công an được quyền kiểm tra đột xuất về PCCC?
+    - Trong trường hợp nào Công an có thể kiểm tra đột xuất cơ sở?
+    - Cho hỏi khi nào thì bị kiểm tra đột xuất về phòng cháy chữa cháy?
+    - Theo quy định thì Công an kiểm tra đột xuất khi nào?
+    - Những tình huống nào dẫn đến kiểm tra đột xuất PCCC?
+    - Doanh nghiệp tôi khi nào có thể bị kiểm tra đột xuất PCCC?
+    - Trường hợp nào cơ quan chức năng kiểm tra bất ngờ PCCC?
+    - Khi nào thì bị kiểm tra đột xuất vậy?
+    - Điều kiện để kiểm tra đột xuất là gì?
+    - Công an kiểm tra đột xuất lúc nào?
+    - Vậy khi có dấu hiệu vi phạm thì có bị kiểm tra đột xuất không?
+    - Còn trường hợp có phản ánh thì Công an có kiểm tra đột xuất không?
+    - Thế thì kiểm tra đột xuất có cần báo trước không?
+    - kiem tra dot xuat pccc khi nao
+    - khi nao cong an duoc kiem tra dot xuat
+    - truong hop nao bi kiem tra bat ngo pccc
+    - khi nao thi co kiem tra dot xuat
+    - cong an kiem tra dot xuat luc nao
+    - Kiểm tra đột xuất PCCC khi nào xảy ra?
+    - Khi nào bị kiểm tra đột suât PCCC?
+    - kiểm tra pccc đột xuất?
+    - khi nao kiem tra dot xuat
+
+- intent: tuan_1_doi_8_2
+  examples: |
+    - Kiểm tra định kỳ, đột xuất của Công an gồm mấy nội dung?
+    - Có bao nhiêu nội dung kiểm tra PCCC định kỳ và đột xuất?
+    - Cho hỏi kiểm tra PCCC có bao nhiêu nội dung?
+    - Theo luật thì nội dung kiểm tra gồm mấy phần?
+    - Công an kiểm tra cơ sở thì gồm những nội dung nào, bao nhiêu mục?
+    - Số lượng nội dung kiểm tra PCCC là bao nhiêu?
+    - Kiểm tra định kỳ gồm mấy nội dung chính?
+    - Nội dung kiểm tra đột xuất có giống định kỳ không, có bao nhiêu mục?
+    - Tổng cộng có mấy nội dung kiểm tra PCCC?
+    - Kiểm tra PCCC có bao nhiêu phần?
+    - Vậy các nội dung kiểm tra có cố định không hay thay đổi?
+    - Còn kiểm tra đột xuất thì có đủ các nội dung như định kỳ không?
+    - Thế thì số nội dung kiểm tra có quy định cụ thể không?
+    - kiem tra pccc gom may noi dung
+    - noi dung kiem tra dinh ky bao nhieu
+    - kiem tra dot xuat co may muc
+    - tong cong kiem tra pccc co bao nhieu noi dung
+    - noi dung kiem tra gom may phan
+    - Kiểm tra PCCC gồm mấy nôi dung?
+    - Có bao nhiêu nội dung kiêm tra PCCC?
+    - kiểm tra pccc bao nhiêu mục?
+    - kiem tra bao nhieu noi dung
+
+- intent: tuan_1_doi_8_3
+  examples: |
+    - Hãy nêu các nội dung kiểm tra định kỳ, đột xuất của Công an
+    - Nội dung kiểm tra PCCC gồm những gì?
+    - Cho hỏi Công an kiểm tra PCCC những nội dung nào?
+    - Theo quy định kiểm tra PCCC bao gồm những gì?
+    - Các nội dung cụ thể khi kiểm tra PCCC là gì?
+    - Doanh nghiệp tôi sẽ bị kiểm tra những nội dung nào?
+    - Kiểm tra PCCC có những nội dung gì cần chú ý?
+    - Nội dung kiểm tra định kỳ gồm những gì?
+    - Kiểm tra đột xuất sẽ kiểm tra những gì?
+    - Công an kiểm tra cơ sở về những nội dung nào?
+    - Vậy nội dung kiểm tra có bao gồm hệ thống báo cháy không?
+    - Còn nội dung kiểm tra có liên quan đến thoát nạn không?
+    - Thế thì có kiểm tra trách nhiệm người đứng đầu không?
+    - noi dung kiem tra pccc gom gi
+    - cong an kiem tra nhung gi
+    - kiem tra dinh ky gom nhung noi dung nao
+    - kiem tra dot xuat kiem tra gi
+    - noi dung kiem tra la gi
+    - Nội dung kiểm tra PCCC gòm những gì?
+    - Công an kiêm tra những nội dung nào?
+    - nội dung kiểm tra pccc?
+    - kiem tra gom gi
+- intent: tuan_1_doi_8_4
+  examples: |
+    - Nội dung về duy trì an toàn nguồn lửa, nguồn nhiệt có thuộc kiểm tra của Công an không?
+    - Công an có kiểm tra việc sử dụng nguồn lửa, nguồn nhiệt không?
+    - Cho hỏi nội dung về nguồn lửa, nguồn nhiệt có nằm trong kiểm tra PCCC không?
+    - Theo quy định thì việc dùng thiết bị sinh lửa có bị kiểm tra không?
+    - Nội dung duy trì an toàn cháy nổ khi dùng nhiệt có thuộc thẩm quyền Công an không?
+    - Doanh nghiệp tôi dùng nhiều thiết bị sinh nhiệt có bị kiểm tra không?
+    - Cơ sở sử dụng nguồn lửa có thuộc nội dung kiểm tra không?
+    - Việc quản lý chất dễ cháy nổ có bị kiểm tra không?
+    - Công an có kiểm tra thiết bị sinh nhiệt không?
+    - Nội dung kiểm tra có liên quan đến nguồn nhiệt không?
+    - Vậy nếu không đảm bảo an toàn nguồn lửa thì có bị xử lý không?
+    - Còn trường hợp dùng thiết bị sinh nhiệt không đúng thì sao?
+    - Thế thì kiểm tra có bao gồm chất dễ cháy nổ không?
+    - nguon lua nguon nhiet co bi kiem tra khong
+    - cong an co kiem tra thiet bi sinh lua khong
+    - su dung chat de chay no co bi kiem tra
+    - kiem tra pccc co gom nguon nhiet khong
+    - noi dung nay co bi kiem tra khong
+    - Nội dung nguồn lửa có bị kiêm tra không?
+    - Thiết bị sinh nhiệt có bị kiểm tra không?
+    - nguồn lửa pccc?
+    - kiem tra nguon nhiet
+
+- intent: tuan_1_doi_8_5
+  examples: |
+    - Nội dung về khoảng cách PCCC có thuộc kiểm tra của Công an không?
+    - Công an có kiểm tra khoảng cách phòng cháy không?
+    - Cho hỏi khoảng cách an toàn PCCC có bị kiểm tra không?
+    - Theo luật thì khoảng cách phòng cháy có nằm trong nội dung kiểm tra không?
+    - Việc bố trí bãi đỗ xe phục vụ chữa cháy có bị kiểm tra không?
+    - Doanh nghiệp tôi có bị kiểm tra khoảng cách an toàn không?
+    - Khoảng trống phục vụ chữa cháy có bị kiểm tra không?
+    - Đường cho xe chữa cháy có thuộc nội dung kiểm tra không?
+    - Công an có kiểm tra lối tiếp cận chữa cháy không?
+    - Nội dung kiểm tra có bao gồm khoảng cách PCCC không?
+    - Vậy nếu không đảm bảo khoảng cách thì có bị xử lý không?
+    - Còn đường xe chữa cháy bị chắn thì sao?
+    - Thế thì khoảng trống PCCC có bắt buộc kiểm tra không?
+    - khoang cach pccc co bi kiem tra khong
+    - cong an co kiem tra duong chua chay khong
+    - bai do xe pccc co bi kiem tra khong
+    - duong xe chua chay co bi kiem tra
+    - khoang trong pccc co kiem tra khong
+    - Khoảng cách PCCC có bị kiêm tra không?
+    - Đường chữa cháy có bị kiểm tra không?
+    - khoang cach pccc?
+    - kiem tra duong chua chay
+
+- intent: tuan_1_doi_8_6
+  examples: |
+    - Nội dung về thoát nạn, ngăn cháy có thuộc kiểm tra của Công an không?
+    - Công an có kiểm tra giải pháp thoát nạn không?
+    - Cho hỏi hệ thống chống cháy lan có bị kiểm tra không?
+    - Theo quy định thì chống khói có thuộc nội dung kiểm tra không?
+    - Giải pháp ngăn cháy có nằm trong kiểm tra PCCC không?
+    - Doanh nghiệp tôi có bị kiểm tra lối thoát nạn không?
+    - Hệ thống chống khói có bị kiểm tra không?
+    - Công an có kiểm tra chống cháy lan không?
+    - Nội dung kiểm tra có bao gồm thoát nạn không?
+    - Việc bố trí lối thoát hiểm có bị kiểm tra không?
+    - Vậy nếu thiếu lối thoát nạn thì xử lý sao?
+    - Còn chống khói không đạt thì có bị phạt không?
+    - Thế thì kiểm tra có bao gồm ngăn cháy lan không?
+    - thoat nan co bi kiem tra khong
+    - cong an co kiem tra chong khoi khong
+    - giai phap ngan chay co kiem tra khong
+    - chong chay lan co bi kiem tra
+    - loi thoat hiem co bi kiem tra khong
+    - Thoát nạn có bị kiêm tra không?
+    - Hệ thống chống cháy lan có bị kiểm tra không?
+    - thoat nan pccc?
+    - kiem tra chong khoi
+- intent: tuan_1_doi_8_7
+  examples: |
+    - Nội dung về hệ thống phát hiện rò rỉ khí, chất lỏng có thuộc kiểm tra của Công an không?
+    - Công an có kiểm tra thiết bị phát hiện rò rỉ khí không?
+    - Cho hỏi hệ thống phát hiện rò rỉ có nằm trong kiểm tra PCCC không?
+    - Theo quy định thì thiết bị phát hiện rò rỉ có bị kiểm tra không?
+    - Nội dung kiểm tra có bao gồm hệ thống cảnh báo rò rỉ không?
+    - Doanh nghiệp tôi có hệ thống phát hiện rò rỉ khí có bị kiểm tra không?
+    - Thiết bị phát hiện rò rỉ chất lỏng nguy hiểm có bị kiểm tra không?
+    - Công an có kiểm tra hệ thống cảnh báo khí gas không?
+    - Nội dung kiểm tra PCCC có liên quan đến rò rỉ khí không?
+    - Hệ thống phát hiện sự cố rò rỉ có thuộc kiểm tra không?
+    - Vậy nếu hệ thống rò rỉ không hoạt động thì sao?
+    - Còn trường hợp không lắp thiết bị phát hiện rò rỉ thì xử lý thế nào?
+    - Thế thì kiểm tra có bắt buộc thiết bị này không?
+    - he thong phat hien ro ri co bi kiem tra khong
+    - cong an co kiem tra ro ri khi khong
+    - thiet bi canh bao ro ri co kiem tra khong
+    - ro ri chat long co bi kiem tra
+    - phat hien ro ri co bi kiem tra khong
+    - Hệ thống rò rỉ có bị kiêm tra không?
+    - Thiết bị phát hiện rò rỉ có bị kiểm tra không?
+    - ro ri khi pccc?
+    - kiem tra thiet bi ro ri
+
+- intent: tuan_1_doi_8_8
+  examples: |
+    - Nội dung về ngăn cháy lan và hệ thống năng lượng có thuộc kiểm tra của Công an không?
+    - Công an có kiểm tra hệ thống cung cấp năng lượng, nhiên liệu không?
+    - Cho hỏi giải pháp ngăn cháy lan có bị kiểm tra không?
+    - Theo quy định thì hệ thống cấp nhiên liệu có thuộc kiểm tra PCCC không?
+    - Nội dung kiểm tra có bao gồm động cơ và hệ thống năng lượng không?
+    - Doanh nghiệp tôi có hệ thống nhiên liệu có bị kiểm tra không?
+    - Công an có kiểm tra an toàn hệ thống điện không?
+    - Giải pháp bảo đảm an toàn PCCC cho năng lượng có bị kiểm tra không?
+    - Nội dung kiểm tra có liên quan đến hệ thống động cơ không?
+    - Hệ thống cấp nhiên liệu có nằm trong kiểm tra không?
+    - Vậy nếu hệ thống năng lượng không an toàn thì sao?
+    - Còn trường hợp ngăn cháy lan không đảm bảo thì xử lý thế nào?
+    - Thế thì kiểm tra có bao gồm hệ thống điện không?
+    - he thong nang luong co bi kiem tra khong
+    - cong an co kiem tra nhien lieu khong
+    - giai phap ngan chay lan co kiem tra khong
+    - he thong cap dien co bi kiem tra
+    - dong co co bi kiem tra khong
+    - Hệ thống năng lượng có bị kiêm tra không?
+    - Hệ thống nhiên liệu có bị kiểm tra không?
+    - nang luong pccc?
+    - kiem tra nhien lieu
+
+- intent: tuan_1_doi_8_9
+  examples: |
+    - Nội dung chấp hành nội quy PCCC có thuộc kiểm tra của Công an không?
+    - Công an có kiểm tra việc chấp hành nội quy PCCC không?
+    - Cho hỏi nội quy phòng cháy chữa cháy có bị kiểm tra không?
+    - Theo quy định thì việc tuân thủ nội quy có nằm trong kiểm tra không?
+    - Nội dung kiểm tra có bao gồm chấp hành quy định PCCC không?
+    - Doanh nghiệp tôi có bị kiểm tra nội quy PCCC không?
+    - Việc thực hiện nội quy chữa cháy có bị kiểm tra không?
+    - Công an có kiểm tra quy định CNCH không?
+    - Nội dung kiểm tra có liên quan đến nội quy không?
+    - Chấp hành nội quy PCCC có bị kiểm tra không?
+    - Vậy nếu không tuân thủ nội quy thì sao?
+    - Còn trường hợp vi phạm nội quy PCCC thì xử lý thế nào?
+    - Thế thì nội quy CNCH có bắt buộc kiểm tra không?
+    - noi quy pccc co bi kiem tra khong
+    - cong an co kiem tra noi quy khong
+    - chap hanh noi quy co bi kiem tra khong
+    - noi quy chua chay co bi kiem tra
+    - quy dinh pccc co bi kiem tra khong
+    - Nội quy PCCC có bị kiêm tra không?
+    - Chấp hành nội quy có bị kiểm tra không?
+    - noi quy pccc?
+    - kiem tra noi quy
+- intent: tuan_1_doi_8_10
+  examples: |
+    - Nội dung về biển cấm, biển báo PCCC có thuộc kiểm tra của Công an không?
+    - Công an có kiểm tra các biển báo, biển chỉ dẫn PCCC không?
+    - Cho hỏi việc duy trì biển cấm PCCC có bị kiểm tra không?
+    - Theo quy định thì biển báo PCCC có nằm trong nội dung kiểm tra không?
+    - Nội dung kiểm tra có bao gồm biển chỉ dẫn thoát nạn không?
+    - Doanh nghiệp tôi có bị kiểm tra biển báo PCCC không?
+    - Biển cấm lửa, cấm hút thuốc có bị kiểm tra không?
+    - Công an có kiểm tra biển chỉ dẫn thoát hiểm không?
+    - Nội dung kiểm tra có liên quan đến biển báo không?
+    - Việc thiếu biển báo PCCC có bị kiểm tra không?
+    - Vậy nếu không có biển cấm thì có bị xử lý không?
+    - Còn biển chỉ dẫn bị mờ thì có bị nhắc nhở không?
+    - Thế thì kiểm tra có bắt buộc đủ biển báo không?
+    - bien bao pccc co bi kiem tra khong
+    - cong an co kiem tra bien cam khong
+    - bien chi dan co bi kiem tra khong
+    - bien thoat hiem co bi kiem tra
+    - bien pccc co bi kiem tra khong
+    - Biển báo PCCC có bị kiêm tra không?
+    - Biển chỉ dẫn có bị kiểm tra không?
+    - bien bao pccc?
+    - kiem tra bien cam
+
+- intent: tuan_1_doi_8_11
+  examples: |
+    - Nội dung về trách nhiệm chủ hộ gia đình có thuộc kiểm tra của Công an không?
+    - Công an có kiểm tra trách nhiệm PCCC của người ở nhà không?
+    - Cho hỏi trách nhiệm của người thuê nhà có bị kiểm tra không?
+    - Theo quy định thì chủ hộ có bị kiểm tra trách nhiệm PCCC không?
+    - Nội dung kiểm tra có bao gồm trách nhiệm cá nhân không?
+    - Gia đình tôi có bị kiểm tra trách nhiệm PCCC không?
+    - Người ở nhờ có bị kiểm tra trách nhiệm PCCC không?
+    - Công an có kiểm tra nghĩa vụ của người sử dụng nhà không?
+    - Nội dung kiểm tra có liên quan đến trách nhiệm chủ hộ không?
+    - Việc không thực hiện trách nhiệm PCCC có bị kiểm tra không?
+    - Vậy nếu chủ hộ không thực hiện trách nhiệm thì sao?
+    - Còn người thuê nhà không tuân thủ thì xử lý thế nào?
+    - Thế thì kiểm tra có áp dụng cho người ở nhờ không?
+    - trach nhiem chu ho co bi kiem tra khong
+    - cong an co kiem tra nguoi thue nha khong
+    - trach nhiem pccc co bi kiem tra khong
+    - nguoi o nho co bi kiem tra
+    - nghia vu pccc co bi kiem tra khong
+    - Trách nhiệm chủ hộ có bị kiêm tra không?
+    - Người thuê nhà có bị kiểm tra không?
+    - trach nhiem pccc?
+    - kiem tra chu ho
+
+- intent: tuan_1_doi_8_12
+  examples: |
+    - Nội dung về lối thoát nạn có thuộc kiểm tra của Công an không?
+    - Công an có kiểm tra lối ra khẩn cấp không?
+    - Cho hỏi lối thoát hiểm có bị kiểm tra không?
+    - Theo quy định thì lối đi thoát nạn có nằm trong kiểm tra không?
+    - Nội dung kiểm tra có bao gồm cửa thoát hiểm không?
+    - Doanh nghiệp tôi có bị kiểm tra lối thoát nạn không?
+    - Lối đi khẩn cấp có bị kiểm tra không?
+    - Công an có kiểm tra đường thoát hiểm không?
+    - Nội dung kiểm tra có liên quan đến thoát nạn không?
+    - Việc chặn lối thoát hiểm có bị kiểm tra không?
+    - Vậy nếu lối thoát nạn bị bịt kín thì sao?
+    - Còn cửa thoát hiểm bị khóa thì xử lý thế nào?
+    - Thế thì kiểm tra có bắt buộc đủ lối thoát không?
+    - loi thoat nan co bi kiem tra khong
+    - cong an co kiem tra cua thoat hiem khong
+    - loi di khan cap co bi kiem tra khong
+    - duong thoat hiem co bi kiem tra
+    - thoat nan co bi kiem tra khong
+    - Lối thoát nạn có bị kiêm tra không?
+    - Cửa thoát hiểm có bị kiểm tra không?
+    - thoat nan pccc?
+    - kiem tra loi thoat
+- intent: tuan_1_doi_8_13
+  examples: |
+    - Nội dung ngăn cách khu sản xuất với khu ở có thuộc kiểm tra của Công an không?
+    - Công an có kiểm tra việc tách khu sản xuất và khu ở không?
+    - Cho hỏi ngăn cháy giữa khu kinh doanh và khu ở có bị kiểm tra không?
+    - Theo quy định thì việc phân tách khu vực có nằm trong kiểm tra PCCC không?
+    - Nội dung kiểm tra có bao gồm ngăn cách khu nguy hiểm cháy nổ không?
+    - Doanh nghiệp tôi có bị kiểm tra việc bố trí khu sản xuất và khu ở không?
+    - Khu vực kinh doanh và sinh hoạt có phải tách riêng không, có bị kiểm tra không?
+    - Công an có kiểm tra vách ngăn cháy giữa các khu không?
+    - Nội dung kiểm tra có liên quan đến ngăn cách không?
+    - Việc không tách khu ở và sản xuất có bị kiểm tra không?
+    - Vậy nếu không có ngăn cháy giữa hai khu thì sao?
+    - Còn trường hợp bố trí chung thì có bị xử lý không?
+    - Thế thì kiểm tra có yêu cầu ngăn cách bắt buộc không?
+    - ngan cach khu o va san xuat co bi kiem tra khong
+    - cong an co kiem tra vach ngan chay khong
+    - phan tach khu vuc co bi kiem tra khong
+    - khu kinh doanh va khu o co bi kiem tra
+    - ngan chay lan co bi kiem tra khong
+    - Ngăn cách khu vực có bị kiêm tra không?
+    - Khu sản xuất chung với khu ở có bị kiểm tra không?
+    - ngan cach pccc?
+    - kiem tra khu o san xuat
+
+- intent: tuan_1_doi_8_14
+  examples: |
+    - Thẩm quyền kiểm tra của cơ quan chuyên môn về xây dựng được quy định ở đâu?
+    - Quy định về thẩm quyền kiểm tra của cơ quan xây dựng nằm ở văn bản nào?
+    - Cho hỏi thẩm quyền kiểm tra PCCC của ngành xây dựng được ghi ở đâu?
+    - Theo luật thì cơ quan xây dựng kiểm tra PCCC theo quy định nào?
+    - Văn bản nào quy định quyền kiểm tra của cơ quan chuyên môn xây dựng?
+    - Cơ quan xây dựng kiểm tra PCCC dựa trên quy định nào?
+    - Thẩm quyền kiểm tra của cơ quan xây dựng được nêu trong nghị định nào?
+    - Nơi quy định quyền kiểm tra PCCC của cơ quan xây dựng là gì?
+    - Căn cứ pháp lý cho kiểm tra của cơ quan xây dựng là gì?
+    - Quy định thẩm quyền kiểm tra thuộc văn bản nào?
+    - Vậy thẩm quyền này có trong nghị định hay luật?
+    - Còn nếu tìm quy định thì xem ở đâu?
+    - Thế thì cơ quan xây dựng dựa vào đâu để kiểm tra?
+    - tham quyen kiem tra xay dung o dau quy dinh
+    - co quan xay dung kiem tra theo van ban nao
+    - quy dinh kiem tra pccc cua xay dung o dau
+    - can cu phap ly kiem tra la gi
+    - tham quyen nay o dau
+    - Thẩm quyền kiểm tra xây dựng ở đâu quy đinh?
+    - Cơ quan xây dựng kiêm tra theo quy định nào?
+    - tham quyen xay dung?
+    - quy dinh o dau
+
+- intent: tuan_1_doi_8_15
+  examples: |
+    - Thẩm quyền kiểm tra của cơ quan chuyên môn về xây dựng được quy định như thế nào?
+    - Cơ quan xây dựng có thẩm quyền kiểm tra PCCC ra sao?
+    - Cho hỏi quyền kiểm tra của cơ quan xây dựng cụ thể thế nào?
+    - Theo quy định thì cơ quan xây dựng được kiểm tra những gì?
+    - Nội dung thẩm quyền kiểm tra của ngành xây dựng là gì?
+    - Cơ quan chuyên môn xây dựng kiểm tra PCCC như thế nào?
+    - Thẩm quyền kiểm tra của cơ quan xây dựng gồm những gì?
+    - Quyền hạn kiểm tra PCCC của cơ quan xây dựng ra sao?
+    - Cơ quan xây dựng được phép kiểm tra ở mức nào?
+    - Thẩm quyền kiểm tra được quy định cụ thể ra sao?
+    - Vậy cơ quan xây dựng có kiểm tra định kỳ không?
+    - Còn kiểm tra đột xuất thì cơ quan này có quyền không?
+    - Thế thì phạm vi kiểm tra của họ đến đâu?
+    - tham quyen kiem tra xay dung nhu the nao
+    - co quan xay dung kiem tra gi
+    - quyen kiem tra pccc cua xay dung ra sao
+    - xay dung duoc kiem tra nhu the nao
+    - pham vi kiem tra la gi
+    - Thẩm quyền kiểm tra xây dựng như thê nào?
+    - Cơ quan xây dựng kiêm tra ra sao?
+    - tham quyen ra sao?
+    - kiem tra nhu nao
+- intent: tuan_1_doi_8_16
+  examples: |
+    - Nội dung và thẩm quyền kiểm tra PCCC được quy định tại đâu?
+    - Quy định về nội dung, thẩm quyền kiểm tra PCCC nằm ở văn bản nào?
+    - Cho hỏi nội dung và quyền kiểm tra PCCC được ghi ở đâu?
+    - Theo luật thì nội dung kiểm tra PCCC được quy định chỗ nào?
+    - Căn cứ pháp lý nào quy định nội dung và thẩm quyền kiểm tra PCCC?
+    - Văn bản nào nêu rõ nội dung kiểm tra PCCC?
+    - Thẩm quyền kiểm tra PCCC được quy định trong nghị định nào?
+    - Nội dung kiểm tra PCCC nằm trong quy định nào?
+    - Kiểm tra PCCC dựa vào quy định pháp luật nào?
+    - Nội dung và thẩm quyền kiểm tra thuộc luật hay nghị định?
+    - Vậy nội dung kiểm tra có nằm trong NĐ không?
+    - Còn thẩm quyền kiểm tra thì quy định ở đâu?
+    - Thế thì cần tra cứu văn bản nào để biết rõ?
+    - noi dung kiem tra pccc o dau quy dinh
+    - tham quyen kiem tra pccc o dau
+    - quy dinh kiem tra pccc nam o dau
+    - can cu phap ly kiem tra la gi
+    - van ban nao quy dinh pccc
+    - Nội dung kiểm tra PCCC ở đâu quy đinh?
+    - Thẩm quyền kiêm tra PCCC ở đâu?
+    - noi dung pccc o dau?
+    - kiem tra o dau
+
+- intent: tuan_1_doi_8_17
+  examples: |
+    - Kiểm tra về phòng cháy chữa cháy gồm bao nhiêu nội dung?
+    - Có bao nhiêu nội dung kiểm tra PCCC theo quy định?
+    - Cho hỏi kiểm tra PCCC có mấy nội dung chính?
+    - Theo luật thì kiểm tra PCCC gồm bao nhiêu phần?
+    - Tổng số nội dung kiểm tra PCCC là bao nhiêu?
+    - Công an kiểm tra PCCC gồm mấy nội dung?
+    - Kiểm tra PCCC có bao nhiêu mục?
+    - Nội dung kiểm tra PCCC được chia thành bao nhiêu phần?
+    - Có mấy nội dung kiểm tra định kỳ và đột xuất?
+    - Số lượng nội dung kiểm tra là bao nhiêu?
+    - Vậy các nội dung này có cố định không?
+    - Còn kiểm tra đột xuất có đủ nội dung không?
+    - Thế thì có quy định cụ thể số nội dung không?
+    - kiem tra pccc gom bao nhieu noi dung
+    - pccc co may noi dung kiem tra
+    - tong cong bao nhieu muc kiem tra
+    - kiem tra dinh ky co may noi dung
+    - so noi dung la bao nhieu
+    - Kiểm tra PCCC có bao nhiêu nôi dung?
+    - Có bao nhiêu nội dung kiêm tra?
+    - pccc bao nhieu muc?
+    - kiem tra bao nhieu
+
+- intent: tuan_1_doi_8_18
+  examples: |
+    - Thẩm quyền kiểm tra của cơ quan Công an được quy định tại đâu?
+    - Quy định về quyền kiểm tra PCCC của Công an nằm ở đâu?
+    - Cho hỏi thẩm quyền kiểm tra của Công an được ghi trong văn bản nào?
+    - Theo luật thì Công an kiểm tra PCCC dựa vào quy định nào?
+    - Căn cứ pháp lý cho quyền kiểm tra của Công an là gì?
+    - Văn bản nào quy định thẩm quyền kiểm tra của Công an?
+    - Công an kiểm tra PCCC dựa trên nghị định nào?
+    - Thẩm quyền kiểm tra PCCC của Công an nằm trong luật nào?
+    - Quy định quyền kiểm tra của Công an ở đâu?
+    - Cơ sở pháp lý kiểm tra của Công an là gì?
+    - Vậy thẩm quyền này có trong nghị định không?
+    - Còn nếu tra cứu thì xem ở đâu?
+    - Thế thì Công an dựa vào đâu để kiểm tra?
+    - tham quyen kiem tra cong an o dau
+    - cong an kiem tra theo van ban nao
+    - quy dinh pccc cua cong an o dau
+    - can cu kiem tra cong an la gi
+    - cong an duoc kiem tra o dau quy dinh
+    - Thẩm quyền kiểm tra Công an ở đâu quy đinh?
+    - Công an kiêm tra theo quy định nào?
+    - tham quyen cong an?
+    - kiem tra o dau
+- intent: tuan_1_doi_8_19
+  examples: |
+    - Cơ sở nhóm 1 theo NĐ 105/2025 bị Công an kiểm tra bao nhiêu lần mỗi năm?
+    - Số lần kiểm tra định kỳ trong năm với cơ sở nhóm 1 là bao nhiêu?
+    - Cho hỏi cơ sở nhóm 1 bị kiểm tra PCCC mấy lần một năm?
+    - Theo quy định thì Công an kiểm tra nhóm 1 bao nhiêu lần/năm?
+    - Doanh nghiệp tôi thuộc nhóm 1 thì bị kiểm tra bao nhiêu lần?
+    - Cơ sở nhóm 1 có tần suất kiểm tra thế nào?
+    - Một năm Công an kiểm tra nhóm 1 bao nhiêu lần?
+    - Nhóm 1 có bị kiểm tra thường xuyên không?
+    - Số lần kiểm tra PCCC với nhóm 1 là bao nhiêu?
+    - Quy định kiểm tra hàng năm cho nhóm 1 ra sao?
+    - Vậy có bắt buộc kiểm tra đủ số lần không?
+    - Còn nếu có vi phạm thì có tăng số lần kiểm tra không?
+    - Thế thì kiểm tra nhóm 1 có cố định mỗi năm không?
+    - nhom 1 kiem tra bao nhieu lan nam
+    - cong an kiem tra nhom 1 bao nhieu lan
+    - co so nhom 1 pccc kiem tra may lan
+    - tan suat kiem tra nhom 1 la gi
+    - nhom 1 kiem tra bao nhieu
+    - Nhóm 1 kiểm tra bao nhiêu lân?
+    - Công an kiêm tra nhóm 1 mấy lần?
+    - nhom 1 bao nhieu lan?
+    - kiem tra nhom 1
+
+- intent: tuan_1_doi_8_20
+  examples: |
+    - Cơ sở nhóm 2 theo NĐ 105/2025 bị kiểm tra bao nhiêu lần mỗi năm?
+    - Số lần kiểm tra định kỳ với nhóm 2 là bao nhiêu?
+    - Cho hỏi nhóm 2 bị kiểm tra PCCC mấy lần một năm?
+    - Theo quy định thì Công an kiểm tra nhóm 2 bao nhiêu lần/năm?
+    - Doanh nghiệp tôi thuộc nhóm 2 thì bị kiểm tra bao nhiêu lần?
+    - Cơ sở nhóm 2 có tần suất kiểm tra ra sao?
+    - Một năm kiểm tra PCCC nhóm 2 bao nhiêu lần?
+    - Nhóm 2 có bị kiểm tra thường xuyên không?
+    - Số lần kiểm tra đối với nhóm 2 là bao nhiêu?
+    - Quy định kiểm tra hàng năm cho nhóm 2 như thế nào?
+    - Vậy nhóm 2 có kiểm tra ít hơn nhóm 1 không?
+    - Còn nếu có vi phạm thì có tăng kiểm tra không?
+    - Thế thì số lần kiểm tra nhóm 2 có cố định không?
+    - nhom 2 kiem tra bao nhieu lan nam
+    - cong an kiem tra nhom 2 bao nhieu lan
+    - co so nhom 2 pccc kiem tra may lan
+    - tan suat kiem tra nhom 2 la gi
+    - nhom 2 kiem tra bao nhieu
+    - Nhóm 2 kiểm tra bao nhiêu lân?
+    - Công an kiêm tra nhóm 2 mấy lần?
+    - nhom 2 bao nhieu lan?
+    - kiem tra nhom 2
+
+- intent: tuan_1_doi_8_21
+  examples: |
+    - Cơ quan nào có thẩm quyền kiểm tra an toàn PCCC và CNCH?
+    - Những cơ quan nào được phép kiểm tra PCCC?
+    - Cho hỏi ai có quyền kiểm tra phòng cháy chữa cháy?
+    - Theo quy định thì cơ quan nào kiểm tra PCCC?
+    - Đơn vị nào chịu trách nhiệm kiểm tra an toàn cháy nổ?
+    - Những cơ quan có thẩm quyền kiểm tra CNCH là gì?
+    - Ai được quyền kiểm tra cơ sở về PCCC?
+    - Cơ quan nào quản lý và kiểm tra PCCC?
+    - Thẩm quyền kiểm tra PCCC thuộc về ai?
+    - Những đơn vị nào được phép kiểm tra an toàn cháy nổ?
+    - Vậy Công an có phải là cơ quan chính không?
+    - Còn UBND có quyền kiểm tra không?
+    - Thế thì cơ quan xây dựng có tham gia kiểm tra không?
+    - co quan nao kiem tra pccc
+    - ai co tham quyen kiem tra pccc
+    - don vi nao kiem tra pccc
+    - pccc do ai kiem tra
+    - co quan kiem tra la gi
+    - Cơ quan nào kiêm tra PCCC?
+    - Ai có thẩm quyền kiêm tra?
+    - ai kiem tra pccc?
+    - co quan nao
+- intent: tuan_1_doi_8_22
+  examples: |
+    - Cơ quan Công an được kiểm tra PCCC trong những trường hợp nào?
+    - Khi nào Công an được phép kiểm tra cơ sở về PCCC?
+    - Cho hỏi các trường hợp Công an kiểm tra PCCC là gì?
+    - Theo quy định thì Công an kiểm tra khi nào?
+    - Những tình huống nào Công an có quyền kiểm tra PCCC?
+    - Công an kiểm tra cơ sở trong các trường hợp nào?
+    - Điều kiện để Công an tiến hành kiểm tra là gì?
+    - Khi nào cơ sở bị Công an kiểm tra PCCC?
+    - Các trường hợp kiểm tra của Công an được quy định ra sao?
+    - Công an kiểm tra PCCC theo những trường hợp nào?
+    - Vậy khi có vi phạm thì có bị kiểm tra không?
+    - Còn khi có phản ánh thì Công an có kiểm tra không?
+    - Thế thì kiểm tra định kỳ có phải trường hợp không?
+    - cong an kiem tra pccc trong truong hop nao
+    - khi nao cong an duoc kiem tra
+    - truong hop nao bi kiem tra pccc
+    - dieu kien kiem tra la gi
+    - cong an kiem tra khi nao
+    - Công an kiêm tra khi nào?
+    - Trường hợp nào bị kiêm tra?
+    - khi nao kiem tra?
+    - truong hop nao
+
+- intent: tuan_1_doi_8_23
+  examples: |
+    - UBND cấp xã kiểm tra những đối tượng nào về PCCC?
+    - Cấp xã có thẩm quyền kiểm tra những cơ sở nào?
+    - Cho hỏi UBND xã kiểm tra đối tượng nào về PCCC?
+    - Theo quy định thì xã quản lý và kiểm tra ai?
+    - Những đối tượng nào thuộc diện UBND xã kiểm tra?
+    - UBND cấp xã kiểm tra cơ sở nào về cháy nổ?
+    - Xã có kiểm tra hộ gia đình không?
+    - Cấp xã kiểm tra những loại hình nào?
+    - Đối tượng kiểm tra của UBND xã là gì?
+    - Xã chịu trách nhiệm kiểm tra những ai?
+    - Vậy hộ gia đình có thuộc diện xã kiểm tra không?
+    - Còn cơ sở nhỏ lẻ thì xã có kiểm tra không?
+    - Thế thì doanh nghiệp có thuộc xã quản lý không?
+    - ubnd xa kiem tra doi tuong nao
+    - cap xa kiem tra ai pccc
+    - xa kiem tra ho gia dinh khong
+    - doi tuong kiem tra cua xa la gi
+    - xa quan ly nhung ai
+    - UBND xã kiêm tra đối tượng nào?
+    - Cấp xã kiêm tra ai?
+    - xa kiem tra ai?
+    - doi tuong nao
+
+- intent: tuan_1_doi_8_24
+  examples: |
+    - Người đứng đầu cơ sở có thẩm quyền kiểm tra PCCC không?
+    - Chủ cơ sở có được tự kiểm tra PCCC không?
+    - Cho hỏi người đứng đầu có quyền kiểm tra an toàn cháy nổ không?
+    - Theo quy định thì chủ cơ sở có quyền kiểm tra không?
+    - Người đứng đầu có được tổ chức kiểm tra PCCC không?
+    - Doanh nghiệp tôi có được tự kiểm tra không?
+    - Chủ cơ sở có quyền kiểm tra nội bộ không?
+    - Người quản lý có được kiểm tra PCCC không?
+    - Thẩm quyền kiểm tra của người đứng đầu là gì?
+    - Chủ cơ sở có trách nhiệm kiểm tra không?
+    - Vậy nếu không tự kiểm tra thì có vi phạm không?
+    - Còn nếu giao người khác kiểm tra thì được không?
+    - Thế thì kiểm tra nội bộ có bắt buộc không?
+    - nguoi dung dau co duoc kiem tra khong
+    - chu co so co kiem tra pccc khong
+    - co duoc tu kiem tra khong
+    - tham quyen kiem tra la gi
+    - kiem tra noi bo co duoc khong
+    - Người đứng đầu có kiêm tra không?
+    - Chủ cơ sở có kiêm tra được không?
+    - tu kiem tra pccc?
+    - co duoc kiem tra
+- intent: tuan_1_doi_8_25
+  examples: |
+    - Khi kiểm tra PCCC thì có cần lập biên bản không?
+    - Kiểm tra phòng cháy chữa cháy có bắt buộc lập biên bản không?
+    - Cho hỏi khi kiểm tra PCCC có cần ghi biên bản không?
+    - Theo quy định thì kiểm tra PCCC có lập biên bản không?
+    - Công an kiểm tra có phải lập biên bản không?
+    - Việc kiểm tra PCCC có yêu cầu biên bản không?
+    - Có bắt buộc phải lập biên bản sau khi kiểm tra không?
+    - Khi kiểm tra xong có cần lập hồ sơ không?
+    - Biên bản kiểm tra PCCC có bắt buộc không?
+    - Kiểm tra an toàn cháy nổ có cần giấy tờ gì không?
+    - Vậy nếu không lập biên bản thì có hợp lệ không?
+    - Còn trường hợp kiểm tra nhanh thì có cần không?
+    - Thế thì biên bản có bắt buộc trong mọi trường hợp không?
+    - kiem tra pccc co lap bien ban khong
+    - co can ghi bien ban khi kiem tra khong
+    - kiem tra co can bien ban khong
+    - bien ban kiem tra pccc la gi
+    - co bat buoc lap bien ban khong
+    - Kiểm tra có lập biên bản không?
+    - Có cần biên bản không?
+    - lap bien ban?
+    - kiem tra co giay to
+
+- intent: tuan_1_doi_8_26
+  examples: |
+    - Biên bản kiểm tra PCCC được lập thành bao nhiêu bản?
+    - Một biên bản kiểm tra PCCC có mấy bản?
+    - Cho hỏi biên bản kiểm tra phải lập bao nhiêu bản?
+    - Theo quy định thì biên bản kiểm tra lập mấy bản?
+    - Số lượng bản của biên bản kiểm tra là bao nhiêu?
+    - Biên bản kiểm tra PCCC cần bao nhiêu bản lưu?
+    - Khi lập biên bản thì phải in mấy bản?
+    - Biên bản kiểm tra được phát cho bao nhiêu bên?
+    - Có bao nhiêu bản biên bản kiểm tra PCCC?
+    - Quy định số bản biên bản kiểm tra là gì?
+    - Vậy mỗi bên giữ một bản đúng không?
+    - Còn cơ quan kiểm tra giữ mấy bản?
+    - Thế thì có cần ký tất cả các bản không?
+    - bien ban kiem tra pccc lap bao nhieu ban
+    - mot bien ban co may ban
+    - so luong ban bien ban la bao nhieu
+    - lap bien ban may ban
+    - bien ban pccc bao nhieu ban
+    - Biên bản lập bao nhiêu bản?
+    - Có mấy bản biên bản?
+    - may ban?
+    - bao nhieu ban
+
+- intent: tuan_1_doi_8_27
+  examples: |
+    - Nội dung kiểm tra việc sắp xếp vật tư hàng hóa có yêu cầu gì?
+    - Kiểm tra PCCC có xem xét cách bố trí hàng hóa không?
+    - Cho hỏi việc sắp xếp vật tư có nằm trong nội dung kiểm tra không?
+    - Theo quy định thì hàng hóa phải bố trí như thế nào để đảm bảo PCCC?
+    - Kiểm tra PCCC có kiểm tra cách sắp xếp hàng hóa không?
+    - Vật tư hàng hóa có phải bố trí an toàn cháy nổ không?
+    - Nội dung kiểm tra có liên quan đến lưu trữ hàng hóa không?
+    - Hàng hóa để không đúng quy định có bị kiểm tra không?
+    - Cách bố trí vật tư có ảnh hưởng đến PCCC không?
+    - Quy định về sắp xếp hàng hóa trong PCCC là gì?
+    - Vậy nếu để hàng hóa bừa bãi thì có vi phạm không?
+    - Còn việc chắn lối thoát hiểm bằng hàng hóa thì sao?
+    - Thế thì khoảng cách an toàn có được kiểm tra không?
+    - sap xep hang hoa co bi kiem tra pccc khong
+    - vat tu hang hoa bo tri nhu the nao
+    - kiem tra co xem xet hang hoa khong
+    - bo tri hang hoa co quy dinh khong
+    - hang hoa co anh huong pccc khong
+    - Sắp xếp hàng hóa có bị kiêm tra không?
+    - Hàng hóa bố trí thế nào?
+    - hang hoa pccc?
+    - sap xep vat tu
+
+
+- intent: tuan_1_doi_8_28
+  examples: |
+    - Nội dung kiểm tra hệ thống điện trong PCCC gồm những gì?
+    - Kiểm tra PCCC có kiểm tra hệ thống điện không?
+    - Cho hỏi hệ thống điện có nằm trong nội dung kiểm tra không?
+    - Theo quy định thì kiểm tra điện gồm những nội dung gì?
+    - Công an kiểm tra PCCC có kiểm tra dây điện không?
+    - Hệ thống điện có phải đảm bảo an toàn cháy nổ không?
+    - Nội dung kiểm tra có liên quan đến điện không?
+    - Điện không đảm bảo có bị xử lý không?
+    - Kiểm tra PCCC có xem xét thiết bị điện không?
+    - Quy định về an toàn điện trong PCCC là gì?
+    - Vậy nếu dây điện hở thì có vi phạm không?
+    - Còn thiết bị điện quá tải thì sao?
+    - Thế thì hệ thống điện có bắt buộc kiểm tra không?
+    - he thong dien co bi kiem tra pccc khong
+    - kiem tra dien gom nhung gi
+    - pccc co kiem tra dien khong
+    - day dien co bi kiem tra khong
+    - an toan dien pccc la gi
+    - Hệ thống điện có bị kiêm tra không?
+    - Kiểm tra điện gồm gì?
+    - dien pccc?
+    - kiem tra dien
+
+- intent: tuan_1_doi_8_29
+  examples: |
+    - Nội dung kiểm tra phương tiện PCCC gồm những gì?
+    - Kiểm tra PCCC có kiểm tra bình chữa cháy không?
+    - Cho hỏi phương tiện chữa cháy có nằm trong kiểm tra không?
+    - Theo quy định thì kiểm tra thiết bị PCCC gồm gì?
+    - Công an có kiểm tra hệ thống chữa cháy không?
+    - Phương tiện PCCC có phải kiểm tra định kỳ không?
+    - Nội dung kiểm tra có liên quan đến bình chữa cháy không?
+    - Thiết bị chữa cháy không đạt có bị xử lý không?
+    - Kiểm tra PCCC có xem xét hệ thống báo cháy không?
+    - Quy định về phương tiện PCCC là gì?
+    - Vậy nếu bình chữa cháy hết hạn thì sao?
+    - Còn hệ thống báo cháy hỏng thì có vi phạm không?
+    - Thế thì thiết bị PCCC có bắt buộc kiểm tra không?
+    - phuong tien pccc co bi kiem tra khong
+    - kiem tra binh chua chay khong
+    - thiet bi pccc gom gi
+    - pccc co kiem tra he thong chua chay khong
+    - binh chua chay co bi kiem tra khong
+    - Bình chữa cháy có bị kiêm tra không?
+    - Kiểm tra phương tiện gồm gì?
+    - thiet bi pccc?
+    - kiem tra binh
+
+- intent: tuan_1_doi_8_30
+  examples: |
+    - Nội dung kiểm tra lối thoát nạn trong PCCC gồm những gì?
+    - Kiểm tra PCCC có kiểm tra lối thoát hiểm không?
+    - Cho hỏi lối thoát nạn có nằm trong nội dung kiểm tra không?
+    - Theo quy định thì kiểm tra thoát nạn gồm gì?
+    - Công an có kiểm tra cửa thoát hiểm không?
+    - Lối thoát nạn có phải đảm bảo an toàn không?
+    - Nội dung kiểm tra có liên quan đến thoát hiểm không?
+    - Lối thoát bị chặn có bị xử lý không?
+    - Kiểm tra PCCC có xem xét cầu thang thoát hiểm không?
+    - Quy định về lối thoát nạn là gì?
+    - Vậy nếu khóa cửa thoát hiểm thì sao?
+    - Còn lối thoát bị chắn thì có vi phạm không?
+    - Thế thì thoát nạn có bắt buộc kiểm tra không?
+    - loi thoat nan co bi kiem tra khong
+    - kiem tra thoat hiem gom gi
+    - cua thoat hiem co bi kiem tra khong
+    - pccc co kiem tra thoat nan khong
+    - loi thoat co bi chan khong
+    - Lối thoát nạn có bị kiêm tra không?
+    - Kiểm tra thoát hiểm gồm gì?
+    - thoat hiem pccc?
+    - kiem tra loi thoat
+- intent: tuan_1_doi_8_31
+  examples: |
+    - Khi thiết kế công trình có phải kiểm tra PCCC không?
+    - Trong giai đoạn thiết kế xây dựng có cần kiểm tra về PCCC không?
+    - Cho hỏi lúc thiết kế công trình có phải kiểm tra phòng cháy chữa cháy không?
+    - Theo quy định thì thiết kế công trình có phải qua kiểm tra PCCC không?
+    - Công ty tôi đang thiết kế dự án, có cần kiểm tra PCCC không?
+    - Việc thiết kế công trình có bắt buộc kiểm tra PCCC không?
+    - Khi lập bản vẽ thiết kế có cần xét đến kiểm tra PCCC không?
+    - Thiết kế xây dựng có thuộc diện kiểm tra PCCC không?
+    - Đơn vị tôi đang thiết kế, không biết có phải kiểm tra PCCC không?
+    - Trong bước thiết kế có yêu cầu kiểm tra về cháy nổ không?
+    - Vậy khi thiết kế xong thì có bị kiểm tra PCCC không?
+    - Còn nếu chưa thi công thì có cần kiểm tra PCCC không?
+    - Thế thì giai đoạn thiết kế có bắt buộc kiểm tra không?
+    - thiết kế công trình có kiểm tra pccc không
+    - khi thiet ke co can kiem tra phong chay chua chay khong
+    - cong trinh dang thiet ke co bi kiem tra pccc khong
+    - thiet ke co phai kiem tra pccc khong
+    - pccc khi thiết kế?
+    - kiểm tra PCCC thiết kế?
+    - Thiết kế có cần kiêm tra PCCC không?
+    - Công trình thiết kế có cần kiểm tra phòng chái không?
+
+- intent: tuan_1_doi_8_32
+  examples: |
+    - Có phân loại cơ sở để kiểm tra không?
+    - Cơ sở có được phân loại khi kiểm tra PCCC không?
+    - Cho hỏi có chia nhóm cơ sở để kiểm tra PCCC không?
+    - Theo quy định thì có phân loại cơ sở khi kiểm tra không?
+    - Việc kiểm tra PCCC có dựa vào phân loại cơ sở không?
+    - Doanh nghiệp tôi thuộc loại nào khi kiểm tra PCCC?
+    - Có chia nhóm cơ sở để áp dụng kiểm tra khác nhau không?
+    - Kiểm tra PCCC có phân biệt từng loại cơ sở không?
+    - Cơ sở có được phân loại để kiểm tra không?
+    - Quy định có nêu việc phân loại cơ sở không?
+    - Vậy nếu cơ sở nhỏ thì có phân loại riêng không?
+    - Còn cơ sở lớn thì kiểm tra có khác không?
+    - Thế thì phân loại cơ sở dùng để làm gì khi kiểm tra?
+    - co phan loai co so de kiem tra pccc khong
+    - co so co duoc chia nhom khi kiem tra khong
+    - kiem tra pccc co phan loai co so khong
+    - co phai chia nhom co so khong
+    - phân loại cơ sở?
+    - kiểm tra có phân loại?
+    - Có phân loại cơ sở để kiêm tra không?
+    - Cơ sở có bị phân loai khi kiểm tra không?
+
+- intent: tuan_1_doi_8_33
+  examples: |
+    - Nội dung kiểm tra có bao gồm phương án chữa cháy không?
+    - Kiểm tra PCCC có xem xét phương án chữa cháy không?
+    - Cho hỏi phương án chữa cháy có nằm trong nội dung kiểm tra không?
+    - Theo quy định thì kiểm tra có bao gồm phương án chữa cháy không?
+    - Công an kiểm tra PCCC có kiểm tra phương án chữa cháy không?
+    - Phương án chữa cháy có bắt buộc phải kiểm tra không?
+    - Nội dung kiểm tra có liên quan đến phương án chữa cháy không?
+    - Cơ sở tôi có cần chuẩn bị phương án chữa cháy để kiểm tra không?
+    - Kiểm tra PCCC có đánh giá phương án chữa cháy không?
+    - Pháp luật có yêu cầu kiểm tra phương án chữa cháy không?
+    - Vậy nếu chưa có phương án chữa cháy thì có bị xử lý không?
+    - Còn phương án chưa đạt thì có bị yêu cầu sửa không?
+    - Thế thì kiểm tra có bắt buộc xem phương án không?
+    - kiem tra pccc co bao gom phuong an chua chay khong
+    - phuong an chua chay co bi kiem tra khong
+    - co can kiem tra phuong an chua chay khong
+    - noi dung kiem tra co phuong an chua chay khong
+    - phương án chữa cháy?
+    - kiểm tra phương án?
+    - Phương án chữa cháy có bị kiêm tra không?
+    - Nội dung kiểm tra có bao gồm phương án chũa cháy không?
+- intent: tuan_1_doi_8_34
+  examples: |
+    - Nội dung kiểm tra có bao gồm kiểm tra việc lắp đặt, duy trì hoạt động của thiết bị truyền tin báo cháy nhanh không?
+    - Kiểm tra PCCC có xem xét thiết bị truyền tin báo cháy nhanh không?
+    - Cho hỏi việc lắp đặt thiết bị truyền tin báo cháy có nằm trong nội dung kiểm tra không?
+    - Theo quy định thì có kiểm tra hoạt động của thiết bị truyền tin báo cháy không?
+    - Công an kiểm tra PCCC có kiểm tra thiết bị truyền tin báo cháy nhanh không?
+    - Thiết bị truyền tin báo cháy có phải duy trì hoạt động khi kiểm tra không?
+    - Nội dung kiểm tra có liên quan đến hệ thống truyền tin báo cháy không?
+    - Đơn vị tôi có lắp thiết bị truyền tin, có bị kiểm tra không?
+    - Việc duy trì hoạt động thiết bị báo cháy có được kiểm tra không?
+    - Kiểm tra PCCC có yêu cầu thiết bị truyền tin hoạt động không?
+    - Vậy nếu thiết bị không hoạt động thì có bị xử lý không?
+    - Còn nếu chưa lắp đặt thì có bị kiểm tra không?
+    - Thế thì thiết bị truyền tin báo cháy có bắt buộc kiểm tra không?
+    - kiem tra pccc co kiem tra thiet bi truyen tin bao chay khong
+    - thiet bi truyen tin bao chay co bi kiem tra khong
+    - co can duy tri hoat dong thiet bi bao chay khong
+    - lap dat thiet bi bao chay co bi kiem tra khong
+    - thiết bị báo cháy nhanh?
+    - kiểm tra truyền tin?
+    - Thiết bị truyền tin báo cháy có bị kiêm tra không?
+    - Kiểm tra có bao gồm thiết bị truyền tin báo chay không?
+
+- intent: tuan_1_doi_8_35
+  examples: |
+    - Nội dung kiểm tra về phòng cháy, chữa cháy quy định tại đâu?
+    - Quy định về nội dung kiểm tra PCCC nằm ở văn bản nào?
+    - Cho hỏi nội dung kiểm tra PCCC được ghi ở đâu?
+    - Theo luật thì nội dung kiểm tra PCCC quy định ở đâu?
+    - Văn bản nào quy định nội dung kiểm tra phòng cháy chữa cháy?
+    - Căn cứ pháp lý về nội dung kiểm tra PCCC là gì?
+    - Nội dung kiểm tra PCCC được nêu trong nghị định nào?
+    - Quy định kiểm tra PCCC nằm trong luật hay nghị định?
+    - Kiểm tra PCCC dựa vào văn bản nào?
+    - Nội dung kiểm tra được quy định cụ thể ở đâu?
+    - Vậy nếu muốn tra cứu thì xem ở đâu?
+    - Còn quy định này có trong nghị định không?
+    - Thế thì nội dung kiểm tra nằm ở văn bản nào?
+    - noi dung kiem tra pccc quy dinh tai dau
+    - kiem tra pccc o dau quy dinh
+    - van ban nao noi ve kiem tra pccc
+    - quy dinh pccc o dau
+    - quy định ở đâu?
+    - nội dung kiểm tra?
+    - Nội dung kiểm tra PCCC quy đinh ở đâu?
+    - Quy định kiểm tra phòng chái chữa cháy ở đâu?
+
+- intent: tuan_1_doi_8_36
+  examples: |
+    - Cơ quan Công an định kỳ kiểm tra 01 năm một lần với cơ sở nào?
+    - Công an kiểm tra định kỳ 1 năm/lần áp dụng cho cơ sở nào?
+    - Cho hỏi cơ sở nào bị kiểm tra PCCC mỗi năm một lần?
+    - Theo quy định thì kiểm tra 1 năm/lần áp dụng cho nhóm nào?
+    - Doanh nghiệp tôi thuộc diện kiểm tra 1 năm/lần không?
+    - Cơ sở nào nằm trong diện Công an kiểm tra định kỳ hàng năm?
+    - Kiểm tra PCCC mỗi năm một lần áp dụng cho đối tượng nào?
+    - Công an kiểm tra định kỳ theo năm với cơ sở nào?
+    - Quy định kiểm tra 1 năm/lần dành cho cơ sở nào?
+    - Những cơ sở nào bị kiểm tra PCCC hàng năm?
+    - Vậy nếu không thuộc diện đó thì kiểm tra thế nào?
+    - Còn cơ sở khác thì có bị kiểm tra ít hơn không?
+    - Thế thì nhóm nào bị kiểm tra mỗi năm một lần?
+    - cong an kiem tra 1 nam 1 lan voi co so nao
+    - co so nao bi kiem tra pccc hang nam
+    - kiem tra dinh ky 1 nam ap dung cho ai
+    - pccc 1 nam kiem tra may lan voi co so nao
+    - kiểm tra 1 năm?
+    - cơ sở nào hàng năm?
+    - Cơ sở nào bị kiêm tra 1 năm một lần?
+    - Công an kiểm tra hang năm với cơ sở nao?
+
+- intent: tuan_1_doi_8_37
+  examples: |
+    - Cơ quan Công an định kỳ kiểm tra 02 năm một lần với cơ sở nào?
+    - Công an kiểm tra định kỳ 2 năm/lần áp dụng cho cơ sở nào?
+    - Cho hỏi cơ sở nào bị kiểm tra PCCC mỗi 2 năm một lần?
+    - Theo quy định thì kiểm tra 2 năm/lần áp dụng cho nhóm nào?
+    - Doanh nghiệp tôi có thuộc diện kiểm tra 2 năm/lần không?
+    - Cơ sở nào nằm trong diện Công an kiểm tra 2 năm một lần?
+    - Kiểm tra PCCC định kỳ 2 năm áp dụng cho đối tượng nào?
+    - Công an kiểm tra theo chu kỳ 2 năm với cơ sở nào?
+    - Quy định kiểm tra 2 năm/lần dành cho cơ sở nào?
+    - Những cơ sở nào bị kiểm tra PCCC mỗi 2 năm?
+    - Vậy nếu không thuộc diện đó thì kiểm tra thế nào?
+    - Còn cơ sở khác có bị kiểm tra thường xuyên hơn không?
+    - Thế thì nhóm nào bị kiểm tra 2 năm một lần?
+    - cong an kiem tra 2 nam 1 lan voi co so nao
+    - co so nao bi kiem tra pccc 2 nam mot lan
+    - kiem tra dinh ky 2 nam ap dung cho ai
+    - pccc 2 nam kiem tra voi co so nao
+    - kiểm tra 2 năm?
+    - cơ sở nào 2 năm?
+    - Cơ sở nào bị kiêm tra 2 năm một lần?
+    - Công an kiểm tra 2 nam voi co so nao?
+
+- intent: tuan_1_doi_8_38
+  examples: |
+    - Nội dung kiểm tra định kỳ, đột xuất đối với cơ sở được quy định tại đâu?
+    - Quy định về nội dung kiểm tra định kỳ và đột xuất nằm ở văn bản nào?
+    - Cho hỏi kiểm tra định kỳ, đột xuất được quy định ở đâu?
+    - Theo luật thì nội dung kiểm tra định kỳ và đột xuất ở đâu?
+    - Văn bản nào quy định kiểm tra PCCC định kỳ và đột xuất?
+    - Căn cứ pháp lý cho kiểm tra định kỳ, đột xuất là gì?
+    - Nội dung kiểm tra PCCC theo từng loại được ghi ở đâu?
+    - Kiểm tra định kỳ và đột xuất dựa trên quy định nào?
+    - Quy định kiểm tra các loại hình nằm ở đâu?
+    - Nội dung kiểm tra đối với cơ sở được nêu ở đâu?
+    - Vậy nếu muốn tra cứu thì xem ở đâu?
+    - Còn quy định này có trong nghị định không?
+    - Thế thì kiểm tra định kỳ, đột xuất nằm ở văn bản nào?
+    - noi dung kiem tra dinh ky dot xuat o dau quy dinh
+    - kiem tra pccc dinh ky o dau quy dinh
+    - van ban nao quy dinh kiem tra dot xuat
+    - quy dinh kiem tra co so o dau
+    - kiểm tra định kỳ ở đâu?
+    - đột xuất quy định?
+    - Nội dung kiểm tra đinh kỳ, đột xuất ở đâu?
+    - Quy định kiểm tra pccc đột suat nằm ở đâu?
+
+- intent: tuan_1_doi_8_39
+  examples: |
+    - Ủy ban nhân dân cấp xã tổ chức kiểm tra như nào?
+    - UBND cấp xã tổ chức kiểm tra PCCC ra sao?
+    - Cho hỏi xã thực hiện kiểm tra PCCC như thế nào?
+    - Theo quy định thì cấp xã kiểm tra PCCC ra sao?
+    - Cách UBND xã tổ chức kiểm tra an toàn cháy nổ như thế nào?
+    - Xã kiểm tra PCCC theo hình thức nào?
+    - UBND cấp xã tiến hành kiểm tra PCCC ra sao?
+    - Quy trình kiểm tra PCCC của cấp xã như thế nào?
+    - Cấp xã tổ chức kiểm tra cơ sở như thế nào?
+    - UBND xã kiểm tra PCCC theo cách nào?
+    - Vậy xã có kiểm tra định kỳ không?
+    - Còn kiểm tra đột xuất thì xã có làm không?
+    - Thế thì xã kiểm tra theo kế hoạch hay tự phát?
+    - ubnd xa to chuc kiem tra pccc nhu nao
+    - cap xa kiem tra pccc ra sao
+    - xa tien hanh kiem tra nhu the nao
+    - kiem tra pccc cap xa lam gi
+    - xã kiểm tra sao?
+    - ubnd xã kiểm tra?
+    - UBND xã tổ chức kiêm tra như nào?
+    - Cấp xã kiêm tra pccc ra sao?
+
+- intent: tuan_1_doi_8_40
+  examples: |
+    - Nội dung kiểm tra định kỳ, đột xuất của UBND cấp xã là gì?
+    - UBND cấp xã kiểm tra định kỳ và đột xuất những nội dung nào?
+    - Cho hỏi xã kiểm tra PCCC gồm những nội dung gì?
+    - Theo quy định thì nội dung kiểm tra của cấp xã ra sao?
+    - Xã kiểm tra định kỳ và đột xuất về PCCC gồm gì?
+    - UBND xã kiểm tra những gì về an toàn cháy nổ?
+    - Nội dung kiểm tra PCCC của cấp xã được quy định thế nào?
+    - Cấp xã kiểm tra những nội dung nào đối với cơ sở?
+    - UBND cấp xã thực hiện kiểm tra gồm những gì?
+    - Kiểm tra PCCC của xã bao gồm nội dung gì?
+    - Vậy nội dung kiểm tra có giống Công an không?
+    - Còn kiểm tra đột xuất thì xã kiểm tra gì?
+    - Thế thì xã có kiểm tra đầy đủ nội dung không?
+    - noi dung kiem tra pccc cua xa gom nhung gi
+    - ubnd xa kiem tra nhung gi ve pccc
+    - xa kiem tra dinh ky dot xuat gi
+    - kiem tra cap xa gom noi dung gi
+    - xã kiểm tra gì?
+    - nội dung xã?
+    - Nội dung kiểm tra của xã gồm những gi?
+    - UBND xã kiêm tra pccc gồm gì?
+
+- intent: tuan_1_doi_8_41
+  examples: |
+    - Nội dung kiểm tra về phòng cháy, chữa cháy quy định ở đâu?
+    - Quy định về nội dung kiểm tra PCCC nằm ở đâu?
+    - Cho hỏi nội dung kiểm tra PCCC được quy định tại văn bản nào?
+    - Theo luật thì nội dung kiểm tra PCCC ở đâu?
+    - Văn bản nào quy định nội dung kiểm tra phòng cháy chữa cháy?
+    - Căn cứ pháp lý về nội dung kiểm tra PCCC là gì?
+    - Nội dung kiểm tra PCCC được nêu trong nghị định nào?
+    - Quy định kiểm tra PCCC nằm trong luật hay nghị định?
+    - Kiểm tra PCCC dựa vào quy định nào?
+    - Nội dung kiểm tra được quy định cụ thể ở đâu?
+    - Vậy nếu muốn tra cứu thì xem ở đâu?
+    - Còn quy định này có trong nghị định không?
+    - Thế thì nội dung kiểm tra nằm ở văn bản nào?
+    - noi dung kiem tra pccc quy dinh o dau
+    - kiem tra pccc o dau quy dinh
+    - van ban nao noi ve kiem tra pccc
+    - quy dinh pccc o dau
+    - nội dung ở đâu?
+    - kiểm tra quy định?
+    - Nội dung kiểm tra PCCC quy đinh ở đâu?
+    - Quy định kiểm tra phòng chái chữa cháy ở đâu?
+
+- intent: tuan_1_doi_8_42
+  examples: |
+    - Nhà ở, nhà ở kết hợp sản xuất, kinh doanh có thuộc đối tượng kiểm tra về PCCC không?
+    - Nhà ở có kết hợp kinh doanh có bị kiểm tra PCCC không?
+    - Cho hỏi nhà ở kết hợp sản xuất có thuộc diện kiểm tra PCCC không?
+    - Theo quy định thì nhà ở có phải kiểm tra PCCC không?
+    - Hộ gia đình vừa ở vừa kinh doanh có bị kiểm tra PCCC không?
+    - Nhà ở kết hợp buôn bán có thuộc diện kiểm tra không?
+    - Cơ sở vừa ở vừa sản xuất có bị kiểm tra cháy nổ không?
+    - Nhà ở riêng lẻ có thuộc đối tượng kiểm tra PCCC không?
+    - Nhà ở có kinh doanh nhỏ lẻ có bị kiểm tra không?
+    - Quy định về kiểm tra PCCC với nhà ở là gì?
+    - Vậy nếu chỉ ở không thì có bị kiểm tra không?
+    - Còn nếu có kinh doanh thì kiểm tra thế nào?
+    - Thế thì nhà ở có bắt buộc kiểm tra không?
+    - nha o ket hop kinh doanh co bi kiem tra pccc khong
+    - nha o co bi kiem tra phong chay chua chay khong
+    - ho gia dinh kinh doanh co bi kiem tra khong
+    - nha o co thuoc doi tuong kiem tra pccc khong
+    - nhà ở kiểm tra?
+    - kinh doanh tại nhà?
+    - Nhà ở có bị kiêm tra PCCC không?
+    - Nhà ở kết hợp kinh doanh có bị kiểm tra phòng chái không?
+- intent: tuan_1_doi_8_43
+  examples: |
+    - Công trình xây dựng trong quá trình thi công có thuộc đối tượng kiểm tra về PCCC không?
+    - Công trình đang thi công có bị kiểm tra PCCC không?
+    - Cho hỏi khi công trình đang xây dựng có phải kiểm tra PCCC không?
+    - Theo quy định thì công trình đang thi công có thuộc diện kiểm tra PCCC không?
+    - Đơn vị tôi đang thi công công trình, có bị kiểm tra PCCC không?
+    - Công trình chưa hoàn thành có phải kiểm tra phòng cháy chữa cháy không?
+    - Khi đang thi công có bị kiểm tra an toàn cháy nổ không?
+    - Công trình xây dựng dở dang có thuộc diện kiểm tra PCCC không?
+    - Nhà thầu đang thi công có bị kiểm tra PCCC không?
+    - Công trình trong giai đoạn xây dựng có phải kiểm tra không?
+    - Vậy khi thi công có cần đảm bảo kiểm tra PCCC không?
+    - Còn công trình chưa nghiệm thu thì có bị kiểm tra không?
+    - Thế thì công trình đang xây có bắt buộc kiểm tra không?
+    - cong trinh dang thi cong co bi kiem tra pccc khong
+    - cong trinh xay dung co thuoc doi tuong kiem tra khong
+    - khi thi cong co phai kiem tra phong chay chua chay khong
+    - cong trinh dang xay co bi kiem tra khong
+    - công trình thi công?
+    - đang xây có kiểm tra?
+    - Công trình thi công có bị kiêm tra PCCC không?
+    - Công trình đang xây có bị kiểm tra phòng chái không?
+
+- intent: tuan_1_doi_8_44
+  examples: |
+    - Nhà, công trình, địa điểm sử dụng để ở, sản xuất, kinh doanh có thuộc đối tượng kiểm tra PCCC không?
+    - Các công trình phục vụ ở, sản xuất, kinh doanh có bị kiểm tra PCCC không?
+    - Cho hỏi các địa điểm hoạt động theo pháp luật có thuộc diện kiểm tra PCCC không?
+    - Theo quy định thì cơ sở sử dụng cho nhiều mục đích có bị kiểm tra PCCC không?
+    - Một cơ quan có nhiều cơ sở thì tất cả có bị kiểm tra PCCC không?
+    - Trong một cơ sở có nhiều tổ chức thì có thuộc diện kiểm tra không?
+    - Nhà, công trình dùng để ở và làm việc có bị kiểm tra PCCC không?
+    - Các địa điểm hoạt động hợp pháp có thuộc đối tượng kiểm tra PCCC không?
+    - Cơ sở gồm nhiều đơn vị bên trong có bị kiểm tra PCCC không?
+    - Công trình sử dụng cho nhiều mục đích có phải kiểm tra không?
+    - Vậy nếu có nhiều cơ sở trong một tổ chức thì kiểm tra thế nào?
+    - Còn trong một cơ sở có nhiều đơn vị thì có kiểm tra hết không?
+    - Thế thì tất cả các loại công trình này đều bị kiểm tra không?
+    - nha cong trinh su dung de o san xuat co bi kiem tra pccc khong
+    - co so co nhieu muc dich co bi kiem tra khong
+    - dia diem hoat dong hop phap co thuoc doi tuong kiem tra khong
+    - trong mot co so co nhieu to chuc co bi kiem tra khong
+    - công trình nhiều mục đích?
+    - cơ sở có nhiều đơn vị?
+    - Nhà, công trình có bị kiêm tra PCCC không?
+    - Địa điểm sử dụng có bị kiểm tra phòng chái không?
+
+- intent: tuan_1_doi_8_45
+  examples: |
+    - Phương tiện giao thông vận tải hành khách, hàng hóa nguy hiểm có thuộc đối tượng kiểm tra PCCC không?
+    - Xe cơ giới, tàu hỏa, tàu thủy chở hàng nguy hiểm có bị kiểm tra PCCC không?
+    - Cho hỏi phương tiện giao thông chở hàng dễ cháy nổ có phải kiểm tra PCCC không?
+    - Theo quy định thì phương tiện vận tải hành khách trên 8 chỗ có bị kiểm tra PCCC không?
+    - Xe khách trên 8 chỗ có thuộc diện kiểm tra PCCC không?
+    - Tàu biển, phương tiện thủy chở hàng nguy hiểm có bị kiểm tra không?
+    - Phương tiện giao thông sản xuất, hoán cải có bị kiểm tra PCCC không?
+    - Xe vận tải hàng nguy hiểm có phải kiểm tra an toàn cháy nổ không?
+    - Phương tiện giao thông có yêu cầu kiểm tra PCCC không?
+    - Xe chở khách lớn có bị kiểm tra PCCC không?
+    - Vậy nếu xe dưới 8 chỗ thì có bị kiểm tra không?
+    - Còn phương tiện không chở hàng nguy hiểm thì sao?
+    - Thế thì phương tiện nào bắt buộc kiểm tra PCCC?
+    - phuong tien giao thong cho hang nguy hiem co bi kiem tra pccc khong
+    - xe khach tren 8 cho co bi kiem tra phong chay chua chay khong
+    - tau thuy cho hang de chay no co bi kiem tra khong
+    - phuong tien giao thong co thuoc doi tuong kiem tra pccc khong
+    - xe khách pccc?
+    - phương tiện kiểm tra?
+    - Xe giao thông có bị kiêm tra PCCC không?
+    - Tàu thuy chở hàng nguy hiểm có bị kiểm tra phòng chái không?
+- intent: tuan_1_doi_8_46
+  examples: |
+    - Đối tượng kiểm tra PCCC gồm những ai?
+    - Những ai thuộc diện kiểm tra PCCC?
+    - Ai bị kiểm tra về PCCC?
+    - Đối tượng nào phải kiểm tra PCCC?
+    - Cơ sở nào bị kiểm tra PCCC?
+    - Doanh nghiệp có thuộc diện kiểm tra PCCC không?
+    - Hộ gia đình có bị kiểm tra PCCC không?
+    - Chủ phương tiện có bị kiểm tra PCCC không?
+    - Theo luật, ai bị kiểm tra PCCC?
+    - Xin hỏi đối tượng kiểm tra PCCC là gì?
+    - Đối tượng kiểm tra PCCC?
+    - Ai bị kiểm tra?
+    - Vậy hộ gia đình có bị kiểm tra không?
+    - Còn cá nhân có bị kiểm tra PCCC không?
+    - Thế thì doanh nghiệp có thuộc diện không?
+    - doi tuong kiem tra pccc gom nhung ai
+    - ai bi kiem tra phong chay chua chay
+    - co so nao bi kiem tra pccc
+    - ho gia dinh co bi kiem tra pccc khong
+    - doanh nghiep co bi kiem tra pccc khong
+    - Đối tượng kiểm tra PCCC gồm những ai vậy?
+    - Đối tượng kiểm tra phòng chái chữa cháy gồm ai?
+
+- intent: tuan_1_doi_8_47
+  examples: |
+    - Kiểm tra PCCC có kiểm tra trách nhiệm không?
+    - Có kiểm tra trách nhiệm người đứng đầu không?
+    - Kiểm tra PCCC có xét trách nhiệm chủ cơ sở không?
+    - Có kiểm tra trách nhiệm hộ gia đình không?
+    - Chủ phương tiện có bị kiểm tra trách nhiệm không?
+    - Kiểm tra PCCC có liên quan trách nhiệm CNCH không?
+    - Có đánh giá trách nhiệm doanh nghiệp khi kiểm tra không?
+    - Xin hỏi có kiểm tra trách nhiệm theo luật không?
+    - Kiểm tra PCCC có xét nghĩa vụ không?
+    - Có kiểm tra trách nhiệm không?
+    - Có xét trách nhiệm?
+    - Vậy trách nhiệm người đứng đầu kiểm tra thế nào?
+    - Còn nếu chưa làm đủ trách nhiệm thì sao?
+    - Thế thì CNCH có bị kiểm tra không?
+    - kiem tra pccc co kiem tra trach nhiem khong
+    - co xet trach nhiem chu co so khong
+    - kiem tra pccc co lien quan trach nhiem khong
+    - ho gia dinh co bi kiem tra trach nhiem khong
+    - doanh nghiep co bi kiem tra trach nhiem khong
+    - Kiểm tra PCCC có kiểm tra trách nhiệm không vậy?
+    - Kiểm tra PCCC có kiểm tra trách nhiem không?
+
+- intent: tuan_1_doi_8_48
+  examples: |
+    - Nội dung kiểm tra PCCC gồm những gì?
+    - Kiểm tra PCCC gồm nội dung nào?
+    - Kiểm tra PCCC có những gì?
+    - Các mục kiểm tra PCCC là gì?
+    - Theo luật, kiểm tra PCCC gồm gì?
+    - Xin hỏi nội dung kiểm tra PCCC là gì?
+    - Kiểm tra PCCC kiểm tra những gì?
+    - Cơ quan sẽ kiểm tra những gì về PCCC?
+    - Nội dung kiểm tra gồm gì?
+    - Kiểm tra PCCC?
+    - Kiểm tra gì?
+    - Vậy nội dung nào quan trọng nhất?
+    - Còn các nội dung cụ thể là gì?
+    - Thế thì có kiểm tra hồ sơ không?
+    - noi dung kiem tra pccc gom nhung gi
+    - kiem tra pccc co nhung gi
+    - cac noi dung kiem tra la gi
+    - kiem tra pccc gom nhung muc nao
+    - kiem tra pccc nhu the nao
+    - Nội dung kiểm tra PCCC gồm gì vậy?
+    - Nội dung kiểm tra phòng chái chữa cháy gồm gì?
+- intent: tuan_1_doi_8_49
+  examples: |
+    - Người đứng đầu cơ sở có phải tự kiểm tra PCCC không?
+    - Chủ hộ gia đình có cần tự kiểm tra PCCC không?
+    - Chủ phương tiện giao thông có phải tự kiểm tra PCCC không?
+    - Chủ đầu tư có обязан tự kiểm tra PCCC không?
+    - Theo luật, các chủ thể có phải tự kiểm tra PCCC không?
+    - Xin hỏi có cần tự tổ chức kiểm tra PCCC không?
+    - Doanh nghiệp tôi có phải tự kiểm tra PCCC không?
+    - Cơ sở tôi có cần tự kiểm tra phòng cháy chữa cháy không?
+    - Có bắt buộc tự kiểm tra PCCC không?
+    - Có cần tự kiểm tra không?
+    - Tự kiểm tra PCCC?
+    - Vậy nếu không tự kiểm tra thì có vi phạm không?
+    - Còn hộ gia đình không kiểm tra thì sao?
+    - Thế thì chủ đầu tư phải kiểm tra định kỳ không?
+    - nguoi dung dau co so co phai tu kiem tra pccc khong
+    - chu ho gia dinh co can tu kiem tra pccc khong
+    - chu phuong tien co phai tu kiem tra pccc khong
+    - co bat buoc tu kiem tra pccc khong
+    - doanh nghiep co phai tu kiem tra pccc khong
+    - Người đứng đầu cơ sở có phải tự kiểm tra PCCC không vậy?
+    - Chủ hộ gia đình có cần tự kiểm tra phòng chái chữa cháy không?
+
+- intent: tuan_1_doi_8_50
+  examples: |
+    - UBND cấp xã có được kiểm tra PCCC không?
+    - Xã có quyền kiểm tra phòng cháy chữa cháy không?
+    - Chính quyền cấp xã có được kiểm tra PCCC không?
+    - UBND xã có thẩm quyền kiểm tra PCCC không?
+    - Theo quy định, cấp xã có được kiểm tra PCCC không?
+    - Xin hỏi UBND xã có kiểm tra PCCC không?
+    - Địa phương cấp xã có được kiểm tra PCCC không?
+    - UBND cấp xã có quyền kiểm tra không?
+    - Cấp xã có kiểm tra PCCC?
+    - Xã kiểm tra PCCC được không?
+    - UBND xã kiểm tra?
+    - Vậy UBND xã kiểm tra PCCC trong trường hợp nào?
+    - Còn nếu xã không kiểm tra thì sao?
+    - Thế thì cấp xã có quyền xử lý không?
+    - ubnd cap xa co duoc kiem tra pccc khong
+    - xa co quyen kiem tra phong chay chua chay khong
+    - cap xa co duoc kiem tra pccc khong
+    - ubnd xa co kiem tra pccc khong
+    - chinh quyen xa co kiem tra pccc khong
+    - UBND cấp xã có được kiểm tra PCCC không vậy?
+    - UBND cấp xã có được kiểm tra phòng chái chữa cháy không?
+
+- intent: tuan_1_doi_8_51
+  examples: |
+    - Công an có được kiểm tra PCCC không?
+    - Cơ quan công an có quyền kiểm tra PCCC không?
+    - Công an có thẩm quyền kiểm tra phòng cháy chữa cháy không?
+    - Theo luật, công an có được kiểm tra PCCC không?
+    - Xin hỏi cơ quan công an có kiểm tra PCCC không?
+    - Lực lượng công an có kiểm tra PCCC không?
+    - Công an có được kiểm tra không?
+    - Công an kiểm tra PCCC?
+    - Có quyền kiểm tra không?
+    - Công an kiểm tra?
+    - Vậy công an kiểm tra PCCC trong trường hợp nào?
+    - Còn nếu công an không kiểm tra thì sao?
+    - Thế thì công an có quyền xử lý không?
+    - cong an co duoc kiem tra pccc khong
+    - co quan cong an co quyen kiem tra pccc khong
+    - cong an co tham quyen kiem tra pccc khong
+    - luc luong cong an co kiem tra pccc khong
+    - cong an co kiem tra phong chay chua chay khong
+    - Cơ quan công an có được kiểm tra PCCC không vậy?
+    - Cơ quan công an có được kiểm tra phòng chái chữa cháy không?
+- intent: tuan_1_doi_8_52
+  examples: |
+    - Cơ quan chuyên môn về xây dựng có được kiểm tra PCCC không?
+    - Đơn vị chuyên môn xây dựng có quyền kiểm tra PCCC không?
+    - Cơ quan xây dựng có được kiểm tra phòng cháy chữa cháy không?
+    - Theo luật, cơ quan xây dựng có được kiểm tra PCCC không?
+    - Xin hỏi cơ quan chuyên môn xây dựng có kiểm tra PCCC không?
+    - Cơ quan xây dựng có thẩm quyền kiểm tra PCCC không?
+    - Đơn vị xây dựng có kiểm tra PCCC không?
+    - Có được kiểm tra PCCC không?
+    - Cơ quan xây dựng kiểm tra?
+    - Kiểm tra PCCC được không?
+    - Vậy cơ quan xây dựng kiểm tra trong trường hợp nào?
+    - Còn nếu không được kiểm tra thì sao?
+    - Thế thì cơ quan xây dựng có quyền xử lý không?
+    - co quan xay dung co duoc kiem tra pccc khong
+    - don vi xay dung co quyen kiem tra pccc khong
+    - co quan chuyen mon xay dung co kiem tra pccc khong
+    - co duoc kiem tra phong chay chua chay khong
+    - co quan xay dung co tham quyen kiem tra pccc khong
+    - Cơ quan chuyên môn xây dựng có được kiểm tra PCCC không vậy?
+    - Cơ quan chuyên môn xây dựng có được kiểm tra phòng chái chữa cháy không?
+
+- intent: tuan_1_doi_8_53
+  examples: |
+    - Người đứng đầu cơ sở có phải tự kiểm tra PCCC không?
+    - Người đứng đầu có cần tự tổ chức kiểm tra PCCC không?
+    - Theo luật, người đứng đầu cơ sở có phải tự kiểm tra PCCC không?
+    - Xin hỏi người đứng đầu có phải tự kiểm tra PCCC không?
+    - Người đứng đầu doanh nghiệp có phải tự kiểm tra PCCC không?
+    - Có bắt buộc người đứng đầu tự kiểm tra PCCC không?
+    - Người đứng đầu có tự kiểm tra không?
+    - Tự kiểm tra PCCC?
+    - Có cần tự kiểm tra không?
+    - Người đứng đầu kiểm tra?
+    - Vậy nếu không tự kiểm tra thì có vi phạm không?
+    - Còn nếu chưa kiểm tra thì sao?
+    - Thế thì có cần kiểm tra định kỳ không?
+    - nguoi dung dau co so co phai tu kiem tra pccc khong
+    - nguoi dung dau co can tu kiem tra pccc khong
+    - doanh nghiep co phai tu kiem tra pccc khong
+    - co bat buoc tu kiem tra pccc khong
+    - nguoi dung dau co tu kiem tra pccc khong
+    - Người đứng đầu cơ sở có phải tự kiểm tra PCCC không vậy?
+    - Người đứng đầu cơ sở có phải tự kiểm tra phòng chái chữa cháy không?
+
+- intent: tuan_1_doi_8_54
+  examples: |
+    - Chủ hộ gia đình có phải tự kiểm tra PCCC không?
+    - Chủ hộ có cần tự tổ chức kiểm tra PCCC không?
+    - Theo quy định, chủ hộ gia đình có phải tự kiểm tra PCCC không?
+    - Xin hỏi chủ hộ có phải tự kiểm tra PCCC không?
+    - Hộ gia đình có bắt buộc tự kiểm tra PCCC không?
+    - Chủ hộ có tự kiểm tra PCCC không?
+    - Có cần tự kiểm tra PCCC không?
+    - Chủ hộ kiểm tra?
+    - Tự kiểm tra PCCC?
+    - Có phải kiểm tra không?
+    - Vậy nếu không kiểm tra thì có vi phạm không?
+    - Còn nếu chưa kiểm tra thì sao?
+    - Thế thì có cần kiểm tra định kỳ không?
+    - chu ho gia dinh co phai tu kiem tra pccc khong
+    - chu ho co can tu kiem tra pccc khong
+    - ho gia dinh co phai tu kiem tra pccc khong
+    - co bat buoc tu kiem tra pccc khong
+    - chu ho co tu kiem tra pccc khong
+    - Chủ hộ gia đình có phải tự kiểm tra PCCC không vậy?
+    - Chủ hộ gia đình có phải tự kiểm tra phòng chái chữa cháy không?
+- intent: tuan_1_doi_8_55
+  examples: |
+    - Chủ phương tiện giao thông có phải tự kiểm tra PCCC không?
+    - Chủ xe có cần tự tổ chức kiểm tra PCCC không?
+    - Theo luật, chủ phương tiện có phải tự kiểm tra PCCC không?
+    - Xin hỏi chủ phương tiện có phải tự kiểm tra PCCC không?
+    - Chủ phương tiện có bắt buộc tự kiểm tra PCCC không?
+    - Có cần tự kiểm tra PCCC không?
+    - Chủ phương tiện có tự kiểm tra không?
+    - Tự kiểm tra PCCC?
+    - Chủ xe kiểm tra?
+    - Có phải kiểm tra không?
+    - Vậy nếu không tự kiểm tra thì có vi phạm không?
+    - Còn nếu chưa kiểm tra thì sao?
+    - Thế thì có cần kiểm tra định kỳ không?
+    - chu phuong tien co phai tu kiem tra pccc khong
+    - chu xe co can tu kiem tra pccc khong
+    - co bat buoc tu kiem tra pccc khong
+    - chu phuong tien co tu kiem tra pccc khong
+    - phuong tien giao thong co can kiem tra pccc khong
+    - Chủ phương tiện có phải tự kiểm tra PCCC không vậy?
+    - Chủ phương tiện có phải tự kiểm tra phòng chái chữa cháy không?
+
+- intent: tuan_1_doi_8_56
+  examples: |
+    - Chủ đầu tư có phải tự kiểm tra PCCC không?
+    - Chủ đầu tư có cần tự tổ chức kiểm tra PCCC không?
+    - Theo quy định, chủ đầu tư có phải tự kiểm tra PCCC không?
+    - Xin hỏi chủ đầu tư có phải tự kiểm tra PCCC không?
+    - Chủ đầu tư có bắt buộc tự kiểm tra PCCC không?
+    - Có cần tự kiểm tra PCCC không?
+    - Chủ đầu tư có tự kiểm tra không?
+    - Tự kiểm tra PCCC?
+    - Chủ đầu tư kiểm tra?
+    - Có phải kiểm tra không?
+    - Vậy nếu không kiểm tra thì có vi phạm không?
+    - Còn nếu chưa kiểm tra thì sao?
+    - Thế thì có cần kiểm tra định kỳ không?
+    - chu dau tu co phai tu kiem tra pccc khong
+    - chu dau tu co can tu kiem tra pccc khong
+    - co bat buoc tu kiem tra pccc khong
+    - chu dau tu co tu kiem tra pccc khong
+    - doanh nghiep co can tu kiem tra pccc khong
+    - Chủ đầu tư có phải tự kiểm tra PCCC không vậy?
+    - Chủ đầu tư có phải tự kiểm tra phòng chái chữa cháy không?
+
+- intent: tuan_1_doi_8_57
+  examples: |
+    - Cơ sở nhóm 1 kiểm tra PCCC định kỳ bao lâu?
+    - Nhóm 1 theo NĐ105 kiểm tra PCCC bao lâu 1 lần?
+    - Theo luật, cơ sở nhóm 1 kiểm tra định kỳ PCCC thế nào?
+    - Xin hỏi nhóm 1 kiểm tra PCCC định kỳ mấy lần?
+    - Cơ sở nhóm 1 phải kiểm tra PCCC bao lâu một lần?
+    - Tần suất kiểm tra PCCC nhóm 1 là bao lâu?
+    - Nhóm 1 kiểm tra định kỳ thế nào?
+    - Bao lâu kiểm tra PCCC nhóm 1?
+    - Nhóm 1 bao lâu kiểm tra?
+    - Chu kỳ kiểm tra nhóm 1?
+    - Vậy sau mỗi lần kiểm tra thì làm gì tiếp?
+    - Còn nếu không kiểm tra đúng kỳ thì sao?
+    - Thế thì nhóm 1 có phải kiểm tra thường xuyên không?
+    - nhom 1 kiem tra pccc bao lau 1 lan
+    - co so nhom 1 kiem tra dinh ky pccc the nao
+    - tan suat kiem tra pccc nhom 1 la bao lau
+    - bao lau kiem tra pccc nhom 1
+    - nhom 1 co phai kiem tra thuong xuyen khong
+    - Cơ sở nhóm 1 kiểm tra PCCC bao lâu 1 lần vậy?
+    - Cơ sở nhóm 1 kiểm tra phòng chái chữa cháy bao lâu?
+- intent: tuan_1_doi_8_58
+  examples: |
+    - Cơ sở nhóm 2 kiểm tra PCCC định kỳ bao lâu?
+    - Nhóm 2 theo NĐ105 kiểm tra PCCC mấy năm 1 lần?
+    - Theo quy định, nhóm 2 kiểm tra PCCC bao lâu một lần?
+    - Xin hỏi cơ sở nhóm 2 kiểm tra định kỳ PCCC thế nào?
+    - Tần suất kiểm tra PCCC nhóm 2 là bao lâu?
+    - Nhóm 2 phải kiểm tra PCCC bao lâu?
+    - Bao lâu kiểm tra PCCC nhóm 2?
+    - Nhóm 2 kiểm tra định kỳ thế nào?
+    - Nhóm 2 bao lâu kiểm tra?
+    - Chu kỳ kiểm tra nhóm 2?
+    - Vậy sau khi kiểm tra thì làm gì tiếp?
+    - Còn nếu không kiểm tra đúng kỳ thì sao?
+    - Thế thì nhóm 2 có phải kiểm tra thường xuyên không?
+    - nhom 2 kiem tra pccc bao lau 1 lan
+    - co so nhom 2 kiem tra dinh ky pccc the nao
+    - tan suat kiem tra pccc nhom 2 la bao lau
+    - bao lau kiem tra pccc nhom 2
+    - nhom 2 co phai kiem tra thuong xuyen khong
+    - Cơ sở nhóm 2 kiểm tra PCCC bao lâu 1 lần vậy?
+    - Cơ sở nhóm 2 kiểm tra phòng chái chữa cháy bao lâu?
+
+- intent: tuan_1_doi_8_59
+  examples: |
+    - UBND tỉnh phân công kiểm tra nhóm 1 1 năm 1 lần có đúng không?
+    - Có đúng UBND tỉnh giao cơ quan xây dựng kiểm tra nhóm 1 mỗi năm không?
+    - Theo luật, nhóm 1 kiểm tra 1 năm 1 lần do cơ quan xây dựng đúng không?
+    - Xin hỏi quy định kiểm tra nhóm 1 hàng năm có đúng không?
+    - UBND cấp tỉnh có giao kiểm tra nhóm 1 mỗi năm không?
+    - Cơ quan xây dựng kiểm tra nhóm 1 1 năm/lần đúng không?
+    - Nhóm 1 kiểm tra hàng năm đúng không?
+    - 1 năm kiểm tra 1 lần nhóm 1?
+    - Nhóm 1 1 năm 1 lần?
+    - Kiểm tra hàng năm?
+    - Vậy quy định này áp dụng toàn quốc không?
+    - Còn nếu kiểm tra không đủ 1 năm thì sao?
+    - Thế thì cơ quan nào chịu trách nhiệm kiểm tra?
+    - ubnd tinh co phan cong kiem tra nhom 1 hang nam khong
+    - nhom 1 kiem tra pccc 1 nam 1 lan co dung khong
+    - co quan xay dung kiem tra nhom 1 hang nam dung khong
+    - quy dinh kiem tra nhom 1 hang nam co dung khong
+    - nhom 1 co phai kiem tra 1 nam 1 lan khong
+    - UBND tỉnh phân công kiểm tra nhóm 1 1 năm 1 lần đúng không vậy?
+    - UBND tỉnh phân công kiểm tra nhóm 1 1 năm 1 lần có đúng khong?
+
+- intent: tuan_1_doi_8_60
+  examples: |
+    - UBND tỉnh phân công kiểm tra nhóm 2 2 năm 1 lần có đúng không?
+    - Có đúng UBND tỉnh giao cơ quan xây dựng kiểm tra nhóm 2 mỗi 2 năm không?
+    - Theo luật, nhóm 2 kiểm tra 2 năm 1 lần đúng không?
+    - Xin hỏi quy định kiểm tra nhóm 2 2 năm/lần có đúng không?
+    - UBND cấp tỉnh có giao kiểm tra nhóm 2 2 năm không?
+    - Cơ quan xây dựng kiểm tra nhóm 2 2 năm 1 lần đúng không?
+    - Nhóm 2 kiểm tra 2 năm 1 lần đúng không?
+    - 2 năm kiểm tra 1 lần nhóm 2?
+    - Nhóm 2 2 năm 1 lần?
+    - Kiểm tra 2 năm/lần?
+    - Vậy quy định này có bắt buộc không?
+    - Còn nếu kiểm tra sớm hơn thì sao?
+    - Thế thì cơ quan nào thực hiện kiểm tra?
+    - ubnd tinh co phan cong kiem tra nhom 2 2 nam 1 lan khong
+    - nhom 2 kiem tra pccc 2 nam 1 lan co dung khong
+    - co quan xay dung kiem tra nhom 2 2 nam 1 lan dung khong
+    - quy dinh kiem tra nhom 2 2 nam 1 lan co dung khong
+    - nhom 2 co phai kiem tra 2 nam 1 lan khong
+    - UBND tỉnh phân công kiểm tra nhóm 2 2 năm 1 lần đúng không vậy?
+    - UBND tỉnh phân công kiểm tra nhóm 2 2 năm 1 lần có đúng khong?
+- intent: tuan_1_doi_8_61
+  examples: |
+    - Người đứng đầu cơ sở có trách nhiệm kiểm tra PCCC và CNCH không?
+    - Người đứng đầu có phải chịu trách nhiệm kiểm tra PCCC không?
+    - Theo luật, người đứng đầu cơ sở có trách nhiệm PCCC không?
+    - Xin hỏi người đứng đầu có trách nhiệm kiểm tra an toàn PCCC không?
+    - Người đứng đầu doanh nghiệp có trách nhiệm CNCH không?
+    - Có bắt buộc người đứng đầu chịu trách nhiệm kiểm tra không?
+    - Người đứng đầu có trách nhiệm không?
+    - Có trách nhiệm PCCC không?
+    - Người đứng đầu chịu trách nhiệm?
+    - Có phải chịu trách nhiệm không?
+    - Vậy nếu không thực hiện trách nhiệm thì sao?
+    - Còn nếu làm không đầy đủ trách nhiệm thì sao?
+    - Thế thì trách nhiệm cụ thể là gì?
+    - nguoi dung dau co so co trach nhiem pccc khong
+    - nguoi dung dau co phai chiu trach nhiem kiem tra pccc khong
+    - doanh nghiep co trach nhiem pccc khong
+    - nguoi dung dau co trach nhiem cnch khong
+    - co bat buoc chiu trach nhiem pccc khong
+    - Người đứng đầu cơ sở có trách nhiệm kiểm tra PCCC không vậy?
+    - Người đứng đầu cơ sở có trách nhiệm kiểm tra phòng chái chữa cháy không?
+
+- intent: tuan_1_doi_8_62
+  examples: |
+    - Chủ phương tiện có trách nhiệm kiểm tra PCCC và CNCH không?
+    - Chủ xe có phải chịu trách nhiệm kiểm tra PCCC không?
+    - Theo quy định, chủ phương tiện có trách nhiệm PCCC không?
+    - Xin hỏi chủ phương tiện có trách nhiệm CNCH không?
+    - Chủ phương tiện giao thông có trách nhiệm kiểm tra không?
+    - Có bắt buộc chủ phương tiện chịu trách nhiệm không?
+    - Chủ phương tiện có trách nhiệm không?
+    - Có trách nhiệm PCCC không?
+    - Chủ xe chịu trách nhiệm?
+    - Có phải chịu trách nhiệm không?
+    - Vậy nếu không thực hiện trách nhiệm thì sao?
+    - Còn nếu không kiểm tra thì sao?
+    - Thế thì trách nhiệm cụ thể gồm gì?
+    - chu phuong tien co trach nhiem pccc khong
+    - chu xe co phai chiu trach nhiem pccc khong
+    - phuong tien co trach nhiem cnch khong
+    - chu phuong tien co trach nhiem kiem tra pccc khong
+    - co bat buoc chiu trach nhiem pccc khong
+    - Chủ phương tiện có trách nhiệm kiểm tra PCCC không vậy?
+    - Chủ phương tiện có trách nhiệm kiểm tra phòng chái chữa cháy không?
+
+- intent: tuan_1_doi_8_63
+  examples: |
+    - Chủ hộ gia đình có trách nhiệm kiểm tra PCCC và CNCH không?
+    - Chủ hộ trực tiếp sử dụng nhà có trách nhiệm PCCC không?
+    - Theo luật, chủ hộ không phải người đứng đầu có trách nhiệm không?
+    - Xin hỏi chủ hộ gia đình có trách nhiệm kiểm tra PCCC không?
+    - Người sử dụng nhà ở có trách nhiệm CNCH không?
+    - Chủ hộ có phải chịu trách nhiệm kiểm tra PCCC không?
+    - Chủ hộ có trách nhiệm không?
+    - Có trách nhiệm PCCC không?
+    - Chủ hộ chịu trách nhiệm?
+    - Có phải chịu trách nhiệm không?
+    - Vậy nếu không thực hiện trách nhiệm thì sao?
+    - Còn nếu không kiểm tra thì sao?
+    - Thế thì trách nhiệm cụ thể gồm gì?
+    - chu ho gia dinh co trach nhiem pccc khong
+    - nguoi su dung nha o co trach nhiem cnch khong
+    - chu ho co phai chiu trach nhiem pccc khong
+    - ho gia dinh co trach nhiem kiem tra pccc khong
+    - co bat buoc chiu trach nhiem pccc khong
+    - Chủ hộ gia đình có trách nhiệm kiểm tra PCCC không vậy?
+    - Chủ hộ gia đình có trách nhiệm kiểm tra phòng chái chữa cháy không?
+- intent: tuan_1_doi_8_64
+  examples: |
+    - Cơ sở nhóm 1 bị công an kiểm tra PCCC bao nhiêu lần mỗi năm?
+    - Nhóm 1 theo NĐ105 công an kiểm tra PCCC mấy lần/năm?
+    - Theo quy định, công an kiểm tra nhóm 1 bao nhiêu lần trong năm?
+    - Xin hỏi số lần kiểm tra PCCC nhóm 1 của công an là bao nhiêu?
+    - Cơ sở nhóm 1 mỗi năm bị kiểm tra PCCC mấy lần?
+    - Tần suất công an kiểm tra nhóm 1 là bao nhiêu lần/năm?
+    - Nhóm 1 kiểm tra bao nhiêu lần mỗi năm?
+    - Bao nhiêu lần kiểm tra nhóm 1?
+    - Nhóm 1 mấy lần/năm?
+    - Kiểm tra nhóm 1?
+    - Vậy nếu kiểm tra vượt số lần thì sao?
+    - Còn nếu chưa đủ số lần kiểm tra thì sao?
+    - Thế thì có quy định tối đa không?
+    - nhom 1 bi kiem tra pccc bao nhieu lan moi nam
+    - cong an kiem tra nhom 1 bao nhieu lan trong nam
+    - tan suat kiem tra nhom 1 la bao nhieu lan
+    - bao nhieu lan kiem tra nhom 1 moi nam
+    - nhom 1 kiem tra may lan mot nam
+    - Cơ sở nhóm 1 bị kiểm tra PCCC bao nhiêu lần mỗi năm vậy?
+    - Cơ sở nhóm 1 bị kiểm tra phòng chái chữa cháy bao nhiêu lần?
+
+- intent: tuan_1_doi_8_65
+  examples: |
+    - Công trình đang thi công bị kiểm tra PCCC bao nhiêu lần mỗi năm?
+    - Công trình thuộc diện thẩm duyệt PCCC kiểm tra mấy lần/năm?
+    - Theo luật, công an kiểm tra PCCC công trình thi công bao nhiêu lần?
+    - Xin hỏi số lần kiểm tra PCCC công trình thi công là bao nhiêu?
+    - Công trình phải thẩm duyệt PCCC bị kiểm tra bao nhiêu lần/năm?
+    - Tần suất kiểm tra PCCC công trình đang thi công là bao nhiêu?
+    - Công trình thi công kiểm tra bao nhiêu lần mỗi năm?
+    - Bao nhiêu lần kiểm tra công trình thi công?
+    - Công trình mấy lần/năm?
+    - Kiểm tra công trình?
+    - Vậy nếu công trình chưa thẩm duyệt thì sao?
+    - Còn nếu kiểm tra nhiều hơn quy định thì sao?
+    - Thế thì có giới hạn số lần không?
+    - cong trinh thi cong bi kiem tra pccc bao nhieu lan moi nam
+    - cong trinh thuoc dien tham duyet kiem tra may lan mot nam
+    - tan suat kiem tra cong trinh thi cong la bao nhieu
+    - bao nhieu lan kiem tra cong trinh pccc moi nam
+    - cong trinh co bi kiem tra pccc thuong xuyen khong
+    - Công trình thi công bị kiểm tra PCCC bao nhiêu lần mỗi năm vậy?
+    - Công trình thi công bị kiểm tra phòng chái chữa cháy bao nhiêu lần?
+
+- intent: tuan_1_doi_8_66
+  examples: |
+    - Cơ sở nhóm 2 bị công an kiểm tra PCCC bao nhiêu lần mỗi năm?
+    - Nhóm 2 theo NĐ105 công an kiểm tra PCCC mấy lần/năm?
+    - Theo quy định, công an kiểm tra nhóm 2 bao nhiêu lần trong năm?
+    - Xin hỏi số lần kiểm tra PCCC nhóm 2 của công an là bao nhiêu?
+    - Cơ sở nhóm 2 mỗi năm bị kiểm tra PCCC mấy lần?
+    - Tần suất công an kiểm tra nhóm 2 là bao nhiêu lần/năm?
+    - Nhóm 2 kiểm tra bao nhiêu lần mỗi năm?
+    - Bao nhiêu lần kiểm tra nhóm 2?
+    - Nhóm 2 mấy lần/năm?
+    - Kiểm tra nhóm 2?
+    - Vậy nếu kiểm tra vượt số lần thì sao?
+    - Còn nếu chưa đủ số lần kiểm tra thì sao?
+    - Thế thì có quy định tối đa không?
+    - nhom 2 bi kiem tra pccc bao nhieu lan moi nam
+    - cong an kiem tra nhom 2 bao nhieu lan trong nam
+    - tan suat kiem tra nhom 2 la bao nhieu lan
+    - bao nhieu lan kiem tra nhom 2 moi nam
+    - nhom 2 kiem tra may lan mot nam
+    - Cơ sở nhóm 2 bị kiểm tra PCCC bao nhiêu lần mỗi năm vậy?
+    - Cơ sở nhóm 2 bị kiểm tra phòng chái chữa cháy bao nhiêu lần?
+- intent: tuan_1_doi_8_67
+  examples: |
+    - Công an kiểm tra đột xuất PCCC trong trường hợp nào?
+    - Khi nào cơ quan công an được kiểm tra đột xuất PCCC?
+    - Những trường hợp nào bị kiểm tra đột xuất về PCCC?
+    - Theo luật, công an kiểm tra đột xuất khi nào?
+    - Xin hỏi khi nào sẽ bị kiểm tra đột xuất PCCC?
+    - Điều kiện để công an kiểm tra đột xuất là gì?
+    - Công an có thể kiểm tra đột xuất trong trường hợp nào?
+    - Khi nào bị kiểm tra đột xuất?
+    - Trường hợp kiểm tra đột xuất?
+    - Kiểm tra đột xuất khi nào?
+    - Vậy nếu có dấu hiệu vi phạm thì có bị kiểm tra không?
+    - Còn nếu có sự cố cháy nổ thì sao?
+    - Thế thì kiểm tra đột xuất có báo trước không?
+    - cong an kiem tra dot xuat pccc khi nao
+    - truong hop nao bi kiem tra dot xuat pccc
+    - khi nao bi kiem tra dot xuat phong chay chua chay
+    - dieu kien kiem tra dot xuat la gi
+    - cong an co the kiem tra dot xuat khi nao
+    - Công an kiểm tra đột xuất PCCC khi nào vậy?
+    - Công an kiểm tra đột xuất phòng chái chữa cháy khi nào?
+
+- intent: tuan_1_doi_8_68
+  examples: |
+    - Cơ quan xây dựng kiểm tra nhóm 1 bao nhiêu lần mỗi năm?
+    - Nhóm 1 do UBND tỉnh giao kiểm tra mấy lần/năm?
+    - Theo quy định, cơ quan xây dựng kiểm tra nhóm 1 bao nhiêu lần?
+    - Xin hỏi số lần kiểm tra nhóm 1 của cơ quan xây dựng là bao nhiêu?
+    - Cơ sở nhóm 1 bị cơ quan xây dựng kiểm tra mấy lần/năm?
+    - Tần suất kiểm tra nhóm 1 của UBND tỉnh là bao nhiêu?
+    - Nhóm 1 kiểm tra bao nhiêu lần mỗi năm?
+    - Bao nhiêu lần kiểm tra nhóm 1?
+    - Nhóm 1 mấy lần/năm?
+    - Kiểm tra nhóm 1?
+    - Vậy nếu kiểm tra nhiều hơn quy định thì sao?
+    - Còn nếu chưa đủ số lần thì sao?
+    - Thế thì có giới hạn số lần không?
+    - co quan xay dung kiem tra nhom 1 bao nhieu lan moi nam
+    - ubnd tinh giao kiem tra nhom 1 may lan mot nam
+    - tan suat kiem tra nhom 1 la bao nhieu lan
+    - bao nhieu lan kiem tra nhom 1 moi nam
+    - nhom 1 kiem tra may lan mot nam
+    - Cơ quan xây dựng kiểm tra nhóm 1 bao nhiêu lần mỗi năm vậy?
+    - Cơ quan xây dựng kiểm tra nhóm 1 bao nhiêu lần moi nam?
+
+- intent: tuan_1_doi_8_69
+  examples: |
+    - Cơ quan xây dựng kiểm tra nhóm 2 bao nhiêu lần mỗi năm?
+    - Nhóm 2 do UBND tỉnh giao kiểm tra mấy lần/năm?
+    - Theo quy định, cơ quan xây dựng kiểm tra nhóm 2 bao nhiêu lần?
+    - Xin hỏi số lần kiểm tra nhóm 2 của cơ quan xây dựng là bao nhiêu?
+    - Cơ sở nhóm 2 bị cơ quan xây dựng kiểm tra mấy lần/năm?
+    - Tần suất kiểm tra nhóm 2 của UBND tỉnh là bao nhiêu?
+    - Nhóm 2 kiểm tra bao nhiêu lần mỗi năm?
+    - Bao nhiêu lần kiểm tra nhóm 2?
+    - Nhóm 2 mấy lần/năm?
+    - Kiểm tra nhóm 2?
+    - Vậy nếu kiểm tra nhiều hơn quy định thì sao?
+    - Còn nếu chưa đủ số lần thì sao?
+    - Thế thì có giới hạn số lần không?
+    - co quan xay dung kiem tra nhom 2 bao nhieu lan moi nam
+    - ubnd tinh giao kiem tra nhom 2 may lan mot nam
+    - tan suat kiem tra nhom 2 la bao nhieu lan
+    - bao nhieu lan kiem tra nhom 2 moi nam
+    - nhom 2 kiem tra may lan mot nam
+    - Cơ quan xây dựng kiểm tra nhóm 2 bao nhiêu lần mỗi năm vậy?
+    - Cơ quan xây dựng kiểm tra nhóm 2 bao nhiêu lần moi nam?
+- intent: tuan_1_doi_8_70
+  examples: |
+    - Cơ quan xây dựng cấp tỉnh kiểm tra đột xuất khi nào?
+    - Khi nào cơ quan chuyên môn xây dựng được kiểm tra đột xuất?
+    - Trường hợp nào UBND tỉnh giao kiểm tra đột xuất PCCC?
+    - Theo luật, cơ quan xây dựng kiểm tra đột xuất khi nào?
+    - Xin hỏi khi nào bị kiểm tra đột xuất bởi cơ quan xây dựng?
+    - Điều kiện để cơ quan xây dựng kiểm tra đột xuất là gì?
+    - Cơ quan xây dựng có thể kiểm tra đột xuất khi nào?
+    - Khi nào kiểm tra đột xuất?
+    - Trường hợp kiểm tra đột xuất?
+    - Kiểm tra đột xuất khi nào?
+    - Vậy nếu có vi phạm thì có bị kiểm tra không?
+    - Còn nếu có sự cố thì sao?
+    - Thế thì kiểm tra đột xuất có báo trước không?
+    - co quan xay dung kiem tra dot xuat khi nao
+    - truong hop nao bi kiem tra dot xuat boi co quan xay dung
+    - khi nao bi kiem tra dot xuat pccc
+    - dieu kien kiem tra dot xuat la gi
+    - co quan xay dung co the kiem tra dot xuat khi nao
+    - Cơ quan xây dựng kiểm tra đột xuất khi nào vậy?
+    - Cơ quan xây dựng kiểm tra đột xuất phòng chái chữa cháy khi nào?
+
+- intent: tuan_1_doi_8_71
+  examples: |
+    - Nội dung kiểm tra PCCC của công an gồm những gì?
+    - Công an kiểm tra định kỳ và đột xuất những nội dung nào?
+    - Theo quy định, nội dung kiểm tra PCCC của công an là gì?
+    - Xin hỏi kiểm tra PCCC gồm những nội dung gì?
+    - Công an sẽ kiểm tra những gì tại cơ sở?
+    - Nội dung kiểm tra định kỳ PCCC gồm gì?
+    - Nội dung kiểm tra đột xuất PCCC là gì?
+    - Kiểm tra gồm những gì?
+    - Nội dung kiểm tra?
+    - Công an kiểm tra gì?
+    - Vậy nội dung nào là quan trọng nhất?
+    - Còn có kiểm tra hồ sơ không?
+    - Thế thì có kiểm tra thực tế không?
+    - noi dung kiem tra pccc cua cong an gom nhung gi
+    - cong an kiem tra dinh ky va dot xuat nhung gi
+    - kiem tra pccc gom cac noi dung nao
+    - cong an kiem tra co so nhu the nao
+    - noi dung kiem tra pccc la gi
+    - Nội dung kiểm tra PCCC của công an gồm những gì vậy?
+    - Nội dung kiểm tra phòng chái chữa cháy của công an gồm gì?
+
+- intent: tuan_1_doi_8_72
+  examples: |
+    - Cấp xã kiểm tra PCCC bao nhiêu lần mỗi năm?
+    - UBND xã kiểm tra định kỳ PCCC mấy lần/năm?
+    - Theo luật, cấp xã kiểm tra PCCC bao nhiêu lần?
+    - Xin hỏi số lần kiểm tra PCCC của xã là bao nhiêu?
+    - Cơ sở thuộc xã quản lý kiểm tra mấy lần/năm?
+    - Tần suất kiểm tra PCCC của cấp xã là bao nhiêu?
+    - Xã kiểm tra bao nhiêu lần mỗi năm?
+    - Bao nhiêu lần kiểm tra cấp xã?
+    - Xã mấy lần/năm?
+    - Kiểm tra cấp xã?
+    - Vậy nếu xã không kiểm tra thì sao?
+    - Còn nếu kiểm tra nhiều hơn quy định thì sao?
+    - Thế thì có giới hạn số lần không?
+    - cap xa kiem tra pccc bao nhieu lan moi nam
+    - ubnd xa kiem tra dinh ky pccc may lan mot nam
+    - tan suat kiem tra pccc cap xa la bao nhieu
+    - bao nhieu lan kiem tra cap xa moi nam
+    - xa co phai kiem tra pccc thuong xuyen khong
+    - Cấp xã kiểm tra PCCC bao nhiêu lần mỗi năm vậy?
+    - Cấp xã kiểm tra phòng chái chữa cháy bao nhiêu lần?
+- intent: tuan_1_doi_8_73
+  examples: |
+    - Cấp xã kiểm tra đột xuất PCCC khi nào?
+    - Khi nào cơ quan xây dựng cấp xã được kiểm tra đột xuất?
+    - Trường hợp nào xã kiểm tra đột xuất cơ sở?
+    - Theo luật, cấp xã kiểm tra đột xuất khi nào?
+    - Xin hỏi khi nào bị kiểm tra đột xuất bởi cấp xã?
+    - Điều kiện để xã kiểm tra đột xuất là gì?
+    - UBND xã có thể kiểm tra đột xuất khi nào?
+    - Khi nào kiểm tra đột xuất?
+    - Trường hợp kiểm tra đột xuất?
+    - Kiểm tra đột xuất khi nào?
+    - Vậy nếu có vi phạm thì xã có kiểm tra không?
+    - Còn nếu xảy ra sự cố thì sao?
+    - Thế thì kiểm tra đột xuất có báo trước không?
+    - cap xa kiem tra dot xuat khi nao
+    - truong hop nao bi kiem tra dot xuat boi ubnd xa
+    - khi nao bi kiem tra dot xuat pccc cap xa
+    - dieu kien kiem tra dot xuat la gi
+    - ubnd xa co the kiem tra dot xuat khi nao
+    - Cấp xã kiểm tra đột xuất PCCC khi nào vậy?
+    - Cấp xã kiểm tra đột xuất phòng chái chữa cháy khi nào?
+
+- intent: tuan_1_doi_8_74
+  examples: |
+    - Người đứng đầu cơ sở có thẩm quyền kiểm tra gì?
+    - Thẩm quyền kiểm tra của người đứng đầu là gì?
+    - Người đứng đầu có quyền kiểm tra PCCC không?
+    - Theo quy định, người đứng đầu kiểm tra những gì?
+    - Xin hỏi quyền kiểm tra của người đứng đầu cơ sở?
+    - Người đứng đầu có được kiểm tra nội bộ không?
+    - Thẩm quyền kiểm tra gồm những gì?
+    - Người đứng đầu kiểm tra?
+    - Quyền kiểm tra?
+    - Thẩm quyền gì?
+    - Vậy người đứng đầu có quyền xử lý không?
+    - Còn nếu phát hiện vi phạm thì sao?
+    - Thế thì có quyền kiểm tra định kỳ không?
+    - nguoi dung dau co so co tham quyen kiem tra gi
+    - tham quyen kiem tra cua nguoi dung dau la gi
+    - nguoi dung dau co quyen kiem tra pccc khong
+    - nguoi dung dau kiem tra noi bo nhu the nao
+    - quyen kiem tra cua nguoi dung dau la gi
+    - Người đứng đầu cơ sở có thẩm quyền kiểm tra gì vậy?
+    - Người đứng đầu cơ sở có thẩm quyền kiểm tra phòng chái chữa cháy không?
+
+- intent: tuan_1_doi_8_75
+  examples: |
+    - Người đứng đầu kiểm tra PCCC thường xuyên bao lâu?
+    - Thời gian kiểm tra PCCC của người đứng đầu là bao lâu?
+    - Theo luật, người đứng đầu kiểm tra định kỳ thế nào?
+    - Xin hỏi thời gian kiểm tra thường xuyên là gì?
+    - Người đứng đầu phải kiểm tra cơ sở bao lâu một lần?
+    - Tần suất kiểm tra của người đứng đầu là bao nhiêu?
+    - Kiểm tra thường xuyên bao lâu?
+    - Bao lâu kiểm tra?
+    - Mấy lần kiểm tra?
+    - Kiểm tra định kỳ?
+    - Vậy nếu không kiểm tra đúng thời gian thì sao?
+    - Còn nếu kiểm tra sớm hơn thì sao?
+    - Thế thì có quy định cụ thể không?
+    - nguoi dung dau kiem tra pccc bao lau mot lan
+    - thoi gian kiem tra thuong xuyen la bao lau
+    - tan suat kiem tra cua nguoi dung dau la bao nhieu
+    - bao lau kiem tra co so mot lan
+    - nguoi dung dau co phai kiem tra thuong xuyen khong
+    - Người đứng đầu kiểm tra PCCC bao lâu một lần vậy?
+    - Người đứng đầu kiểm tra phòng chái chữa cháy bao lâu?
+- intent: tuan_1_doi_8_76
+  examples: |
+    - Thủ tục kiểm tra PCCC của người đứng đầu cơ sở gồm gì?
+    - Trình tự kiểm tra định kỳ PCCC tại cơ sở như thế nào?
+    - Người đứng đầu thực hiện kiểm tra PCCC theo bước nào?
+    - Theo quy định, quy trình kiểm tra PCCC nội bộ ra sao?
+    - Xin hỏi thủ tục kiểm tra PCCC tại cơ sở gồm những gì?
+    - Người được phân công kiểm tra PCCC làm theo trình tự nào?
+    - Quy trình kiểm tra định kỳ PCCC tại cơ sở là gì?
+    - Thủ tục kiểm tra gồm gì?
+    - Trình tự kiểm tra?
+    - Kiểm tra nội bộ?
+    - Vậy sau khi kiểm tra thì lập biên bản không?
+    - Còn nếu phát hiện vi phạm thì xử lý sao?
+    - Thế thì có cần báo cáo không?
+    - thu tuc kiem tra pccc cua nguoi dung dau gom gi
+    - trinh tu kiem tra pccc tai co so nhu the nao
+    - quy trinh kiem tra pccc noi bo la gi
+    - nguoi duoc phan cong kiem tra lam gi
+    - kiem tra pccc tai co so gom buoc nao
+    - Thủ tục kiểm tra PCCC của người đứng đầu gồm gì vậy?
+    - Thủ tục kiểm tra phòng chái chữa cháy của người đứng đầu gồm gì?
+
+- intent: tuan_1_doi_8_77
+  examples: |
+    - UBND xã kiểm tra PCCC theo thủ tục nào?
+    - Trình tự kiểm tra PCCC của cấp xã ra sao?
+    - Theo luật, xã kiểm tra PCCC theo quy trình nào?
+    - Xin hỏi thủ tục kiểm tra PCCC của UBND xã là gì?
+    - Cấp xã kiểm tra cơ sở theo trình tự nào?
+    - Quy trình kiểm tra PCCC của UBND xã gồm gì?
+    - Xã kiểm tra PCCC theo bước nào?
+    - Thủ tục kiểm tra xã?
+    - Trình tự kiểm tra xã?
+    - Xã kiểm tra gì?
+    - Vậy sau kiểm tra xã có lập biên bản không?
+    - Còn nếu phát hiện vi phạm thì sao?
+    - Thế thì có báo cáo cấp trên không?
+    - ubnd xa kiem tra pccc theo thu tuc nao
+    - trinh tu kiem tra pccc cap xa ra sao
+    - quy trinh kiem tra pccc cua xa gom gi
+    - xa kiem tra co so theo buoc nao
+    - kiem tra pccc cap xa nhu the nao
+    - UBND xã kiểm tra PCCC theo thủ tục nào vậy?
+    - UBND xã kiểm tra phòng chái chữa cháy theo thủ tục nào?
+
+- intent: tuan_1_doi_8_78
+  examples: |
+    - Công an kiểm tra PCCC theo thủ tục nào?
+    - Trình tự kiểm tra PCCC của công an ra sao?
+    - Theo quy định, công an kiểm tra PCCC theo quy trình nào?
+    - Xin hỏi thủ tục kiểm tra PCCC của công an là gì?
+    - Công an kiểm tra cơ sở theo trình tự nào?
+    - Quy trình kiểm tra PCCC của công an gồm gì?
+    - Công an kiểm tra PCCC theo bước nào?
+    - Thủ tục kiểm tra công an?
+    - Trình tự kiểm tra công an?
+    - Công an kiểm tra gì?
+    - Vậy sau kiểm tra có lập biên bản không?
+    - Còn nếu phát hiện vi phạm thì sao?
+    - Thế thì có xử phạt ngay không?
+    - cong an kiem tra pccc theo thu tuc nao
+    - trinh tu kiem tra pccc cua cong an ra sao
+    - quy trinh kiem tra pccc cua cong an gom gi
+    - cong an kiem tra co so theo buoc nao
+    - kiem tra pccc cua cong an nhu the nao
+    - Công an kiểm tra PCCC theo thủ tục nào vậy?
+    - Công an kiểm tra phòng chái chữa cháy theo thủ tục nào?
+- intent: tuan_1_doi_8_79
+  examples: |
+    - Thủ tục kiểm tra đột xuất PCCC của các cơ quan gồm gì?
+    - Trình tự kiểm tra đột xuất PCCC của xã, công an, xây dựng ra sao?
+    - Khi kiểm tra đột xuất PCCC thì quy trình thực hiện thế nào?
+    - Theo luật, kiểm tra đột xuất PCCC theo trình tự nào?
+    - Xin hỏi thủ tục kiểm tra đột xuất của cơ quan có thẩm quyền?
+    - Quy trình kiểm tra đột xuất PCCC của các cơ quan gồm những bước nào?
+    - Các cơ quan kiểm tra đột xuất PCCC theo trình tự ra sao?
+    - Thủ tục kiểm tra đột xuất?
+    - Trình tự kiểm tra đột xuất?
+    - Kiểm tra đột xuất sao?
+    - Vậy kiểm tra đột xuất có cần báo trước không?
+    - Còn nếu kiểm tra bất ngờ thì thực hiện thế nào?
+    - Thế thì có lập biên bản sau kiểm tra không?
+    - thu tuc kiem tra dot xuat pccc cua cac co quan gom gi
+    - trinh tu kiem tra dot xuat pccc nhu the nao
+    - quy trinh kiem tra dot xuat pccc ra sao
+    - kiem tra dot xuat pccc gom buoc nao
+    - co quan kiem tra dot xuat nhu the nao
+    - Thủ tục kiểm tra đột xuất PCCC của các cơ quan gồm gì vậy?
+    - Thủ tục kiểm tra đột xuất phòng chái chữa cháy của các cơ quan gồm gì?
+
+- intent: tuan_1_doi_8_80
+  examples: |
+    - Người đứng đầu cơ sở phải chuẩn bị gì khi kiểm tra PCCC?
+    - Trách nhiệm chuẩn bị điều kiện kiểm tra PCCC của người đứng đầu là gì?
+    - Khi có kiểm tra PCCC, người đứng đầu phải làm gì?
+    - Theo quy định, người đứng đầu chuẩn bị điều kiện kiểm tra ra sao?
+    - Xin hỏi trách nhiệm chuẩn bị phục vụ kiểm tra PCCC như thế nào?
+    - Người đứng đầu cơ sở cần chuẩn bị những gì để phục vụ kiểm tra?
+    - Điều kiện phục vụ kiểm tra PCCC do ai chuẩn bị?
+    - Chuẩn bị gì khi kiểm tra?
+    - Trách nhiệm chuẩn bị?
+    - Cần làm gì?
+    - Vậy nếu không chuẩn bị đủ thì sao?
+    - Còn nếu thiếu hồ sơ kiểm tra thì xử lý sao?
+    - Thế thì có bị xử phạt không?
+    - nguoi dung dau co so phai chuan bi gi khi kiem tra pccc
+    - trach nhiem chuan bi dieu kien kiem tra la gi
+    - khi kiem tra pccc can chuan bi gi
+    - dieu kien phuc vu kiem tra gom gi
+    - nguoi dung dau can lam gi de phuc vu kiem tra
+    - Người đứng đầu cơ sở phải chuẩn bị gì khi kiểm tra PCCC vậy?
+    - Người đứng đầu cơ sở phải chuẩn bị gì khi kiểm tra phòng chái chữa cháy?

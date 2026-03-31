@@ -1,0 +1,503 @@
+version: "3.1"
+
+rules:
+- rule: Trả lời Quy định về việc huy động lực lượng , phương tiện đi chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_cs_pccc_1
+  - action: utter_thuong_truc_cs_pccc_1
+
+- rule: Trả lời Trách nhiệm của của chỉ huy ca trực đi chữa cháy, cứu nạn, cứu hộ khi đang trên đường đến nơi xảy ra cháy, tai nạn, sự cố là gì 
+  steps:
+  - intent: thuong_truc_cs_pccc_2
+  - action: utter_thuong_truc_cs_pccc_2
+
+- rule: Trả lời Nơi trực tiếp nhận và xử lý thông tin báo cháy, báo tình huống cứu nạn, cứu hộ cần đáp ứng những điều kiện cơ bản nào
+  steps:
+  - intent: thuong_truc_cs_pccc_3
+  - action: utter_thuong_truc_cs_pccc_3
+
+- rule: Trả lời Quy định về địa điểm bố trí nơi nghỉ ngơi của cán bộ, chiến sĩ trực sẵn sàng chữa cháy, cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_cs_pccc_4
+  - action: utter_thuong_truc_cs_pccc_4
+
+- rule: Trả lời Quy định về việc triển khai cứu nạn, cứu hộ tại nơi xảy ra tai nạn, sự cố
+  steps:
+  - intent: thuong_truc_cs_pccc_5
+  - action: utter_thuong_truc_cs_pccc_5
+
+- rule: Trả lời Việc bố trí, triển khai lực lượng, phương tiện chữa cháy, cứu nạn, cứu hộ tại đám cháy phải bảo đảm những gì
+  steps:
+  - intent: thuong_truc_cs_pccc_6
+  - action: utter_thuong_truc_cs_pccc_6
+
+- rule: Trả lời Cán bộ, chiến sĩ thực hiện nhiệm vụ chữa cháy, cứu nạn, cứu hộ có trách nhiệm gì
+  steps:
+  - intent: thuong_truc_cs_pccc_7
+  - action: utter_thuong_truc_cs_pccc_7
+
+- rule: Trả lời Việc giao quyền, ủy quyền chỉ huy chữa cháy, cứu nạn, cứu hộ khi đang tổ chức triển khai chữa cháy, cứu nạn, cứu hộ mà người được phân công chỉ huy chữa cháy, cứu nạn, cứu hộ có chức vụ cao hơn có mặt được quy định như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_8
+  - action: utter_thuong_truc_cs_pccc_8
+
+- rule: Trả lời Việc thành lập tổ trinh sát đám cháy, tai nạn, sự cố được quy định như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_9
+  - action: utter_thuong_truc_cs_pccc_9
+
+- rule: Trả lời Nhiệm vụ của tổ trinh sát đám cháy được quy định như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_10
+  - action: utter_thuong_truc_cs_pccc_10
+
+- rule: Trả lời Nhiệm vụ của tổ trinh sát tai nạn cứu cố được quy định như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_11
+  - action: utter_thuong_truc_cs_pccc_11
+
+- rule: Trả lời Quy định về thời gian thực hiện nhiệm vụ của tổ trinh sát đám cháy, tai nạn, sự cố 
+  steps:
+  - intent: thuong_truc_cs_pccc_12
+  - action: utter_thuong_truc_cs_pccc_12
+
+- rule: Trả lời Trách nhiệm của cán bộ, chiến sĩ thực hiện nhiệm vụ trinh sát đám cháy, tai nạn sự cố được quy định như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_13
+  - action: utter_thuong_truc_cs_pccc_13
+
+- rule: Trả lời Nguyên tắc cứu nạn cứu hộ được quy định như thế nào 
+  steps:
+  - intent: thuong_truc_cs_pccc_14
+  - action: utter_thuong_truc_cs_pccc_14
+
+- rule: Trả lời Việc kiểm tra bảo quản bảo dưỡng phương tiện được diễn ra vào thời điểm nào 
+  steps:
+  - intent: thuong_truc_cs_pccc_15
+  - action: utter_thuong_truc_cs_pccc_15
+
+- rule: Trả lời Trang phục và thiết bị bảo hộ cá nhân của cán bộ chiến sĩ khi tham gia chữa cháy và cứu nạn, cứu hộ gồm những gì
+  steps:
+  - intent: thuong_truc_cs_pccc_16
+  - action: utter_thuong_truc_cs_pccc_16
+
+- rule: Trả lời Quy định về chế độ thường trực sẵn sàng chữa cháy và cứu nạn cứu hộ 
+  steps:
+  - intent: thuong_truc_cs_pccc_17
+  - action: utter_thuong_truc_cs_pccc_17
+
+- rule: Trả lời Cứu nạn, cứu hộ là gì
+  steps:
+  - intent: thuong_truc_cs_pccc_18
+  - action: utter_thuong_truc_cs_pccc_18
+
+- rule: Trả lời Nguồn nước chữa cháy gồm những gì
+  steps:
+  - intent: thuong_truc_cs_pccc_19
+  - action: utter_thuong_truc_cs_pccc_19
+
+- rule: Trả lời Các loại hình cứu nạn, cứu hộ  
+  steps:
+  - intent: thuong_truc_cs_pccc_20
+  - action: utter_thuong_truc_cs_pccc_20
+
+- rule: Trả lời Lực lượng, người, phương tiện, tài sản nào được phép huy động tham gia chữa cháy
+  steps:
+  - intent: thuong_truc_cs_pccc_21
+  - action: utter_thuong_truc_cs_pccc_21
+
+- rule: Trả lời Cơ quan, tổ chức, hộ gia đình, cá nhân khi được huy động tham gia chữa cháy có trách nhiệm gì
+  steps:
+  - intent: thuong_truc_cs_pccc_22
+  - action: utter_thuong_truc_cs_pccc_22
+
+- rule: Trả lời Phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân được huy động tham gia chữa cháy xong được xử lý như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_23
+  - action: utter_thuong_truc_cs_pccc_23
+
+- rule: Trả lời Lực lượng, người được huy động làm nhiệm vụ chữa cháy có được ưu tiên khi đi trên các phương tiện giao thông công cộng hay không
+  steps:
+  - intent: thuong_truc_cs_pccc_24
+  - action: utter_thuong_truc_cs_pccc_24
+
+- rule: Trả lời Thẩm quyền huy động lực lượng, người, phương tiện, tài sản tham gia chữa cháy được quy định như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_25
+  - action: utter_thuong_truc_cs_pccc_25
+
+- rule: Trả lời Thủ tục huy động lực lượng, người, phương tiện, tài sản để tham gia chữa cháy, cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_26
+  - action: utter_thuong_truc_cs_pccc_26
+
+- rule: Trả lời Huy động lực lượng, người, phương tiện, tài sản của quân đội tham gia chữa cháy được quy định như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_27
+  - action: utter_thuong_truc_cs_pccc_27
+
+- rule: Trả lời Tổ chức chữa cháy tại công trình lưỡng dụng thuộc phạm vi quản lý của Bộ Quốc phòng được thực hiện như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_28
+  - action: utter_thuong_truc_cs_pccc_28
+
+- rule: Trả lời Chữa cháy trụ sở cơ quan đại diện ngoại giao, cơ quan đại diện lãnh sự, cơ quan đại diện tổ chức quốc tế và nhà ở của thành viên các cơ quan này được quy định như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_29
+  - action: utter_thuong_truc_cs_pccc_29
+
+- rule: Trả lời Lực lượng, người, phương tiện, tài sản nào được phép huy động tham gia cứu nạn, cứu hộ
+  steps:
+  - intent: thuong_truc_cs_pccc_30
+  - action: utter_thuong_truc_cs_pccc_30
+
+- rule: Trả lời Cơ quan, tổ chức, hộ gia đình, cá nhân khi được huy động tham gia cứu nạn, cứu hộ có trách nhiệm như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_31
+  - action: utter_thuong_truc_cs_pccc_31
+
+- rule: Trả lời về Phương tiện, tài sản của cơ quan, tổ chức, hộ gia đình, cá nhân được huy động tham gia cứu nạn, cứu hộ xong được xử lý như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_32
+  - action: utter_thuong_truc_cs_pccc_32
+
+- rule: Trả lời Lực lượng, người được huy động làm nhiệm vụ cứu nạn, cứu hộ có được ưu tiên khi đi trên các phương tiện giao thông công cộng hay không
+  steps:
+  - intent: thuong_truc_cs_pccc_33
+  - action: utter_thuong_truc_cs_pccc_33
+
+- rule: Trả lời Thẩm quyền huy động lực lượng, người, phương tiện, tài sản tham gia cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_34
+  - action: utter_thuong_truc_cs_pccc_34
+
+- rule: Trả lời Trực chỉ huy chữa cháy, cứu nạn, cứu hộ quy định như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_35
+  - action: utter_thuong_truc_cs_pccc_35
+
+- rule: Trả lời Trực tiếp nhận và xử lý thông tin báo cháy, báo tình huống cứu nạn, cứu hộ được quy định như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_36
+  - action: utter_thuong_truc_cs_pccc_36
+
+- rule: Trả lời Bộ phận tiếp nhận và xử lý thông tin báo cháy, báo tình huống cứu nạn, cứu hộ bố trí tại đâu
+  steps:
+  - intent: thuong_truc_cs_pccc_37
+  - action: utter_thuong_truc_cs_pccc_37
+
+- rule: Trả lời Thông tin báo cháy, báo tình huống cứu nạn, cứu hộ được tiếp nhận như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_38
+  - action: utter_thuong_truc_cs_pccc_38
+
+- rule: Trả lời Nội dung thông tin báo cháy, báo tình huống cứu nạn, cứu hộ cần tiếp nhận là gì
+  steps:
+  - intent: thuong_truc_cs_pccc_39
+  - action: utter_thuong_truc_cs_pccc_39
+
+- rule: Trả lời Trường hợp thông tin về vụ cháy, tai nạn, sự cố không thuộc phạm vi địa bàn được phân công thực hiện nhiệm vụ chữa cháy, cứu nạn, cứu hộ, cán bộ, chiến sĩ trực tại bộ phận tiếp nhận và xử lý thông tin báo cháy, báo tình huống cứu nạn, cứu hộ xử lý như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_40
+  - action: utter_thuong_truc_cs_pccc_40
+
+- rule: Trả lời Hậu cần phục vụ chữa cháy, cứu nạn, cứu hộ gồm những gì 
+  steps:
+  - intent: thuong_truc_cs_pccc_41
+  - action: utter_thuong_truc_cs_pccc_41
+
+- rule: Trả lời Y tế phục vụ chữa cháy, cứu nạn, cứu hộ gồm những gì 
+  steps:
+  - intent: thuong_truc_cs_pccc_42
+  - action: utter_thuong_truc_cs_pccc_42
+
+- rule: Trả lời Trách nhiệm của lực lượng Công an nhân dân khi tham gia cứu nạn, cứu hộ là gì
+  steps:
+  - intent: thuong_truc_cs_pccc_43
+  - action: utter_thuong_truc_cs_pccc_43
+
+- rule: Trả lời Cơ quan y tế, điện lực, cấp nước, môi trường đô thị, giao thông và cơ quan, tổ chức, đoàn thể có liên quan đến nhiệm vụ cứu nạn cứu hộ có trách nhiệm gì 
+  steps:
+  - intent: thuong_truc_cs_pccc_44
+  - action: utter_thuong_truc_cs_pccc_44
+
+- rule: Trả lời Lực lượng phòng cháy, chữa cháy và cứu nạn, cứu hộ khi nhận được tin báo tai nạn cần phải làm gì 
+  steps:
+  - intent: thuong_truc_cs_pccc_45
+  - action: utter_thuong_truc_cs_pccc_45
+
+- rule: Trả lời Khi xảy ra cháy cần phải cứu nạn, cứu hộ ai là người chỉ huy cứu nạn cứu hộ 
+  steps:
+  - intent: thuong_truc_cs_pccc_46
+  - action: utter_thuong_truc_cs_pccc_46
+
+- rule: Trả lời Chức trách, quyền hạn của người chỉ huy cứu nạn, cứu hộ khi tham gia cứu nạn, cứu hộ là gì 
+  steps:
+  - intent: thuong_truc_cs_pccc_47
+  - action: utter_thuong_truc_cs_pccc_47
+
+- rule: Trả lời Nhiệm vụ của người đứng đầu cơ sở, Trưởng thôn, Tổ trưởng tổ dân phố nơi xảy ra tai nạn, sự cố khi người chỉ huy cứu nạn, cứu hộ thuộc lực lượng Công an nhân dân chưa có mặt 
+  steps:
+  - intent: thuong_truc_cs_pccc_48
+  - action: utter_thuong_truc_cs_pccc_48
+
+- rule: Trả lời Quy định về bố trí cán bộ, chiến sĩ trực sẵn sàng chữa cháy và cứu nạn cứu hộ  
+  steps:
+  - intent: thuong_truc_cs_pccc_49
+  - action: utter_thuong_truc_cs_pccc_49
+
+- rule: Trả lời Trách nhiệm của người chỉ huy trực chữa cháy cứu nạn cứu hộ là gì 
+  steps:
+  - intent: thuong_truc_cs_pccc_50
+  - action: utter_thuong_truc_cs_pccc_50
+
+- rule: Trả lời Thời gian cán bộ, chiến sĩ lên phương tiện và nổ máy sẵn sàng xuất kể từ khi có lệnh báo động là bao lâu 
+  steps:
+  - intent: thuong_truc_cs_pccc_51
+  - action: utter_thuong_truc_cs_pccc_51
+
+- rule: Trả lời Trách nhiệm của cán bộ chiến sĩ trực sẵn sàng chữa cháy, cứu nạn, cứu hộ 
+  steps:
+  - intent: thuong_truc_cs_pccc_52
+  - action: utter_thuong_truc_cs_pccc_52
+
+- rule: Trả lời Trong thời gian tham gia huấn luyện, thực tập phương án cán bộ, chiến sĩ trực sẵn sàng chữa cháy, cứu nạn, cứu hộ cần đảm bảo điều gì
+  steps:
+  - intent: thuong_truc_cs_pccc_53
+  - action: utter_thuong_truc_cs_pccc_53
+
+- rule: Trả lời Quy định về chia ca trực sẵn sàng chữa cháy, cứu nạn cứu hộ 
+  steps:
+  - intent: thuong_truc_cs_pccc_54
+  - action: utter_thuong_truc_cs_pccc_54
+
+- rule: Trả lời Thời gian của ca trực chữa cháy , cứu nạn cứu hộ được tính như thế nào 
+  steps:
+  - intent: thuong_truc_cs_pccc_55
+  - action: utter_thuong_truc_cs_pccc_55
+
+- rule: Trả lời Việc bàn giao ca trực chữa cháy,cứu nạn,cứu hộ được tiến hành như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_56
+  - action: utter_thuong_truc_cs_pccc_56
+
+- rule: Trả lời Trong thời gian trực sẵn sàng chữa cháy, cứu nạn, cứu hộ cần phải làm gì
+  steps:
+  - intent: thuong_truc_cs_pccc_57
+  - action: utter_thuong_truc_cs_pccc_57
+
+- rule: Trả lời Công an cấp xã nơi xảy ra cháy, tai nạn, sự số có trách nhiệm gì 
+  steps:
+  - intent: thuong_truc_cs_pccc_58
+  - action: utter_thuong_truc_cs_pccc_58
+
+- rule: Trả lời Sau khi tổ chức huấn luyện, thực tập phương án hoặc đi làm nhiệm vụ về đến đơn vị cần làm gì
+  steps:
+  - intent: thuong_truc_cs_pccc_59
+  - action: utter_thuong_truc_cs_pccc_59
+
+- rule: Trả lời Khi tham gia chữa cháy, cứu nạn, cứu hộ cán bộ, chiến sĩ được phân công làm nhiệm vụ liên lạc có trách nhiệm gì
+  steps:
+  - intent: thuong_truc_cs_pccc_60
+  - action: utter_thuong_truc_cs_pccc_60
+
+- rule: Trả lời về Việc bố trí trực chỉ huy tại Phòng Cảnh sát PCCC và CNCH Công an cấp tỉnh được quy định thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_61
+  - action: utter_thuong_truc_cs_pccc_61
+
+- rule: Trả lời về Bộ phận tiếp nhận thông tin báo cháy, sự cố phải bảo đảm quân số trực ra sao
+  steps:
+  - intent: thuong_truc_cs_pccc_62
+  - action: utter_thuong_truc_cs_pccc_62
+
+- rule: Trả lời về Thông tin báo cháy, báo tình huống CNCH được tiếp nhận qua những hệ thống, phương thức nào
+  steps:
+  - intent: thuong_truc_cs_pccc_63
+  - action: utter_thuong_truc_cs_pccc_63
+
+- rule: Trả lời về Cán bộ trực cần tiếp nhận những nội dung thông tin gì khi có cháy, sự cố
+  steps:
+  - intent: thuong_truc_cs_pccc_64
+  - action: utter_thuong_truc_cs_pccc_64
+
+- rule: Trả lời về Nếu tiếp nhận tin báo cháy không thuộc địa bàn phân công quản lý, cán bộ trực phải làm gì
+  steps:
+  - intent: thuong_truc_cs_pccc_65
+  - action: utter_thuong_truc_cs_pccc_65
+
+- rule: Trả lời về Trách nhiệm của CBCS trực tiếp nhận và xử lý thông tin là gì
+  steps:
+  - intent: thuong_truc_cs_pccc_66
+  - action: utter_thuong_truc_cs_pccc_66
+
+- rule: Trả lời về Cán bộ trực tại Trung tâm Thông tin chỉ huy cấp tỉnh khi nhận tin qua hệ thống CSDL hoặc ứng dụng báo cháy sẽ xử lý thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_67
+  - action: utter_thuong_truc_cs_pccc_67
+
+- rule: Trả lời về Khi Đội Chữa cháy và CNCH khu vực nhận được tin báo qua SĐT đơn vị hoặc người dân báo trực tiếp, CBCS trực xử lý thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_68
+  - action: utter_thuong_truc_cs_pccc_68
+
+- rule: Trả lời về Phương tiện bố trí trực sẵn sàng CC & CNCH phải đáp ứng các yêu cầu gì
+  steps:
+  - intent: thuong_truc_cs_pccc_69
+  - action: utter_thuong_truc_cs_pccc_69
+
+- rule: Trả lời về Một tổ trực đối với xe chữa cháy cơ bản gồm bao nhiêu CBCS
+  steps:
+  - intent: thuong_truc_cs_pccc_70
+  - action: utter_thuong_truc_cs_pccc_70
+
+- rule: Trả lời về Một tổ trực đối với ca nô, xuồng CC và CNCH gồm bao nhiêu người
+  steps:
+  - intent: thuong_truc_cs_pccc_71
+  - action: utter_thuong_truc_cs_pccc_71
+
+- rule: Trả lời về Trách nhiệm của người trực chỉ huy CC & CNCH là gì
+  steps:
+  - intent: thuong_truc_cs_pccc_72
+  - action: utter_thuong_truc_cs_pccc_72
+
+- rule: Trả lời về Thời gian quy định để CBCS lên xe chữa cháy và nổ máy sẵn sàng xuất phát từ khi có lệnh báo động là bao lâu
+  steps:
+  - intent: thuong_truc_cs_pccc_73
+  - action: utter_thuong_truc_cs_pccc_73
+
+- rule: Trả lời về Thời gian xuất phát đối với tàu, ca nô, xuồng CC & CNCH là bao lâu
+  steps:
+  - intent: thuong_truc_cs_pccc_74
+  - action: utter_thuong_truc_cs_pccc_74
+
+- rule: Trả lời về Việc chia ca trực sẵn sàng CC, CNCH đối với sĩ quan, hạ sĩ quan nghiệp vụ tuân theo nguyên tắc nào
+  steps:
+  - intent: thuong_truc_cs_pccc_75
+  - action: utter_thuong_truc_cs_pccc_75
+
+- rule: Trả lời về Khung thời gian của một ca trực được tính như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_76
+  - action: utter_thuong_truc_cs_pccc_76
+
+- rule: Trả lời Trong thời gian trực sẵn sàng CC, CNCH, cán bộ chiến sĩ phải tham gia các hoạt động gì
+  steps:
+  - intent: thuong_truc_cs_pccc_77
+  - action: utter_thuong_truc_cs_pccc_77
+
+- rule: Trả lời về Xử lý thế nào nếu có tin báo cháy đúng lúc đang bàn giao ca trực
+  steps:
+  - intent: thuong_truc_cs_pccc_78
+  - action: utter_thuong_truc_cs_pccc_78
+
+- rule: Trả lời về Khi có lệnh huy động xe chữa cháy đi làm nhiệm vụ, số lượng xe xuất phát tối thiểu là bao nhiêu
+  steps:
+  - intent: thuong_truc_cs_pccc_79
+  - action: utter_thuong_truc_cs_pccc_79
+
+- rule: Trả lời Trên đường đến nơi xảy ra sự cố, chỉ huy ca trực có trách nhiệm gì
+  steps:
+  - intent: thuong_truc_cs_pccc_80
+  - action: utter_thuong_truc_cs_pccc_80
+
+- rule: Trả lời Cán bộ chiến sĩ trực tai Trung tâm chỉ huy Công an cấp tỉnh tiếp nhận thông tin báo cháy, báo tình huống cứu nsnj, cứu hộ thực hiện qua đâu
+  steps:
+  - intent: thuong_truc_cs_pccc_81
+  - action: utter_thuong_truc_cs_pccc_81
+
+- rule: Trả lời Khi tiếp nhận qua Hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy, ứng dụng báo cháy, Cán bộ chiến sĩ trực tai Trung tâm chỉ huy Công an cấp tỉnh tiếp nhận thông tin báo cháy, báo tình huống cứu nạn, cứu hộ thao tác trên hệ thống như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_82
+  - action: utter_thuong_truc_cs_pccc_82
+
+- rule: Trả lời Khi tiếp nhận qua Hệ thống tổng đài tiếp nhận cuộc gọi từ số điện thọa 113, 114,115 (Khi Trung tâm chỉ huy Công an cấp tỉnh chưa được trang bị Hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy, ứng dụng báo cháy), Cán bộ chiến sĩ trực tai Trung tâm chỉ huy Công an cấp tỉnh tiếp nhận thông tin báo cháy, báo tình huống cứu nạn, cứu hộ thao tác như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_83
+  - action: utter_thuong_truc_cs_pccc_83
+
+- rule: Trả lời Cán bộ chiến sĩ trực tai Phòng Cảnh sát PCCC và CNCH tiếp nhận thông tin báo cháy, báo tình huống cứu nạn, cứu hộ thực hiện qua đâu
+  steps:
+  - intent: thuong_truc_cs_pccc_84
+  - action: utter_thuong_truc_cs_pccc_84
+
+- rule: Trả lời Khi tiếp nhận từ Trung tâm chỉ huy Công an cấp tỉnh thì Cán bộ, chiến sĩ trực tại Phòng Cảnh sát PCCC và CNCH tiếp nhận thông tin báo cháy, báo tình huống cứu nạn, cứu hộ thực hiện như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_85
+  - action: utter_thuong_truc_cs_pccc_85
+
+- rule: Trả lời Khi tiếp nhận qua Hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy, ứng dụng báo cháy, Cán bộ chiến sĩ trực tai Phòng Cảnh sát PCCC và CNCH tiếp nhận thông tin báo cháy, báo tình huống cứu nạn, cứu hộ thao tác trên hệ thống như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_86
+  - action: utter_thuong_truc_cs_pccc_86
+
+- rule: Trả lời về Khi tiếp nhận thông tin qua  số điện thoại  114  hoặc qua số điện thoại từ Đội CC và CNCH khu vực, Đội CC và CNCH trên sông. Cán bộ, chiến sĩ trược tại Phòng Cảnh sát PCCC và CNCH thực hiện như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_87
+  - action: utter_thuong_truc_cs_pccc_87
+
+- rule: Trả lời Khi tiếp nhận thông tin báo cháy , báo tình huống cứu nạn, cứu hộ do người dân trực tiếp đến báo. Cán bộ, chiến sĩ trược tại Phòng Cảnh sát PCCC và CNCH thực hiện như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_88
+  - action: utter_thuong_truc_cs_pccc_88
+
+- rule: Trả lời Cán bộ chiến sĩ trực tai Đội CC và CNCH khu vực, Đội CC và CNCH trên sông tiếp nhận thông tin báo cháy, báo tình huống cứu nạn, cứu hộ thực hiện qua đâu
+  steps:
+  - intent: thuong_truc_cs_pccc_89
+  - action: utter_thuong_truc_cs_pccc_89
+
+- rule: Trả lời hi tiếp nhận qua Hệ thống Cơ sở dữ liệu về phòng cháy, chữa cháy, cứu nạn, cứu hộ và truyền tin báo cháy, ứng dụng báo cháy, Cán bộ chiến sĩ trực tai Đội CC và CNCH khu vực, trên sông tiếp nhận thông tin báo cháy, báo tình huống cứu nạn, cứu hộ thao tác trên hệ thống như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_90
+  - action: utter_thuong_truc_cs_pccc_90
+
+- rule: Trả lời Khi tiếp nhận thông tin báo cháy , báo tình huống cứu nạn, cứu hộ qua số điện thoại của đơn vị hoặc người dân trực tiếp đến báo  Cán bộ, chiến sĩ trược tạiĐội CC và CNCH khu vực, Đội CC và CNCH trên sông thực hiện như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_91
+  - action: utter_thuong_truc_cs_pccc_91
+
+- rule: Trả lời Cán bộ chiến sĩ trực tiếp nhận thông tin báo cháy, báo tình huống CNCH chuyển phiếu chiến thuật chữa cháy, CNCH cho ai
+  steps:
+  - intent: thuong_truc_cs_pccc_92
+  - action: utter_thuong_truc_cs_pccc_92
+
+- rule: Trả lời Cán bộ chiến sĩ trược tiếp nhận thông tin báo cháy, báo tình huống cứu nạn, cứu hộ có trách nhiệm gi
+  steps:
+  - intent: thuong_truc_cs_pccc_93
+  - action: utter_thuong_truc_cs_pccc_93
+
+- rule: Trả lời Phương tiện chữa cháy, CNCH  được trang bị phải bố trí thế nao
+  steps:
+  - intent: thuong_truc_cs_pccc_94
+  - action: utter_thuong_truc_cs_pccc_94
+
+- rule: Trả lời Cán bộ, chiến sĩ trực sẵn sàng chữa cháy, CNCH bố trí tối thiểu mấy tổ trực
+  steps:
+  - intent: thuong_truc_cs_pccc_95
+  - action: utter_thuong_truc_cs_pccc_95
+
+- rule: Trả lời Cán bộ chiến sĩ trực xe chữa cháy được bố trí như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_96
+  - action: utter_thuong_truc_cs_pccc_96
+
+- rule: Trả lời Cán bộ chiến sĩ trực ca nô chữa cháy, CNCh được bố trí như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_97
+  - action: utter_thuong_truc_cs_pccc_97
+
+- rule: Trả lời Cán bộ chiến sĩ trực xuồng chữa cháy, CNCh được bố trí như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_98
+  - action: utter_thuong_truc_cs_pccc_98
+
+- rule: Trả lời Cán bộ chiến sĩ trực tầu chữa cháy, xe chuyên dùng phục vụ chữa cháy, CNCh được bố trí như thế nào
+  steps:
+  - intent: thuong_truc_cs_pccc_99
+  - action: utter_thuong_truc_cs_pccc_99
+
+- rule: Trả lời Trách nhiệm của người trực chỉ huy chữa cháy, cứu nạn, cứu hộ 
+  steps:
+  - intent: thuong_truc_cs_pccc_100
+  - action: utter_thuong_truc_cs_pccc_100
+
